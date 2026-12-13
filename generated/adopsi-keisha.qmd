@@ -12,4 +12,4 @@ UTS1 tetap memiliki transkrip parsial dan dominan dialog pembanding. Keputusan d
 | uts-3a | 4 | 3 | 3 | 3 | 4 | 4 | 87,50 |
 | uts-3b | 3 | 3 | 3 | 3 | 3 | 4 | 79,17 |
 
-CPMK2 Keisha kini **3,17/4**; CPMK4 **3,43/4**; nilai akhir **87,06/100 (AB)**. Makalah pra-UTS tetap BT karena tidak tersedia skor usulan; nilai administratif UTS belum dihitung. [Keputusan dan sumber skor](data/adopsi-ai-18225059.json).
+CPMK2 Keisha kini **3,17/4**; CPMK4 **3,43/4**; nilai akhir **91,22/100 (A)**. Makalah pra-UTS tetap BT karena tidak tersedia skor usulan; nilai administratif UTS belum dihitung. [Keputusan dan sumber skor](data/adopsi-ai-18225059.json).

@@ -1,0 +1,115 @@
+{
+  "nim": "18225021",
+  "nama": "Ihsan Fadhlih Akbar",
+  "date": "2026-12-12",
+  "decision_type": "Penilaian ulang independen AI diadopsi dosen",
+  "policy": "Dosen mengadopsi penilaian ulang independen enam dimensi pada 12 Desember 2026. Skor ini bukan salinan penilaian diri mahasiswa. Pemetaan dan rumus spreadsheet dipertahankan.",
+  "limitations": "Demonstrasi berupa simulasi tertulis, bukan bukti pelaksanaan nyata. Makalah pra-UTS belum dinilai dan tetap BT. Sesi 2a/2b dihitung pada CPMK4 sesuai pemetaan snapshot, bukan dipindahkan ke CPMK2.",
+  "sessions": [
+    {
+      "sesi": "uts-1",
+      "scores": [
+        3,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "ai_rows": [
+        "| Tujuan dan konteks | 3 | U003, U007 | Tujuan belajar, batas waktu dan indikator jelas; pengelolaan tujuan bertentangan belum sekuat deskriptor 4. |",
+        "| Persepsi dan validasi | 4 | U004–U006, U014 | Mengoreksi label diri tidak mampu dengan fakta kesalahan, tekanan dan kebutuhan belajar; membedakan kebutuhan diri dari pembanding. |",
+        "| Pemilihan dan urutan repertoar | 4 | U007–U008, U016–U018 | Memilih latihan kecil dan pemeriksaan manual serta mengubah langkah ketika hasil kosong dan muncul permintaan bantuan. |",
+        "| Eksekusi jelas, peduli dan konsisten | 4 | U010–U013, U018 | Menjaga kepedulian, kejelasan dan batas bantuan di bawah tekanan waktu. |",
+        "| Evaluasi dan adaptasi | 4 | U016–U019 | Menguji ulang hasil kosong, memeriksa kemungkinan nilai teks dan menetapkan batas waktu serta pencatatan hasil. |",
+        "| Refleksi dan lesson learned | 4 | U020–U023 | Menjelaskan transfer fakta versus label ke pembelajaran lain, serta batas inferensi dari F dan simulasi SQL. |"
+      ],
+      "url": "https://github.com/frnkensteinn/kipp-students/blob/739657a28229b86cfe9b7bb7c7705d0f2d18b555/portfolio/UTS/hasil_1_18225021.qmd",
+      "blob_sha": "4c5d2ff8acdcaa76382bcf65af730070525f45dd"
+    },
+    {
+      "sesi": "uts-2a",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "ai_rows": [
+        "| Tujuan dan konteks | 4 | U003, U008–U010 | Mengelola tenggat, bantuan tersembunyi dan tanggung jawab tanpa menganggap persetujuan pihak ketiga tersedia. |",
+        "| Persepsi dan validasi | 4 | U004–U007 | Mengoreksi dugaan kurang peduli menjadi beban bantuan dan ketidakjelasan pemilik pekerjaan melalui respons target. |",
+        "| Pemilihan dan urutan repertoar | 4 | U008–U012, U016–U018 | Menyesuaikan dukungan, akses dokumen dan draft parsial saat ketergantungan sumber berubah. |",
+        "| Eksekusi jelas, peduli dan konsisten | 4 | U009, U016–U019 | Tetap jelas dan peduli saat anggota ketiga belum menyetujui bantuan; tidak mengalihkan semua pekerjaan ke Rafi. |",
+        "| Evaluasi dan adaptasi | 4 | U016–U019 | Melakukan uji ulang dengan hambatan baru, pemilik tindak lanjut, status pending dan pemeriksaan pemahaman. |",
+        "| Refleksi dan lesson learned | 4 | U020–U023 | Merumuskan penerapan pada kerja tim berikutnya serta batas bantuan, kapasitas dan hasil simulasi. |"
+      ],
+      "url": "https://github.com/frnkensteinn/kipp-students/blob/739657a28229b86cfe9b7bb7c7705d0f2d18b555/portfolio/UTS/hasil_2a_18225021.qmd",
+      "blob_sha": "af91e36be1ba495db7b4bb415fe0867dd15b1d4a"
+    },
+    {
+      "sesi": "uts-2b",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "ai_rows": [
+        "| Tujuan dan konteks | 4 | U003, U007–U009 | Menyeimbangkan keadilan, kapasitas dan integrasi; kesamaan jam tidak langsung dianggap adil. |",
+        "| Persepsi dan validasi | 4 | U005–U007 | Mengakui dan memperbaiki ajakan saling membantu yang terlalu kabur setelah keberatan target. |",
+        "| Pemilihan dan urutan repertoar | 4 | U008–U013, U017–U018 | Menggunakan estimasi, definisi selesai dan dokumen bersama; mengganti rencana saat sumber berubah. |",
+        "| Eksekusi jelas, peduli dan konsisten | 4 | U010–U013, U018 | Menghormati penolakan bantuan tanpa cakupan dan menjaga persetujuan atas perubahan. |",
+        "| Evaluasi dan adaptasi | 4 | U016–U019 | Menguji ulang perubahan sumber dan menegosiasikan draft parsial serta batas integrasi. |",
+        "| Refleksi dan lesson learned | 4 | U020–U023 | Membandingkan pendekatan Rafi dan Fathir, menolak pemindahan asumsi dan persetujuan antarorang. |"
+      ],
+      "url": "https://github.com/frnkensteinn/kipp-students/blob/739657a28229b86cfe9b7bb7c7705d0f2d18b555/portfolio/UTS/hasil_2b_18225021.qmd",
+      "blob_sha": "cf588e3afaa5689ed5b3878c89d061c44d4f47a7"
+    },
+    {
+      "sesi": "uts-3a",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "ai_rows": [
+        "| Tujuan dan konteks | 4 | U003, U008–U012 | Menyeimbangkan pencatatan, layanan manusia dan kapasitas staf; demo dipisahkan dari izin pilot. |",
+        "| Persepsi dan validasi | 4 | U005–U007 | Memeriksa dugaan masalah layanan, membedakan pencatatan dari keputusan berisiko dan mengonfirmasi kebutuhan eskalasi. |",
+        "| Pemilihan dan urutan repertoar | 4 | U008–U011, U016–U018 | Menawarkan TI sederhana tanpa memaksakan AI; mengganti pilot dengan demo terbatas ketika staf tidak siap. |",
+        "| Eksekusi jelas, peduli dan konsisten | 4 | U010–U013, U017–U018 | Menjaga hak pelanggan dan batas janji harga, stok serta waktu respons ketika muncul hambatan. |",
+        "| Evaluasi dan adaptasi | 4 | U016–U019 | Menguji ulang ketidakhadiran staf dan pesanan khusus; memeriksa status pending melalui teach-back. |",
+        "| Refleksi dan lesson learned | 4 | U020–U023 | Menetapkan transfer pada tawaran berikutnya dan batas kesiapan demo, pilot, staf, biaya serta manfaat yang belum diukur. |"
+      ],
+      "url": "https://github.com/frnkensteinn/kipp-students/blob/739657a28229b86cfe9b7bb7c7705d0f2d18b555/portfolio/UTS/hasil_3a_18225021.qmd",
+      "blob_sha": "4c23961cdf426c47e44c97b86a03a130320ba793"
+    },
+    {
+      "sesi": "uts-3b",
+      "scores": [
+        4,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "ai_rows": [
+        "| Tujuan dan konteks | 4 | U003, U010–U012 | Mengelola manfaat, biaya review, akurasi dan hak menolak; menetapkan demo terbatas sebagai tujuan yang disepakati. |",
+        "| Persepsi dan validasi | 3 | U004–U007, U014 | Pemeriksaan kebutuhan dan ketidakpastian jelas; bukti koreksi dugaan awal yang benar-benar keliru belum cukup kuat untuk skor 4. |",
+        "| Pemilihan dan urutan repertoar | 4 | U008–U012, U016–U018 | Menggunakan baseline, audit dan alur manusia; menambah antrean ambigu serta klarifikasi ketika kondisi berubah. |",
+        "| Eksekusi jelas, peduli dan konsisten | 4 | U011–U013, U016–U019 | Tetap transparan dan konsisten menjaga kontrol pelanggan serta larangan klaim hasil tanpa data. |",
+        "| Evaluasi dan adaptasi | 4 | U016–U019 | Menguji ulang kesalahan status final dan nama mirip; pending tetap masuk denominator dan biaya klarifikasi. |",
+        "| Refleksi dan lesson learned | 4 | U020–U023 | Membandingkan kebutuhan Rafi dan Dimas serta batas transfer persetujuan; target nol error bukan hasil pengujian. |"
+      ],
+      "url": "https://github.com/frnkensteinn/kipp-students/blob/739657a28229b86cfe9b7bb7c7705d0f2d18b555/portfolio/UTS/hasil_3b_18225021.qmd",
+      "blob_sha": "8238b300fe20a32a15645a9f288de9e5af8e4b7e"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "nim": "18225063",
+  "nama": "Eka Suci Ramadhani",
+  "checked_date": "2026-12-12",
+  "repo": "lvdis29/kipp-suci",
+  "main_commit": "26b40a49c5069eeee3d7063d4879377e2a17b0bc",
+  "published_commit": "18c72b4f30887f04a8fc691108a99dbb3f238294",
+  "same_blob_sha": "c8f1b68409fd12d1c8455ee4f4f69678aa977d54",
+  "exactly_identical": true,
+  "uts3b": "BT",
+  "grade_changed": false,
+  "reason": "hasil_3b.qmd identik dengan hasil_3a.qmd, identitas sesi3a Dimas/K3-04; tabel nilai menyebut sesi3b belum dilaksanakan. Published HTML tetap sesi3a, Old template, docs HTML contoh Ali Baba.",
+  "source3b": "https://github.com/lvdis29/kipp-suci/blob/26b40a49c5069eeee3d7063d4879377e2a17b0bc/portfolio/UTS/hasil_3b.qmd",
+  "source3a": "https://github.com/lvdis29/kipp-suci/blob/26b40a49c5069eeee3d7063d4879377e2a17b0bc/portfolio/UTS/hasil_3a.qmd"
+}

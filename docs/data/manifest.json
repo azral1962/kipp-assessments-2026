@@ -1,13 +1,13 @@
 {
   "snapshot_date": "2026-12-13",
   "timezone": "Asia/Jakarta",
-  "status": "Snapshot 13 Desember 2026: tugas mingguan terkini, adopsi UTS termasuk Jevon/Ragawa/Fayza, serta pemeriksaan ulang UAS Jevon/Fayza/Aquilla telah diterapkan atas instruksi dosen. Aquilla dikonfirmasi sebagai NIM 18225017. BT tetap bukan nol.",
+  "status": "Snapshot 13 Desember 2026: tugas mingguan terkini, adopsi UTS termasuk Jevon/Ragawa/Fayza, serta pemeriksaan ulang UAS Jevon/Fayza/Aquilla telah diterapkan atas instruksi dosen. Aquilla dikonfirmasi sebagai NIM 18225017. BT tetap bukan nol. Pembaruan mingguan 13 Desember 2026 pukul 19.36 WIB: 182 skor pada 40 peserta direvisi; CPMK1, CPMK3 dan nilai akhir dihitung ulang. UTS/UAS dipertahankan.",
   "workbook": "rekap-nilai-akhir-kipp.xlsx",
   "source_files": [
     {
       "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
-      "sha256": "42cef91255000d298fd3b273f68ce34c71ff08690c39a6a4cfaf9dce6fa00738",
-      "bytes": 199054
+      "sha256": "937a2a683693dfd7302fceac2fb04d19aafa229b741b15f80d57cf9c38894c8f",
+      "bytes": 198853
     },
     {
       "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
@@ -31,8 +31,8 @@
     },
     {
       "path": "assessments/bahan/nilai-sementara.md",
-      "sha256": "c528d14b2ff6295a02c13c94ba82e896092b25da912306bc0ee7e9c7c8f1fa19",
-      "bytes": 7856
+      "sha256": "566f5fa91e30b3794b7cbe8f850181d088c7b54f70612b4c3c37817688550393",
+      "bytes": 7857
     },
     {
       "path": "assessment-uts/recheck-cpmk2/decisions.json",
@@ -208,6 +208,16 @@
       "path": "assessment-uts/adopt-seven-20261213/18225091.json",
       "sha256": "c7c9014f4aafa92bfe5b1050d6d3f8a363a8510cb2a5b52232b8912956aab14c",
       "bytes": 188077
+    },
+    {
+      "path": "assessment-portal/refresh-weekly-20261213-1936/input.json",
+      "sha256": "43d8bbca90554c9f8d8f8828b2888231bdd7551fd761ccc74f555837e5850322",
+      "bytes": 47043
+    },
+    {
+      "path": "assessment-portal/refresh-weekly-20261213-1936/verification.json",
+      "sha256": "a6920e443d21ae20252a41089e459cb59126633725c861a13737bfa694118d87",
+      "bytes": 5636
     }
   ],
   "reconciliation": {
@@ -225,11 +235,11 @@
     "nilai_akhir_lengkap": 50,
     "BT_nilai_akhir": 13,
     "huruf": {
-      "AB": 18,
-      "A": 18,
+      "AB": 22,
+      "A": 24,
       "BT": 13,
-      "BC": 4,
-      "B": 10
+      "BC": 1,
+      "B": 3
     },
     "CPMK_numerik": [
       58,

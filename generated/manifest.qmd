@@ -1,11 +1,11 @@
 | Sumber | Awal SHA256 (16 karakter) |
 |---|---|
-| outputs/ rekap-nilai-kipp-20261211/ rekap-nilai-akhir-kipp.xlsx | `42cef91255000d29` |
+| outputs/ rekap-nilai-kipp-20261211/ rekap-nilai-akhir-kipp.xlsx | `937a2a683693dfd7` |
 | outputs/ penilaian-portal-cpmk4-20261211/ penilaian-kontribusi-cpmk4.xlsx | `6ed4da5f4411843d` |
 | rubrik.md | `d007e49107474587` |
 | peserta.csv | `17cf7e81826b9ec9` |
 | assessments/ bahan/ Mata Kuliah _ SIX.pdf | `b8d7dcd96963be73` |
-| assessments/ bahan/ nilai-sementara.md | `c528d14b2ff6295a` |
+| assessments/ bahan/ nilai-sementara.md | `566f5fa91e30b379` |
 | assessment-uts/ recheck-cpmk2/ decisions.json | `b5330df22b58c205` |
 | assessment-uts/ recheck-cpmk2/ verification.json | `8e42f1c5bd75cf50` |
 | assessment-portal/ final-data.json | `fdfad6ec168b811d` |
@@ -41,3 +41,5 @@
 | assessment-uts/ adopt-seven-20261213/ 18225063.json | `928ac2735a2fd18c` |
 | assessment-uts/ adopt-seven-20261213/ 18225077.json | `8705c608a75e9fcf` |
 | assessment-uts/ adopt-seven-20261213/ 18225091.json | `c7c9014f4aafa92b` |
+| assessment-portal/ refresh-weekly-20261213-1936/ input.json | `43d8bbca90554c9f` |
+| assessment-portal/ refresh-weekly-20261213-1936/ verification.json | `a6920e443d21ae20` |

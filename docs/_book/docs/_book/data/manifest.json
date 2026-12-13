@@ -1,0 +1,259 @@
+{
+  "snapshot_date": "2026-12-13",
+  "timezone": "Asia/Jakarta",
+  "status": "Snapshot 13 Desember 2026: tugas mingguan terkini, adopsi UTS termasuk Jevon/Ragawa/Fayza, serta pemeriksaan ulang UAS Jevon/Fayza/Aquilla telah diterapkan atas instruksi dosen. Aquilla dikonfirmasi sebagai NIM 18225017. BT tetap bukan nol.",
+  "workbook": "rekap-nilai-akhir-kipp.xlsx",
+  "source_files": [
+    {
+      "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
+      "sha256": "42cef91255000d298fd3b273f68ce34c71ff08690c39a6a4cfaf9dce6fa00738",
+      "bytes": 199054
+    },
+    {
+      "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
+      "sha256": "6ed4da5f4411843d55c9e4d7147ecb743730a0d0c669fa94a9f6f11d96abe10d",
+      "bytes": 231084
+    },
+    {
+      "path": "rubrik.md",
+      "sha256": "d007e4910747458751daaca20bf75bb04d5818b3b98e0a30e4072b57aec63325",
+      "bytes": 22052
+    },
+    {
+      "path": "peserta.csv",
+      "sha256": "17cf7e81826b9ec9583162fdb3f2fa296f0c69d158fffcff1109c022c0e88bdd",
+      "bytes": 55379
+    },
+    {
+      "path": "assessments/bahan/Mata Kuliah _ SIX.pdf",
+      "sha256": "b8d7dcd96963be73521f3c69ea2b75bbf01cf9250349653f76ddfb5d29d3f76b",
+      "bytes": 87564
+    },
+    {
+      "path": "assessments/bahan/nilai-sementara.md",
+      "sha256": "c528d14b2ff6295a02c13c94ba82e896092b25da912306bc0ee7e9c7c8f1fa19",
+      "bytes": 7856
+    },
+    {
+      "path": "assessment-uts/recheck-cpmk2/decisions.json",
+      "sha256": "b5330df22b58c205874dbd54b5921cb155bb2de584e28168b106fee638a7849e",
+      "bytes": 57386
+    },
+    {
+      "path": "assessment-uts/recheck-cpmk2/verification.json",
+      "sha256": "8e42f1c5bd75cf50b661fe26f7fe9bea10f799c05cf71c898b29077a01e47ff0",
+      "bytes": 6261
+    },
+    {
+      "path": "assessment-portal/final-data.json",
+      "sha256": "fdfad6ec168b811dd48cc13cfce97f28665835e39dd87f8a14d6da5beb3e0f20",
+      "bytes": 1054660
+    },
+    {
+      "path": "assessment-portal/workbook-data.json",
+      "sha256": "6c3159cf5b25204373a2cc95f490c394aa9120f8a2b655692e93c6f82201cf7d",
+      "bytes": 1415464
+    },
+    {
+      "path": "assessment-taida/build_report.py",
+      "sha256": "6185064cbd3cf16ca1ae2d355a490614574b9ac4c1cd108e5ffe42fffc439873",
+      "bytes": 12080
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225059/adoption.json",
+      "sha256": "16a20bd28c8ee0383b7dedf5b4b6fc4f82fbec1510d718fb31ce1ff26cf501ac",
+      "bytes": 240922
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225047/adoption.json",
+      "sha256": "b22b3b93420f5e499e0b2b46563f0d8fc7fb918f874315accc7ae07aafb05ead",
+      "bytes": 109970
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225021/adoption.json",
+      "sha256": "71a60a2dc3331f831ef0a0dd52050e05614ca2cceae97f957e2d28c57a05b057",
+      "bytes": 111584
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225061/adoption.json",
+      "sha256": "577ba8e7ec91bb26cf210ba4b273a2d26bd50dd248ec8462d3d6e27c8b82d247",
+      "bytes": 184030
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225013/adoption.json",
+      "sha256": "dc35097a02223bc6d648e57280b1c2a1016e678e21a01d74b23175eae3045e8b",
+      "bytes": 82055
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225023/adoption.json",
+      "sha256": "4b549d8216c2b4a033832f08aa5b227efe378446837cc258925d38509063e69c",
+      "bytes": 132412
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225033/adoption.json",
+      "sha256": "1e0fac589f7ce7e68af6567f99d6108e1eb25019e76e25646086c8520c4b4661",
+      "bytes": 70483
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225037/adoption.json",
+      "sha256": "b37e11906425183770695095727331a29d702f109f35e61dd0398bf62a4d4499",
+      "bytes": 84490
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225045/adoption.json",
+      "sha256": "b8c911acec9a5b9c55f014c335ad2710e1e6dc9998ca7bfcaf3fcae0779db546",
+      "bytes": 166354
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225051/adoption.json",
+      "sha256": "025b9930421d3c061b695afefc58eb4bec6b9948bb1f050f57dc985ed6ccd3ca",
+      "bytes": 67333
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225057/adoption.json",
+      "sha256": "cd66de78c7aa205ddd951bafbe8d87d8f69f9f9314b3d15b7638e152863a910c",
+      "bytes": 82407
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225065/adoption.json",
+      "sha256": "ae2e06fc7ffaf1e9031fc75ecf772d8e425e19daba334654d6082c768e77e6f3",
+      "bytes": 110647
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225079/adoption.json",
+      "sha256": "06f8bd660bf30a47f7163803ffaa819236e90ed985c65b303eeac95fa3dd94ee",
+      "bytes": 180027
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225081/adoption.json",
+      "sha256": "f3295811849a75e364b20f214e02b7853dc14794b664a74f5335520fba941da2",
+      "bytes": 91319
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225097/adoption.json",
+      "sha256": "95447575bbabae68ad58a1734c81edb1e5453f4a34433a5fe2a02a03cbecdad7",
+      "bytes": 298180
+    },
+    {
+      "path": "assessment-taida/update-uas-20261213/18225017.json",
+      "sha256": "8c82d94a58197a260d5a10f0f762714c1edc3ed913ce4955cc87ad57c2021d0f",
+      "bytes": 73538
+    },
+    {
+      "path": "assessment-taida/update-uas-20261213/18225033.json",
+      "sha256": "0d86ecfa726e5e17920418659e8bf31b41f609873789093eecbef7bc7d6e03ce",
+      "bytes": 37175
+    },
+    {
+      "path": "assessment-taida/update-uas-20261213/18225091.json",
+      "sha256": "1516022e9cb0c959849874b6323000d7bdf7ae82c0da3f153b1e3febeb647db0",
+      "bytes": 37851
+    },
+    {
+      "path": "assessment-taida/update-uas-jfa-20261213/18225017.json",
+      "sha256": "6aa6775fb53a0de5d47ae2d773a14c138ad6521b25796698347b4bf131193207",
+      "bytes": 74688
+    },
+    {
+      "path": "assessment-taida/update-uas-jfa-20261213/18225051.json",
+      "sha256": "e423fa28f951fa13af4dd1ba0faddf5add95b8e4b2787d4237e891818f4605ae",
+      "bytes": 75747
+    },
+    {
+      "path": "assessment-taida/update-uas-jfa-20261213/18225097.json",
+      "sha256": "57bd60f8d5fafc7281c42836c2fc37dbd91a6aff91ad2baca9f4b3ed4bf39ce3",
+      "bytes": 63100
+    },
+    {
+      "path": "assessment-taida/update-uas-jfa-20261213/source-check.json",
+      "sha256": "51e8acb2dea2cb9115a096a5e9084db1762095df96515c8dc68158f79c2605eb",
+      "bytes": 235289
+    },
+    {
+      "path": "assessment-taida/update-uas-jfa-20261213/verification.json",
+      "sha256": "a691d924b853ca1008c48b2854eac2117c56bfaeabfe6df60d813e6aaf651840",
+      "bytes": 1307
+    },
+    {
+      "path": "assessment-uts/adopt-seven-20261213/18225003.json",
+      "sha256": "eb4526be5c981d4a20bb3023432992353b8731322b7ace255777ec8aa638d11c",
+      "bytes": 312467
+    },
+    {
+      "path": "assessment-uts/adopt-seven-20261213/18225015.json",
+      "sha256": "05a9481d4574620997924ebf26762fd421c526a002e59e8d66001474f8910f9f",
+      "bytes": 96540
+    },
+    {
+      "path": "assessment-uts/adopt-seven-20261213/18225017.json",
+      "sha256": "78906c639aa58e01bc55eb03019e02a3fea920a68eabc62cb56642643c74316e",
+      "bytes": 129628
+    },
+    {
+      "path": "assessment-uts/adopt-seven-20261213/18225057.json",
+      "sha256": "ecaaeae85aa03b3dc730ea3279aa7b49d82c67a9af7020400df59adc45d19831",
+      "bytes": 106004
+    },
+    {
+      "path": "assessment-uts/adopt-seven-20261213/18225063.json",
+      "sha256": "928ac2735a2fd18cdcadcf318bfaaf4b3a5330cdaa668b8e8e1018c0a211d7d6",
+      "bytes": 213208
+    },
+    {
+      "path": "assessment-uts/adopt-seven-20261213/18225077.json",
+      "sha256": "8705c608a75e9fcf8b3b63319f2402f5fd31b071cbdddf6f1aff10c7acb238b2",
+      "bytes": 218657
+    },
+    {
+      "path": "assessment-uts/adopt-seven-20261213/18225091.json",
+      "sha256": "c7c9014f4aafa92bfe5b1050d6d3f8a363a8510cb2a5b52232b8912956aab14c",
+      "bytes": 188077
+    }
+  ],
+  "reconciliation": {
+    "passed": true,
+    "students": 63,
+    "rows_preserved": 65,
+    "workbook_formula_errors": 0,
+    "all_student_results_reconciled": true,
+    "source_workbooks_modified": false
+  },
+  "statistics": {
+    "peserta_csv": 65,
+    "mahasiswa": 63,
+    "nonmahasiswa": 2,
+    "nilai_akhir_lengkap": 50,
+    "BT_nilai_akhir": 13,
+    "huruf": {
+      "AB": 18,
+      "A": 18,
+      "BT": 13,
+      "BC": 4,
+      "B": 10
+    },
+    "CPMK_numerik": [
+      58,
+      53,
+      57,
+      60
+    ],
+    "CPMK_BT": [
+      5,
+      10,
+      6,
+      3
+    ],
+    "pages_tercantum": 60,
+    "UTS_admin_terukur": 0,
+    "UTS_sesi_terukur": [
+      53,
+      48,
+      46,
+      46,
+      44
+    ],
+    "UAS_TAIDA_terukur": 51,
+    "UAS_proyek_terukur": 55,
+    "UAS_aspek_terukur": 57
+  }
+}

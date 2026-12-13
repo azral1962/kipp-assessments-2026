@@ -2,13 +2,13 @@
   "manifest": {
     "snapshot_date": "2026-12-13",
     "timezone": "Asia/Jakarta",
-    "status": "Snapshot 13 Desember 2026: tugas mingguan terkini, adopsi UTS termasuk Jevon/Ragawa/Fayza, serta pemeriksaan ulang UAS Jevon/Fayza/Aquilla telah diterapkan atas instruksi dosen. Aquilla dikonfirmasi sebagai NIM 18225017. BT tetap bukan nol.",
+    "status": "Snapshot 13 Desember 2026: tugas mingguan terkini, adopsi UTS termasuk Jevon/Ragawa/Fayza, serta pemeriksaan ulang UAS Jevon/Fayza/Aquilla telah diterapkan atas instruksi dosen. Aquilla dikonfirmasi sebagai NIM 18225017. BT tetap bukan nol. Pembaruan mingguan 13 Desember 2026 pukul 19.36 WIB: 182 skor pada 40 peserta direvisi; CPMK1, CPMK3 dan nilai akhir dihitung ulang. UTS/UAS dipertahankan.",
     "workbook": "rekap-nilai-akhir-kipp.xlsx",
     "source_files": [
       {
         "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
-        "sha256": "42cef91255000d298fd3b273f68ce34c71ff08690c39a6a4cfaf9dce6fa00738",
-        "bytes": 199054
+        "sha256": "937a2a683693dfd7302fceac2fb04d19aafa229b741b15f80d57cf9c38894c8f",
+        "bytes": 198853
       },
       {
         "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
@@ -32,8 +32,8 @@
       },
       {
         "path": "assessments/bahan/nilai-sementara.md",
-        "sha256": "c528d14b2ff6295a02c13c94ba82e896092b25da912306bc0ee7e9c7c8f1fa19",
-        "bytes": 7856
+        "sha256": "566f5fa91e30b3794b7cbe8f850181d088c7b54f70612b4c3c37817688550393",
+        "bytes": 7857
       },
       {
         "path": "assessment-uts/recheck-cpmk2/decisions.json",
@@ -209,6 +209,16 @@
         "path": "assessment-uts/adopt-seven-20261213/18225091.json",
         "sha256": "c7c9014f4aafa92bfe5b1050d6d3f8a363a8510cb2a5b52232b8912956aab14c",
         "bytes": 188077
+      },
+      {
+        "path": "assessment-portal/refresh-weekly-20261213-1936/input.json",
+        "sha256": "43d8bbca90554c9f8d8f8828b2888231bdd7551fd761ccc74f555837e5850322",
+        "bytes": 47043
+      },
+      {
+        "path": "assessment-portal/refresh-weekly-20261213-1936/verification.json",
+        "sha256": "a6920e443d21ae20252a41089e459cb59126633725c861a13737bfa694118d87",
+        "bytes": 5636
       }
     ],
     "reconciliation": {
@@ -226,11 +236,11 @@
       "nilai_akhir_lengkap": 50,
       "BT_nilai_akhir": 13,
       "huruf": {
-        "AB": 18,
-        "A": 18,
+        "AB": 22,
+        "A": 24,
         "BT": 13,
-        "BC": 4,
-        "B": 10
+        "BC": 1,
+        "B": 3
       },
       "CPMK_numerik": [
         58,
@@ -285,11 +295,11 @@
         "scores": {
           "A01": 4,
           "A02": 4,
-          "A03": 2,
+          "A03": 4,
           "A04": 4,
           "A05": 3,
           "A06": 3,
-          "A07": 2,
+          "A07": 4,
           "A09": "BT",
           "A10": "BT",
           "A11": "BT",
@@ -487,14 +497,14 @@
         ]
       },
       "cpmk": [
-        3.3333333333333335,
+        4,
         3.5,
-        3,
+        3.5,
         3.1805555555555554
       ],
       "count_cpmk": 4,
-      "average": 3.2534722222222223,
-      "final100": 81.33680555555556,
+      "average": 3.545138888888889,
+      "final100": 88.62847222222221,
       "letter": "AB",
       "coverage4": "2/2 instrumen; UTS 3/4 sesi; UAS 1/2 aspek",
       "project": {
@@ -1471,10 +1481,10 @@
           "A09": 4,
           "A10": 4,
           "A11": 4,
-          "A12": 2,
+          "A12": 4,
           "A13": 4,
           "A14": 4,
-          "A15": 2
+          "A15": 4
         },
         "count1": 3,
         "count3": 9,
@@ -1663,12 +1673,12 @@
       "cpmk": [
         4,
         3.3333333333333335,
-        3.7777777777777777,
+        4,
         3.5322916666666666
       ],
       "count_cpmk": 4,
-      "average": 3.660850694444444,
-      "final100": 91.5212673611111,
+      "average": 3.7164062500000004,
+      "final100": 92.91015625000001,
       "letter": "A",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
@@ -1765,14 +1775,14 @@
           "A04": 4,
           "A05": 4,
           "A06": 4,
-          "A07": 2,
-          "A09": 2,
+          "A07": 4,
+          "A09": 4,
           "A10": 4,
-          "A11": 2,
-          "A12": 2,
+          "A11": 4,
+          "A12": 4,
           "A13": 4,
-          "A14": 2,
-          "A15": 2
+          "A14": 4,
+          "A15": 4
         },
         "count1": 3,
         "count3": 9,
@@ -1962,13 +1972,13 @@
       "cpmk": [
         4,
         3.5,
-        3.111111111111111,
+        4,
         3.052083333333333
       ],
       "count_cpmk": 4,
-      "average": 3.4157986111111107,
-      "final100": 85.39496527777777,
-      "letter": "AB",
+      "average": 3.638020833333333,
+      "final100": 90.95052083333333,
+      "letter": "A",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "K-R01: pelengkap, uji dan revisi; draf awal Kezia",
@@ -2358,13 +2368,13 @@
           "A04": 4,
           "A05": 4,
           "A06": 3,
-          "A07": 2,
+          "A07": 3,
           "A09": 4,
           "A10": 4,
           "A11": 4,
-          "A12": 2,
+          "A12": 4,
           "A13": 4,
-          "A14": 2,
+          "A14": 3,
           "A15": 3
         },
         "count1": 3,
@@ -2554,12 +2564,12 @@
       "cpmk": [
         3.3333333333333335,
         3,
-        3.4444444444444446,
+        3.7777777777777777,
         3.2270833333333333
       ],
       "count_cpmk": 4,
-      "average": 3.251215277777778,
-      "final100": 81.28038194444444,
+      "average": 3.334548611111111,
+      "final100": 83.36371527777777,
       "letter": "AB",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
@@ -2995,20 +3005,20 @@
       "repo_resolved": "Rulyansyahfr/kipp-students",
       "weekly": {
         "scores": {
-          "A01": 2,
+          "A01": 4,
           "A02": 4,
-          "A03": 2,
+          "A03": 4,
           "A04": 4,
-          "A05": 2,
-          "A06": 2,
-          "A07": 2,
-          "A09": 2,
+          "A05": 4,
+          "A06": 4,
+          "A07": 4,
+          "A09": 4,
           "A10": 4,
-          "A11": 2,
-          "A12": 2,
-          "A13": 2,
-          "A14": 2,
-          "A15": 2
+          "A11": 4,
+          "A12": 4,
+          "A13": 4,
+          "A14": 4,
+          "A15": 4
         },
         "count1": 3,
         "count3": 9,
@@ -3189,13 +3199,13 @@
         ]
       },
       "cpmk": [
-        3.3333333333333335,
+        4,
         "BT",
-        2.4444444444444446,
+        4,
         3.375
       ],
       "count_cpmk": 3,
-      "average": 3.050925925925926,
+      "average": 3.7916666666666665,
       "final100": "BT",
       "letter": "BT",
       "coverage4": "1/2 instrumen; UTS 0/4 sesi; UAS 1/2 aspek",
@@ -3286,16 +3296,16 @@
           "A01": 3,
           "A02": 4,
           "A03": 3,
-          "A04": 3,
+          "A04": 4,
           "A05": 3,
           "A06": 4,
           "A07": 4,
           "A09": 4,
           "A10": 4,
-          "A11": 2,
+          "A11": 4,
           "A12": 4,
-          "A13": 2,
-          "A14": 2,
+          "A13": 4,
+          "A14": 4,
           "A15": 4
         },
         "count1": 3,
@@ -3482,14 +3492,14 @@
         ]
       },
       "cpmk": [
+        3.6666666666666665,
         3.3333333333333335,
-        3.3333333333333335,
-        3.3333333333333335,
+        3.888888888888889,
         3.4291666666666663
       ],
       "count_cpmk": 4,
-      "average": 3.357291666666667,
-      "final100": 83.93229166666667,
+      "average": 3.579513888888889,
+      "final100": 89.48784722222223,
       "letter": "AB",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
@@ -3875,18 +3885,18 @@
       "repo_resolved": "eckmeel/repo",
       "weekly": {
         "scores": {
-          "A01": 2,
+          "A01": 4,
           "A02": 4,
-          "A03": 2,
+          "A03": 3,
           "A04": 4,
-          "A05": 2,
+          "A05": 4,
           "A06": 4,
           "A07": 4,
           "A09": 4,
           "A10": 4,
           "A11": 4,
           "A12": 4,
-          "A13": 2,
+          "A13": 4,
           "A14": 4,
           "A15": 4
         },
@@ -4077,15 +4087,15 @@
         ]
       },
       "cpmk": [
+        3.6666666666666665,
         3.3333333333333335,
-        3.3333333333333335,
-        3.5555555555555554,
+        4,
         3.58125
       ],
       "count_cpmk": 4,
-      "average": 3.4508680555555555,
-      "final100": 86.27170138888889,
-      "letter": "AB",
+      "average": 3.6453125,
+      "final100": 91.1328125,
+      "letter": "A",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "K-P02: penulis, hitung ulang dan uji U05; review K-P01",
@@ -4173,9 +4183,9 @@
       "repo_resolved": "Eira2510/kipp",
       "weekly": {
         "scores": {
-          "A01": 2,
+          "A01": 4,
           "A02": 4,
-          "A03": 2,
+          "A03": 4,
           "A04": 4,
           "A05": 4,
           "A06": 4,
@@ -4375,15 +4385,15 @@
         ]
       },
       "cpmk": [
-        3.3333333333333335,
+        4,
         3.5,
         4,
         3.345833333333333
       ],
       "count_cpmk": 4,
-      "average": 3.544791666666667,
-      "final100": 88.61979166666667,
-      "letter": "AB",
+      "average": 3.7114583333333333,
+      "final100": 92.78645833333333,
+      "letter": "A",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "C-V01: verifikasi angka/infografik; review C-C01",
@@ -4470,20 +4480,20 @@
       "repo_resolved": "satepadanh/kipp-students",
       "weekly": {
         "scores": {
-          "A01": 2,
-          "A02": 2,
+          "A01": 3,
+          "A02": 3,
           "A03": 3,
-          "A04": 2,
-          "A05": 2,
-          "A06": 2,
+          "A04": 3,
+          "A05": 3,
+          "A06": 3,
           "A07": 2,
-          "A09": 2,
-          "A10": 2,
+          "A09": 3,
+          "A10": 3,
           "A11": 2,
-          "A12": 2,
+          "A12": 3,
           "A13": 2,
-          "A14": 2,
-          "A15": 2
+          "A14": 3,
+          "A15": 3
         },
         "count1": 3,
         "count3": 9,
@@ -4663,14 +4673,14 @@
         ]
       },
       "cpmk": [
-        2.3333333333333335,
         3,
-        2,
+        3,
+        2.6666666666666665,
         2.4
       ],
       "count_cpmk": 4,
-      "average": 2.4333333333333336,
-      "final100": 60.83333333333334,
+      "average": 2.7666666666666666,
+      "final100": 69.16666666666667,
       "letter": "BC",
       "coverage4": "1/2 instrumen; UTS 0/4 sesi; UAS 1/2 aspek",
       "project": {
@@ -5380,16 +5390,16 @@
       "weekly": {
         "scores": {
           "A01": 4,
-          "A02": 2,
+          "A02": 3,
           "A03": 4,
           "A04": 4,
           "A05": 4,
           "A06": 2,
           "A07": 2,
           "A09": 2,
-          "A10": 2,
+          "A10": 3,
           "A11": 3,
-          "A12": 2,
+          "A12": 3,
           "A13": 2,
           "A14": 2,
           "A15": 2
@@ -5579,15 +5589,15 @@
         ]
       },
       "cpmk": [
-        3.3333333333333335,
+        3.6666666666666665,
         2.1666666666666665,
-        2.5555555555555554,
+        2.7777777777777777,
         2.81875
       ],
       "count_cpmk": 4,
-      "average": 2.7185763888888888,
-      "final100": 67.96440972222221,
-      "letter": "BC",
+      "average": 2.8574652777777776,
+      "final100": 71.43663194444444,
+      "letter": "B",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "S-L02: penulis disebut PR52; review S-L01",
@@ -5681,15 +5691,15 @@
         "scores": {
           "A01": 4,
           "A02": 4,
-          "A03": 2,
-          "A04": 2,
-          "A05": 2,
+          "A03": 3,
+          "A04": 3,
+          "A05": 3,
           "A06": "BT",
           "A07": "BT",
           "A09": "BT",
           "A10": 2,
-          "A11": 2,
-          "A12": 2,
+          "A11": 3,
+          "A12": 3,
           "A13": 3,
           "A14": 2,
           "A15": "BT"
@@ -5887,15 +5897,15 @@
         "project_update_note": "Proyek tertulis [3,3,3,3,2]. P1=3: sasaran dan contoh audiens teknis/nonteknis sesuai. P2 naik 2 ke 3: K-V02 berisi alur konsep, contoh CNN berlabel ilustrasi, latihan dengan indikator dan rujukan; belum ada hasil uji nyata. P3=3: review PR #9 memberi empat koreksi spesifik lalu review lanjutan menyetujui tindak lanjut; dua review terverifikasi atas akun jevoncleverr. P4=3: latihan/evaluasi dan tindak lanjut PR jelas, uji pengguna K-V02 masih direncanakan. P5=2: deklarasi AI ada, tetapi metadata ai_usage masih belum diisi dan portfolio showcase memakai TAIDA foresight yang berbeda dari Target–Attention–Interest–Desire–Action pada materi. Rencana dan contoh pertanyaan showcase tidak diperlakukan sebagai pelaksanaan aktual. Tidak ditemukan bukti kontribusi learning path individual baru; nilai bukan nilai tim."
       },
       "cpmk": [
-        2.6666666666666665,
+        3.3333333333333335,
         2.5,
-        2.1666666666666665,
+        2.8333333333333335,
         2.622916666666667
       ],
       "count_cpmk": 4,
-      "average": 2.4890624999999997,
-      "final100": 62.22656249999999,
-      "letter": "BC",
+      "average": 2.8223958333333337,
+      "final100": 70.55989583333334,
+      "letter": "B",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "K-V02 dan review C-V01",
@@ -5982,10 +5992,10 @@
       "repo_resolved": "razkuts/kipp-students",
       "weekly": {
         "scores": {
-          "A01": 2,
+          "A01": 3,
           "A02": 3,
-          "A03": 2,
-          "A04": 2,
+          "A03": 3,
+          "A04": 3,
           "A05": "BT",
           "A06": "BT",
           "A07": "BT",
@@ -6187,15 +6197,15 @@
         ]
       },
       "cpmk": [
-        2.3333333333333335,
+        3,
         3.5,
-        2,
+        3,
         3.4375
       ],
       "count_cpmk": 4,
-      "average": 2.8177083333333335,
-      "final100": 70.44270833333334,
-      "letter": "B",
+      "average": 3.234375,
+      "final100": 80.859375,
+      "letter": "AB",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 1/2 aspek",
       "project": {
         "artifacts": "C-P01: penulis kasus dan revisi review",
@@ -6283,7 +6293,7 @@
           "A06": 4,
           "A07": 4,
           "A09": 4,
-          "A10": 2,
+          "A10": 4,
           "A11": "BT",
           "A12": "BT",
           "A13": "BT",
@@ -6477,12 +6487,12 @@
       "cpmk": [
         4,
         2.5,
-        3.5,
+        4,
         2.9208333333333334
       ],
       "count_cpmk": 4,
-      "average": 3.2302083333333336,
-      "final100": 80.75520833333334,
+      "average": 3.3552083333333336,
+      "final100": 83.88020833333334,
       "letter": "AB",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
@@ -6570,7 +6580,7 @@
           "A04": 4,
           "A05": 4,
           "A06": 3,
-          "A07": 2,
+          "A07": 3,
           "A09": 4,
           "A10": 4,
           "A11": 4,
@@ -6770,12 +6780,12 @@
       "cpmk": [
         4,
         4,
-        3.4444444444444446,
+        3.5555555555555554,
         3.0354166666666664
       ],
       "count_cpmk": 4,
-      "average": 3.6199652777777778,
-      "final100": 90.49913194444444,
+      "average": 3.6477430555555554,
+      "final100": 91.19357638888889,
       "letter": "A",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
@@ -6869,14 +6879,14 @@
           "A04": 4,
           "A05": 4,
           "A06": 4,
-          "A07": 2,
+          "A07": 4,
           "A09": 4,
           "A10": 4,
           "A11": 4,
-          "A12": 2,
-          "A13": 2,
+          "A12": 4,
+          "A13": 4,
           "A14": 4,
-          "A15": 2
+          "A15": 4
         },
         "count1": 3,
         "count3": 9,
@@ -7106,13 +7116,13 @@
       "cpmk": [
         4,
         3.1666666666666665,
-        3.3333333333333335,
+        4,
         3.4291666666666667
       ],
       "count_cpmk": 4,
-      "average": 3.482291666666667,
-      "final100": 87.05729166666667,
-      "letter": "AB",
+      "average": 3.6489583333333333,
+      "final100": 91.22395833333333,
+      "letter": "A",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "C-R01: integrasi sisi Tim04 dan discovery",
@@ -7838,14 +7848,14 @@
           "A03": 4,
           "A04": 4,
           "A05": 4,
-          "A06": 2,
+          "A06": 3,
           "A07": 2,
           "A09": 2,
-          "A10": 2,
-          "A11": 2,
-          "A12": 2,
-          "A13": 2,
-          "A14": 2,
+          "A10": 4,
+          "A11": 3,
+          "A12": 4,
+          "A13": 4,
+          "A14": 4,
           "A15": 4
         },
         "count1": 3,
@@ -8041,13 +8051,13 @@
       "cpmk": [
         4,
         3,
-        2.4444444444444446,
+        3.3333333333333335,
         3.2666666666666666
       ],
       "count_cpmk": 4,
-      "average": 3.177777777777778,
-      "final100": 79.44444444444446,
-      "letter": "B",
+      "average": 3.4000000000000004,
+      "final100": 85.00000000000001,
+      "letter": "AB",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "S-V01: tutorial dan uji pembaca; review S-C02",
@@ -8136,17 +8146,17 @@
       "weekly": {
         "scores": {
           "A01": 4,
-          "A02": 2,
+          "A02": 3,
           "A03": 3,
           "A04": 3,
           "A05": 3,
-          "A06": 2,
-          "A07": 2,
-          "A09": 2,
-          "A10": 2,
+          "A06": 4,
+          "A07": 4,
+          "A09": 3,
+          "A10": 3,
           "A11": 3,
-          "A12": 2,
-          "A13": 2,
+          "A12": 3,
+          "A13": 3,
           "A14": 3,
           "A15": 3
         },
@@ -8333,14 +8343,14 @@
         ]
       },
       "cpmk": [
-        2.6666666666666665,
+        3,
         3.1666666666666665,
-        2.3333333333333335,
+        3.2222222222222223,
         3.16875
       ],
       "count_cpmk": 4,
-      "average": 2.833854166666667,
-      "final100": 70.84635416666667,
+      "average": 3.139409722222222,
+      "final100": 78.48524305555556,
       "letter": "B",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
@@ -8737,7 +8747,7 @@
           "A12": 4,
           "A13": 4,
           "A14": 4,
-          "A15": 2
+          "A15": 4
         },
         "count1": 3,
         "count3": 9,
@@ -9027,15 +9037,15 @@
           "A03": 3,
           "A04": 4,
           "A05": 3,
-          "A06": 2,
-          "A07": 2,
-          "A09": 2,
-          "A10": 2,
+          "A06": 3,
+          "A07": 3,
+          "A09": 3,
+          "A10": 3,
           "A11": 2,
-          "A12": 2,
+          "A12": 3,
           "A13": 2,
-          "A14": 2,
-          "A15": 2
+          "A14": 3,
+          "A15": 3
         },
         "count1": 3,
         "count3": 9,
@@ -9221,11 +9231,11 @@
       "cpmk": [
         3.3333333333333335,
         "BT",
-        2.3333333333333335,
+        2.888888888888889,
         3.3604166666666666
       ],
       "count_cpmk": 3,
-      "average": 3.009027777777778,
+      "average": 3.194212962962963,
       "final100": "BT",
       "letter": "BT",
       "coverage4": "2/2 instrumen; UTS 2/4 sesi; UAS 2/2 aspek",
@@ -9316,15 +9326,15 @@
           "A03": 4,
           "A04": 4,
           "A05": 4,
-          "A06": 2,
-          "A07": 2,
-          "A09": 2,
-          "A10": 2,
+          "A06": 4,
+          "A07": 4,
+          "A09": 4,
+          "A10": 4,
           "A11": 4,
           "A12": 4,
-          "A13": 2,
+          "A13": 4,
           "A14": 4,
-          "A15": 2
+          "A15": 4
         },
         "count1": 3,
         "count3": 9,
@@ -9506,12 +9516,12 @@
       "cpmk": [
         4,
         2.6666666666666665,
-        2.888888888888889,
+        4,
         3.5756944444444443
       ],
       "count_cpmk": 4,
-      "average": 3.2828125,
-      "final100": 82.0703125,
+      "average": 3.5605902777777776,
+      "final100": 89.01475694444444,
       "letter": "AB",
       "coverage4": "2/2 instrumen; UTS 3/4 sesi; UAS 2/2 aspek",
       "project": {
@@ -9612,9 +9622,9 @@
           "A10": "BT",
           "A11": "BT",
           "A12": 4,
-          "A13": 2,
-          "A14": 2,
-          "A15": 2
+          "A13": 4,
+          "A14": 4,
+          "A15": 4
         },
         "count1": 3,
         "count3": 4,
@@ -9805,12 +9815,12 @@
       "cpmk": [
         4,
         3.8333333333333335,
-        3.5,
+        4,
         3.5270833333333336
       ],
       "count_cpmk": 4,
-      "average": 3.715104166666667,
-      "final100": 92.87760416666667,
+      "average": 3.840104166666667,
+      "final100": 96.00260416666667,
       "letter": "A",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
@@ -9901,7 +9911,7 @@
         "scores": {
           "A01": 3,
           "A02": 3,
-          "A03": 2,
+          "A03": 4,
           "A04": 4,
           "A05": 3,
           "A06": 3,
@@ -10080,14 +10090,14 @@
         ]
       },
       "cpmk": [
-        3,
+        3.6666666666666665,
         3.3333333333333335,
         3.3333333333333335,
         3.25
       ],
       "count_cpmk": 4,
-      "average": 3.229166666666667,
-      "final100": 80.72916666666667,
+      "average": 3.3958333333333335,
+      "final100": 84.89583333333334,
       "letter": "AB",
       "coverage4": "1/2 instrumen; UTS 0/4 sesi; UAS 1/2 aspek",
       "project": {
@@ -10472,17 +10482,17 @@
         "scores": {
           "A01": 3,
           "A02": 3,
-          "A03": 2,
+          "A03": 3,
           "A04": 3,
           "A05": 3,
           "A06": 3,
           "A07": 2,
-          "A09": 2,
-          "A10": 2,
-          "A11": 2,
-          "A12": 2,
-          "A13": 2,
-          "A14": 2,
+          "A09": 3,
+          "A10": 3,
+          "A11": 3,
+          "A12": 3,
+          "A13": 4,
+          "A14": 3,
           "A15": 4
         },
         "count1": 3,
@@ -10683,15 +10693,15 @@
         "project_update_note": "Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim."
       },
       "cpmk": [
-        2.6666666666666665,
+        3,
         3.3333333333333335,
-        2.3333333333333335,
+        3,
         3.625
       ],
       "count_cpmk": 4,
-      "average": 2.9895833333333335,
-      "final100": 74.73958333333334,
-      "letter": "B",
+      "average": 3.2395833333333335,
+      "final100": 80.98958333333334,
+      "letter": "AB",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "K-L02: penulis di PR53 dan review K-L01",
@@ -10784,18 +10794,18 @@
         "scores": {
           "A01": 4,
           "A02": 4,
-          "A03": 2,
-          "A04": 2,
-          "A05": 2,
+          "A03": 4,
+          "A04": 4,
+          "A05": 4,
           "A06": 4,
           "A07": 4,
           "A09": 4,
           "A10": 4,
-          "A11": 2,
+          "A11": 4,
           "A12": 4,
           "A13": 3,
           "A14": 4,
-          "A15": 2
+          "A15": 4
         },
         "count1": 3,
         "count3": 9,
@@ -10986,15 +10996,15 @@
         ]
       },
       "cpmk": [
-        2.6666666666666665,
+        4,
         2.5,
-        3.2222222222222223,
+        3.888888888888889,
         2.997916666666667
       ],
       "count_cpmk": 4,
-      "average": 2.846701388888889,
-      "final100": 71.16753472222223,
-      "letter": "B",
+      "average": 3.346701388888889,
+      "final100": 83.66753472222223,
+      "letter": "AB",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "S-L01: penulis dan revisi; review K-P02/S-P02",
@@ -11083,15 +11093,15 @@
       "repo_resolved": "1py1h9fg8/kipp-students",
       "weekly": {
         "scores": {
-          "A01": 2,
-          "A02": 2,
+          "A01": 3,
+          "A02": 3,
           "A03": 3,
           "A04": 3,
-          "A05": 2,
+          "A05": 4,
           "A06": 3,
           "A07": 4,
-          "A09": 2,
-          "A10": 2,
+          "A09": 4,
+          "A10": 3,
           "A11": 3,
           "A12": 4,
           "A13": 4,
@@ -11277,13 +11287,13 @@
         ]
       },
       "cpmk": [
-        2.6666666666666665,
-        "BT",
         3,
+        "BT",
+        3.5555555555555554,
         3
       ],
       "count_cpmk": 3,
-      "average": 2.888888888888889,
+      "average": 3.185185185185185,
       "final100": "BT",
       "letter": "BT",
       "coverage4": "1/2 instrumen; UTS 0/4 sesi; UAS 1/2 aspek",
@@ -11681,7 +11691,7 @@
       "repo_resolved": "cinnamonerd/kipp-students",
       "weekly": {
         "scores": {
-          "A01": 2,
+          "A01": 3,
           "A02": 2,
           "A03": "BT",
           "A04": "BT",
@@ -11968,8 +11978,8 @@
           "A04": 3,
           "A05": 3,
           "A06": 4,
-          "A07": 2,
-          "A09": 2,
+          "A07": 4,
+          "A09": 4,
           "A10": "BT",
           "A11": "BT",
           "A12": "BT",
@@ -12169,12 +12179,12 @@
       "cpmk": [
         3,
         3.5,
-        2.8,
+        3.6,
         3.5947916666666666
       ],
       "count_cpmk": 4,
-      "average": 3.2236979166666666,
-      "final100": 80.59244791666667,
+      "average": 3.423697916666667,
+      "final100": 85.59244791666667,
       "letter": "AB",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
@@ -12266,16 +12276,16 @@
           "A02": 3,
           "A03": 3,
           "A04": 3,
-          "A05": 2,
+          "A05": 4,
           "A06": 4,
-          "A07": 2,
+          "A07": 4,
           "A09": 4,
-          "A10": 2,
-          "A11": 2,
-          "A12": 2,
-          "A13": 2,
-          "A14": 2,
-          "A15": 2
+          "A10": 4,
+          "A11": 4,
+          "A12": 4,
+          "A13": 4,
+          "A14": 4,
+          "A15": 3
         },
         "count1": 3,
         "count3": 9,
@@ -12465,13 +12475,13 @@
       "cpmk": [
         3,
         3.3333333333333335,
-        2.5555555555555554,
+        3.888888888888889,
         3.3645833333333335
       ],
       "count_cpmk": 4,
-      "average": 3.063368055555556,
-      "final100": 76.5842013888889,
-      "letter": "B",
+      "average": 3.3967013888888893,
+      "final100": 84.91753472222223,
+      "letter": "AB",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "K-W02: melengkapi draf Grasella, uji U04; review K-W01",
@@ -12561,16 +12571,16 @@
           "A02": 3,
           "A03": 4,
           "A04": 4,
-          "A05": 3,
+          "A05": 4,
           "A06": 4,
-          "A07": 2,
-          "A09": 2,
+          "A07": 3,
+          "A09": 4,
           "A10": 4,
-          "A11": 2,
-          "A12": 2,
+          "A11": 4,
+          "A12": 3,
           "A13": 2,
-          "A14": 2,
-          "A15": 2
+          "A14": 3,
+          "A15": 3
         },
         "count1": 3,
         "count3": 9,
@@ -12757,13 +12767,13 @@
       "cpmk": [
         3.6666666666666665,
         3,
-        2.7777777777777777,
+        3.5555555555555554,
         3.15
       ],
       "count_cpmk": 4,
-      "average": 3.148611111111111,
-      "final100": 78.71527777777777,
-      "letter": "B",
+      "average": 3.3430555555555554,
+      "final100": 83.57638888888889,
+      "letter": "AB",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "P-V01: prompt, wawancara R05 dan review P-C02",
@@ -12852,18 +12862,18 @@
         "scores": {
           "A01": 3,
           "A02": 3,
-          "A03": 2,
+          "A03": 3,
           "A04": 3,
           "A05": 3,
-          "A06": 2,
+          "A06": 3,
           "A07": 2,
-          "A09": 2,
+          "A09": 3,
           "A10": 2,
-          "A11": 2,
+          "A11": 3,
           "A12": "BT",
           "A13": 2,
           "A14": 2,
-          "A15": 2
+          "A15": 3
         },
         "count1": 3,
         "count3": 8,
@@ -13039,13 +13049,13 @@
         ]
       },
       "cpmk": [
-        2.6666666666666665,
+        3,
         "BT",
-        2.25,
+        2.625,
         2.6
       ],
       "count_cpmk": 3,
-      "average": 2.505555555555555,
+      "average": 2.7416666666666667,
       "final100": "BT",
       "letter": "BT",
       "coverage4": "1/2 instrumen; UTS 0/4 sesi; UAS 1/2 aspek",
@@ -13428,7 +13438,7 @@
       "repo_resolved": "azral1962/kipp-alibaba",
       "weekly": {
         "scores": {
-          "A01": 2,
+          "A01": 3,
           "A02": "BT",
           "A03": "BT",
           "A04": "BT",
@@ -14866,17 +14876,17 @@
           "A01": 4,
           "A02": 4,
           "A03": 4,
-          "A04": 3,
+          "A04": 4,
           "A05": 4,
           "A06": 4,
           "A07": 4,
-          "A09": 2,
-          "A10": 2,
+          "A09": 3,
+          "A10": 4,
           "A11": 2,
           "A12": 4,
           "A13": 4,
           "A14": 4,
-          "A15": 2
+          "A15": 4
         },
         "count1": 3,
         "count3": 9,
@@ -15069,15 +15079,15 @@
         ]
       },
       "cpmk": [
-        3.6666666666666665,
+        4,
         3.5,
-        3.2222222222222223,
+        3.6666666666666665,
         3.59375
       ],
       "count_cpmk": 4,
-      "average": 3.4956597222222223,
-      "final100": 87.39149305555556,
-      "letter": "AB",
+      "average": 3.6901041666666665,
+      "final100": 92.25260416666666,
+      "letter": "A",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "S-R02: penulis tutorial, skrip dan uji U01/U02",
@@ -15160,17 +15170,17 @@
           "A01": 4,
           "A02": 4,
           "A03": 4,
-          "A04": 3,
-          "A05": 3,
-          "A06": 2,
-          "A07": 2,
-          "A09": 2,
-          "A10": 2,
-          "A11": 2,
-          "A12": 2,
-          "A13": 2,
-          "A14": 2,
-          "A15": 2
+          "A04": 4,
+          "A05": 4,
+          "A06": 4,
+          "A07": 3,
+          "A09": 4,
+          "A10": 4,
+          "A11": 4,
+          "A12": 3,
+          "A13": 4,
+          "A14": 4,
+          "A15": 4
         },
         "count1": 3,
         "count3": 9,
@@ -15377,15 +15387,15 @@
         ]
       },
       "cpmk": [
-        3.6666666666666665,
+        4,
         3,
-        2.2222222222222223,
+        3.7777777777777777,
         3.270833333333333
       ],
       "count_cpmk": 4,
-      "average": 3.0399305555555554,
-      "final100": 75.99826388888889,
-      "letter": "B",
+      "average": 3.5121527777777777,
+      "final100": 87.80381944444444,
+      "letter": "AB",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "S-C01: tutorial, notebook dan visual teratribusi",
@@ -15470,15 +15480,15 @@
       "weekly": {
         "scores": {
           "A01": 4,
-          "A02": 2,
+          "A02": 4,
           "A03": 4,
           "A04": 4,
-          "A05": 2,
-          "A06": 2,
-          "A07": 2,
+          "A05": 4,
+          "A06": 4,
+          "A07": 4,
           "A09": 4,
-          "A10": 2,
-          "A11": 2,
+          "A10": 4,
+          "A11": 4,
           "A12": "BT",
           "A13": "BT",
           "A14": "BT",
@@ -15666,13 +15676,13 @@
         ]
       },
       "cpmk": [
-        3.3333333333333335,
+        4,
         "BT",
-        2.5714285714285716,
+        4,
         3.5125
       ],
       "count_cpmk": 3,
-      "average": 3.1390873015873013,
+      "average": 3.8375,
       "final100": "BT",
       "letter": "BT",
       "coverage4": "1/2 instrumen; UTS 0/4 sesi; UAS 2/2 aspek",
@@ -16378,15 +16388,15 @@
           "A03": 4,
           "A04": 4,
           "A05": 4,
-          "A06": 2,
+          "A06": 4,
           "A07": 4,
-          "A09": 2,
-          "A10": 2,
-          "A11": 2,
-          "A12": 2,
-          "A13": 2,
-          "A14": 2,
-          "A15": 2
+          "A09": 4,
+          "A10": 3,
+          "A11": 4,
+          "A12": 4,
+          "A13": 3,
+          "A14": 4,
+          "A15": 4
         },
         "count1": 3,
         "count3": 9,
@@ -16556,13 +16566,13 @@
       "cpmk": [
         4,
         2,
-        2.6666666666666665,
+        3.7777777777777777,
         3.68125
       ],
       "count_cpmk": 4,
-      "average": 3.0869791666666666,
-      "final100": 77.17447916666667,
-      "letter": "B",
+      "average": 3.3647569444444447,
+      "final100": 84.11892361111111,
+      "letter": "AB",
       "coverage4": "1/2 instrumen; UTS 0/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "S-P01: penulis, revisi dua uji pengguna dan templat",
@@ -16657,12 +16667,12 @@
           "A06": 4,
           "A07": 4,
           "A09": 4,
-          "A10": 2,
+          "A10": 4,
           "A11": 4,
           "A12": 4,
           "A13": 4,
           "A14": 4,
-          "A15": 2
+          "A15": 4
         },
         "count1": 3,
         "count3": 9,
@@ -16865,13 +16875,13 @@
       "cpmk": [
         4,
         3,
-        3.7777777777777777,
+        4,
         3.590625
       ],
       "count_cpmk": 4,
-      "average": 3.5921006944444445,
-      "final100": 89.80251736111111,
-      "letter": "AB",
+      "average": 3.64765625,
+      "final100": 91.19140625,
+      "letter": "A",
       "coverage4": "2/2 instrumen; UTS 2/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "C-W01, Writing Agent dan draf awal K-W01/K-W02; bukan semua revisi anggota",
@@ -17268,19 +17278,19 @@
       "repo_resolved": "SG22Ariya/kipp-students",
       "weekly": {
         "scores": {
-          "A01": 2,
-          "A02": 2,
-          "A03": 2,
-          "A04": 2,
-          "A05": 2,
-          "A06": 2,
-          "A07": 2,
+          "A01": 4,
+          "A02": 4,
+          "A03": 4,
+          "A04": 3,
+          "A05": 4,
+          "A06": 4,
+          "A07": 4,
           "A09": 2,
           "A10": 2,
           "A11": 2,
-          "A12": 2,
+          "A12": 3,
           "A13": 2,
-          "A14": 2,
+          "A14": 3,
           "A15": "BT"
         },
         "count1": 3,
@@ -17469,15 +17479,15 @@
         ]
       },
       "cpmk": [
-        2,
         3.6666666666666665,
-        2,
+        3.6666666666666665,
+        2.888888888888889,
         3.4055555555555554
       ],
       "count_cpmk": 4,
-      "average": 2.7680555555555553,
-      "final100": 69.20138888888889,
-      "letter": "BC",
+      "average": 3.406944444444444,
+      "final100": 85.1736111111111,
+      "letter": "AB",
       "coverage4": "2/2 instrumen; UTS 3/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "K-C02: penulis dan review C-C01/visual",
@@ -17858,9 +17868,9 @@
           "A03": 4,
           "A04": 4,
           "A05": 4,
-          "A06": 2,
+          "A06": 3,
           "A07": 4,
-          "A09": 2,
+          "A09": 4,
           "A10": 4,
           "A11": 4,
           "A12": 4,
@@ -18055,12 +18065,12 @@
       "cpmk": [
         4,
         3.3333333333333335,
-        3.5555555555555554,
+        3.888888888888889,
         3.6125
       ],
       "count_cpmk": 4,
-      "average": 3.6253472222222225,
-      "final100": 90.63368055555556,
+      "average": 3.7086805555555555,
+      "final100": 92.71701388888889,
       "letter": "A",
       "coverage4": "1/2 instrumen; UTS 0/4 sesi; UAS 2/2 aspek",
       "project": {
@@ -19008,11 +19018,11 @@
         "scores": {
           "A01": 3,
           "A02": 2,
-          "A03": 2,
-          "A04": 2,
-          "A05": 2,
+          "A03": 3,
+          "A04": 3,
+          "A05": 3,
           "A06": 4,
-          "A07": 2,
+          "A07": 3,
           "A09": "BT",
           "A10": "BT",
           "A11": "BT",
@@ -19187,13 +19197,13 @@
         ]
       },
       "cpmk": [
-        2,
+        2.6666666666666665,
         "BT",
-        2.5,
+        3.25,
         3
       ],
       "count_cpmk": 3,
-      "average": 2.5,
+      "average": 2.972222222222222,
       "final100": "BT",
       "letter": "BT",
       "coverage4": "1/2 instrumen; UTS 0/4 sesi; UAS 1/2 aspek",
@@ -19279,16 +19289,16 @@
         "scores": {
           "A01": 4,
           "A02": 3,
-          "A03": 2,
+          "A03": 4,
           "A04": 3,
           "A05": 4,
           "A06": 3,
           "A07": 3,
           "A09": 4,
-          "A10": 2,
+          "A10": 4,
           "A11": 4,
           "A12": 4,
-          "A13": 2,
+          "A13": 3,
           "A14": 4,
           "A15": 4
         },
@@ -19483,15 +19493,15 @@
         ]
       },
       "cpmk": [
-        2.6666666666666665,
+        3.3333333333333335,
         3.1666666666666665,
-        3.2222222222222223,
+        3.5555555555555554,
         2.9444444444444446
       ],
       "count_cpmk": 4,
-      "average": 3,
-      "final100": 75,
-      "letter": "B",
+      "average": 3.25,
+      "final100": 81.25,
+      "letter": "AB",
       "coverage4": "1/2 instrumen; UTS 3/4 sesi; UAS 0/2 aspek",
       "project": {
         "artifacts": "C-R01: penyempurnaan draf commit4152b0f, bukan kontribusi Kezia pada portfolio",

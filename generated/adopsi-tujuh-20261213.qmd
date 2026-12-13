@@ -1,6 +1,6 @@
 ## Adopsi pemeriksaan ulang UTS tujuh mahasiswa — 13 Desember 2026
 
-Atas instruksi dosen, penilaian ulang independen pada bukti versi terbaru diterapkan. Pemeriksaan ulang commit dan blob menunjukkan bukti belum berubah sejak penilaian 13 Desember. Skor mingguan sudah sama dengan sumber 13 Desember pukul 16.13 WIB. UAS terbaru dipertahankan. Ada 34 sesi numerik dan satu sesi BT: UTS2a Aqila berupa rekonstruksi ilustratif, bukan bukti performa aktual. Makalah dan nilai administratif UTS tetap BT.
+Atas instruksi dosen, penilaian ulang independen pada bukti versi terbaru diterapkan. Pemeriksaan ulang commit dan blob menunjukkan bukti belum berubah sejak penilaian 13 Desember. Nilai semester pada tabel berikut memakai nilai mingguan terbaru dan UAS terkini, sedangkan skor sesi UTS tetap. Ada 34 sesi numerik dan satu sesi BT: UTS2a Aqila berupa rekonstruksi ilustratif, bukan bukti performa aktual. Makalah dan nilai administratif UTS tetap BT.
 
 | NIM | UTS1 /100 | UTS2a | UTS2b | UTS3a | UTS3b |
 |---|---|---|---|---|---|
@@ -16,11 +16,11 @@ Atas instruksi dosen, penilaian ulang independen pada bukti versi terbaru ditera
 |---|---|---|---|---|---|
 | 18225003 | 70,83 | 94,79 | 82,40 | 88,31 | AB |
 | 18225015 | 100 | 65,62 | 75,31 | 93,83 | A |
-| 18225017 | 75 | 72,92 | 80,68 | 81,28 | AB |
-| 18225057 | 100 | 77,08 | 75,89 | 90,50 | A |
+| 18225017 | 75 | 72,92 | 80,68 | 83,36 | AB |
+| 18225057 | 100 | 77,08 | 75,89 | 91,19 | A |
 | 18225063 | 87,50 | 83,33 | 83,46 | 92,05 | A |
-| 18225077 | 66,67 | 84,72 | 89,39 | 82,07 | AB |
-| 18225091 | 83,33 | 93,75 | 90,62 | 74,74 | B |
+| 18225077 | 66,67 | 84,72 | 89,39 | 89,01 | AB |
+| 18225091 | 83,33 | 93,75 | 90,62 | 80,99 | AB |
 
 ### 18225003 — Erin Cherryl Angela
 

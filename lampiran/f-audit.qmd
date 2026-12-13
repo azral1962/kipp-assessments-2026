@@ -888,7 +888,7 @@ UTS1 tetap memiliki transkrip parsial dan dominan dialog pembanding. Keputusan d
 | uts-3a | 4 | 3 | 3 | 3 | 4 | 4 | 87,50 |
 | uts-3b | 3 | 3 | 3 | 3 | 3 | 4 | 79,17 |
 
-CPMK2 Keisha kini **3,17/4**; CPMK4 **3,43/4**; nilai akhir **87,06/100 (AB)**. Makalah pra-UTS tetap BT karena tidak tersedia skor usulan; nilai administratif UTS belum dihitung. [Keputusan dan sumber skor](../data/adopsi-ai-18225059.json).
+CPMK2 Keisha kini **3,17/4**; CPMK4 **3,43/4**; nilai akhir **91,22/100 (A)**. Makalah pra-UTS tetap BT karena tidak tersedia skor usulan; nilai administratif UTS belum dihitung. [Keputusan dan sumber skor](../data/adopsi-ai-18225059.json).
 
 ## Adopsi usulan AI untuk Rijal — 12 Desember 2026 {#sec-adopsi-rijal}
 
@@ -948,10 +948,10 @@ Tabel berikut memakai nilai semester terkini setelah adopsi pemeriksaan ulang UT
 
 | NIM | Paper /100 | Slide /100 | Proyek /100 | UAS /100 | CPMK4 /100 | Akhir /100 | Huruf |
 |---|---|---|---|---|---|---|---|
-| 18225017 | 95 | 90 | 84,38 | 88,44 | 80,68 | 81,28 | AB |
+| 18225017 | 95 | 90 | 84,38 | 88,44 | 80,68 | 83,36 | AB |
 | 18225033 | 85 | 95 | 78,12 | 84,06 | 74,84 | 87,46 | AB |
-| 18225091 | 100 | 100 | 75 | 87,50 | 90,62 | 74,74 | B |
-| 18225051 | 70 | 65 | 71,88 | 69,69 | 65,57 | 62,23 | BC |
+| 18225091 | 100 | 100 | 75 | 87,50 | 90,62 | 80,99 | AB |
+| 18225051 | 70 | 65 | 71,88 | 69,69 | 65,57 | 70,56 | B |
 | 18225097 | 100 | 100 | 95,31 | 97,66 | 92,06 | 96,97 | A |
 
 ### 18225017 — Muhammad Aquilla Arizqy
@@ -1007,7 +1007,7 @@ Proyek tertulis [4,4,4,3,4]. P1=4: prasyarat, keluaran dan durasi untuk pengguna
 
 ## Adopsi pemeriksaan ulang UTS tujuh mahasiswa — 13 Desember 2026
 
-Atas instruksi dosen, penilaian ulang independen pada bukti versi terbaru diterapkan. Pemeriksaan ulang commit dan blob menunjukkan bukti belum berubah sejak penilaian 13 Desember. Skor mingguan sudah sama dengan sumber 13 Desember pukul 16.13 WIB. UAS terbaru dipertahankan. Ada 34 sesi numerik dan satu sesi BT: UTS2a Aqila berupa rekonstruksi ilustratif, bukan bukti performa aktual. Makalah dan nilai administratif UTS tetap BT.
+Atas instruksi dosen, penilaian ulang independen pada bukti versi terbaru diterapkan. Pemeriksaan ulang commit dan blob menunjukkan bukti belum berubah sejak penilaian 13 Desember. Nilai semester pada tabel berikut memakai nilai mingguan terbaru dan UAS terkini, sedangkan skor sesi UTS tetap. Ada 34 sesi numerik dan satu sesi BT: UTS2a Aqila berupa rekonstruksi ilustratif, bukan bukti performa aktual. Makalah dan nilai administratif UTS tetap BT.
 
 | NIM | UTS1 /100 | UTS2a | UTS2b | UTS3a | UTS3b |
 |---|---|---|---|---|---|
@@ -1023,11 +1023,11 @@ Atas instruksi dosen, penilaian ulang independen pada bukti versi terbaru ditera
 |---|---|---|---|---|---|
 | 18225003 | 70,83 | 94,79 | 82,40 | 88,31 | AB |
 | 18225015 | 100 | 65,62 | 75,31 | 93,83 | A |
-| 18225017 | 75 | 72,92 | 80,68 | 81,28 | AB |
-| 18225057 | 100 | 77,08 | 75,89 | 90,50 | A |
+| 18225017 | 75 | 72,92 | 80,68 | 83,36 | AB |
+| 18225057 | 100 | 77,08 | 75,89 | 91,19 | A |
 | 18225063 | 87,50 | 83,33 | 83,46 | 92,05 | A |
-| 18225077 | 66,67 | 84,72 | 89,39 | 82,07 | AB |
-| 18225091 | 83,33 | 93,75 | 90,62 | 74,74 | B |
+| 18225077 | 66,67 | 84,72 | 89,39 | 89,01 | AB |
+| 18225091 | 83,33 | 93,75 | 90,62 | 80,99 | AB |
 
 ### 18225003 — Erin Cherryl Angela
 
@@ -1121,3 +1121,41 @@ Atas instruksi dosen, penilaian ulang independen pada bukti versi terbaru ditera
 
 
 Khusus Tio, UTS1 versi lengkap menggantikan keputusan historis 12 Desember yang masih BT. Khusus Aquilla, lampiran praktik tertulis turut dipertimbangkan tanpa mengklaim bahwa rekaman audio telah diperiksa. Seluruhnya merupakan penilaian bukti tertulis/simulasi; hasil teknis atau performa lisan nyata tidak otomatis terbukti.
+
+## Pembaruan nilai mingguan — 13 Desember 2026, 19.36 WIB
+
+Sumber: `assessments/bahan/nilai-sementara.md`. Sebanyak 182 skor pada 40 peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. UTS dan UAS tetap. Tabel berikut menunjukkan dampak pada nilai akhir; mahasiswa yang masih BT tetap dilaporkan pada lampiran rekap.
+
+| NIM | Nama | Akhir sebelumnya | Akhir terkini | Huruf terkini |
+|---|---|---|---|---|
+| 18222009 | Daffa Ramadhan Elengi | 81,34 | 88,63 | AB |
+| 18225011 | Azka Atha'Us Salam | 91,52 | 92,91 | A |
+| 18225013 | Ahmad Ibrahim Alhakim | 85,39 | 90,95 | A |
+| 18225017 | Muhammad Aquilla Arizqy | 81,28 | 83,36 | AB |
+| 18225029 | Fakhri Athallah Dwi Andeo | 83,93 | 89,49 | AB |
+| 18225035 | Akmal Nararya Hasan | 86,27 | 91,13 | A |
+| 18225039 | Obert Chandra | 88,62 | 92,79 | A |
+| 18225041 | Azka Fathiyya Haryadi | 60,83 | 69,17 | BC |
+| 18225049 | Cecilia Maura Ciptami P | 67,96 | 71,44 | B |
+| 18225051 | Jevon Cleverivello Aritonang | 62,23 | 70,56 | B |
+| 18225053 | Muhammad Razka Adhitya | 70,44 | 80,86 | AB |
+| 18225055 | Dimas Nurizki Falah | 80,76 | 83,88 | AB |
+| 18225057 | Tio Christian Doly Silitonga | 90,50 | 91,19 | A |
+| 18225059 | Keisha Nazla Ananta Putri | 87,06 | 91,22 | A |
+| 18225065 | Sarah Christine R. Tambunan | 79,44 | 85,00 | AB |
+| 18225067 | Davin Manuel Halim | 70,85 | 78,49 | B |
+| 18225077 | Aqila Zahra Athaya | 82,07 | 89,01 | AB |
+| 18225081 | Owen Reyhan Martua Pasaribu | 92,88 | 96,00 | A |
+| 18225085 | Muhammad Faisal Ramadhan | 80,73 | 84,90 | AB |
+| 18225091 | Muhammad Orkhan | 74,74 | 80,99 | AB |
+| 18225093 | Agastya Tristan Dhaniswara | 71,17 | 83,67 | AB |
+| 18225101 | Natasha Aurellia | 80,59 | 85,59 | AB |
+| 18225103 | Muhammad Rizqi Azhar | 76,58 | 84,92 | AB |
+| 18225107 | Muhammad Kafka Ghaisan Yusuf | 78,72 | 83,58 | AB |
+| 18225019 | Fathir Mulya Gibran | 87,39 | 92,25 | A |
+| 18225023 | Maximillian Jose Andreas A | 76,00 | 87,80 | AB |
+| 18225073 | Sabrina Aurelyn Sibarani | 77,17 | 84,12 | AB |
+| 18225079 | Grasella | 89,80 | 91,19 | A |
+| 18225089 | Ariya Nanda Harimawan | 69,20 | 85,17 | AB |
+| 18225109 | Banu Agil Triyanto | 90,63 | 92,72 | A |
+| 18225111 | Putu Nasya Adfarizka Winarta | 75 | 81,25 | AB |
