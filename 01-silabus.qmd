@@ -1,0 +1,37 @@
+# Silabus resmi dan mandat asesmen {#sec-silabus}
+
+## Identitas mata kuliah
+
+Dasar kurikulum laporan ini adalah dokumen **Mata Kuliah II2100 — 2024**, halaman 1. Dokumen mencantumkan kode **II2100**, bobot **2 SKS**, dan penyelenggara **182 — Sistem dan Teknologi Informasi / STEI**. Nama mata kuliah adalah *Komunikasi Interpersonal dan Publik* (*Interpersonal and Public Communication*). [Salinan PDF resmi](bahan/Mata%20Kuliah%20_%20SIX.pdf) disertakan sebagai sumber primer. @silabus2024
+
+## Capaian Pembelajaran Mata Kuliah
+
+| CPMK | Rumusan dalam silabus |
+|---|---|
+| 1 | Menjelaskan konsep-konsep komunikasi interpersonal |
+| 2 | Mendemonstrasikan komunikasi interpersonal |
+| 3 | Menjelaskan konsep-konsep berbicara di depan publik |
+| 4 | Mendemonstrasikan kemampuan berbicara di depan publik |
+
+Keempat rumusan membedakan **penjelasan pengetahuan** dari **demonstrasi penerapan**. Karena itu, skor penjelasan prinsip tidak digunakan untuk menggantikan ketiadaan demonstrasi pada CPMK yang berbeda. Bukti demonstrasi diperiksa terhadap tindakan komunikasi yang benar-benar ditampilkan dalam sumber, termasuk simulasi tertulis yang diberi batas klaim.
+
+## Bahan kajian dan pembelajaran
+
+Silabus memuat delapan bahan kajian:
+
+1. Konsep komunikasi interpersonal.
+2. Konsep komunikasi diri.
+3. Mendengar.
+4. Bahasa lisan.
+5. Komunikasi nonverbal.
+6. Mengelola konflik.
+7. Presentasi untuk khalayak umum atau luas.
+8. Teknologi komunikasi.
+
+Metode pembelajaran yang tercantum adalah ceramah, diskusi, tugas, dan presentasi; modalitasnya visual sinkron dan asinkron. Metode penilaian adalah **UTS, UAS, dan tugas**. Halaman 2 berjudul Catatan Tambahan dan tidak memberikan rincian pembobotan.
+
+## Batas antara kurikulum dan operasionalisasi
+
+PDF silabus tidak merinci sub-CPMK, rubrik analitik, bobot empat CPMK, bobot penggabungan UTS/UAS, aturan BT, atau rentang nilai AB/BC. Silabus mencantumkan jenis nilai “ABCDE”. Sub-CPMK dan aturan numerik dalam buku ini dijelaskan sebagai **operasionalisasi dan ketetapan dosen dalam proses asesmen**, bukan sebagai kutipan aturan kurikulum.
+
+Dengan pemisahan ini, pembaca dapat menilai apakah instrumen benar-benar memberi kesempatan menunjukkan capaian resmi, serta melihat batas ketika bukti hanya mencakup persiapan pesan atau satu konteks tertentu. Pemetaan tersebut dibahas pada @sec-peta; formula yang digunakan dijelaskan pada @sec-perhitungan.

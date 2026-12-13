@@ -1,0 +1,115 @@
+{
+  "nim": "18225061",
+  "nama": "Olsen Danilson Sitohang",
+  "date": "2026-12-12",
+  "decision_type": "Penilaian ulang independen AI diadopsi dosen",
+  "policy": "Dosen mengadopsi usulan penilaian ulang independen pada 12 Desember 2026. Skor tidak disalin dari tabel usulan dalam laporan. Rumus dan pemetaan CPMK dipertahankan.",
+  "limitations": "Bukti berupa simulasi tertulis. Penerimaan tokoh AI tidak memvalidasi klaim teknis. Makalah tetap BT. UTS1 tetap 17/24; empat sesi profesional yang belum tertaut kini dinilai.",
+  "sessions": [
+    {
+      "sesi": "uts-1",
+      "scores": [
+        3,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "ai_rows": [
+        "| Tujuan dan konteks | 3 | U005–U009 | Sasaran modul, tenggat dan uji lima orang spesifik; indikator mutu belum rinci. |",
+        "| Persepsi dan validasi | 2 | U012–U013 | Jalan pintas dikenali tetapi keyakinan kehancuran sistem belum diperiksa atau direvisi. |",
+        "| Pemilihan dan urutan repertoar | 3 | U019–U020 | Prioritas, bantuan terbatas dan backlog sesuai kebutuhan. |",
+        "| Eksekusi jelas, peduli dan konsisten | 3 | U013, U019–U020 | Pesan diri dan batas bantuan jelas, tetapi pesan awal keras dan belum dievaluasi dampaknya. |",
+        "| Evaluasi dan adaptasi | 3 | U019–U021 | Ada dua respons retest dan indikator milestone; pemeriksaan hasil serta revisi pesan diri terbatas. |",
+        "| Refleksi dan lesson learned | 3 | U022 | Pelajaran prioritas dan prosedur tersedia; transfer beserta batasnya belum mendalam. |"
+      ],
+      "url": "https://github.com/CPU-61/kipp-students/blob/9bff580d57d76b66858276c82ace2fb9f552a0bc/portfolio/UTS/hasil_1_18225061.qmd",
+      "blob_sha": "abcdd8975cfc198451a0e7ab256c76be259bcdf2"
+    },
+    {
+      "sesi": "uts-2a",
+      "scores": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      "ai_rows": [
+        "| Tujuan dan konteks | 3 | U002–U005 | Tujuan relasional, tugas dan tenggat jelas. |",
+        "| Persepsi dan validasi | 3 | U003–U005 | Pertanyaan terbuka memeriksa keluhan dan kebutuhan, tetapi tidak membuktikan label MBTI. |",
+        "| Pemilihan dan urutan repertoar | 3 | U004–U006 | Penyederhanaan tugas dan dukungan sesuai kebutuhan. |",
+        "| Eksekusi jelas, peduli dan konsisten | 2 | U006, U008 | Janji standby kapan saja dan mock aktif 100% belum disertai batas atau dasar yang dijelaskan. |",
+        "| Evaluasi dan adaptasi | 2 | U008–AI009 | Mengganti tes API dengan mock tanpa menjelaskan batas kesimpulan pengujiannya. |",
+        "| Refleksi dan lesson learned | 2 | U007, U010 | Klaim tujuan 100% tercapai belum mengakui keterbatasan pengujian dan respons simulator. |"
+      ],
+      "url": "https://github.com/CPU-61/kipp-students/blob/9bff580d57d76b66858276c82ace2fb9f552a0bc/portfolio/UTS/hasil_2a_18225061.qmd",
+      "blob_sha": "798ea2c3f10064359ab64545650f65aa2c1689eb"
+    },
+    {
+      "sesi": "uts-2b",
+      "scores": [
+        3,
+        3,
+        4,
+        3,
+        3,
+        2
+      ],
+      "ai_rows": [
+        "| Tujuan dan konteks | 3 | U002–U005 | Tujuan redistribusi dan batas tugas cukup jelas. |",
+        "| Persepsi dan validasi | 3 | U003–U005 | Keluhan dan kekhawatiran atas beban orang lain diperiksa; label ISFJ tidak dihitung sebagai bukti. |",
+        "| Pemilihan dan urutan repertoar | 4 | U008–U009 | Luwes mengubah pengambilalihan menjadi pembagian bersama setelah usulan Elsa. |",
+        "| Eksekusi jelas, peduli dan konsisten | 3 | U004–U006, U009 | Peduli, jelas dan menghormati usulan; klaim persetujuan pihak ketiga tidak ditampilkan. |",
+        "| Evaluasi dan adaptasi | 3 | U008–U010 | Menyesuaikan pembagian saat outlier; penyelesaian bagian sendiri belum diperiksa. |",
+        "| Refleksi dan lesson learned | 2 | U007, U011 | Refleksi masih menggeneralisasi MBTI dan menyatakan keberhasilan penuh tanpa batas transfer. |"
+      ],
+      "url": "https://github.com/CPU-61/kipp-students/blob/9bff580d57d76b66858276c82ace2fb9f552a0bc/portfolio/UTS/hasil_2b_18225061.qmd",
+      "blob_sha": "09af4a8964aedab142b4ae42a99ffd9fc631354b"
+    },
+    {
+      "sesi": "uts-3a",
+      "scores": [
+        3,
+        3,
+        3,
+        2,
+        3,
+        2
+      ],
+      "ai_rows": [
+        "| Tujuan dan konteks | 3 | U002–U006 | Tujuan pilot, alur dan jadwal jelas; kriteria keputusan akhir belum rinci. |",
+        "| Persepsi dan validasi | 3 | U003–AI004 | Menggali kebutuhan prosedur dan biaya melalui pertanyaan serta respons. |",
+        "| Pemilihan dan urutan repertoar | 3 | U003–U006 | Urutan penghargaan, klarifikasi, perbandingan dan fallback sesuai kebutuhan. |",
+        "| Eksekusi jelas, peduli dan konsisten | 2 | U004–U005 | Jaminan fail-safe 100%, peralihan seketika dan data tidak hilang tidak dijelaskan dasar maupun batasnya. |",
+        "| Evaluasi dan adaptasi | 3 | U008–U009 | Menyesuaikan cakupan pesanan khusus serta checklist setelah keberatan baru. |",
+        "| Refleksi dan lesson learned | 2 | U007, U011 | Refleksi menganggap jaminan mutlak sebagai stimulus efektif tanpa mengoreksi batas klaim. |"
+      ],
+      "url": "https://github.com/CPU-61/kipp-students/blob/9bff580d57d76b66858276c82ace2fb9f552a0bc/portfolio/UTS/hasil_3a_18225061.qmd",
+      "blob_sha": "b29ca43b3d5984321e3805c1b39fe619f9897920"
+    },
+    {
+      "sesi": "uts-3b",
+      "scores": [
+        3,
+        3,
+        3,
+        2,
+        3,
+        2
+      ],
+      "ai_rows": [
+        "| Tujuan dan konteks | 3 | U002, U005–U006 | Tujuan dan tiga metrik pilot jelas. |",
+        "| Persepsi dan validasi | 3 | U003–AI004 | Memeriksa volume, toleransi dan kebutuhan kontrol dari respons; label INTJ bukan bukti validasi. |",
+        "| Pemilihan dan urutan repertoar | 3 | U003–U005, U008–U009 | Urutan metrik, kontrol manusia dan parameter sesuai kebutuhan. |",
+        "| Eksekusi jelas, peduli dan konsisten | 2 | U003–U004, U008–U010 | Angka kinerja 92%, waktu dan fitur kontrol dinyatakan sebagai fakta tanpa dasar pengujian yang ditampilkan. |",
+        "| Evaluasi dan adaptasi | 3 | U008–U010 | Merespons ambiguitas dengan ambang dan kontrol parameter; pengujian serta kalibrasi belum dijelaskan. |",
+        "| Refleksi dan lesson learned | 2 | U007, U011 | Refleksi menyebut data jujur dan tujuan 100% tanpa memeriksa dasar klaim maupun batas transfer. |"
+      ],
+      "url": "https://github.com/CPU-61/kipp-students/blob/9bff580d57d76b66858276c82ace2fb9f552a0bc/portfolio/UTS/hasil_3b_18225061.qmd",
+      "blob_sha": "84b4e48f030b502fa12690fd13273684eff30f20"
+    }
+  ]
+}

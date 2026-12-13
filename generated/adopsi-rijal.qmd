@@ -1,0 +1,15 @@
+## Adopsi usulan AI untuk Rijal — 12 Desember 2026 {#sec-adopsi-rijal-bab}
+
+Atas instruksi eksplisit dosen, enam skor usulan AI pada masing-masing laporan UTS Rijal Kholis Al-Ausath (18225047) diadopsi sebagai nilai. Dasarnya adalah tabel enam dimensi dalam laporan sesi, bukan angka rekap silang yang tidak konsisten. Sesi1 memakai 19/24 = 79,17/100 (bukan angka100 yang tercantum pada rekap sesi lain); sesi2a–3b masing-masing memakai 24/24 = 100/100.
+
+Keputusan ini menggantikan skor UTS1 sebesar66,67 dan BT empat sesi yang kolom CSV-nya kosong. Catatan pemeranan Budi yang tidak sesuai profil pada sesi1, salah target pada indeks2b, keterbatasan refleksi, serta klaim teknis yang belum diuji tetap dipertahankan. Adopsi100 adalah keputusan dosen, bukan kesimpulan bahwa implementasi teknis telah terbukti. Makalah masih memiliki placeholder identitas; self-assessment85 pada indeks bukan skor AI dan tidak diadopsi.
+
+| Sesi | D1 | D2 | D3 | D4 | D5 | D6 | Nilai /100 |
+|---|---|---|---|---|---|---|---|
+| uts-1 | 4 | 3 | 3 | 3 | 3 | 3 | 79,17 |
+| uts-2a | 4 | 4 | 4 | 4 | 4 | 4 | 100 |
+| uts-2b | 4 | 4 | 4 | 4 | 4 | 4 | 100 |
+| uts-3a | 4 | 4 | 4 | 4 | 4 | 4 | 100 |
+| uts-3b | 4 | 4 | 4 | 4 | 4 | 4 | 100 |
+
+CPMK2 Rijal kini **3,17/4**; CPMK4 **3,75/4**; nilai akhir **93,23/100 (A)**. Makalah dan nilai administratif UTS tetap BT. [Keputusan dan sumber skor](data/adopsi-ai-18225047.json).

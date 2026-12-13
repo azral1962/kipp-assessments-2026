@@ -1,0 +1,41 @@
+# Penilaian tugas mingguan {#sec-tugas}
+
+## Sumber dan bentuk skor
+
+Tabel [nilai tugas mingguan](bahan/nilai-sementara.md) merupakan skor yang diberikan dosen. Data berisi satu skor /4 per tugas, bukan empat skor kriteria maupun skor terpisah setiap sub-CPMK. Proses laporan ini mempertahankan angka tersebut dan hanya memetakannya ke CPMK yang sesuai. @mingguan2026
+
+Isian yang belum bernilai diperlakukan sebagai BT. Penanda kosong/rusak pada tabel sumber tidak dibaca sebagai skor nol. Nilai total pada sumber disimpan untuk rekonsiliasi, bukan dipakai sebagai pengganti rata-rata tugas yang relevan bagi CPMK.
+
+## Topik, pemetaan dan keputusan penggunaan
+
+| Tugas | Topik | Kontribusi / perlakuan |
+|---|---|---|
+| A01 | Person, personality, character | Bersyarat konteks; belum masuk perhitungan |
+| A02 | Dialog diri; tiga narasi satu peristiwa | CPMK1, sub-CPMK1.1 |
+| A03 | Keluarga dan sahabat; mendengarkan tanpa memperbaiki | CPMK1, 1.2/1.3 sesuai kasus |
+| A04 | Terjemahan lima bahasa tanpa distorsi makna | CPMK1 dan CPMK3; skor tugas lintas konteks |
+| A05 | Discovery/wawancara kebutuhan | CPMK3, 3.1 |
+| A06 | Target dan Attention; tiga pitch tiga pihak | CPMK3, 3.1 |
+| A07 | Interest; fitur–manfaat–nilai | CPMK3, 3.1 |
+| A08 | UTS | Diolah terpisah dari tugas mingguan |
+| A09 | Desire; kondisi tujuan, bukti dan risiko | CPMK3, 3.1 |
+| A10 | Action; kesepakatan dan lingkar komitmen | CPMK3, 3.1 |
+| A11 | Negosiasi banyak pihak | CPMK3; komunitas hanya jika eksplisit |
+| A12 | Deliberasi komunitas | CPMK3, 3.2 |
+| A13 | Satu gagasan, empat bahasa publik | CPMK3, 3.3 |
+| A14 | Peran kopilot dan risiko AI | Bersyarat konteks; belum masuk perhitungan |
+| A15 | Capstone integratif perkuliahan | Bersyarat konteks; belum masuk perhitungan |
+
+A04 dipakai sekali di setiap CPMK yang relevan; skor itu tidak dijumlahkan lagi melalui jalur administratif tugas/ujian menjadi nilai semester. Skor tunggal tidak disalin menjadi klaim penguasaan beberapa sub-CPMK secara terpisah. A15 terpisah dari UAS.
+
+## Penggabungan
+
+**CPMK1** adalah rata-rata skor numerik A02, A03 dan A04. **CPMK3** adalah rata-rata skor numerik A04–A07 dan A09–A13. Skor BT dikeluarkan pada tingkat agregasi antar-tugas, dengan jumlah tugas terukur tetap dilaporkan. Jika tidak ada skor numerik pada kelompok terkait, CPMK tetap BT.
+
+Metode ini mengikuti karakter data yang tersedia. Ia berbeda dari formula ideal penggabungan tiga sub-CPMK berbobot sama, yang baru dapat diterapkan bila tersedia skor sub-CPMK terpisah. Menggunakan satu tugas terukur untuk memperoleh rata-rata belum menunjukkan seluruh topik atau konteks telah dikuasai.
+
+## Jejak spreadsheet
+
+Pada **Sheet-2**, kolom E:R menyimpan 14 skor sumber; pemetaan terdapat pada tabel di bawahnya. Kolom S/T menampilkan jumlah tugas terukur dan skor CPMK1, sedangkan U/V menampilkan jumlah tugas terukur dan skor CPMK3. Sheet-1 mengambil skor melalui tautan sel; tidak menghitung total semua tugas tanpa memperhatikan relevansinya.
+
+Angka per mahasiswa dan cakupan 3 serta 9 tugas disajikan pada @sec-tugas-lampiran. Buku tidak menambahkan skor baru dari pembacaan ulang artefak mingguan.

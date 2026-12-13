@@ -1,0 +1,33 @@
+# Peserta, portal portfolio, dan pengelolaan bukti {#sec-bukti}
+
+## Identitas dan unit penilaian
+
+Daftar peserta bersumber dari `peserta.csv`. Terdapat 65 baris: **63 mahasiswa**, satu baris contoh dan satu baris dosen. Dua baris nonmahasiswa dipertahankan dalam snapshot untuk rekonsiliasi, tetapi dikecualikan dari statistik hasil kelas. NIM diperlakukan sebagai teks dan menjadi kunci penggabungan; nama ditampilkan mengikuti daftar peserta, termasuk variasi ejaan yang terdapat di sana.
+
+[Lampiran peserta](lampiran/a-peserta.qmd) memuat nama, NIM, portal dan repo. Tautan portal berasal dari kolom `pages`; 60 dari 63 mahasiswa memiliki isian. Kolom kosong tetap ditandai BT. Pembuatan buku tidak mencakup pemeriksaan HTTP ulang semua halaman portal. Repo yang berubah nama dapat memiliki URL hasil resolusi berbeda dari isian CSV; keduanya dibedakan dalam snapshot.
+
+## Jenis bukti
+
+| Jenis | Isi yang dapat diperiksa | Batas kesimpulan |
+|---|---|---|
+| Tugas mingguan | Skor akhir tugas yang diberikan dosen | Tidak tersedia skor tiap kriteria untuk direkonstruksi |
+| Makalah pra-UTS | Penjelasan personalitas, komunikasi dan analisis diri | Tautan bukan nilai demonstrasi; nilai resmi belum tersedia |
+| Laporan UTS | Pesan mahasiswa, respons simulasi, revisi, uji ulang dan refleksi | Simulasi tidak membuktikan tindakan di luar sesi |
+| Paper dan slide UAS | Pesan profesional yang diwujudkan dalam dokumen | Tidak membuktikan suara, tempo, nonverbal atau tanya jawab nyata |
+| Artefak tematik | Materi pengetahuan, tutorial, prompt dan kasus | Mutu produk harus dihubungkan ke kontribusi individual |
+| Learning path | Urutan materi, prasyarat, aktivitas, checkpoint dan review | Menjadi anggota tim tidak otomatis berarti penulis alur |
+| PR, komentar dan revisi | Usulan, respons, perubahan dan tindak lanjut yang teratribusi | Jumlah commit atau pembuka PR bukan ukuran kompetensi tersendiri |
+
+Enam tema proyek adalah AI untuk pembelajaran, riset literatur, penulisan akademik, pemrograman/analisis data, visualisasi/presentasi, dan pemecahan masalah akademik. Learning path menghubungkan pengetahuan, tutorial, prompt dan kasus menjadi jalur belajar. Register lengkap tersedia pada @sec-audit.
+
+## Pemeriksaan dan atribusi
+
+Penilaian menggunakan identitas, isi dan lokasi bukti. Template kosong, contoh Ali Baba, ringkasan tanpa kontribusi yang memadai, serta skor yang diberikan AI dalam laporan mahasiswa tidak otomatis menjadi demonstrasi mahasiswa. Pada kerja kelompok, penulisan, integrasi, review dan pengujian dicatat sebagai peran yang berbeda.
+
+Tautan GitHub yang memuat commit menjaga keterlacakan versi yang dinilai. Portal yang hidup dapat berubah setelah penilaian. Hash dan lokasi sel tercantum dalam [snapshot lengkap](data/snapshot.json); daftar berkas dan checksum tersedia pada [manifest](data/manifest.json).
+
+## Pembekuan data
+
+Spreadsheet empat sheet terbaru menjadi sumber angka hasil. Buku membaca nilai tersimpan dan formula tanpa menulis ulang workbook sumber. Sumber historis UTS dan TAIDA dipakai untuk konteks serta alasan, sedangkan keputusan pemeriksaan ulang UTS1 mengoreksi interpretasi sumber lama pada 28 target. Karena itu, rekap lama di folder bahan tidak boleh menggantikan angka terbaru.
+
+Pembekuan buku diperbarui menjadi **12 Desember 2026**, termasuk keputusan dosen mengadopsi usulan AI untuk masing-masing lima sesi UTS Keisha dan Rijal. Skor dan statistik pada seluruh bab/lampiran dihasilkan dari snapshot yang sama melalui `scripts/build_data.py`. Prosedur pengolahan dapat diulang dan memiliki pemeriksaan rekonsiliasi sebelum render.

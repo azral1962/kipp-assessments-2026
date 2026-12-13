@@ -1,0 +1,12 @@
+:root { --ink: #233b50; --accent: #336b87; }
+body { color: #263442; }
+h1, h2, h3 { color: var(--ink); }
+.sidebar-title { font-weight: 650; }
+table { font-size: .88rem; }
+th { background: #edf2f5; color: var(--ink); }
+.cell-output-display { overflow-x: auto; }
+td { vertical-align: top; }
+a { overflow-wrap: anywhere; }
+code { overflow-wrap: anywhere; }
+@media (min-width: 992px) { .content { max-width: 1060px; } }
+@media print { table { font-size: 8pt; } }

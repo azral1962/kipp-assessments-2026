@@ -1,0 +1,116 @@
+## Adopsi pemeriksaan ulang UTS tujuh mahasiswa — 13 Desember 2026
+
+Atas instruksi dosen, penilaian ulang independen pada bukti versi terbaru diterapkan. Pemeriksaan ulang commit dan blob menunjukkan bukti belum berubah sejak penilaian 13 Desember. Skor mingguan sudah sama dengan sumber 13 Desember pukul 16.13 WIB. UAS terbaru dipertahankan. Ada 34 sesi numerik dan satu sesi BT: UTS2a Aqila berupa rekonstruksi ilustratif, bukan bukti performa aktual. Makalah dan nilai administratif UTS tetap BT.
+
+| NIM | UTS1 /100 | UTS2a | UTS2b | UTS3a | UTS3b |
+|---|---|---|---|---|---|
+| 18225003 | 70,83 | 91,67 | 95,83 | 95,83 | 95,83 |
+| 18225015 | 100 | 62,50 | 62,50 | 66,67 | 70,83 |
+| 18225017 | 75 | 83,33 | 75 | 66,67 | 66,67 |
+| 18225057 | 100 | 83,33 | 75 | 79,17 | 70,83 |
+| 18225063 | 87,50 | 83,33 | 87,50 | 79,17 | 83,33 |
+| 18225077 | 66,67 | BT | 91,67 | 87,50 | 75 |
+| 18225091 | 83,33 | 95,83 | 87,50 | 91,67 | 100 |
+
+| NIM | CPMK2 /100 | CPMK4 UTS /100 | CPMK4 semester /100 | Akhir /100 | Huruf |
+|---|---|---|---|---|---|
+| 18225003 | 70,83 | 94,79 | 82,40 | 88,31 | AB |
+| 18225015 | 100 | 65,62 | 75,31 | 93,83 | A |
+| 18225017 | 75 | 72,92 | 80,68 | 81,28 | AB |
+| 18225057 | 100 | 77,08 | 75,89 | 90,50 | A |
+| 18225063 | 87,50 | 83,33 | 83,46 | 92,05 | A |
+| 18225077 | 66,67 | 84,72 | 89,39 | 82,07 | AB |
+| 18225091 | 83,33 | 93,75 | 90,62 | 74,74 | B |
+
+### 18225003 — Erin Cherryl Angela
+
+**uts-1**: U-A05 dan U-A06 kini memperlihatkan dialog diri, respons dan langkah fokus 20 menit. Namun uji ulang U009–U011 diarahkan kepada Dimas; belum memperagakan uji ulang diri pada hambatan baru. D5 tetap 2; tujuan, eksekusi dan refleksi diberi 3. [Bukti versi yang diperiksa](<https://github.com/SilinderPejal/kipp-students/blob/6e7298665d2f6653317c8624c45699d2be8a2467/portfolio/UTS/hasil_1_18225003.qmd>).
+
+**uts-2a**: U002–U011 memeriksa kebutuhan Ali serta menahan kesimpulan yang melampaui data. U-R01–U-R04 menanggapi analisis konkret dan meminta revisi tiga kalimat. Tujuan operasional awal belum terkunci; refleksi kuat tetapi transfer lintas konteks belum diperagakan sehingga D1/D6=3. [Bukti versi yang diperiksa](<https://github.com/SilinderPejal/kipp-students/blob/6e7298665d2f6653317c8624c45699d2be8a2467/portfolio/UTS/hasil_2a_18225003.qmd>).
+
+**uts-2b**: U003–U008 mengakui pekerjaan tambahan Elsa dan membagi tanggung jawab. U010–U011 menyesuaikan ketika anggota hanya mampu mengambil bagian kecil; tidak mengembalikan seluruh beban pada Elsa. Refleksi spesifik, transfer lintas konteks masih terbatas. [Bukti versi yang diperiksa](<https://github.com/SilinderPejal/kipp-students/blob/6e7298665d2f6653317c8624c45699d2be8a2467/portfolio/UTS/hasil_2b_18225003.qmd>).
+
+**uts-3a**: U002–U005 menggali kebutuhan dan menunda AI; U010–U011 memperbaiki alur label dan penanggung jawab saat lupa memperbarui status. Menjaga ketepatan informasi tanpa menyalahkan staf. Refleksi mengakui keterbatasan penerapan. [Bukti versi yang diperiksa](<https://github.com/SilinderPejal/kipp-students/blob/6e7298665d2f6653317c8624c45699d2be8a2467/portfolio/UTS/hasil_3a_18225003.qmd>).
+
+**uts-3b**: U002–U005 menetapkan baseline, dampak dan risiko; U010/U014 membandingkan pertanyaan sejenis dan staf yang sama; U015 memisahkan templat awal dari koreksi manual. Bukti mendukung adaptasi kompleks; refleksi transfer lintas konteks belum kuat. [Bukti versi yang diperiksa](<https://github.com/SilinderPejal/kipp-students/blob/6e7298665d2f6653317c8624c45699d2be8a2467/portfolio/UTS/hasil_3b_18225003.qmd>).
+
+
+### 18225015 — Nathanael Louis Cahyono
+
+**uts-1**: U003–U004 memperbaiki self-talk perfeksionis menjadi Draft 0, timer dan indikator; U007 mengadaptasi menjadi 20 menit saat hackathon. U006 membedakan kebutuhan diri dan Fajar; bukti demonstrasi teks mendukung enam dimensi 4. [Bukti versi yang diperiksa](<https://github.com/nathanaellouis/kipp-students/blob/98426b1dbc03f376b6796d709f54817a1924d465/portfolio/UTS/hasil_1_18225015.qmd>).
+
+**uts-2a**: U002 mengklarifikasi definisi selesai dan tenggat; U004 menyetujui tugas 100% begitu link mentah diterima, sebelum memeriksa dua grafik korup. Adaptasi masih mengambil alih tanpa pemeriksaan dan refleksi belum mengoreksi risiko itu. [Bukti versi yang diperiksa](<https://github.com/nathanaellouis/kipp-students/blob/98426b1dbc03f376b6796d709f54817a1924d465/portfolio/UTS/hasil_2a_18225015.qmd>).
+
+**uts-2b**: U002–U005 empatik dan menawarkan review, tetapi menjamin Budi pasti memahami serta sisa visualisasi dapat dijalankan tanpa menilai file/kapasitas. Refleksi menekankan jaminan hasil, belum membatasi kepastian tersebut. [Bukti versi yang diperiksa](<https://github.com/nathanaellouis/kipp-students/blob/98426b1dbc03f376b6796d709f54817a1924d465/portfolio/UTS/hasil_2b_18225015.qmd>).
+
+**uts-3a**: Discovery dan pendampingan bertahap terlihat. U003 menjanjikan 100% aman dan tanpa risiko, serta kemampuan filter kata kunci belum ditunjukkan. U004 menyesuaikan ke latihan 30 menit bagi Rina; batas klaim teknis belum diperbaiki dalam refleksi. [Bukti versi yang diperiksa](<https://github.com/nathanaellouis/kipp-students/blob/98426b1dbc03f376b6796d709f54817a1924d465/portfolio/UTS/hasil_3a_18225015.qmd>).
+
+**uts-3b**: U001–U003 memilih dua FAQ dan tenggat jam 17.00; U004 mengubah peluncuran ke satu jam di waktu sepi dan memberi hak menghentikan. Refleksi masih umum dan lebih menekankan jaminan daripada batas penerapan. [Bukti versi yang diperiksa](<https://github.com/nathanaellouis/kipp-students/blob/98426b1dbc03f376b6796d709f54817a1924d465/portfolio/UTS/hasil_3b_18225015.qmd>).
+
+
+### 18225017 — Muhammad Aquilla Arizqy
+
+**uts-1**: Penilaian menggabungkan transkrip lama dan lampiran praktik 13 Desember yang sudah tersedia. Pesan diri kini menerima gugup, tiga poin dan tempo; dua naskah serta catatan evaluasi menunjukkan revisi. Skor 3 menilai bukti tertulis, bukan verifikasi audio, intonasi atau performa di depan audiens. [Bukti versi yang diperiksa](<https://github.com/matematikal/kipp-studentt/blob/e2f496a72dea9305f66b7f57bd0e55c5b575bf36/portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.qmd>).
+
+**uts-2a**: U002 menggali kebutuhan Ali; U003/U004 menyesuaikan beban ketika keluarga sakit dan laptop terbatas. Empati serta perubahan strategi terlihat; skor adopsi awal dipertahankan. [Bukti versi yang diperiksa](<https://github.com/matematikal/kipp-studentt/blob/e2f496a72dea9305f66b7f57bd0e55c5b575bf36/portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.qmd>).
+
+**uts-2b**: U004 mengisi variabel ketiga dengan estimasi dari modul tanpa klarifikasi dosen/bukti. Catatan batas umum belum memperbaiki tindakan estimasi itu. D4/D6=2 tetap dipertahankan. [Bukti versi yang diperiksa](<https://github.com/matematikal/kipp-studentt/blob/e2f496a72dea9305f66b7f57bd0e55c5b575bf36/portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.qmd>).
+
+**uts-3a**: Klaim 70–80%, nol tercecer dan akurasi 100% dalam pesan historis belum didemonstrasikan. Lampiran koreksi sekarang secara eksplisit mengakui batas target dan rancangan sehingga D6 naik ke 3; kualitas eksekusi historis tetap 2. [Bukti versi yang diperiksa](<https://github.com/matematikal/kipp-studentt/blob/e2f496a72dea9305f66b7f57bd0e55c5b575bf36/portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.qmd>).
+
+**uts-3b**: U003 menjanjikan zero data loss dan pemulihan instan; U004 menjanjikan presisi 100% melalui buffer/direct link. Lampiran kini mengoreksi status klaim sebagai rancangan yang harus diuji; D6 menjadi 3, D4 tetap 2. [Bukti versi yang diperiksa](<https://github.com/matematikal/kipp-studentt/blob/e2f496a72dea9305f66b7f57bd0e55c5b575bf36/portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.qmd>).
+
+
+### 18225057 — Tio Christian Doly Silitonga
+
+**uts-1**: Versi terbaru sudah lengkap. U002–U003 memperagakan pesan awal yang menekan, respons dan koreksi diagnosis; U004 menyusun urutan regulasi; U008 menyesuaikan ke blok mikro 15 menit saat kantuk/notifikasi. U007/U009 membandingkan diri dengan Budi dan batas simulasi. [Bukti versi yang diperiksa](<https://github.com/YooFromLV/kipp-students/blob/0663236b00efd4b1101cec7f4e8cfb8ee52b0cc0/portfolio/UTS/hasil_1_18225057.qmd>).
+
+**uts-2a**: U003 mengoreksi dugaan jadwal menjadi kerangka acuan/pembagian kerja; U004 membagi tugas ketika data korup. Enam skor sama dengan adopsi sebelumnya; jadwal aman masih berupa janji dalam simulasi. [Bukti versi yang diperiksa](<https://github.com/YooFromLV/kipp-students/blob/0663236b00efd4b1101cec7f4e8cfb8ee52b0cc0/portfolio/UTS/hasil_2a_18225057.qmd>).
+
+**uts-2b**: U003 memeriksa kebingungan analisis dan menawarkan micro-steps. U005 menentukan kolom C dan mempertahankan kalimat analisis tanpa menampilkan pemeriksaan data; D4/D5 tetap 2. Refleksi lintas sasaran tetap kuat. [Bukti versi yang diperiksa](<https://github.com/YooFromLV/kipp-students/blob/0663236b00efd4b1101cec7f4e8cfb8ee52b0cc0/portfolio/UTS/hasil_2b_18225057.qmd>).
+
+**uts-3a**: U003 mengubah asumsi kesibukan menjadi kebutuhan PIC dan lingkup lima FAQ; U005 menunda fitur baru untuk menjaga scope. Klaim sistem/hasil stabil dan terbiasa 100% belum diuji; skor adopsi sebelumnya dipertahankan. [Bukti versi yang diperiksa](<https://github.com/YooFromLV/kipp-students/blob/0663236b00efd4b1101cec7f4e8cfb8ee52b0cc0/portfolio/UTS/hasil_3a_18225057.qmd>).
+
+**uts-3b**: U003 mengakui angka 70% perlu diuji dan menetapkan KPI tujuh hari. Namun janji tanpa kerugian belum berdasar; AI004 adalah persetujuan, bukan uji hambatan baru dengan respons mahasiswa. D4/D5 tetap 2. [Bukti versi yang diperiksa](<https://github.com/YooFromLV/kipp-students/blob/0663236b00efd4b1101cec7f4e8cfb8ee52b0cc0/portfolio/UTS/hasil_3b_18225057.qmd>).
+
+
+### 18225063 — Eka Suci Ramadhani
+
+**uts-1**: U010 membedakan fakta belum belajar dan asumsi tidak mampu; U017 memperagakan koreksi, minimum action 10 menit dan stop-rule saat lelah. Bukti tetap seperti skor yang berlaku. [Bukti versi yang diperiksa](<https://github.com/lvdis29/kipp-suci/blob/efcd7efaed7b36e0835a2b98c8f4b33c7c305fb3/portfolio/UTS/hasil_1.qmd>).
+
+**uts-2a**: U004–U006 mengunci happy path dan tenggat; U008 menyederhanakan alur kas saat kendala hak akses. Adaptasi tersedia, tetapi klaim lebih dari 80% dan batas simplifikasi tidak diuji; refleksi transfer masih umum. [Bukti versi yang diperiksa](<https://github.com/lvdis29/kipp-suci/blob/efcd7efaed7b36e0835a2b98c8f4b33c7c305fb3/portfolio/UTS/hasil_2a.qmd>).
+
+**uts-2b**: U004 mengakui kontribusi kreatif Cyntia, U005 menerima usulan checkpoint, U007 menyesuaikan beban dan jadwal. Klaim selesai 100% masih bersifat kesepakatan simulasi; refleksi batas penerapan terbatas. [Bukti versi yang diperiksa](<https://github.com/lvdis29/kipp-suci/blob/efcd7efaed7b36e0835a2b98c8f4b33c7c305fb3/portfolio/UTS/hasil_2b.qmd>).
+
+**uts-3a**: U003 menjanjikan nol pesanan tercecer/hemat 2–3 jam; U005 menyebut kill-switch satu detik; U008 menambah fitur instan tanpa demonstrasi. Adaptasi komunikatif ada, tetapi ketepatan/batas klaim dan refleksi belum memadai. [Bukti versi yang diperiksa](<https://github.com/lvdis29/kipp-suci/blob/efcd7efaed7b36e0835a2b98c8f4b33c7c305fb3/portfolio/UTS/hasil_3a.qmd>).
+
+**uts-3b**: UTS-3b kini tersedia lengkap. U007 mengoreksi dugaan one-man show; U008–U009 beradaptasi pada kasir satu tangan dan staf pengganti. Namun instruksi menganggap chat baru sudah kuning tanpa menetapkan siapa yang melabeli; indikator semua label hijau belum memeriksa pesanan yang tidak pernah diberi label. D4=2,D5/D6=3. [Bukti versi yang diperiksa](<https://github.com/lvdis29/kipp-suci/blob/efcd7efaed7b36e0835a2b98c8f4b33c7c305fb3/portfolio/UTS/hasil_3b.qmd>).
+
+
+### 18225077 — Aqila Zahra Athaya
+
+**uts-1**: U003 menunjukkan dialog internal negatif dan refleksi pengalaman; U005–U009 masih berupa respons/rencana masa depan. Eksekusi perbaikan pesan diri dan uji ulang belum kuat; skor parsial sebelumnya dipertahankan. [Bukti versi yang diperiksa](<https://github.com/qilooooow/kipp-students/blob/50147c76df2a09aef1a8945810eff38765a204ea/portfolio/UTS/hasil_1_18225077.qmd>).
+
+**uts-2a**: Bagian C eksplisit menyatakan dialog mahasiswa/Ali adalah rekonstruksi ilustratif, bukan bukti mahasiswa benar-benar mengucapkannya. F001 merupakan kutipan fasilitator. Tidak cukup bukti performa individual untuk enam dimensi. [Bukti versi yang diperiksa](<https://github.com/qilooooow/kipp-students/blob/50147c76df2a09aef1a8945810eff38765a204ea/portfolio/UTS/hasil_2a_18225077.qmd>).
+
+**uts-2b**: U002–U006 pada Tahap E tersedia sebagai kutipan mahasiswa: memeriksa dua temuan, membatasi klaim kausal, menjaga tanggung jawab Elsa, serta memberi informasi awal sebelum pemeriksaan 30 menit. Tahap awal hanya ringkasan sehingga validasi profil diberi 3 dan refleksi transfer 3. [Bukti versi yang diperiksa](<https://github.com/qilooooow/kipp-students/blob/50147c76df2a09aef1a8945810eff38765a204ea/portfolio/UTS/hasil_2b_18225077.qmd>).
+
+**uts-3a**: Respons kutipan retest 1–4 memperjelas batas templat, eskalasi, kontak utama dan latihan 10–15 menit. Perencanaan menyeimbangkan laporan dan layanan. Sebagian tahap awal/rangkaian respons diringkas dan pesan panjang; D2/D4/D6 diberi 3. [Bukti versi yang diperiksa](<https://github.com/qilooooow/kipp-students/blob/50147c76df2a09aef1a8945810eff38765a204ea/portfolio/UTS/hasil_3a_18225077.qmd>).
+
+**uts-3b**: Mayoritas percakapan adalah ringkasan editorial. Kutipan U-C02 dan U-D02 menunjukkan pertanyaan alur dan baseline; respons penutup Ali mengonfirmasi rencana terbatas. Skor kompeten 3 diberikan dengan keterbatasan keterlacakan; tidak dinaikkan ke 4 dari ringkasan. [Bukti versi yang diperiksa](<https://github.com/qilooooow/kipp-students/blob/50147c76df2a09aef1a8945810eff38765a204ea/portfolio/UTS/hasil_3b_18225077.qmd>).
+
+
+### 18225091 — Muhammad Orkhan
+
+**uts-1**: U003–U006 self-talk awal masih umum dan indikator aplaus tidak cukup. U011 kini berisi self-talk spesifik, napas, tiga poin dan langkah pembuka. U010/U012 membedakan kebutuhan diri dan Budi serta batas simulasi; D5/D6=4. [Bukti versi yang diperiksa](<https://github.com/vescentongit/kipp-students/blob/24b302c7420d784f5801ffe63f6817676d5d0e19/portfolio/UTS/hasil_1_18225091.qmd>).
+
+**uts-2a**: U004 mengoreksi pemahaman tentang kontribusi kreatif yang tidak terlihat; U005 dan U007 merundingkan kemampuan/waktu serta menunda kesimpulan dari data ambigu. Adaptasi memenuhi enam dimensi, dengan refleksi transfer diberi 3. [Bukti versi yang diperiksa](<https://github.com/vescentongit/kipp-students/blob/24b302c7420d784f5801ffe63f6817676d5d0e19/portfolio/UTS/hasil_2a_18225091.qmd>).
+
+**uts-2b**: U004 memperjelas output dan pembagian teknis. U006 mempertahankan tanggung jawab rekap, menyederhanakan tabel serta menandai data belum pasti. Ketidakkonsistenan dua jam pada U006 dan satu jam dalam refleksi membatasi D4 ke 3. [Bukti versi yang diperiksa](<https://github.com/vescentongit/kipp-students/blob/24b302c7420d784f5801ffe63f6817676d5d0e19/portfolio/UTS/hasil_2b_18225091.qmd>).
+
+**uts-3a**: U003 menggali alur usaha; U005 menetapkan target sebagai usulan uji. U007 mengganti demo menjadi latihan tanpa pesan pelanggan saat staf takut digantikan. Refleksi membedakan simulasi dari hasil lapangan. [Bukti versi yang diperiksa](<https://github.com/vescentongit/kipp-students/blob/24b302c7420d784f5801ffe63f6817676d5d0e19/portfolio/UTS/hasil_3a_18225091.qmd>).
+
+**uts-3b**: U003 meminta baseline sebelum klaim; U004 menetapkan audit dan stop-rule. U006 mengakui kegagalan stress-test serta menunda peluncuran; U007 menyebut 50 skenario belum menjamin keamanan universal. [Bukti versi yang diperiksa](<https://github.com/vescentongit/kipp-students/blob/24b302c7420d784f5801ffe63f6817676d5d0e19/portfolio/UTS/hasil_3b_18225091.qmd>).
+
+
+Khusus Tio, UTS1 versi lengkap menggantikan keputusan historis 12 Desember yang masih BT. Khusus Aquilla, lampiran praktik tertulis turut dipertimbangkan tanpa mengklaim bahwa rekaman audio telah diperiksa. Seluruhnya merupakan penilaian bukti tertulis/simulasi; hasil teknis atau performa lisan nyata tidak otomatis terbukti.

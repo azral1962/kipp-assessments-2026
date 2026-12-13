@@ -1,0 +1,115 @@
+{
+  "nim": "18225059",
+  "nama": "Keisha Nazla Ananta Putri",
+  "date": "2026-12-12",
+  "policy": "Dosen secara eksplisit mengadopsi usulan skor AI dalam kelima laporan UTS sebagai nilai. Bukan penilaian ulang independen. Makalah belum memiliki skor dan tetap BT.",
+  "prior_decision": "UTS1 [2,2,2,BT,2,3]; sesi2a–3b BT karena tautan CSV kosong. Bukti kelimanya tersedia pada commit lama dan commit sekarang.",
+  "limitations": "UTS1 transkrip parsial dan dominan pembanding; adopsi dosen menggantikan keputusan D4 BT sebelumnya. Seluruhnya demonstrasi teks/simulasi, bukan bukti implementasi nyata atau kemampuan lisan.",
+  "sessions": [
+    {
+      "sesi": "uts-1",
+      "scores": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "ai_rows": [
+        "| Tujuan dan konteks | 3 | U002: “realistis dan dapat dikerjakan secara langsung”; U025: “gaining their attention” | Tujuan pengembangan dan hambatan waktu muncul, tetapi rencana awal tidak langsung menetapkan indikator spesifik dan konteks awal hanya tersedia sebagian. |",
+        "| Persepsi dan validasi profil/status | 3 | U021: “output yang realistis dan masuk akal”; U023: “aku nggak begitu menjabarkan bagaimana ... it affects other people” | Mahasiswa menyimpulkan kebutuhan akan manfaat konkret dan kemudian mengoreksi fokusnya; validasi langsung terhadap kebutuhan Dimas sebelum menawarkan solusi masih terbatas. |",
+        "| Pemilihan dan urutan repertoar | 3 | U008: latihan dalam “daily life”; U018: manfaat kosakata untuk IELTS/presentasi; U019: satu pendapat beserta alasan | Repertoar bergerak dari manfaat umum ke latihan kecil dan tujuan personal. Namun, percakapan belum banyak memakai pertanyaan eksploratif sebelum memberi saran. |",
+        "| Eksekusi jelas, peduli dan konsisten | 3 | U008–U010: mempertimbangkan latihan sehari-hari; U023: mengakui perspektif orang lain kurang dibahas | Mahasiswa menanggapi keberatan dan mempertimbangkan keterbatasan waktu. Beberapa penjelasan masih berulang atau abstrak; prosodi dan bahasa tubuh tidak dapat dinilai dari teks. |",
+        "| Evaluasi dan adaptasi | 3 | U016: memperhatikan kosakata dan respons; U027: menerima ketidaksetujuan | Mahasiswa mengadaptasi penjelasan dan merumuskan indikator, tetapi beberapa indikator seperti ekspresi “normal” atau rasa puas diri dapat bias dan perlu dikombinasikan dengan klarifikasi. |",
+        "| Refleksi dan lesson learned | 4 | U021: manfaat konkret; U023: dampak terhadap orang lain; U029: “learning to accept all the outcomes” | Refleksi menyebut stimulus yang membantu, kekurangan pendekatan, penerimaan hasil, dan perubahan yang ingin diamati. Tindak lanjut nyata masih belum diuji. |"
+      ],
+      "url": "https://github.com/keishaanazla-glitch/kipp-students/blob/5d387377b6654db115ec84978002dc7eb60efd02/portfolio/UTS/hasil_1_18225059.qmd",
+      "blob_sha": "36520159168eed2e2144f36bcf218630b580bc9b"
+    },
+    {
+      "sesi": "uts-2a",
+      "scores": [
+        4,
+        4,
+        4,
+        3,
+        4,
+        4
+      ],
+      "ai_rows": [
+        "| Tujuan dan konteks | 4 | U002: tujuan menyelesaikan tugas dalam 48 jam sambil menjaga persahabatan. | Tujuan, kendala waktu, dan kepentingan relasi dinyatakan secara spesifik. |",
+        "| Persepsi dan validasi profil/status | 4 | U002: menduga Fajar merasa “kesal, *overwhelmed*, atau merasa *unseen*”; AI004: Fajar merasa lega karena tidak disalahkan. | Mahasiswa membuat dugaan awal yang relevan, lalu bertanya untuk memperoleh rincian. Bukti target tetap simulatif. |",
+        "| Pemilihan dan urutan repertoar | 4 | U003–U008: validasi, klarifikasi, pembagian kerja, batching, status data. | Urutan beralih dari relasi ke kebutuhan dan rencana operasional, dengan adaptasi terhadap masukan Fajar. |",
+        "| Eksekusi jelas, peduli dan konsisten | 3 | U006–U009 dan U011–U012. | Pesan konkret dan suportif. Namun, timeline berubah dari pengiriman jam 11.00 menjadi batch jam 09.30; beberapa tanggung jawab yang diambil mahasiswa cukup luas dan belum dibuktikan terlaksana. |",
+        "| Evaluasi dan adaptasi | 4 | U010 mengidentifikasi stimulus dan bukti; U011–U012 menanggapi data yang tidak konsisten. | Mahasiswa merefleksikan respons yang membantu dan mengadaptasi rencana saat muncul kendala baru. Eksekusi aktual belum dapat dinilai. |",
+        "| Refleksi dan lesson learned | 4 | U013: “empati itu ibarat pintu pembuka… tapi struktur dan kejelasan informasi yang bikin masalah benar-benar selesai”; rencana membuat template dan checkpoint sejak Day 1. | Refleksi menghubungkan pengalaman, pelajaran, dan perubahan konkret untuk konteks mendatang. |"
+      ],
+      "url": "https://github.com/keishaanazla-glitch/kipp-students/blob/5d387377b6654db115ec84978002dc7eb60efd02/portfolio/UTS/hasil_2a_18225059.qmd",
+      "blob_sha": "3fee26c44d3557eb4b5f6842eab8a2bbb284af6b"
+    },
+    {
+      "sesi": "uts-2b",
+      "scores": [
+        4,
+        4,
+        4,
+        3,
+        4,
+        4
+      ],
+      "ai_rows": [
+        "| Tujuan dan konteks | 4 | U002: “membantu Elsa merasa aman dan didengar… jelas, realistis, dan tuntas sesuai tenggat 48 jam” | Tujuan relasional dan tugas dirumuskan bersama indikator konteks yang relevan. |",
+        "| Persepsi dan validasi profil/status | 4 | U002, U004; AI005 | Mengawali dengan pertanyaan terbuka, memvalidasi beban yang tak terlihat, lalu memperbarui pemahaman dari jawaban Elsa. |",
+        "| Pemilihan dan urutan repertoar | 4 | U004, U006, U008, U010, U014 | Urutan bergerak dari mendengarkan, klarifikasi, tawaran bantuan, batas tanggung jawab, hingga kesepakatan. |",
+        "| Eksekusi jelas, peduli dan konsisten | 3 | U006, U008, U012, U014, U021 | Dukungan konkret dan kejelasan tanggung jawab kuat. Usulan baseline awal di U012 belum langsung menyebut syarat validasi; ada janji dan rencana yang belum dibuktikan pelaksanaannya. |",
+        "| Evaluasi dan adaptasi | 4 | U017, U019, U021; AI013, AI020 | Mahasiswa mengenali risiko usulan awal dan menyesuaikan rencana setelah kekhawatiran Elsa disampaikan. |",
+        "| Refleksi dan lesson learned | 4 | U017, U024 | Refleksi menyebut bukti respons, stimulus efektif/kurang efektif, revisi pemahaman ASK/SWOT, dan tindakan konkret berikutnya. |"
+      ],
+      "url": "https://github.com/keishaanazla-glitch/kipp-students/blob/5d387377b6654db115ec84978002dc7eb60efd02/portfolio/UTS/hasil_2b_18225059.qmd",
+      "blob_sha": "b60c5e5905a13645d90dc7337e96f51872b072bf"
+    },
+    {
+      "sesi": "uts-3a",
+      "scores": [
+        4,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "ai_rows": [
+        "| Tujuan dan konteks | 4/4 | U002: “membangun kepercayaan dan menggali masalah operasional”; AI008–AI010: kesepakatan demo tanpa komitmen. | Tujuan awal jelas dan batas keberhasilan pra-demo dapat diamati. Skor tinggi berlaku untuk tujuan komunikasi, bukan pencapaian hasil teknis. |",
+        "| Persepsi dan validasi profil/status | 3/4 | U002; U004; U005; AI005; U011. | Mahasiswa menggali frekuensi pembaruan stok dan menyesuaikan cakupan jawaban. Namun, dugaan awal tentang kekuatan Fajar belum divalidasi dan klaim teknis/angka awal terlalu pasti. |",
+        "| Pemilihan dan urutan repertoar | 3/4 | U003–U010; U012–U014. | Pertanyaan dan usulan berkembang dari kebutuhan ke privasi, alur kerja, dan uji kasus. Namun, klaim manfaat dan kemampuan integrasi mendahului bukti, serta beberapa penjelasan panjang berisiko tidak sesuai preferensi ringkas customer. |",
+        "| Eksekusi jelas, peduli dan konsisten | 3/4 | U007: data fiktif dan tanpa komitmen; U009–U010; U013–U014. | Bahasa menghormati pilihan, dan kebutuhan ditindaklanjuti. Konsistensi transparansi belum sempurna karena beberapa kemampuan sistem dipaparkan seolah sudah tersedia, padahal belum dibuktikan. |",
+        "| Evaluasi dan adaptasi | 4/4 | U011; U012–U014. | Mahasiswa mengidentifikasi klaim awal sebagai hambatan, merespons kendala baru, dan menyetujui pengujian kasus ambigu secara terbuka. Skor mencerminkan adaptasi percakapan, bukan uji teknis. |",
+        "| Refleksi dan lesson learned | 4/4 | U011 dan U015. | Refleksi menyertakan bukti, membedakan pra-demo dari efektivitas teknis, mengidentifikasi stimulus membantu/menghambat, dan mengusulkan tindak lanjut terukur. |"
+      ],
+      "url": "https://github.com/keishaanazla-glitch/kipp-students/blob/5d387377b6654db115ec84978002dc7eb60efd02/portfolio/UTS/hasil_3a_18225059.qmd",
+      "blob_sha": "b26ee3762f41cb7abb6e1edd1a9072215f2d71c5"
+    },
+    {
+      "sesi": "uts-3b",
+      "scores": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "ai_rows": [
+        "| Tujuan dan konteks | 3/4 | U002; U006; U012 | Tujuan membangun rasa aman dan menyepakati langkah kecil dinyatakan jelas. Beberapa janji/indikator awal terlalu cepat ditetapkan. |",
+        "| Persepsi dan validasi profil/status | 3/4 | U002; U003; U009; U013 | Dugaan awal cukup selaras dengan profil simulasi; mahasiswa menggali kebutuhan melalui pertanyaan terbuka dan merefleksikan keterbatasan. |",
+        "| Pemilihan dan urutan repertoar | 3/4 | U003–U012 | Ada urutan validasi, eksplorasi, penjelasan, dan pilihan. Pada beberapa bagian, mahasiswa menawarkan rincian dan target sebelum menguji kelayakan serta menyepakatinya bersama Elsa. |",
+        "| Eksekusi jelas, peduli dan konsisten | 3/4 | U003; U006; U010–U012 | Bahasa menunjukkan kepedulian dan menghormati pilihan; namun janji “tanpa risiko” dan jaminan sandbox 100% melampaui bukti yang tersedia. |",
+        "| Evaluasi dan adaptasi | 3/4 | U009; U010–U012 | Mahasiswa mengenali klaim berisiko, menawarkan alternatif saat staf tidak siap, dan menerima skenario kegagalan. Pengujian teknis masih berupa rencana. |",
+        "| Refleksi dan lesson learned | 4/4 | U009; U013 | Mahasiswa menyebut stimulus yang membantu, mengidentifikasi risiko target sepihak, dan mengartikulasikan pelajaran serta tindak lanjut yang konkret. |"
+      ],
+      "url": "https://github.com/keishaanazla-glitch/kipp-students/blob/5d387377b6654db115ec84978002dc7eb60efd02/portfolio/UTS/hasil_3b_18225059.qmd",
+      "blob_sha": "dd244be206f328b99cdf8fb8cc245d854d995d1d"
+    }
+  ]
+}

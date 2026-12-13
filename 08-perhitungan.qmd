@@ -1,0 +1,88 @@
+# Perhitungan CPMK dan nilai akhir {#sec-perhitungan}
+
+## Satuan dan aturan kelengkapan
+
+Semua skor kemampuan menggunakan skala 0–4; konversi nilai /100 adalah **25 × skor**. Perhitungan menggunakan angka presisi penuh. Pembulatan dua desimal hanya untuk tampilan.
+
+BT tidak diganti nol. Ada dua tingkat keputusan yang harus dibedakan:
+
+| Tingkat | Aturan |
+|---|---|
+| Kriteria dalam satu sesi UTS | Keenam dimensi wajib numerik agar sesi mendapat skor |
+| Kriteria dalam satu artefak TAIDA | Kelima tahap wajib numerik agar artefak mendapat skor |
+| Kriteria dalam satu proyek tertulis | Kelima kriteria wajib numerik agar proyek mendapat skor |
+| Antar-tugas/sesi/aspek pada CPMK | Gunakan unit terukur; bobot tersedia dinormalisasi dan cakupan dilaporkan |
+| Nilai akhir semester | Keempat CPMK wajib numerik; jika tidak, nilai akhir dan huruf BT |
+
+Aturan kompensasi pada tingkat CPMK tidak menghapus dimensi yang belum terukur di dalam sesi. Skor rendah yang sah tetap masuk rata-rata; yang dikeluarkan dari penyebut adalah unit BT pada tingkat agregasi yang memang diizinkan.
+
+## Rata-rata dengan bobot tersedia
+
+Untuk skor numerik yang tersedia, gunakan:
+
+$$
+S = \frac{\sum_{i\in I} w_i s_i}{\sum_{i\in I}w_i},
+$$
+
+dengan $I$ himpunan komponen yang dapat dinilai. Jika $I$ kosong, hasil BT. Cakupan adalah jumlah atau bobot komponen terukur dibandingkan yang diharapkan. Kompensasi hanya dalam CPMK yang sama; skor pengetahuan tidak menggantikan demonstrasi pada CPMK lain.
+
+## Rumus yang diterapkan
+
+| Hasil | Rumus dan syarat |
+|---|---|
+| CPMK1 | Rata-rata numerik A02, A03, A04 |
+| CPMK3 | Rata-rata numerik A04–A07, A09–A13 |
+| Sesi UTS | Jumlah enam skor /6; enam dimensi harus terukur |
+| CPMK2 | Skor UTS1 |
+| CPMK4-UTS | Rata-rata sesi numerik UTS2a/2b/3a/3b |
+| Artefak TAIDA | Jumlah lima tahap /5; lima tahap harus terukur |
+| Aspek TAIDA | Rata-rata paper dan slide yang terukur |
+| Proyek tertulis | 0,1875P1 + 0,25P2 + 0,25P3 + 0,1875P4 + 0,125P5; lima kriteria harus terukur |
+| CPMK4-UAS | 50% TAIDA + 50% proyek; bobot aspek tersedia dinormalisasi |
+| CPMK4 semester | 50% CPMK4-UTS + 50% CPMK4-UAS; bobot jalur tersedia dinormalisasi |
+| Rata-rata CPMK terukur | Rata-rata CPMK numerik; informasi sementara jika belum lengkap |
+| Nilai akhir /100 | 25 × rata-rata empat CPMK, hanya ketika keempatnya numerik |
+
+Empat CPMK berbobot sama, masing-masing 25%. Paper dan slide digabung sebagai satu aspek TAIDA, sehingga tidak masing-masing memperoleh bobot 50% UAS. Tidak ada penjumlahan lagi atas total tugas, UTS administratif dan UAS ke nilai akhir berbasis CPMK.
+
+## Konversi huruf
+
+| Nilai akhir sebelum pembulatan | Huruf |
+|---|---|
+| ≥90 | A |
+| ≥80 dan <90 | AB |
+| ≥70 dan <80 | B |
+| ≥60 dan <70 | BC |
+| ≥50 dan <60 | C |
+| ≥40 dan <50 | D |
+| <40 | E |
+| Empat CPMK belum lengkap | BT |
+
+Rentang ini mengikuti keputusan dosen dalam proses penyusunan rekap, bukan rincian yang tercantum dalam PDF silabus. Nilai 89,999 tetap AB meskipun tampilan dua desimal menjadi 90,00; keputusan memakai angka aslinya.
+
+## Contoh lengkap dan contoh BT
+
+Contoh ilustratif: CPMK1=3; CPMK2=3,5; CPMK3=2,5; CPMK4-UTS=3; CPMK4-UAS=3,5. CPMK4 semester = 3,25. Rata-rata empat CPMK = 3,0625; nilai akhir = 76,5625, ditampilkan **76,56; B**. Ini bukan data seorang mahasiswa.
+
+Jika CPMK2 pada contoh tersebut BT, rata-rata tiga CPMK tersedia adalah 2,9167 atau setara 72,9167/100, tetapi **nilai akhir dan huruf tetap BT**. Angka sementara tidak menggantikan syarat empat CPMK.
+
+Contoh kompensasi sub-CPMK: 4, 1, 4 menghasilkan 3; skor 1 tetap dihitung. Contoh cakupan: 3, BT, 4 menghasilkan 3,5 dengan cakupan 2/3, bukan klaim penguasaan ketiganya. Rekap saat ini tidak memiliki skor per-sub-CPMK terpisah untuk semua mahasiswa; contoh ini menjelaskan kebijakan dan tidak diisikan sebagai data baru.
+
+## Jejak sel workbook
+
+Untuk mahasiswa pada baris **r** (baris pertama r=8):
+
+| Output Sheet-1 | Sumber / proses |
+|---|---|
+| F: CPMK1 | Sheet-2 T(r) |
+| G: CPMK2 | Sheet-3 J(r), dari UTS1 |
+| H: CPMK3 | Sheet-2 V(r) |
+| I: CPMK4 | Sheet-3 L(r) dan Sheet-4 P(r), bobot pada Sheet-1 F81/F82 |
+| J: jumlah CPMK terukur | COUNT atas F:I pada baris mahasiswa |
+| K: rata-rata terukur | AVERAGE atas F:I jika ada angka |
+| L: nilai akhir /100 | Hanya jika J=4; K/4×100 |
+| M: huruf | Pengujian berurutan terhadap batas nilai akhir |
+
+Detail UTS1 dimulai pada baris **88 + 5i**, dengan i indeks baris CSV mulai nol. Detail TAIDA dimulai pada **88 + 2i**. Formula yang sebenarnya disimpan pada [arsip formula](data/formulas.json), dan nilai yang direkonsiliasi tersedia pada [snapshot](data/snapshot.json). Buku tidak mengganti formula workbook dengan aturan baru.
+
+Ambang ketercapaian CPMK ≥3/4 masih berstatus usulan dalam rubrik; jangan menyamakannya dengan batas B=70 atau menyatakan telah ditetapkan hanya karena konversi huruf disetujui.

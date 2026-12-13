@@ -1,0 +1,31 @@
+# Penilaian UAS {#sec-uas}
+
+## Dua aspek yang diukur
+
+Pada snapshot ini, CPMK4-UAS berasal dari dua aspek: **rancangan pesan TAIDA pada paper/slide** dan **komunikasi tertulis dalam kontribusi proyek artefak tematik/learning path**. Kedua aspek berbobot 50% bila tersedia. Buku menyajikan nilai aspek yang benar-benar dinilai, bukan mengklaim semua kriteria presentasi lisan telah lengkap.
+
+{{< include generated/uas.qmd >}}
+
+## Paper dan slide TAIDA
+
+Kolom paper/slide pada CSV menjadi titik awal penelusuran. Penilaian sebelumnya juga menemukan sebagian artefak tambahan di repo ketika kolom kosong. Pemilihan versi, URL, lima skor dan alasan dicatat per artefak. Paper dan slide dinilai terpisah pada Target, Attention, Interest, Desire, Action, masing-masing 20%; rata-ratanya menghasilkan skor artefak /4.
+
+Skor aspek TAIDA adalah rata-rata per jenis artefak yang terukur. Jika hanya satu jenis tersedia, angka itu dipakai dengan cakupan 1/2; jika keduanya BT, aspek tetap BT. Versi paralel tidak mendapat bobot tambahan. Bukti menilai rancangan pesan pada dokumen, bukan keberhasilan mengubah respons audiens nyata. @taida2026
+
+Sebagai contoh jenis perbedaan yang diperiksa, ajakan “tingkatkan literasi” masih umum; ajakan mencoba satu langkah, menghasilkan keluaran tertentu dan menyediakan pemeriksaan lebih operasional. Namun, langkah rinci tetap perlu sesuai kebutuhan sasaran dan tidak menjanjikan manfaat tanpa dasar.
+
+## Artefak tematik dan learning path
+
+Proyek portal mengorganisasi pengetahuan, tutorial keterampilan, prompt AI dan kasus dalam enam tema. Learning path menjadi artefak tersendiri yang menghubungkan materi dan aktivitas menjadi urutan belajar, bukan sekadar daftar tautan.
+
+Bukti individual meliputi bagian karya yang teratribusi, komentar/review substantif, respons terhadap masukan, revisi, pengujian yang terdokumentasi, serta tindak lanjut. Daftar kontribusi membedakan penulis, pengintegrasi dan reviewer. Pembuka PR bukan otomatis penulis seluruh isi, dan jumlah commit tidak dijadikan skor kompetensi.
+
+Lima kriteria tertulis menggunakan bobot 18,75%, 25%, 25%, 18,75%, 12,5%. Kriteria lisan/nonverbal dikecualikan sesuai ketetapan dosen bagi seluruh peserta. Jika salah satu kriteria tertulis belum terukur, skor proyek lengkap tetap BT; tidak dilakukan normalisasi tambahan per mahasiswa.
+
+{{< include generated/pembaruan-uas-20261213.qmd >}}
+
+## Cakupan bukti tertulis
+
+Rumusan resmi CPMK4 menuntut demonstrasi kemampuan berbicara di depan publik. Paper, slide dan interaksi tertulis memberi bukti tentang penyusunan pesan, penjelasan, penanganan keberatan dan akuntabilitas profesional. Bukti tersebut **belum mengukur suara, tempo, ekspresi, nonverbal atau tanya jawab lisan langsung**.
+
+Kompensasi dalam CPMK4 memungkinkan penggabungan aspek tersedia sesuai keputusan dosen, tetapi tidak membuktikan transfer otomatis ke khalayak umum, komunitas atau performa lisan. Label hasil yang tepat adalah kontribusi CPMK4 berdasarkan aspek tertulis dan simulasi yang tersedia. Nilai beserta cakupan dan alasan disajikan pada @sec-uas-lampiran.

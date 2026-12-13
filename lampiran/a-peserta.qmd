@@ -1,0 +1,78 @@
+# Daftar mahasiswa dan portal portfolio {#sec-peserta}
+
+Terdapat 63 mahasiswa. Tautan portal berasal dari kolom `pages`; 60 terisi. Status **tercantum** berarti ada pada CSV, bukan klaim pemeriksaan HTTP baru. Tautan sumber bukti versi commit berbeda dari halaman portal yang dapat berubah.
+
+| No. | NIM | Nama | Portal portfolio | Repo |
+|---|---|---|---|---|
+| 1 | 18222009 | Daffa Ramadhan Elengi | BT | [Repo](<https://github.com/daffaelengi/kipp-students>) |
+| 2 | 18225001 | Kezia Josephine Manik | [Portal](<https://kazei0.github.io/kipp-students/>) | [Repo](<https://github.com/kazei0/kipp-students>) |
+| 3 | 18225003 | Erin Cherryl Angela | [Portal](<https://SilinderPejal.github.io/kipp-students/>) | [Repo](<https://github.com/SilinderPejal/kipp-students>) |
+| 4 | 18225007 | Ammar Zharif Fakhrudin | [Portal](<https://arzhaload.github.io/KIPP-arzha/>) | [Repo](<https://github.com/arzhaload/KIPP-arzha>) |
+| 5 | 18225011 | Azka Atha'Us Salam | [Portal](<https://athus1104.github.io/repo/>) | [Repo](<https://github.com/athus1104/repo>) |
+| 6 | 18225013 | Ahmad Ibrahim Alhakim | [Portal](<https://Rawrwrwr.github.io/Hikumikum/>) | [Repo](<https://github.com/Rawrwrwr/Hikumikum>) |
+| 7 | 18225015 | Nathanael Louis Cahyono | [Portal](<https://nathanaellouis.github.io/kipp-students/>) | [Repo](<https://github.com/nathanaellouis/kipp-students>) |
+| 8 | 18225017 | Muhammad Aquilla Arizqy | [Portal](<https://matematikal.github.io/kipp-studentt/>) | [Repo](<https://github.com/matematikal/kipp-studentt>) |
+| 9 | 18225021 | Ihsan Fadhlih Akbar | [Portal](<https://frnkensteinn.github.io/kipp-students/>) | [Repo](<https://github.com/frnkensteinn/kipp-students>) |
+| 10 | 18225025 | Rulyansyah Fajar Ramadhan | [Portal](<https://Rulyansyahfr.github.io/kipp-students/>) | [Repo](<https://github.com/Rulyansyahfr/kipp-students>) |
+| 11 | 18225029 | Fakhri Athallah Dwi Andeo | [Portal](<https://Fkkhrri.github.io/kipp-students/>) | [Repo](<https://github.com/Fkkhrri/kipp-students>) |
+| 12 | 18225033 | Faiq Fadhlul Bahri | [Portal](<https://Gunther25.github.io/kipp-Students/>) | [Repo](<https://github.com/Gunther25/kipp-Students>) |
+| 13 | 18225035 | Akmal Nararya Hasan | [Portal](<https://eckmeel.github.io/repo/>) | [Repo](<https://github.com/eckmeel/repo>) |
+| 14 | 18225039 | Obert Chandra | [Portal](<https://Eira2510.github.io/kipp/>) | [Repo](<https://github.com/Eira2510/kipp>) |
+| 15 | 18225041 | Azka Fathiyya Haryadi | [Portal](<https://satepadanh.github.io/kipp-students/>) | [Repo](<https://github.com/satepadanh/kipp-students>) |
+| 16 | 18225043 | Muhammad Daffa Aprilianto | [Portal](<https://DaffaAprilianto-160407.github.io/kipp-students/>) | [Repo](<https://github.com/DaffaAprilianto-160407/kipp-students>) |
+| 17 | 18225047 | Rijal Kholis Al-Ausath | [Portal](<https://ouksigen.github.io/kipp-students/>) | [Repo](<https://github.com/ouksigen/kipp-students>) |
+| 18 | 18225049 | Cecilia Maura Ciptami P | [Portal](<https://moorrrrrr.github.io/repo/>) | [Repo](<https://github.com/moorrrrrr/repo>) |
+| 19 | 18225051 | Jevon Cleverivello Aritonang | [Portal](<https://jevoncleverr.github.io/kipp-students/>) | [Repo](<https://github.com/jevoncleverr/kipp-students>) |
+| 20 | 18225053 | Muhammad Razka Adhitya | [Portal](<https://razkuts.github.io/kipp-students/>) | [Repo](<https://github.com/razkuts/kipp-students>) |
+| 21 | 18225055 | Dimas Nurizki Falah | [Portal](<https://dimasrizkk.github.io/kipp-students/>) | [Repo](<https://github.com/dimasrizkk/kipp-students>) |
+| 22 | 18225057 | Tio Christian Doly Silitonga | [Portal](<https://YooFromLV.github.io/kipp-students/>) | [Repo](<https://github.com/YooFromLV/kipp-students>) |
+| 23 | 18225059 | Keisha Nazla Ananta Putri | [Portal](<https://keishaanazla-glitch.github.io/kipp-students/>) | [Repo](<https://github.com/keishaanazla-glitch/kipp-students>) |
+| 24 | 18225061 | Olsen Danilson Sitohang | [Portal](<https://CPU-61.github.io/kipp-students/>) | [Repo](<https://github.com/CPU-61/kipp-students>) |
+| 25 | 18225063 | Eka Suci Ramadhani | [Portal](<https://lvdis29.github.io/kipp-suci/>) | [Repo](<https://github.com/lvdis29/kipp-suci>) |
+| 26 | 18225065 | Sarah Christine R. Tambunan | [Portal](<https://sarah-chreta.github.io/kipp-students/>) | [Repo](<https://github.com/sarah-chreta/kipp-students>) |
+| 27 | 18225067 | Davin Manuel Halim | [Portal](<https://Kyaolp.github.io/kipp-students/>) | [Repo](<https://github.com/Kyaolp/kipp-students>) |
+| 28 | 18225069 | Winda Naila Nur Aisyah | [Portal](<https://ambreluee.github.io/kipp-students/>) | [Repo](<https://github.com/ambreluee/kipp-students>) |
+| 29 | 18225071 | Michelle Nataneilla | [Portal](<https://minei114.github.io/kipp-students/>) | [Repo](<https://github.com/minei114/kipp-students>) |
+| 30 | 18225075 | Davindra Rasya Nugroho | [Portal](<https://davindrarn-commits.github.io/repo/>) | [Repo](<https://github.com/davindrarn-commits/repo>) |
+| 31 | 18225077 | Aqila Zahra Athaya | [Portal](<https://qilooooow.github.io/kipp-students/>) | [Repo](<https://github.com/qilooooow/kipp-students>) |
+| 32 | 18225081 | Owen Reyhan Martua Pasaribu | [Portal](<https://Owen2907.github.io/kipp-students/>) | [Repo](<https://github.com/Owen2907/kipp-students>) |
+| 33 | 18225085 | Muhammad Faisal Ramadhan | [Portal](<https://blackcrowcrowd.github.io/repo/>) | [Repo](<https://github.com/blackcrowcrowd/repo>) |
+| 34 | 18225087 | Muhammad Nabil Aizar Ramadhan | [Portal](<https://mnabilaizar.github.io/kipp-students/>) | [Repo](<https://github.com/mnabilaizar/kipp-students>) |
+| 35 | 18225091 | Muhammad Orkhan | [Portal](<https://vescentongit.github.io/kipp-students/>) | [Repo](<https://github.com/vescentongit/kipp-students>) |
+| 36 | 18225093 | Agastya Tristan Dhaniswara | [Portal](<https://AgastyaTristan.github.io/kipp-students/>) | [Repo](<https://github.com/AgastyaTristan/kipp-students>) |
+| 37 | 18225095 | Tirta Wening Putri Harsono | [Portal](<https://1py1h9fg8.github.io/kipp-students/>) | [Repo](<https://github.com/1py1h9fg8/kipp-students>) |
+| 38 | 18225097 | Fayza Kamilia | [Portal](<https://g7zel.github.io/kipp-students/>) | [Repo](<https://github.com/g7zel/kipp-students>) |
+| 39 | 18225099 | Lana Dzakira Cahyadi | [Portal](<https://cinnamonerd.github.io/kipp-students/>) | [Repo](<https://github.com/cinnamonerd/kipp-students>) |
+| 40 | 18225101 | Natasha Aurellia | [Portal](<https://snowberi.github.io/kipp-students/>) | [Repo](<https://github.com/snowberi/kipp-students>) |
+| 41 | 18225103 | Muhammad Rizqi Azhar | [Portal](<https://Zunpen.github.io/kipp-students/>) | [Repo](<https://github.com/Zunpen/kipp-students>) |
+| 42 | 18225107 | Muhammad Kafka Ghaisan Yusuf | [Portal](<https://Mkafkaa.github.io/repo/>) | [Repo](<https://github.com/Mkafkaa/repo>) |
+| 43 | 18225113 | Naufal Rasya | [Portal](<https://NaufalRasya.github.io/kipp-students/>) | [Repo](<https://github.com/NaufalRasya/kipp-students>) |
+| 44 | 18225117 | Omerio Orlando Manalu | [Portal](<https://florycasta.github.io/kipp-students/>) | [Repo](<https://github.com/florycasta/kipp-students>) |
+| 45 | 18222041 | Kezia Caren Cahyadi | BT | [Repo](<https://github.com/keziachyd/kipp-students>) |
+| 46 | 18223103 | Muhammad Dhafin Faidhulhaq | [Portal](<https://dhafin0.github.io/kipp-students/>) | [Repo](<https://github.com/dhafin0/kipp-students>) |
+| 47 | 18225005 | Virdhi Yastana Buma | [Portal](<https://kyevins.github.io/kipp-students/>) | [Repo](<https://github.com/kyevins/kipp-students>) |
+| 48 | 18225019 | Fathir Mulya Gibran | [Portal](<https://fathirmulbran-wq.github.io/kipp-students/>) | [Repo](<https://github.com/fathirmulbran-wq/kipp-students>) |
+| 49 | 18225023 | Maximillian Jose Andreas A | [Portal](<https://ilovecomputer-python.github.io/kipp-students/>) | [Repo](<https://github.com/ilovecomputer-python/kipp-students>) |
+| 50 | 18225027 | Pelangi Putri Sanyoto | [Portal](<https://pelangips.github.io/kipp-students/>) | [Repo](<https://github.com/pelangips/kipp-students>) |
+| 51 | 18225037 | Ragawa Bhramastya Aquila S | [Portal](<https://aduadu17.github.io/kipp-students/>) | [Repo](<https://github.com/aduadu17/kipp-students>) |
+| 52 | 18225045 | Tristan Anthony Wijaya | [Portal](<https://tristanaw1.github.io/kipp-students/>) | [Repo](<https://github.com/tristanaw1/kipp-students>) |
+| 53 | 18225073 | Sabrina Aurelyn Sibarani | [Portal](<https://sabsibb.github.io/kipp-students/>) | [Repo](<https://github.com/sabsibb/kipp-students>) |
+| 54 | 18225079 | Grasella | [Portal](<https://grasella07.github.io/kipp-students/>) | [Repo](<https://github.com/grasella07/kipp-students>) |
+| 55 | 18225083 | Rosianna Maria Aviv Silalahi | [Portal](<https://rosianna-maria.github.io/kipp-students/>) | [Repo](<https://github.com/rosianna-maria/kipp-students>) |
+| 56 | 18225089 | Ariya Nanda Harimawan | [Portal](<https://SG22Ariya.github.io/kipp-students/>) | [Repo](<https://github.com/SG22Ariya/kipp-students>) |
+| 57 | 18225105 | Athaillah Akmalu Ramadhan | [Portal](<https://Penddragon.github.io/kipp-students/>) | [Repo](<https://github.com/Penddragon/kipp-students>) |
+| 58 | 18225109 | Banu Agil Triyanto | [Portal](<https://justbanu.github.io/kipp-students/>) | [Repo](<https://github.com/justbanu/kipp-students>) |
+| 59 | 18225115 | Muhammad Rafi Fadillah | [Portal](<https://Muhrafifad.github.io/kipp-students/>) | [Repo](<https://github.com/Muhrafifad/kipp-students>) |
+| 60 | 18225119 | Mouristio R. A. K. L. Praing | [Portal](<https://csd-hub.github.io/kipp-students/>) | [Repo](<https://github.com/csd-hub/kipp-students>) |
+| 61 | 18225123 | Leroy Keane Muhammad Del Oro A | BT | [Repo](<https://github.com/leroyykeanee/kipp-students>) |
+| 62 | 18225121 | Farrel Garuda Haryono | [Portal](<https://Fargudd.github.io/kipp-students/>) | [Repo](<https://github.com/Fargudd/kipp-students>) |
+| 63 | 18225111 | Putu Nasya Adfarizka Winarta | [Portal](<https://Archilune.github.io/kipp-students/>) | [Repo](<https://github.com/Archilune/kipp-students>) |
+
+## Baris nonmahasiswa
+
+Tidak dimasukkan ke statistik atau perhitungan hasil kelas.
+
+| NIM / ID | Nama | Jenis |
+|---|---|---|
+| 07381119 | Ali Baba | Contoh |
+| 73811190 | Armein Z. R. Langi | Dosen |

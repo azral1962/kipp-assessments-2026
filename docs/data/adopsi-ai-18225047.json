@@ -1,0 +1,115 @@
+{
+  "nim": "18225047",
+  "nama": "Rijal Kholis Al-Ausath",
+  "date": "2026-12-12",
+  "policy": "Dosen secara eksplisit mengadopsi usulan skor AI dalam kelima laporan UTS Rijal sebagai nilai. Skor enam dimensi laporan sesi menjadi dasar, bukan angka rekap silang yang tidak konsisten. Makalah tetap BT karena tidak ada skor AI.",
+  "prior_decision": "UTS1 [3,2,3,3,2,3] (66,67); UTS2a–3b BT karena tautan CSV kosong. Laporan kelima sesi tersedia.",
+  "limitations": "Sesi1 mengakui pemeranan Budi oleh AI tidak sesuai profil resmi; indeks2b keliru menyebut Budi/K3-02, sedangkan laporan dan paket menetapkan Dimas/K2-04. Refleksi dan klaim teknis pada2a–3b belum sepenuhnya dibuktikan dalam giliran mahasiswa/pengujian. Usulan100 diadopsi atas keputusan dosen, bukan validasi implementasi nyata. Makalah masih memiliki placeholder identitas dan tidak diberi nilai baru.",
+  "sessions": [
+    {
+      "sesi": "uts-1",
+      "scores": [
+        4,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "ai_rows": [
+        "| Tujuan dan konteks | **4 (usulan)** | U001: “Tujuan sesi: Saya ingin mampu lebih disiplin dalam manajemen waktu agar lebih produktif dan tidak menunda-nunda”; U003–U004: usulan alarm H-4 dan target 50%; U002 memaparkan pemicu berupa *refreshing* dan tenggat yang masih lama. | Mahasiswa mengidentifikasi kemampuan, alasan, hambatan, contoh pengalaman, SWOT/ASK, dan sasaran tindakan yang cukup konkret. Makna operasional beberapa alarm masih perlu dirapikan dan pelaksanaan di luar sesi belum terbukti; hal itu tidak menghapus kejelasan konteks dan tujuan yang telah dinyatakan. |",
+        "| Persepsi dan validasi profil/status | **3 (usulan terbatas)** | U007: “Kamu merasa siap kalau gimana?”; U017: refleksi bahwa keraguan lawan bicara di luar perkiraannya dan ia tidak memaksa cerita penuh; U018 mengusulkan mengetahui kondisi yang cukup sebelum memberi saran. | Ada pertanyaan untuk menggali makna “siap” dan refleksi yang akurat tentang perlunya memahami kondisi. Namun, mahasiswa juga segera memberi saran berdasar pengalamannya sendiri, dan profil yang dimainkan asisten tidak cocok dengan profil K1-02 resmi. Skor ini menilai teknik validasi yang terlihat, bukan kesesuaian respons dengan profil resmi. |",
+        "| Pemilihan dan urutan repertoar | **3 (usulan)** | U003–U004: milestone H-4 dan 50%; U008: musik, pengerjaan Rabu–Jumat dan pemeriksaan Sabtu; U010–U016: membaca spesifikasi, pembagian tugas, penataan ulang jadwal, dan pencatatan kemajuan. | Mahasiswa menawarkan sejumlah tindakan yang konkret dan bertahap. Sebagian saran belum cukup disesuaikan dengan preferensi lawan bicara atau prioritas tugas; misalnya, musik ditawarkan berdasarkan pengalaman pribadi, dan urutan tugas tidak mempertimbangkan bobot/ketergantungan secara eksplisit. |",
+        "| Eksekusi jelas, peduli dan konsisten | **3 (usulan)** | U009: jadwal diibaratkan penunjuk arah dan keterbatasan waktu/energi dinormalisasi; U014–U016: jadwal dapat diperbaiki, perubahan tidak instan, dan kemajuan dicatat; U017: tidak memaksa lawan bicara bercerita sepenuhnya. | Nada umumnya suportif, tidak menghakimi, serta konsisten mengajak langkah bertahap. Beberapa pesan masih umum dan analogi komitmen bisa terasa menuntut bagi sebagian orang; dampak yang terlihat hanya respons tokoh simulasi, bukan relasi nyata. |",
+        "| Evaluasi dan adaptasi | **3 (usulan)** | U004–U005 mengevaluasi apakah pesan kepada diri sendiri terasa menekan; U006–U009 merespons kekhawatiran Budi tentang kesiapan dan jadwal; U010–U016 menanggapi hambatan bertahap; U018–U019 merumuskan latihan dan indikator. | Ada pemeriksaan eksplisit terhadap pesan kepada diri sendiri, respons terhadap hambatan yang muncul, dan revisi pemahaman setelah simulasi. Pemeriksaan kecocokan saran sebelum memberikannya belum menjadi pola dominan, dan belum ada verifikasi pelaksanaan setelah sesi. |",
+        "| Refleksi dan lesson learned | **3 (usulan)** | U017: “membiarkan dia mengungkapkan kondisinya perlahan”; U018: ingin memahami kondisi sebelum memberi saran; U019: indikatornya semakin tidak terburu-buru merespons. | Refleksi mengidentifikasi batas pendekatan awal, rencana latihan, dan indikator perkembangan. Indikator perlu dipadukan dengan perilaku yang lebih teramati—misalnya bertanya terbuka, mendengarkan sampai tuntas, dan memeriksa pemahaman—agar tidak hanya mengukur kecepatan respons. |"
+      ],
+      "url": "https://github.com/ouksigen/kipp-students/blob/551d27f61c5df7d39749ae970f7bc9a2d22f5ad4/portfolio/UTS/hasil_1_18225047.qmd",
+      "blob_sha": "ff67336fb6ab81de31696aadf13b78c99a5b3517"
+    },
+    {
+      "sesi": "uts-2a",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "ai_rows": [
+        "| Tujuan dan konteks | 4 | U001, AI005 | Tujuan tercapai secara efektif menjaga hubungan dan tugas |",
+        "| Persepsi dan validasi profil/status | 4 | U002, AI003 | Akurat mendeteksi kebutuhan komunikan yang pragmatis |",
+        "| Pemilihan dan urutan repertoar | 4 | U002, U005 | Urutan komunikasi langsung ke inti dan solutif |",
+        "| Eksekusi jelas, peduli dan konsisten | 4 | U002, U003 | Penyampaian jelas, penuh perhatian pada batas waktu |",
+        "| Evaluasi dan adaptasi | 4 | U005, AI007 | Adaptif terhadap kendala data yang berantakan |",
+        "| Refleksi dan lesson learned | 4 | Bagian refleksi | Menunjukkan pemahaman mendalam tentang gaya komunikasi |"
+      ],
+      "url": "https://github.com/ouksigen/kipp-students/blob/551d27f61c5df7d39749ae970f7bc9a2d22f5ad4/portfolio/UTS/hasil_2a_18225047.qmd",
+      "blob_sha": "7e31fc2b91d0c78c3e6e5e1c82754e22089d6481"
+    },
+    {
+      "sesi": "uts-2b",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "ai_rows": [
+        "| Tujuan dan konteks | 4 | U005, U007 | Tujuan menjaga hubungan dan menyepakati tugas tercapai jelas |",
+        "| Persepsi dan validasi profil/status | 4 | U003 | Mampu memvalidasi kebutuhan kritis komunikan |",
+        "| Pemilihan dan urutan repertoar | 4 | U005 | Repertoar bergeser logis dari administratif ke struktural/modular |",
+        "| Eksekusi jelas, peduli dan konsisten | 4 | U007, U009 | Komunikasi lugas, terbuka, dan solutif saat ada kendala |",
+        "| Evaluasi dan adaptasi | 4 | U009 | Beradaptasi cepat terhadap kendala teknis *missing values* |",
+        "| Refleksi dan lesson learned | 4 | Bagian Refleksi | Refleksi mendalam mengenai pendekatan berbasis solusi konkrit |"
+      ],
+      "url": "https://github.com/ouksigen/kipp-students/blob/551d27f61c5df7d39749ae970f7bc9a2d22f5ad4/portfolio/UTS/hasil_2b_18225047.qmd",
+      "blob_sha": "ddbe38c58bbcbe9e1a20c472ed6364fb882a8c72"
+    },
+    {
+      "sesi": "uts-3a",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "ai_rows": [
+        "| Tujuan dan konteks | 4 | U005, U007 | Tujuan meyakinkan Pak Budi dan menyepakati uji coba tercapai |",
+        "| Persepsi dan validasi profil/status | 4 | U004 | Mampu merespons kebutuhan detail, biaya, dan mitigasi risiko |",
+        "| Pemilihan dan urutan repertoar | 4 | U003, U005 | Repertoar terstruktur dari edukasi tahapan hingga pembatasan area non-vital |",
+        "| Eksekusi jelas, peduli dan konsisten | 4 | U004, U007 | Komunikasi transparan, solutif, dan menyediakan dukungan darurat |",
+        "| Evaluasi dan adaptasi | 4 | U007 | Beradaptasi cepat terhadap permintaan prosedur darurat staf |",
+        "| Refleksi dan lesson learned | 4 | Bagian Refleksi | Refleksi komprehensif mengenai pentingnya kejelasan prosedur bagi pemilik usaha konservatif |"
+      ],
+      "url": "https://github.com/ouksigen/kipp-students/blob/551d27f61c5df7d39749ae970f7bc9a2d22f5ad4/portfolio/UTS/hasil_3a_18225047.qmd",
+      "blob_sha": "b52438a19504c7cd4a4e0a00ce3993bad161b44a"
+    },
+    {
+      "sesi": "uts-3b",
+      "scores": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "ai_rows": [
+        "| Tujuan dan konteks | 4 | U004, U006 | Tujuan meyakinkan Fajar dan menyepakati uji coba tercapai |",
+        "| Persepsi dan validasi profil/status | 4 | U003 | Mampu merespons kebutuhan praktis dan langsung pada inti masalah |",
+        "| Pemilihan dan urutan repertoar | 4 | U003, U006 | Repertoar terstruktur dari fungsi inti hingga mitigasi jaringan |",
+        "| Eksekusi jelas, penawaran tulus dan konsisten | 4 | U004, U006 | Komunikasi lugas, solutif, dan menyediakan dukungan teknis nyata |",
+        "| Evaluasi dan adaptasi | 4 | U006 | Beradaptasi cepat terhadap kendala listrik dan internet baru |",
+        "| Refleksi dan lesson learned | 4 | Bagian Refleksi | Refleksi komprehensif mengenai pentingnya penguasaan produk dan kejelasan operasional |"
+      ],
+      "url": "https://github.com/ouksigen/kipp-students/blob/551d27f61c5df7d39749ae970f7bc9a2d22f5ad4/portfolio/UTS/hasil_3b_18225047.qmd",
+      "blob_sha": "7000abe9373b6fbb10cbbb40b6d41cb287d1b1c0"
+    }
+  ]
+}

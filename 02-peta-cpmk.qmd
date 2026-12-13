@@ -1,0 +1,54 @@
+# Operasionalisasi CPMK dan rancangan bukti {#sec-peta}
+
+## Dua domain dan dua bentuk kemampuan
+
+| Domain | Penjelasan prinsip | Demonstrasi penerapan |
+|---|---|---|
+| Interpersonal | CPMK1 | CPMK2 |
+| Publik | CPMK3 | CPMK4 |
+
+Sesuai penafsiran dosen, domain interpersonal mencakup diri sendiri, keluarga dan sahabat; domain publik mencakup profesional/pelanggan, komunitas, dan masyarakat umum. Secara terminologis, komunikasi dengan diri sendiri adalah *intrapersonal*. Pengelompokan ini merupakan cara operasional mata kuliah, tidak mengubah rumusan resmi pada @sec-silabus.
+
+## Sub-CPMK operasional
+
+| Sub-CPMK | Kemampuan yang dicari |
+|---|---|
+| 1.1 | Menjelaskan persepsi, dialog internal, emosi, nilai dan pilihan respons diri. |
+| 1.2 | Menjelaskan mendengarkan, kebutuhan, peran, batas dan konflik keluarga. |
+| 1.3 | Menjelaskan keterbukaan, empati, kepercayaan dan perbaikan persahabatan. |
+| 2.1 | Melakukan dialog/refleksi diri yang menghasilkan respons bertanggung jawab. |
+| 2.2 | Melakukan percakapan keluarga tentang kebutuhan, batas dan kesepakatan. |
+| 2.3 | Melakukan percakapan dengan sahabat untuk mendukung, berbeda pendapat dan menyelesaikan persoalan. |
+| 3.1 | Menjelaskan kebutuhan audiens, pesan, persuasi etis, negosiasi dan kesepakatan profesional/pelanggan. |
+| 3.2 | Menjelaskan keberagaman, partisipasi, musyawarah dan tindakan komunitas. |
+| 3.3 | Menjelaskan tujuan, audiens, struktur, bahasa, bukti dan tanggung jawab pesan publik. |
+| 4.1 | Menyampaikan usulan profesional, menjawab keberatan dan merumuskan tindak lanjut. |
+| 4.2 | Menyampaikan gagasan dan memfasilitasi dialog komunitas. |
+| 4.3 | Menyampaikan penjelasan atau ajakan kepada khalayak umum dan merespons pertanyaan. |
+
+Rumusan lengkap dan deskriptor tersedia pada @sec-instrumen. Sub-CPMK ini bukan daftar yang dicantumkan dalam PDF silabus.
+
+## Pemetaan bukti yang dipakai pada perhitungan
+
+| Unit bukti | Pemetaan operasional | Perlakuan dalam spreadsheet |
+|---|---|---|
+| A02 | 1.1 | CPMK1 |
+| A03 | 1.2/1.3 menurut kasus | CPMK1 |
+| A04 | 1.3, 3.1, 3.3; keluarga bila eksplisit | CPMK1 dan CPMK3, sekali per CPMK |
+| A05–A07, A09–A10 | 3.1 | CPMK3 |
+| A11 | 3.1; 3.2 bila kasus komunitas | CPMK3; konteks komunitas tidak otomatis diasumsikan |
+| A12 | 3.2 | CPMK3 |
+| A13 | 3.3 | CPMK3 |
+| UTS1 | 2.1 | CPMK2 |
+| UTS2a/2b | Konteks rekan kerja/profesional; berpotensi 2.3 bila sahabat eksplisit | Pada snapshot ini dihitung pada CPMK4/4.1 |
+| UTS3a/3b | 4.1, pelanggan TI/AI | CPMK4-UTS |
+| Paper dan slide TAIDA | Rancangan pesan profesional, terutama 4.1 | Aspek TAIDA CPMK4-UAS |
+| Artefak tematik dan learning path | Komunikasi profesional tertulis, terutama 4.1 | Aspek proyek tertulis CPMK4-UAS |
+
+Makalah pra-UTS dapat mendukung pengetahuan sesuai isinya, tetapi belum memiliki nilai resmi pada sumber sehingga tidak ditambahkan sebagai angka baru. A01/A14/A15 masih tersimpan; konteks tiap mahasiswa belum cukup terkonfirmasi untuk dimasukkan ke CPMK1/3.
+
+## Cakupan dan kompensasi
+
+Instrumen dan bukti yang tersedia tidak memberi pengukuran terpisah yang lengkap untuk setiap sub-CPMK. CPMK2 pada rekap saat ini terutama merepresentasikan **2.1**, sedangkan CPMK4 terutama **4.1**. Keluarga, sahabat, komunitas dan khalayak umum tidak dinyatakan dikuasai hanya karena skor CPMK agregat tinggi.
+
+Karena masa penugasan telah berakhir, dosen memilih penggunaan bukti yang sudah ada dan kompensasi antar-sub-CPMK dalam CPMK yang sama. Konteks yang belum terukur tetap dilaporkan; tidak dibuat tugas tambahan atau skor sintetis. Pada rekap mingguan yang hanya memuat satu skor per tugas, penggabungan dilakukan di tingkat CPMK dan tidak direkonstruksi menjadi tiga skor sub-CPMK. @rubrik2026

@@ -1,0 +1,139 @@
+# Rekap CPMK dan nilai akhir {#sec-rekap}
+
+[Unduh spreadsheet empat sheet](../data/rekap-nilai-akhir-kipp.xlsx) · [CSV rekap](../data/rekap-mahasiswa.csv).
+
+Semua skor CPMK dan rata-rata berskala /4; nilai akhir berskala /100. Rata-rata terukur belum menjadi nilai akhir apabila kurang dari empat CPMK.
+
+| NIM | C1 | C2 | C3 | C4 | Rerata | Terukur | Akhir | Huruf |
+|---|---|---|---|---|---|---|---|---|
+| 18222009 | 3,33 | 3,50 | 3 | 3,18 | 3,25 | 4/4 | 81,34 | AB |
+| 18225001 | 4 | 3,33 | 4 | 3,26 | 3,65 | 4/4 | 91,22 | A |
+| 18225003 | 4 | 2,83 | 4 | 3,30 | 3,53 | 4/4 | 88,31 | AB |
+| 18225007 | 4 | 3,17 | 4 | 2,97 | 3,53 | 4/4 | 88,37 | AB |
+| 18225011 | 4 | 3,33 | 3,78 | 3,53 | 3,66 | 4/4 | 91,52 | A |
+| 18225013 | 4 | 3,50 | 3,11 | 3,05 | 3,42 | 4/4 | 85,39 | AB |
+| 18225015 | 4 | 4 | 4 | 3,01 | 3,75 | 4/4 | 93,83 | A |
+| 18225017 | 3,33 | 3 | 3,44 | 3,23 | 3,25 | 4/4 | 81,28 | AB |
+| 18225021 | 4 | 3,83 | 4 | 3,66 | 3,87 | 4/4 | 96,84 | A |
+| 18225025 | 3,33 | BT | 2,44 | 3,38 | 3,05 | 3/4 | BT | BT |
+| 18225029 | 3,33 | 3,33 | 3,33 | 3,43 | 3,36 | 4/4 | 83,93 | AB |
+| 18225033 | 4 | 3 | 4 | 2,99 | 3,50 | 4/4 | 87,46 | AB |
+| 18225035 | 3,33 | 3,33 | 3,56 | 3,58 | 3,45 | 4/4 | 86,27 | AB |
+| 18225039 | 3,33 | 3,50 | 4 | 3,35 | 3,54 | 4/4 | 88,62 | AB |
+| 18225041 | 2,33 | 3 | 2 | 2,40 | 2,43 | 4/4 | 60,83 | BC |
+| 18225043 | 4 | 3,50 | 4 | 3,34 | 3,71 | 4/4 | 92,78 | A |
+| 18225047 | 4 | 3,17 | 4 | 3,75 | 3,73 | 4/4 | 93,23 | A |
+| 18225049 | 3,33 | 2,17 | 2,56 | 2,82 | 2,72 | 4/4 | 67,96 | BC |
+| 18225051 | 2,67 | 2,50 | 2,17 | 2,62 | 2,49 | 4/4 | 62,23 | BC |
+| 18225053 | 2,33 | 3,50 | 2 | 3,44 | 2,82 | 4/4 | 70,44 | B |
+| 18225055 | 4 | 2,50 | 3,50 | 2,92 | 3,23 | 4/4 | 80,76 | AB |
+| 18225057 | 4 | 4 | 3,44 | 3,04 | 3,62 | 4/4 | 90,50 | A |
+| 18225059 | 4 | 3,17 | 3,33 | 3,43 | 3,48 | 4/4 | 87,06 | AB |
+| 18225061 | 4 | 2,83 | 4 | 3,12 | 3,49 | 4/4 | 87,23 | AB |
+| 18225063 | 4 | 3,50 | 3,89 | 3,34 | 3,68 | 4/4 | 92,05 | A |
+| 18225065 | 4 | 3 | 2,44 | 3,27 | 3,18 | 4/4 | 79,44 | B |
+| 18225067 | 2,67 | 3,17 | 2,33 | 3,17 | 2,83 | 4/4 | 70,85 | B |
+| 18225069 | 4 | 3,17 | 3,78 | 3,17 | 3,53 | 4/4 | 88,22 | AB |
+| 18225071 | 4 | 3,33 | 4 | 3,21 | 3,64 | 4/4 | 90,90 | A |
+| 18225075 | 3,33 | BT | 2,33 | 3,36 | 3,01 | 3/4 | BT | BT |
+| 18225077 | 4 | 2,67 | 2,89 | 3,58 | 3,28 | 4/4 | 82,07 | AB |
+| 18225081 | 4 | 3,83 | 3,50 | 3,53 | 3,72 | 4/4 | 92,88 | A |
+| 18225085 | 3 | 3,33 | 3,33 | 3,25 | 3,23 | 4/4 | 80,73 | AB |
+| 18225087 | 4 | 3,67 | 4 | 3,64 | 3,83 | 4/4 | 95,65 | A |
+| 18225091 | 2,67 | 3,33 | 2,33 | 3,62 | 2,99 | 4/4 | 74,74 | B |
+| 18225093 | 2,67 | 2,50 | 3,22 | 3,00 | 2,85 | 4/4 | 71,17 | B |
+| 18225095 | 2,67 | BT | 3 | 3 | 2,89 | 3/4 | BT | BT |
+| 18225097 | 4 | 3,83 | 4 | 3,68 | 3,88 | 4/4 | 96,97 | A |
+| 18225099 | 2 | BT | BT | BT | 2 | 1/4 | BT | BT |
+| 18225101 | 3 | 3,50 | 2,80 | 3,59 | 3,22 | 4/4 | 80,59 | AB |
+| 18225103 | 3 | 3,33 | 2,56 | 3,36 | 3,06 | 4/4 | 76,58 | B |
+| 18225107 | 3,67 | 3 | 2,78 | 3,15 | 3,15 | 4/4 | 78,72 | B |
+| 18225113 | 2,67 | BT | 2,25 | 2,60 | 2,51 | 3/4 | BT | BT |
+| 18225117 | 4 | 3,17 | 4 | 3,51 | 3,67 | 4/4 | 91,74 | A |
+| 18222041 | BT | BT | BT | BT | BT | 0/4 | BT | BT |
+| 18223103 | BT | 2,17 | BT | 2,58 | 2,38 | 2/4 | BT | BT |
+| 18225005 | BT | 2,50 | BT | 3,26 | 2,88 | 2/4 | BT | BT |
+| 18225019 | 3,67 | 3,50 | 3,22 | 3,59 | 3,50 | 4/4 | 87,39 | AB |
+| 18225023 | 3,67 | 3 | 2,22 | 3,27 | 3,04 | 4/4 | 76,00 | B |
+| 18225027 | 3,33 | BT | 2,57 | 3,51 | 3,14 | 3/4 | BT | BT |
+| 18225037 | 4 | 4 | 4 | 3,78 | 3,95 | 4/4 | 98,63 | A |
+| 18225045 | 4 | 4 | 4 | 3,67 | 3,92 | 4/4 | 97,93 | A |
+| 18225073 | 4 | 2 | 2,67 | 3,68 | 3,09 | 4/4 | 77,17 | B |
+| 18225079 | 4 | 3 | 3,78 | 3,59 | 3,59 | 4/4 | 89,80 | AB |
+| 18225083 | 4 | 3,33 | 4 | 3,69 | 3,76 | 4/4 | 93,88 | A |
+| 18225089 | 2 | 3,67 | 2 | 3,41 | 2,77 | 4/4 | 69,20 | BC |
+| 18225105 | BT | 2,17 | BT | 2,54 | 2,35 | 2/4 | BT | BT |
+| 18225109 | 4 | 3,33 | 3,56 | 3,61 | 3,63 | 4/4 | 90,63 | A |
+| 18225115 | 4 | 3,50 | 4 | 3,54 | 3,76 | 4/4 | 94,02 | A |
+| 18225119 | 3 | BT | 3,56 | 2,78 | 3,11 | 3/4 | BT | BT |
+| 18225123 | BT | BT | BT | BT | BT | 0/4 | BT | BT |
+| 18225121 | 2 | BT | 2,50 | 3 | 2,50 | 3/4 | BT | BT |
+| 18225111 | 2,67 | 3,17 | 3,22 | 2,94 | 3 | 4/4 | 75 | B |
+
+## Identitas dan cakupan bukti
+
+| NIM | Nama | Cakupan CPMK4 |
+|---|---|---|
+| 18222009 | Daffa Ramadhan Elengi | 2/2 instrumen; UTS 3/4 sesi; UAS 1/2 aspek |
+| 18225001 | Kezia Josephine Manik | 1/2 instrumen; UTS 0/4 sesi; UAS 2/2 aspek |
+| 18225003 | Erin Cherryl Angela | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225007 | Ammar Zharif Fakhrudin | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225011 | Azka Atha'Us Salam | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225013 | Ahmad Ibrahim Alhakim | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225015 | Nathanael Louis Cahyono | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225017 | Muhammad Aquilla Arizqy | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225021 | Ihsan Fadhlih Akbar | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225025 | Rulyansyah Fajar Ramadhan | 1/2 instrumen; UTS 0/4 sesi; UAS 1/2 aspek |
+| 18225029 | Fakhri Athallah Dwi Andeo | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225033 | Faiq Fadhlul Bahri | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225035 | Akmal Nararya Hasan | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225039 | Obert Chandra | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225041 | Azka Fathiyya Haryadi | 1/2 instrumen; UTS 0/4 sesi; UAS 1/2 aspek |
+| 18225043 | Muhammad Daffa Aprilianto | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225047 | Rijal Kholis Al-Ausath | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225049 | Cecilia Maura Ciptami P | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225051 | Jevon Cleverivello Aritonang | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225053 | Muhammad Razka Adhitya | 2/2 instrumen; UTS 4/4 sesi; UAS 1/2 aspek |
+| 18225055 | Dimas Nurizki Falah | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225057 | Tio Christian Doly Silitonga | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225059 | Keisha Nazla Ananta Putri | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225061 | Olsen Danilson Sitohang | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225063 | Eka Suci Ramadhani | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225065 | Sarah Christine R. Tambunan | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225067 | Davin Manuel Halim | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225069 | Winda Naila Nur Aisyah | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225071 | Michelle Nataneilla | 2/2 instrumen; UTS 3/4 sesi; UAS 2/2 aspek |
+| 18225075 | Davindra Rasya Nugroho | 2/2 instrumen; UTS 2/4 sesi; UAS 2/2 aspek |
+| 18225077 | Aqila Zahra Athaya | 2/2 instrumen; UTS 3/4 sesi; UAS 2/2 aspek |
+| 18225081 | Owen Reyhan Martua Pasaribu | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225085 | Muhammad Faisal Ramadhan | 1/2 instrumen; UTS 0/4 sesi; UAS 1/2 aspek |
+| 18225087 | Muhammad Nabil Aizar Ramadhan | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225091 | Muhammad Orkhan | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225093 | Agastya Tristan Dhaniswara | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225095 | Tirta Wening Putri Harsono | 1/2 instrumen; UTS 0/4 sesi; UAS 1/2 aspek |
+| 18225097 | Fayza Kamilia | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225099 | Lana Dzakira Cahyadi | 0/2 instrumen; UTS 0/4 sesi; UAS 0/2 aspek |
+| 18225101 | Natasha Aurellia | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225103 | Muhammad Rizqi Azhar | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225107 | Muhammad Kafka Ghaisan Yusuf | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225113 | Naufal Rasya | 1/2 instrumen; UTS 0/4 sesi; UAS 1/2 aspek |
+| 18225117 | Omerio Orlando Manalu | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18222041 | Kezia Caren Cahyadi | 0/2 instrumen; UTS 0/4 sesi; UAS 0/2 aspek |
+| 18223103 | Muhammad Dhafin Faidhulhaq | 1/2 instrumen; UTS 2/4 sesi; UAS 0/2 aspek |
+| 18225005 | Virdhi Yastana Buma | 1/2 instrumen; UTS 0/4 sesi; UAS 2/2 aspek |
+| 18225019 | Fathir Mulya Gibran | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225023 | Maximillian Jose Andreas A | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225027 | Pelangi Putri Sanyoto | 1/2 instrumen; UTS 0/4 sesi; UAS 2/2 aspek |
+| 18225037 | Ragawa Bhramastya Aquila S | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225045 | Tristan Anthony Wijaya | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225073 | Sabrina Aurelyn Sibarani | 1/2 instrumen; UTS 0/4 sesi; UAS 2/2 aspek |
+| 18225079 | Grasella | 2/2 instrumen; UTS 2/4 sesi; UAS 2/2 aspek |
+| 18225083 | Rosianna Maria Aviv Silalahi | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225089 | Ariya Nanda Harimawan | 2/2 instrumen; UTS 3/4 sesi; UAS 2/2 aspek |
+| 18225105 | Athaillah Akmalu Ramadhan | 1/2 instrumen; UTS 4/4 sesi; UAS 0/2 aspek |
+| 18225109 | Banu Agil Triyanto | 1/2 instrumen; UTS 0/4 sesi; UAS 2/2 aspek |
+| 18225115 | Muhammad Rafi Fadillah | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
+| 18225119 | Mouristio R. A. K. L. Praing | 2/2 instrumen; UTS 3/4 sesi; UAS 2/2 aspek |
+| 18225123 | Leroy Keane Muhammad Del Oro A | 0/2 instrumen; UTS 0/4 sesi; UAS 0/2 aspek |
+| 18225121 | Farrel Garuda Haryono | 1/2 instrumen; UTS 0/4 sesi; UAS 1/2 aspek |
+| 18225111 | Putu Nasya Adfarizka Winarta | 1/2 instrumen; UTS 3/4 sesi; UAS 0/2 aspek |

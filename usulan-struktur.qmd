@@ -1,0 +1,108 @@
+---
+title: "Usulan struktur buku laporan asesmen"
+lang: id
+date: "2026-12-11"
+---
+
+# Tujuan dan alur buku
+
+Buku **Asesmen CPMK 2026: II2100 Komunikasi Interpersonal dan Publik** menjelaskan hubungan antara tuntutan kurikulum, kesempatan belajar, bukti mahasiswa, keputusan penilaian, dan nilai akhir. Pembaca harus dapat menelusuri setiap angka dari rekap akhir ke komponen, kriteria, dan sumber buktinya.
+
+Ini usulan susunan dan spesifikasi isi; bukan pernyataan bahwa seluruh bab dan lampiran sudah dibuat. Proyek saat ini masih memuat halaman contoh Quarto. Pertahankan format buku HTML dan PDF yang ada; HTML menjadi format utama untuk menelusuri tautan dan tabel lebar.
+
+# Susunan bab
+
+| Urutan / berkas usulan | Isi dan keluaran utama |
+|---|---|
+| Prakata — `index.qmd` | Tujuan laporan, periode penilaian, tanggal pembekuan data, status penetapan dosen, cara membaca skor /4, nilai /100 dan BT. |
+| **1. Silabus resmi dan mandat asesmen** — `01-silabus.qmd` | Identitas II2100, 2 SKS, penyelenggara STI/STEI; delapan bahan kajian; empat CPMK resmi; metode belajar dan penilaian. Tautkan PDF asli dan cantumkan halaman 1. Jelaskan apa yang ditetapkan silabus dan apa yang merupakan keputusan operasional dosen. |
+| **2. Operasionalisasi CPMK dan rancangan bukti** — `02-peta-cpmk.qmd` | Dua sumbu: pengetahuan/demonstrasi dan interpersonal/publik. Sub-CPMK operasional diri–keluarga–sahabat serta profesional/pelanggan–komunitas–publik. Matriks topik/soal/artefak → sub-CPMK → CPMK, termasuk kesempatan yang belum terukur. |
+| **3. Peserta, portal portfolio, dan pengelolaan bukti** — `03-peserta-bukti.qmd` | Populasi mahasiswa, kunci NIM, repo dan halaman portfolio; jenis artefak, atribusi kontribusi individual, versi commit, keterjangkauan tautan, pemisahan transkrip dan ringkasan AI. Jelaskan bagaimana artefak tematik dan learning path dikenali. |
+| **4. Prinsip dan rubrik penilaian** — `04-rubrik.qmd` | Skala 0–4/BT; rubrik penjelasan prinsip; enam dimensi UTS; TAIDA paper/slide; lima kriteria proyek tertulis. Bedakan kualitas bukti, skor kemampuan, dan cakupan konteks. Sertakan contoh jangkar dan batas klaim validitas. |
+| **5. Penilaian tugas mingguan** — `05-tugas.qmd` | Asal tabel skor yang diberikan dosen; pemetaan A02–A04 untuk CPMK1 dan A04–A07/A09–A13 untuk CPMK3; perlakuan A01/A14/A15 yang belum terkonfirmasi konteks. Skor yang sudah diberikan tidak direka ulang menjadi skor per kriteria atau sub-CPMK. |
+| **6. Penilaian UTS dan pemeriksaan ulang** — `06-uts.qmd` | Soal dan sasaran lima sesi; enam dimensi; contoh kutipan dan alasan; UTS1 untuk CPMK2 dan UTS2a/2b/3a/3b untuk CPMK4 menurut implementasi spreadsheet. Riwayat pemeriksaan 28 repo, bukti baru dan BT yang tersisa. Pisahkan nilai sesi, kontribusi CPMK, dan nilai administratif UTS. |
+| **7. Penilaian UAS** — `07-uas.qmd` | Paper dan slide sebagai dua artefak TAIDA; artefak tematik dan learning path sebagai bukti proyek tertulis; atribusi mahasiswa, interaksi/revisi tertulis dan tindak lanjut. Tampilkan skor per kriteria, batas kemampuan yang teramati, lalu penggabungan aspek UAS. |
+| **8. Perhitungan CPMK dan nilai akhir** — `08-perhitungan.qmd` | Rumus, bobot, aturan kelengkapan dan BT pada setiap tingkat; kompensasi dalam CPMK; contoh lengkap, komponen hilang dan skor rendah yang sah. Peta sel Sheet-2/3/4 → Sheet-1. Bedakan rumus yang digunakan dari usulan rubrik yang belum dioperasikan. |
+| **9. Hasil, cakupan, dan keterbatasan** — `09-hasil.qmd` | Distribusi skor dan nilai huruf, keterukuran tiap CPMK, mahasiswa yang masih BT beserta penyebab, konteks yang belum terwakili. Jangan menyimpulkan kemampuan lisan dari dokumen tertulis atau penguasaan semua sub-CPMK dari satu konteks. |
+| **10. Pemeriksaan mutu dan tindak lanjut** — `10-mutu.qmd` | Rekonsiliasi NIM/jumlah peserta, pemeriksaan formula dan batas konversi huruf, ketetapan versi, moderasi dosen dan penilaian ganda yang masih diperlukan. Catat perubahan nilai dengan sumber dan tanggal. |
+| Referensi — `references.qmd` | Silabus, instruksi tugas/UTS/UAS, rubrik, ketetapan pembobotan, dataset dan laporan pemeriksaan; hapus referensi contoh yang tidak relevan. |
+
+## Pembukaan Bab 1: dasar resmi
+
+Sumber: [Silabus II2100 Kurikulum 2024](bahan/Mata%20Kuliah%20_%20SIX.pdf), halaman 1.
+
+| CPMK | Rumusan resmi |
+|---|---|
+| 1 | Menjelaskan konsep-konsep komunikasi interpersonal |
+| 2 | Mendemonstrasikan komunikasi interpersonal |
+| 3 | Menjelaskan konsep-konsep berbicara di depan publik |
+| 4 | Mendemonstrasikan kemampuan berbicara di depan publik |
+
+Bahan kajian: konsep komunikasi interpersonal, konsep komunikasi diri, mendengar, bahasa lisan, komunikasi nonverbal, mengelola konflik, presentasi untuk khalayak umum atau luas, serta teknologi komunikasi. Metode penilaian resmi: UTS, UAS, dan tugas. Sub-CPMK, bobot agregasi, ambang ketercapaian, dan rentang AB/BC perlu ditandai sebagai operasionalisasi atau ketetapan dosen, karena PDF ini tidak merincinya. Silabus hanya mencantumkan jenis nilai “ABCDE”.
+
+# Lampiran yang diusulkan
+
+| Lampiran / berkas | Kolom dan rincian wajib |
+|---|---|
+| **A. Daftar mahasiswa dan portal portfolio** — `lampiran/a-peserta.qmd` | Nomor, NIM sebagai teks, nama sesuai CSV, tautan portal portfolio, repo GitHub, status pemeriksaan tautan. Daftar utama hanya mahasiswa; baris contoh/dosen dicatat terpisah sebagai pengecualian data. Jika kolom `pages` kosong, jangan mengarang URL: catat BT sampai halaman tujuan diverifikasi. |
+| **B. Nilai tugas mingguan** — `lampiran/b-tugas.qmd` | NIM, nama, A01–A15 sesuai kolom yang benar-benar tersedia, catatan A08/UTS terpisah, jumlah tugas terukur, skor CPMK1/3 hasil pemetaan. Pisahkan tabel pemetaan dari tabel nilai. Kolom yang tidak terdapat pada sumber tidak diisi nol. |
+| **C. Nilai UTS** — `lampiran/c-uts.qmd` | Rekap NIM/nama, makalah pra-UTS, UTS1/2a/2b/3a/3b, CPMK2, CPMK4 dari UTS, status nilai administratif UTS. Detail per mahasiswa–sesi: enam skor, jumlah /24, skor /4, nilai /100, URL versi bukti, kutipan/ID giliran dan alasan. Gunakan pemeriksaan ulang terbaru. |
+| **D. Nilai UAS** — `lampiran/d-uas.qmd` | NIM/nama, tautan paper/slide, skor TAIDA masing-masing dan gabungannya, lima skor proyek tertulis, tautan artefak tematik/learning path serta atribusi kontribusi, skor aspek proyek, skor CPMK4 dari UAS, cakupan dan BT. Jangan menyebutnya nilai administratif UAS lengkap jika bukti hanya mendukung aspek yang dinilai. |
+| **E. Rekap CPMK dan nilai akhir** — `lampiran/e-rekap.qmd` | NIM, nama, CPMK1–4 /4, rata-rata CPMK terukur /4, jumlah CPMK terukur /4, nilai akhir /100, huruf, status kelengkapan. Nilai akhir hanya terbit jika empat CPMK numerik. Sertakan tautan unduh spreadsheet empat sheet. |
+| **F. Register bukti dan jejak revisi** — `lampiran/f-audit.qmd` | NIM, jenis bukti, URL, commit/hash, tanggal diperiksa, versi penilaian, skor lama/baru, alasan perubahan, serta penilai/status moderasi. Daftar BT dengan penyebab spesifik dan daftar konteks belum terukur. |
+| **G. Instrumen, rubrik, dan kebijakan** — `lampiran/g-instrumen.qmd` | Salinan silabus resmi; rubrik yang berlaku; instruksi tugas/UTS/UAS; keputusan kompensasi dan pembobotan; kamus kolom, satuan, formula dan versi sumber. |
+
+Untuk tabel sangat lebar, pecah menurut jenis informasi: identitas dan rekap; skor dimensi; tautan dan alasan. HTML dapat memakai pencarian/penyaringan, sedangkan PDF menggunakan tabel lanjutan atau halaman lanskap. Rincian tiap mahasiswa dapat menggunakan subbagian berjangkar NIM agar rekap menaut langsung ke bukti dan alasan.
+
+# Rumus yang perlu dijelaskan dalam Bab 8
+
+1. **Konversi skala:** nilai /100 = 25 × skor /4. Hitung dengan presisi penuh; pembulatan dua desimal untuk tampilan.
+2. **CPMK1:** rata-rata skor tersedia A02, A03, A04. **CPMK3:** rata-rata skor tersedia A04, A05, A06, A07, A09, A10, A11, A12, A13. Seluruh komponen terkait BT menghasilkan BT. Ini agregasi tugas di tingkat CPMK, bukan rekonstruksi skor sub-CPMK individual.
+3. **Sesi UTS:** rata-rata enam dimensi, hanya jika semuanya numerik. Satu dimensi BT membuat skor sesi BT; tidak dinormalisasi dengan menghapus dimensi itu. **CPMK2 = skor UTS1** dalam implementasi saat ini. **CPMK4-UTS = rata-rata sesi numerik UTS2a, UTS2b, UTS3a, UTS3b**; semuanya BT menghasilkan BT.
+4. **Nilai administratif UTS:** 10% makalah + 18% masing-masing lima sesi, seluruhnya berskala /100. Komponen wajib yang belum tersedia menyebabkan nilai administratif BT. Rumus ini tidak dijumlahkan lagi ke nilai akhir berbasis CPMK.
+5. **Aspek TAIDA UAS:** rata-rata skor paper dan slide yang tersedia. **Proyek tertulis:** jumlah skor lima kriteria × bobot 18,75%, 25%, 25%, 18,75%, 12,5%. Kelima kriteria tetap harus terukur; kriteria lisan/nonverbal dikecualikan untuk seluruh peserta, bukan diberi nol.
+6. **CPMK4-UAS:** 50% aspek TAIDA + 50% aspek proyek tertulis; gunakan aspek yang terukur dengan bobot tersedia dinormalisasi. Kedua aspek BT menghasilkan BT. Paper dan slide bukan dua aspek tambahan yang masing-masing menerima 50%.
+7. **CPMK4 semester:** 50% CPMK4-UTS + 50% CPMK4-UAS. Jika satu jalur BT, gunakan jalur tersedia dengan cakupan dinyatakan; keduanya BT menghasilkan BT. Rumus umum: jumlah bobot × skor numerik dibagi jumlah bobot komponen numerik.
+8. **Rata-rata terukur:** rata-rata CPMK numerik boleh ditampilkan sebagai informasi sementara. **Nilai akhir:** hanya ketika keempat CPMK numerik, nilai akhir = 25 × (CPMK1 + CPMK2 + CPMK3 + CPMK4) / 4. Setiap CPMK berbobot 25%; tidak ada kompensasi lintas CPMK yang menghilangkan syarat kelengkapan.
+9. **Huruf:** A ≥90; AB ≥80 dan <90; B ≥70 dan <80; BC ≥60 dan <70; C ≥50 dan <60; D ≥40 dan <50; E <40. Gunakan angka belum dibulatkan untuk keputusan huruf.
+
+Kompensasi sub-CPMK merupakan kebijakan agregasi di dalam CPMK yang sama, bukan alasan mengisi konteks kosong dengan skor hasil konteks lain. Skor rendah yang sah tetap dihitung. BT karena bukti tidak ada berbeda dari skor nol. Ambang ketercapaian ≥3/4 pada rancangan rubrik perlu dibedakan dari batas nilai huruf; tuliskan status penetapannya, jangan menyamakannya secara otomatis.
+
+## Contoh perhitungan untuk buku
+
+Contoh ilustratif: CPMK1=3; CPMK2=3,5; CPMK3=2,5; CPMK4-UTS=3 dan CPMK4-UAS=3,5. Maka CPMK4=3,25; rata-rata empat CPMK=3,0625; nilai akhir=76,5625, ditampilkan 76,56 dan mendapat B. Jika CPMK2 BT, rata-rata tiga CPMK tersedia masih boleh ditampilkan, tetapi nilai akhir dan huruf tetap BT. Contoh ini bukan data seorang mahasiswa.
+
+# Sumber data dan konsistensi versi
+
+| Kebutuhan | Sumber yang digunakan saat implementasi |
+|---|---|
+| Mandat kurikulum | `assessments/bahan/Mata Kuliah _ SIX.pdf` |
+| Identitas dan tautan peserta | `peserta.csv` di akar proyek; salinan `assessments/bahan/peserta.csv` saat diperiksa identik, 65 baris termasuk dua nonmahasiswa. |
+| Rubrik yang berlaku | `rubrik.md` di akar proyek. Salinan `assessments/bahan/rubrik.md` saat ini berbeda dan harus disinkronkan dengan versi berlaku, tanpa menghapus riwayat versi. |
+| Skor mingguan | `assessments/bahan/nilai-sementara.md`, direkonsiliasi dengan Sheet-2. |
+| Angka hasil terbaru | `outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx`: Sheet-1 rekap; Sheet-2 tugas; Sheet-3 UTS; Sheet-4 UAS. |
+| Perubahan CPMK2 terbaru | `assessment-uts/recheck-cpmk2/decisions.json`, `verification.json`, dan `hasil-periksa-ulang.md`; sumber bukti versi commit. |
+| Rincian historis | Laporan UTS/TAIDA di `assessments/bahan/`; jangan menganggap rekap lama sudah mencakup pemeriksaan ulang UTS1. |
+
+Snapshot hasil yang perlu direkonsiliasi pada saat penulisan: **63 mahasiswa**, 51 memiliki skor CPMK2, 12 masih BT pada CPMK2; **48 mahasiswa** memiliki nilai akhir lengkap dan **15** masih BT pada sedikitnya satu CPMK. Distribusi nilai akhir lengkap: A=10, AB=21, B=13, BC=4. Angka ini harus dihasilkan ulang dari dataset yang sama dengan lampiran, bukan diketik menjadi statistik tetap yang terpisah dari data.
+
+Usulan alur produksi: pembekuan workbook dan sumber → ekstraksi nilai tersimpan beserta formula/jejak sumber → satu dataset terverifikasi → tabel bab dan lampiran Quarto. Workbook tetap sumber angka hasil; buku menjelaskan dan menyajikannya. Jangan menghitung ulang dengan aturan berbeda pada kode Quarto. Untuk audit, cocokkan hasil setiap mahasiswa, jumlah BT, jumlah peserta, total distribusi huruf, dan seluruh tautan rujukan antarhalaman. Arsipkan checksum, tanggal, versi aturan dan catatan perubahan.
+
+# Penempatan dalam proyek Quarto
+
+Struktur direktori usulan:
+
+```text
+assessments/
+  _quarto.yml
+  index.qmd
+  01-silabus.qmd ... 10-mutu.qmd
+  references.qmd
+  lampiran/
+    a-peserta.qmd ... g-instrumen.qmd
+  data/                 # snapshot nilai, kamus kolom, manifest sumber
+  scripts/              # ekstraksi, rekonsiliasi, pembentukan tabel
+  bahan/                # dokumen sumber dan arsip versi
+```
+
+Dalam `book.chapters`, tempatkan prakata, bab 1–10, dan referensi secara berurutan; letakkan A–G di `book.appendices`. Tidak perlu menambah bab terpisah untuk setiap mahasiswa: rincian individual ditempatkan di lampiran terstruktur dengan jangkar NIM. Ganti halaman contoh `intro.qmd` dan `summary.qmd` ketika naskah bab diterapkan. Usulan ini belum mengubah daftar bab aktif `_quarto.yml`.

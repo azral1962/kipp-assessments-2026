@@ -1,0 +1,6 @@
+# Referensi {.unnumbered}
+
+Referensi berikut adalah dokumen dan keluaran lokal yang menjadi dasar laporan. URL bukti mahasiswa disajikan per individu pada lampiran, sehingga tidak dicampur sebagai daftar pustaka umum.
+
+::: {#refs}
+:::

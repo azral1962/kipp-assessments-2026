@@ -1,0 +1,43 @@
+| Sumber | Awal SHA256 (16 karakter) |
+|---|---|
+| outputs/ rekap-nilai-kipp-20261211/ rekap-nilai-akhir-kipp.xlsx | `42cef91255000d29` |
+| outputs/ penilaian-portal-cpmk4-20261211/ penilaian-kontribusi-cpmk4.xlsx | `6ed4da5f4411843d` |
+| rubrik.md | `d007e49107474587` |
+| peserta.csv | `17cf7e81826b9ec9` |
+| assessments/ bahan/ Mata Kuliah _ SIX.pdf | `b8d7dcd96963be73` |
+| assessments/ bahan/ nilai-sementara.md | `c528d14b2ff6295a` |
+| assessment-uts/ recheck-cpmk2/ decisions.json | `b5330df22b58c205` |
+| assessment-uts/ recheck-cpmk2/ verification.json | `8e42f1c5bd75cf50` |
+| assessment-portal/ final-data.json | `fdfad6ec168b811d` |
+| assessment-portal/ workbook-data.json | `6c3159cf5b252043` |
+| assessment-taida/ build_report.py | `6185064cbd3cf16c` |
+| assessment-uts/ adopt-ai-18225059/ adoption.json | `16a20bd28c8ee038` |
+| assessment-uts/ adopt-ai-18225047/ adoption.json | `b22b3b93420f5e49` |
+| assessment-uts/ adopt-ai-18225021/ adoption.json | `71a60a2dc3331f83` |
+| assessment-uts/ adopt-ai-18225061/ adoption.json | `577ba8e7ec91bb26` |
+| assessment-uts/ adopt-ai-18225013/ adoption.json | `dc35097a02223bc6` |
+| assessment-uts/ adopt-ai-18225023/ adoption.json | `4b549d8216c2b4a0` |
+| assessment-uts/ adopt-ai-18225033/ adoption.json | `1e0fac589f7ce7e6` |
+| assessment-uts/ adopt-ai-18225037/ adoption.json | `b37e119064251837` |
+| assessment-uts/ adopt-ai-18225045/ adoption.json | `b8c911acec9a5b9c` |
+| assessment-uts/ adopt-ai-18225051/ adoption.json | `025b9930421d3c06` |
+| assessment-uts/ adopt-ai-18225057/ adoption.json | `cd66de78c7aa205d` |
+| assessment-uts/ adopt-ai-18225065/ adoption.json | `ae2e06fc7ffaf1e9` |
+| assessment-uts/ adopt-ai-18225079/ adoption.json | `06f8bd660bf30a47` |
+| assessment-uts/ adopt-ai-18225081/ adoption.json | `f3295811849a75e3` |
+| assessment-uts/ adopt-ai-18225097/ adoption.json | `95447575bbabae68` |
+| assessment-taida/ update-uas-20261213/ 18225017.json | `8c82d94a58197a26` |
+| assessment-taida/ update-uas-20261213/ 18225033.json | `0d86ecfa726e5e17` |
+| assessment-taida/ update-uas-20261213/ 18225091.json | `1516022e9cb0c959` |
+| assessment-taida/ update-uas-jfa-20261213/ 18225017.json | `6aa6775fb53a0de5` |
+| assessment-taida/ update-uas-jfa-20261213/ 18225051.json | `e423fa28f951fa13` |
+| assessment-taida/ update-uas-jfa-20261213/ 18225097.json | `57bd60f8d5fafc72` |
+| assessment-taida/ update-uas-jfa-20261213/ source-check.json | `51e8acb2dea2cb91` |
+| assessment-taida/ update-uas-jfa-20261213/ verification.json | `a691d924b853ca10` |
+| assessment-uts/ adopt-seven-20261213/ 18225003.json | `eb4526be5c981d4a` |
+| assessment-uts/ adopt-seven-20261213/ 18225015.json | `05a9481d45746209` |
+| assessment-uts/ adopt-seven-20261213/ 18225017.json | `78906c639aa58e01` |
+| assessment-uts/ adopt-seven-20261213/ 18225057.json | `ecaaeae85aa03b3d` |
+| assessment-uts/ adopt-seven-20261213/ 18225063.json | `928ac2735a2fd18c` |
+| assessment-uts/ adopt-seven-20261213/ 18225077.json | `8705c608a75e9fcf` |
+| assessment-uts/ adopt-seven-20261213/ 18225091.json | `c7c9014f4aafa92b` |

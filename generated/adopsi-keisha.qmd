@@ -1,0 +1,15 @@
+## Adopsi usulan AI untuk Keisha — 12 Desember 2026 {#sec-adopsi-keisha-bab}
+
+Atas instruksi eksplisit dosen, enam skor usulan AI di setiap laporan UTS Keisha Nazla Ananta Putri (18225059) diadopsi sebagai nilai. Ini menggantikan keputusan UTS1 parsial serta BT sesi2a–3b karena tautan CSV kosong; bukan hasil penilaian ulang independen. Kelima berkas sudah ada pada versi repo yang diperiksa sebelumnya, sehingga kolom CSV kosong tidak membuktikan ketiadaan pekerjaan.
+
+UTS1 tetap memiliki transkrip parsial dan dominan dialog pembanding. Keputusan dosen mengadopsi skor eksekusi3 menggantikan BT sebelumnya tanpa menghilangkan batas bukti itu. Sesi2a/2b dan3a/3b memiliki target berbeda dan tidak diduplikasi. Seluruhnya demonstrasi teks/simulasi; rencana teknis bukan implementasi nyata.
+
+| Sesi | D1 | D2 | D3 | D4 | D5 | D6 | Nilai /100 |
+|---|---|---|---|---|---|---|---|
+| uts-1 | 3 | 3 | 3 | 3 | 3 | 4 | 79,17 |
+| uts-2a | 4 | 4 | 4 | 3 | 4 | 4 | 95,83 |
+| uts-2b | 4 | 4 | 4 | 3 | 4 | 4 | 95,83 |
+| uts-3a | 4 | 3 | 3 | 3 | 4 | 4 | 87,50 |
+| uts-3b | 3 | 3 | 3 | 3 | 3 | 4 | 79,17 |
+
+CPMK2 Keisha kini **3,17/4**; CPMK4 **3,43/4**; nilai akhir **87,06/100 (AB)**. Makalah pra-UTS tetap BT karena tidak tersedia skor usulan; nilai administratif UTS belum dihitung. [Keputusan dan sumber skor](data/adopsi-ai-18225059.json).

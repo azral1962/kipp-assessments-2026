@@ -1,0 +1,33 @@
+# Instrumen, rubrik, dan kebijakan {#sec-instrumen}
+
+## Dokumen sumber dan satuan
+
+[Silabus resmi](../bahan/Mata%20Kuliah%20_%20SIX.pdf), [rubrik berlaku](../bahan/rubrik.md), [daftar peserta](../bahan/peserta.csv), [skor mingguan sumber](../bahan/nilai-sementara.md), dan [spreadsheet hasil](../data/rekap-nilai-akhir-kipp.xlsx) disertakan dalam hasil buku. Data mesin pada snapshot memuat sumber bukti dan formula; berkas instruksi penugasan asal di luar folder buku dirujuk oleh rubrik yang disalin di bawah.
+
+| Istilah / kolom | Makna |
+|---|---|
+| NIM | Kunci identitas berbentuk teks; tidak diubah menjadi nomor urut |
+| Skor /4 | Rata-rata atau jumlah berbobot kriteria pada skala kemampuan |
+| Nilai /100 | Skor /4 × 25 |
+| BT | Belum cukup bukti; bukan skor nol |
+| Cakupan | Jumlah unit/aspek/konteks terukur dibandingkan yang diharapkan |
+| Nilai akhir | Rata-rata empat CPMK × 25, hanya jika keempatnya numerik |
+| Huruf | A/AB/B/BC/C/D/E dari nilai akhir presisi penuh; BT jika belum lengkap |
+| Commit | Versi berkas GitHub yang dinilai; berbeda dari alamat portal yang dapat berubah |
+| SHA256 | Sidik berkas sumber atau teks ekstraksi sebagaimana ditandai pada snapshot |
+
+## Ketetapan yang diterapkan pada rekap
+
+Kompensasi dilakukan dalam CPMK yang sama, memakai bukti yang sudah tersedia. Bobot CPMK4 adalah 50% UTS dan 50% UAS; bobot aspek UAS adalah 50% TAIDA dan 50% proyek tertulis. Komponen agregasi yang BT tidak dihitung nol; cakupan dilaporkan. Empat CPMK berbobot sama untuk nilai akhir dan harus semuanya terukur. Penjelasan formula, rentang huruf dan contoh terdapat pada @sec-perhitungan.
+
+Rubrik berikut mempertahankan status rancangan pada deskriptor serta ambang ketercapaian. Ketetapan penggabungan yang digunakan dijelaskan di atas dan di Bab 8; bagian usulan yang belum dioperasikan tidak dipaksakan menjadi data individual.
+
+## Manifest sumber
+
+Hash di tabel berikut disingkat untuk keterbacaan cetak. [Manifest lengkap](../data/manifest.json) memuat 64 karakter SHA256 setiap sumber, ukuran berkas, statistik dan hasil rekonsiliasi.
+
+{{< include ../generated/manifest.qmd >}}
+
+## Rubrik operasional lengkap
+
+{{< include ../generated/rubrik-lengkap.qmd >}}

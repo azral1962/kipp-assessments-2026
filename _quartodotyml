@@ -1,0 +1,70 @@
+project:
+  type: book
+  output-dir: _book
+  resources:
+    - data/**
+    - bahan/Mata Kuliah _ SIX.pdf
+    - bahan/rubrik.md
+    - bahan/peserta.csv
+    - bahan/nilai-sementara.md
+
+book:
+  title: "Asesmen CPMK 2026"
+  subtitle: "II-2100 Komunikasi Interpersonal dan Publik"
+  author: "Armein Z. R. Langi"
+  date: "2026-12-13"
+  date-format: "D MMMM YYYY"
+  output-file: asesmen-cpmk-kipp-2026
+  chapters:
+    - index.qmd
+    - 01-silabus.qmd
+    - 02-peta-cpmk.qmd
+    - 03-peserta-bukti.qmd
+    - 04-rubrik.qmd
+    - 05-tugas.qmd
+    - 06-uts.qmd
+    - 07-uas.qmd
+    - 08-perhitungan.qmd
+    - 09-hasil.qmd
+    - 10-mutu.qmd
+    - references.qmd
+  appendices:
+    - lampiran/a-peserta.qmd
+    - lampiran/b-tugas.qmd
+    - lampiran/c-uts.qmd
+    - lampiran/d-uas.qmd
+    - lampiran/e-rekap.qmd
+    - lampiran/f-audit.qmd
+    - lampiran/g-instrumen.qmd
+
+lang: id
+language:
+  toc-title-document: "Daftar isi"
+  title-block-author-single: "Penulis"
+  title-block-published: "Tanggal"
+bibliography: references.bib
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    toc: true
+    css: styles.css
+    code-copy: true
+  pdf:
+    documentclass: scrreprt
+    pdf-engine: xelatex
+    mainfont: "TeX Gyre Pagella"
+    sansfont: "TeX Gyre Heros"
+    monofont: "Latin Modern Mono"
+    fontsize: 10pt
+    papersize: a4
+    geometry:
+      - margin=20mm
+    keep-tex: false
+    toc-depth: 2
+    colorlinks: true
+
+
+

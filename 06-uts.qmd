@@ -1,0 +1,59 @@
+# Penilaian UTS dan pemeriksaan ulang {#sec-uts}
+
+## Soal dan kontribusi
+
+UTS memuat makalah pra-UTS tentang personalitas/komunikasi dan lima sesi demonstrasi. Makalah mengungkapkan pemahaman konseptual, sedangkan sesi memuat tujuan, tindakan komunikasi, respons target, penyesuaian serta refleksi.
+
+| Sesi | Fokus | Kontribusi dalam snapshot |
+|---|---|---|
+| 1 | Memimpin diri dan terus belajar | CPMK2 / sub-CPMK2.1 |
+| 2a dan 2b | Komunikasi rekan kerja, pembagian tanggung jawab dan profesionalitas | CPMK4 / sub-CPMK4.1 |
+| 3a dan 3b | Komunikasi pelanggan TI/AI dan perumusan tindak lanjut | CPMK4 / sub-CPMK4.1 |
+
+Rubrik konseptual memungkinkan sebagian soal sahabat mendukung 2.3. Namun, pada data dan keputusan penggabungan yang digunakan saat ini, sesi 2a/2b diperlakukan sebagai profesional. Buku tidak memindahkan skornya ke CPMK2 secara retrospektif. Batas konteks keluarga dan sahabat tetap terlihat.
+
+## Membaca demonstrasi
+
+Penilai memeriksa kontribusi mahasiswa dalam transkrip: tujuan yang layak, pemeriksaan dugaan, urutan pendekatan, kejelasan/kepedulian, perubahan berdasarkan respons, dan refleksi. Respons tokoh AI adalah bagian simulasi, bukan bukti perubahan perilaku orang nyata. Pada pemeriksaan awal, skor usulan dalam laporan tidak otomatis disalin. Pengecualian yang ditetapkan dosen pada 12 Desember 2026 adalah adopsi usulan AI untuk masing-masing lima sesi Keisha dan Rijal, sebagaimana dijelaskan di bawah.
+
+Contoh bukti bermakna adalah perubahan pesan diri dari tuntutan umum menjadi langkah spesifik, disertai respons diri dan uji ulang ketika hambatan berubah. Sebaliknya, uraian “akan menerapkan time-blocking” tanpa pesan diri yang diperagakan tidak cukup untuk menetapkan dimensi eksekusi dialog diri. Perbedaan ini menjelaskan mengapa berkas yang sudah terisi dapat tetap memiliki BT.
+
+## Penghitungan sesi dan CPMK
+
+Keenam dimensi berbobot sama. Jumlah keenam skor (maksimum 24) dibagi enam menghasilkan skor /4, kemudian dikalikan 25 menjadi nilai /100. Seluruh dimensi harus numerik; satu dimensi BT membuat nilai sesi BT. Tidak ada penghapusan dimensi yang belum terukur agar skor sesi tampak lengkap.
+
+CPMK2 menggunakan skor sesi 1. CPMK4-UTS menggunakan rata-rata sesi profesional 2a/2b/3a/3b yang dapat dinilai. Jumlah sesi terukur dilaporkan sehingga rata-rata satu sesi tidak disalahartikan sebagai kelengkapan empat sesi.
+
+{{< include generated/sesi.qmd >}}
+
+## Pemeriksaan ulang UTS1
+
+Pada 11 Desember 2026, 28 repo yang CPMK2-nya masih BT diperiksa ulang pada cabang yang tersedia dan salinan halaman terbit. Penelusuran mencari laporan bernomor NIM yang belum tertaut serta versi pengganti template. Identitas dan isi diperiksa sebelum pemberian skor.
+
+Hasilnya, **16 mahasiswa memperoleh skor numerik baru** dan **12 tetap BT**. Penyebab BT meliputi template, transkrip parsial, rencana tanpa demonstrasi diri yang cukup, atau tidak ditemukannya pengganti. Perubahan hanya menyentuh bukti UTS1 dan hasil yang bergantung padanya; CPMK1, CPMK3, CPMK4 serta sesi UTS lain dipertahankan.
+
+Jejak per mahasiswa terdapat pada @sec-audit; enam skor, URL versi bukti dan alasan lengkap terdapat pada @sec-uts-lampiran. Pemeriksaan 11 Desember menambah nilai CPMK2 numerik dari 35 menjadi 51 dan nilai akhir lengkap dari 33 menjadi 48. Setelah adopsi khusus Keisha pada 12 Desember, jumlahnya menjadi 52 dan 49.
+
+{{< include generated/adopsi-keisha.qmd >}}
+
+{{< include generated/adopsi-rijal.qmd >}}
+
+{{< include generated/adopsi-ihsan.qmd >}}
+
+{{< include generated/adopsi-olsen.qmd >}}
+
+{{< include generated/adopsi-tujuh-20261213.qmd >}}
+
+## Nilai administratif UTS
+
+### Pemeriksaan ulang Tio (18225057), 12 Desember 2026
+
+**Catatan historis:** keputusan berikut merekam pemeriksaan 12 Desember. Keputusan ini telah digantikan oleh penilaian versi lengkap dan adopsi 13 Desember yang dijelaskan di atas; CPMK2 Tio kini numerik.
+
+Tautan UTS-1 yang diberikan dosen diperiksa ulang. Blob `8f121bbce503` masih sama: berkas berakhir di tengah baris Action pada tabel TAIDA. Rujukan U001–U004 belum disertai transkrip dialog diri, respons, revisi pesan, uji ulang dan refleksi. Skor parsial sebelumnya **3, 2, 2, BT, BT, 2** dipertahankan. **CPMK2 serta nilai akhir tetap BT, bukan nol.** Empat sesi profesional tidak diubah. [Berkas UTS-1](https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UTS/hasil_1_18225057.qmd).
+
+### Kelengkapan komponen wajib
+
+Nilai administratif menggunakan **10% makalah + 18% untuk masing-masing lima sesi**, semua dalam /100. Nilai ini memerlukan semua komponen wajib. Snapshot belum memuat nilai resmi makalah, sehingga nilai administratif tetap BT, termasuk ketika beberapa kontribusi CPMK sudah dapat dihitung. Tautan makalah disertakan tanpa mengarang nilainya.
+
+Nilai administratif tersebut tidak dihitung ulang sebagai komponen tambahan nilai akhir semester yang sudah berbasis empat CPMK. Dua jalur ini dipisahkan agar bukti yang sama tidak mendapat bobot ganda.

@@ -1,0 +1,29 @@
+# Hasil, cakupan, dan keterbatasan {#sec-hasil}
+
+## Kelengkapan hasil
+
+{{< include generated/ringkasan.qmd >}}
+
+Setiap mahasiswa dihitung sekali. Dua baris nonmahasiswa tidak masuk pembilang ataupun penyebut statistik kelas. Hasil individu dapat diperiksa pada @sec-rekap; nama, NIM dan tautan portal terdapat pada @sec-peserta.
+
+## Distribusi nilai akhir
+
+![Distribusi nilai akhir: A, AB, B, BC, C, D, E dan BT. Angka mengikuti tabel di bawah.](assets/distribusi-nilai.png){#fig-distribusi width=85%}
+
+{{< include generated/distribusi.qmd >}}
+
+BT pada distribusi adalah status kelengkapan, bukan kategori prestasi rendah dan bukan nilai E. Distribusi ini menggambarkan hasil agregasi dengan kebijakan bukti tersedia; ia tidak boleh dibaca sebagai distribusi penguasaan semua konteks sub-CPMK.
+
+## Mahasiswa yang belum memiliki nilai akhir lengkap
+
+{{< include generated/bt.qmd >}}
+
+Jumlah mahasiswa dengan satu atau lebih CPMK BT adalah gabungan identitas, sehingga tidak sama dengan penjumlahan kolom BT tiap CPMK. Penyebab rinci pemeriksaan UTS1 dan versi bukti terdapat pada @sec-audit.
+
+## Batas interpretasi
+
+Skor CPMK1/3 dari sebagian tugas belum menunjukkan seluruh topik telah terukur. CPMK2 terutama menilai dialog diri melalui UTS1. CPMK4 terutama menggabungkan komunikasi profesional dalam simulasi dan dokumen; sebagian jalur UTS/UAS dapat belum tersedia. Keluarga, sahabat, komunitas dan khalayak umum tidak memperoleh klaim penguasaan otomatis melalui kompensasi.
+
+Penilaian tertulis tidak mengukur prosodi, bahasa tubuh, ketahanan tampil di depan audiens atau respons lisan spontan. Data simulasi dan laporan diri juga tidak membuktikan kebiasaan jangka panjang maupun tindakan nyata di luar sesi. Nilai tinggi pada bukti yang tersedia tetap perlu dibaca bersama cakupannya.
+
+Tidak ada tugas tambahan yang diwajibkan untuk menutup kekosongan pada laporan ini. Hasil BT tetap dicatat dan dapat ditinjau kembali apabila bukti yang memang sudah ada ditemukan serta dinilai dengan aturan yang sama.

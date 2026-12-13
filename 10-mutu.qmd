@@ -1,0 +1,31 @@
+# Pemeriksaan mutu dan tindak lanjut {#sec-mutu}
+
+## Pemeriksaan yang dilaksanakan
+
+Skrip pembentukan data membaca workbook tanpa mengubahnya, lalu memeriksa identitas 65 baris terhadap CSV dan menyeleksi 63 mahasiswa untuk statistik. Untuk setiap mahasiswa, skrip menghitung pembanding independen atas skor mingguan, enam dimensi UTS, lima tahap TAIDA, lima kriteria proyek, penggabungan UTS/UAS, rata-rata CPMK, nilai akhir dan huruf. Hasilnya harus sama dengan angka tersimpan pada spreadsheet sebelum tabel dibentuk.
+
+Pemeriksaan juga memastikan tidak ada cache kesalahan formula Excel pada workbook. Snapshot, formula, sumber, checksum serta hasil rekonsiliasi disimpan bersama buku. Pemeriksaan ini menguji konsistensi pengolahan data; ia tidak menilai ulang kualitas seluruh bukti mahasiswa.
+
+Pada pembaruan spreadsheet sebelumnya, uji perubahan satu dimensi menjadi BT telah memastikan propagasi ke CPMK2 dan gerbang nilai akhir. Pemeriksaan batas konversi huruf dilakukan pada angka tepat dan di sekitar ambang. Buku mempertahankan aturan tersebut dan merekonsiliasi hasil akhirnya. @rekap2026
+
+## Versi dan riwayat
+
+Salinan rubrik lama dalam `bahan` diarsipkan sebelum diselaraskan dengan rubrik yang berlaku di akar proyek. Perubahan pemeriksaan ulang UTS1 disimpan dengan URL versi commit, hash, skor per dimensi, alasan dan status. Dokumen historis tidak dihapus atau ditulis ulang seolah-olah sudah memuat pemeriksaan terbaru.
+
+Daftar sumber dan checksum ringkas disajikan pada @sec-instrumen. Checksum lengkap pada manifest menjadi pembanding ketika laporan diperbarui. Bila workbook berubah, pembentukan snapshot dan lampiran harus diulang sebelum render; menyalin satu angka manual ke tabel buku akan memutus keterlacakan.
+
+## Moderasi yang masih diperlukan
+
+Rubrik dan pertimbangan penilaian berbantuan AI masih memerlukan moderasi serta penetapan dosen. Belum tersedia hasil penilaian ganda independen untuk mengukur kesepakatan antarpenilai. Ambang ketercapaian ≥3/4 pada rubrik masih perlu dibedakan dari kebijakan nilai huruf yang telah digunakan.
+
+Moderasi dapat dilakukan pada bukti yang sudah ada: pilih sampel lintas skor dan jenis bukti, nilai secara independen dengan deskriptor yang sama, bandingkan alasan serta lokasi bukti, lalu dokumentasikan keputusan. Langkah tersebut tidak menambah penugasan mahasiswa. Jangan melaporkan reliabilitas atau validitas empiris sebelum pengujian tersebut benar-benar dilakukan.
+
+## Memperbarui buku
+
+1. Tetapkan versi sumber workbook dan rubrik yang akan dipakai.
+2. Jalankan `scripts/build_data.py` dengan Python yang menyediakan `openpyxl`.
+3. Periksa manifest dan hasil rekonsiliasi; skrip berhenti bila identitas atau nilai tidak cocok.
+4. Render HTML dan PDF dengan Quarto, lalu periksa tabel, tautan internal, jumlah mahasiswa, distribusi huruf, serta tanda BT.
+5. Arsipkan versi sebelumnya jika ada perubahan skor dan tulis alasan perubahannya pada register.
+
+Pembaruan ini merupakan produksi laporan lokal. Pengunggahan ke layanan publik adalah tindakan terpisah.

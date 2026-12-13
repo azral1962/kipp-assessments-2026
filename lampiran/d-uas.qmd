@@ -1,0 +1,1845 @@
+# Nilai UAS {#sec-uas-lampiran}
+
+Angka di sini adalah aspek UAS yang berkontribusi pada CPMK4. Skor rancangan pesan tertulis tidak membuktikan performa lisan/nonverbal atau dialog langsung. Skor gabungan UAS /100 bukan penilaian seluruh kriteria presentasi lisan.
+
+## Rekap aspek /4
+
+| NIM | Paper | Slide | TAIDA | Proyek | CPMK4-UAS | UAS /100 |
+|---|---|---|---|---|---|---|
+| 18222009 | BT | BT | BT | 2,75 | 2,75 | 68,75 |
+| 18225001 | 3,40 | 3,40 | 3,40 | 3,12 | 3,26 | 81,56 |
+| 18225003 | 2,60 | 2,60 | 2,60 | 3 | 2,80 | 70 |
+| 18225007 | 3,20 | 3 | 3,10 | 3,12 | 3,11 | 77,81 |
+| 18225011 | 4 | 3,80 | 3,90 | 3,56 | 3,73 | 93,28 |
+| 18225013 | 3,60 | 3,40 | 3,50 | 3,12 | 3,31 | 82,81 |
+| 18225015 | 3,80 | 3,80 | 3,80 | 3 | 3,40 | 85 |
+| 18225017 | 3,80 | 3,60 | 3,70 | 3,38 | 3,54 | 88,44 |
+| 18225021 | 3,60 | 3,60 | 3,60 | 3,12 | 3,36 | 84,06 |
+| 18225025 | BT | BT | BT | 3,38 | 3,38 | 84,38 |
+| 18225029 | 4 | 3,60 | 3,80 | 3 | 3,40 | 85 |
+| 18225033 | 3,40 | 3,80 | 3,60 | 3,12 | 3,36 | 84,06 |
+| 18225035 | 3,80 | 3,60 | 3,70 | 3,62 | 3,66 | 91,56 |
+| 18225039 | 3,80 | 3,80 | 3,80 | 3 | 3,40 | 85 |
+| 18225041 | 2,40 | 2,40 | 2,40 | BT | 2,40 | 60 |
+| 18225043 | 4 | 3,80 | 3,90 | 3,81 | 3,86 | 96,41 |
+| 18225047 | 4 | 4 | 4 | 3 | 3,50 | 87,50 |
+| 18225049 | 3,60 | 3,20 | 3,40 | 2,62 | 3,01 | 75,31 |
+| 18225051 | 2,80 | 2,60 | 2,70 | 2,88 | 2,79 | 69,69 |
+| 18225053 | BT | BT | BT | 3 | 3 | 75 |
+| 18225055 | 3,60 | 3,60 | 3,60 | 3 | 3,30 | 82,50 |
+| 18225057 | 2,60 | 2,60 | 2,60 | 3,38 | 2,99 | 74,69 |
+| 18225059 | 3,80 | 3,80 | 3,80 | 2,75 | 3,27 | 81,88 |
+| 18225061 | 3,80 | 3,60 | 3,70 | 3,38 | 3,54 | 88,44 |
+| 18225063 | 3,60 | 3,40 | 3,50 | 3,19 | 3,34 | 83,59 |
+| 18225065 | 3,40 | BT | 3,40 | 3 | 3,20 | 80 |
+| 18225067 | 3,80 | 3,80 | 3,80 | 3,12 | 3,46 | 86,56 |
+| 18225069 | 3,60 | 3,60 | 3,60 | 3 | 3,30 | 82,50 |
+| 18225071 | 3,20 | 3,60 | 3,40 | 3 | 3,20 | 80 |
+| 18225075 | 3,40 | 3,40 | 3,40 | 3,38 | 3,39 | 84,69 |
+| 18225077 | 4 | 3,80 | 3,90 | 3,62 | 3,76 | 94,06 |
+| 18225081 | 4 | 3,80 | 3,90 | 3,38 | 3,64 | 90,94 |
+| 18225085 | BT | BT | BT | 3,25 | 3,25 | 81,25 |
+| 18225087 | 3,80 | 3,80 | 3,80 | 3 | 3,40 | 85 |
+| 18225091 | 4 | 4 | 4 | 3 | 3,50 | 87,50 |
+| 18225093 | 3,80 | 3,60 | 3,70 | 3,38 | 3,54 | 88,44 |
+| 18225095 | BT | BT | BT | 3 | 3 | 75 |
+| 18225097 | 4 | 4 | 4 | 3,81 | 3,91 | 97,66 |
+| 18225099 | BT | BT | BT | BT | BT | BT |
+| 18225101 | 4 | 3,80 | 3,90 | 3,56 | 3,73 | 93,28 |
+| 18225103 | 4 | 4 | 4 | 3,38 | 3,69 | 92,19 |
+| 18225107 | 3,60 | 3,60 | 3,60 | 3 | 3,30 | 82,50 |
+| 18225113 | 2,60 | 2,60 | 2,60 | BT | 2,60 | 65 |
+| 18225117 | 3,80 | 3,80 | 3,80 | 3 | 3,40 | 85 |
+| 18222041 | BT | BT | BT | BT | BT | BT |
+| 18223103 | BT | BT | BT | BT | BT | BT |
+| 18225005 | 3,40 | 3,40 | 3,40 | 3,12 | 3,26 | 81,56 |
+| 18225019 | 4 | 4 | 4 | 3,12 | 3,56 | 89,06 |
+| 18225023 | 4 | 4 | 4 | 2,75 | 3,38 | 84,38 |
+| 18225027 | 4 | 3,80 | 3,90 | 3,12 | 3,51 | 87,81 |
+| 18225037 | 4 | 4 | 4 | 3,12 | 3,56 | 89,06 |
+| 18225045 | 3,60 | 3 | 3,30 | 3,38 | 3,34 | 83,44 |
+| 18225073 | 3,80 | 3,80 | 3,80 | 3,56 | 3,68 | 92,03 |
+| 18225079 | 3,80 | 3,80 | 3,80 | 3,56 | 3,68 | 92,03 |
+| 18225083 | 4 | 4 | 4 | 3,75 | 3,88 | 96,88 |
+| 18225089 | 3,40 | 3,40 | 3,40 | 3 | 3,20 | 80 |
+| 18225105 | BT | BT | BT | BT | BT | BT |
+| 18225109 | 3,60 | 3,60 | 3,60 | 3,62 | 3,61 | 90,31 |
+| 18225115 | 3,80 | 3,80 | 3,80 | 3,38 | 3,59 | 89,69 |
+| 18225119 | 3,80 | 3,80 | 3,80 | 3 | 3,40 | 85 |
+| 18225123 | BT | BT | BT | BT | BT | BT |
+| 18225121 | BT | BT | BT | 3 | 3 | 75 |
+| 18225111 | BT | BT | BT | BT | BT | BT |
+
+## Kontribusi dan alasan individual
+
+P1 audiens; P2 makna/bukti; P3 dialog tertulis; P4 tindak lanjut; P5 akuntabilitas. Bobot: 18,75%; 25%; 25%; 18,75%; 12,5%.
+
+### 18222009 — Daffa Ramadhan Elengi {#uas-18222009}
+
+**Artefak tematik:** P-L02 (penulis disebut di PR54); review P-L01 dan paket tema01.
+
+**Learning path:** Review paket tema01, bukan penulis LP. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | BT | BT | BT | BT | BT | BT |
+| slide | BT | BT | BT | BT | BT | BT |
+| Proyek | 3 | 2 | 3 | 3 | 3 | 2,75 |
+
+**paper:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**slide:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**K1 Kesesuaian audiens dan tujuan:** Prompt menargetkan pengecekan miskonsepsi pelajar
+
+**K2 Makna, struktur dan bukti:** Contoh masih simulasi dan belum diuji model/pengguna
+
+**K4 Mendengarkan, dialog dan adaptasi:** Review #24 membedakan soal dari upaya mahasiswa serta mengusulkan baseline Sokratik
+
+**K5 Partisipasi dan tindak lanjut:** Saran generalisasi dan pembanding dapat dilaksanakan penulis
+
+**K6 Akuntabilitas komunikasi:** Menemukan jawaban 22% di showcase tidak dapat dihitung tanpa prevalensi/false positive
+
+**Bukti kontribusi:** [PR-54](<https://github.com/azral1962/kipp-triune-academic-commons/pull/54/files>); [PR-64](<https://github.com/azral1962/kipp-triune-academic-commons/pull/64/files>); [PR-24](<https://github.com/azral1962/kipp-triune-academic-commons/pull/24/files>); [KOM-64-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/64#discussion_r4820601551>); [KOM-64-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/64#discussion_r4820617806>); [KOM-64-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/64#pullrequestreview-6215299375>); [KOM-24-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/24#discussion_r4816961938>); [KOM-24-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/24#discussion_r4816971552>); [KOM-24-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/24#discussion_r4816973370>); [KOM-24-4](<https://github.com/azral1962/kipp-triune-academic-commons/pull/24#discussion_r4816978743>); [KOM-24-5](<https://github.com/azral1962/kipp-triune-academic-commons/pull/24#discussion_r4816981110>); [KOM-24-6](<https://github.com/azral1962/kipp-triune-academic-commons/pull/24#discussion_r4817032254>); [KOM-24-7](<https://github.com/azral1962/kipp-triune-academic-commons/pull/24#pullrequestreview-6210881525>).
+
+### 18225001 — Kezia Josephine Manik {#uas-18225001}
+
+**Artefak tematik:** Draf awal K-R01/S-R01/P-R01/C-R01; jangan atribusikan seluruh revisi anggota lain.
+
+**Learning path:** LP02: rancangan awal melalui PR66. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 3 | 3 | 3 | 4 | 4 | 3,40 |
+| slide | 3 | 3 | 3 | 4 | 4 | 3,40 |
+| Proyek | 3 | 4 | 2 | 3 | 4 | 3,12 |
+
+**paper:** [Bukti](<https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UAS/bukti/paper-taida-kezia.qmd>). Target mahasiswa publikasi; protokol lima langkah dan batas 15 menit dinyatakan perkiraan; CTA cek satu jurnal.
+
+**slide:** [Bukti](<https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UAS/bukti/slide-taida-kezia.qmd>). Lima slide dari risiko jurnal ke protokol, batas uji dan ajakan berbagi waktu aktual.
+
+**K1 Kesesuaian audiens dan tujuan:** Sasaran S1 dan kebutuhan membaca/sintesis dijelaskan spesifik
+
+**K2 Makna, struktur dan bukti:** Membedakan korelasi/kausal dan batas input melalui pengujian serta sumber
+
+**K4 Mendengarkan, dialog dan adaptasi:** Dokumentasi pemetaan kendala ada tetapi dialog dan tindak lanjut individual dengan penguji belum lengkap
+
+**K5 Partisipasi dan tindak lanjut:** Urutan kompetensi-aktivitas-asesmen LP02 operasional
+
+**K6 Akuntabilitas komunikasi:** Mengakui baseline tidak selalu kalah serta uji belum independen
+
+**Bukti kontribusi:** [DOC-02-01](<https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-02-02](<https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-02-03](<https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UAS/03-showcase.qmd>); [DOC-02-04](<https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-02-05](<https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UAS/index.qmd>); [PR-66](<https://github.com/azral1962/kipp-triune-academic-commons/pull/66/files>); [PR-14](<https://github.com/azral1962/kipp-triune-academic-commons/pull/14/files>); [PR-13](<https://github.com/azral1962/kipp-triune-academic-commons/pull/13/files>); [PR-12](<https://github.com/azral1962/kipp-triune-academic-commons/pull/12/files>); [PR-10](<https://github.com/azral1962/kipp-triune-academic-commons/pull/10/files>).
+
+### 18225003 — Erin Cherryl Angela {#uas-18225003}
+
+**Artefak tematik:** P-R01: evaluasi independen, bukan seluruh penulisan prompt.
+
+**Learning path:** Tidak ada kontribusi langsung yang terverifikasi. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 3 | 3 | 3 | 2 | 2 | 2,60 |
+| slide | 3 | 3 | 3 | 2 | 2 | 2,60 |
+| Proyek | 3 | 4 | 2 | 3 | 3 | 3 |
+
+**paper:** [Bukti](<https://github.com/SilinderPejal/kipp-students/blob/13beedb4032b95911df47d7cd472468f9643783c/portfolio/UAS/05-paper.qmd>). Audiens kampus dan data survei jelas; memakai kepanjangan TAIDA Audience–Intent–Design; manfaat masih potensi, aksi program belum langkah awal pembaca.
+
+**slide:** [Bukti](<https://github.com/SilinderPejal/kipp-students/blob/13beedb4032b95911df47d7cd472468f9643783c/portfolio/UAS/06-slide.qmd>). Alur pemilahan dan survei; Audience–Intent–Design menggantikan tahap persuasi; aksi persiapan/uji coba masih umum.
+
+**K1 Kesesuaian audiens dan tujuan:** Evaluasi berfokus kebutuhan pembaca pada akurasi statistik dan batas input
+
+**K2 Makna, struktur dan bukti:** Memeriksa peserta, angka, hasil tidak signifikan dan lokasi sumber terhadap paper
+
+**K4 Mendengarkan, dialog dan adaptasi:** Menyampaikan hasil pemeriksaan di #12 tetapi percakapan adaptif terbatas
+
+**K5 Partisipasi dan tindak lanjut:** Mencatat pekerjaan lanjutan uji lapangan dan peer review formal
+
+**K6 Akuntabilitas komunikasi:** Menyebut batas verifikasi, belum semua halaman/gambar/suplemen diperiksa
+
+**Bukti kontribusi:** [DOC-03-01](<https://github.com/SilinderPejal/kipp-students/blob/13beedb4032b95911df47d7cd472468f9643783c/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-03-02](<https://github.com/SilinderPejal/kipp-students/blob/13beedb4032b95911df47d7cd472468f9643783c/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-03-03](<https://github.com/SilinderPejal/kipp-students/blob/13beedb4032b95911df47d7cd472468f9643783c/portfolio/UAS/03-showcase.qmd>); [DOC-03-04](<https://github.com/SilinderPejal/kipp-students/blob/13beedb4032b95911df47d7cd472468f9643783c/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-03-05](<https://github.com/SilinderPejal/kipp-students/blob/13beedb4032b95911df47d7cd472468f9643783c/portfolio/UAS/index.qmd>); [PR-12](<https://github.com/azral1962/kipp-triune-academic-commons/pull/12/files>); [KOM-12-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/12#issuecomment-7458325103>); [KOM-12-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/12#issuecomment-7458790082>).
+
+### 18225007 — Ammar Zharif Fakhrudin {#uas-18225007}
+
+**Artefak tematik:** S-R01: praktik primer Sci-Surf dan verifikasi delapan klaim; penyelarasan lintas artefak.
+
+**Learning path:** LP02: penyelarasan bukti dan status PR70. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 3 | 3 | 4 | 3 | 3 | 3,20 |
+| slide | 3 | 3 | 3 | 3 | 3 | 3 |
+| Proyek | 3 | 4 | 2 | 3 | 4 | 3,12 |
+
+**paper:** [Bukti](<https://github.com/arzhaload/KIPP-arzha/blob/9651810748c261da63865bb6c7a84c9e5e354d31/portfolio/UAS/paper.qmd>). Audit Sci-Surf empat ketidaksesuaian konkret; alur tujuh langkah; uji pengguna masih skenario; ajakan audit satu paper.
+
+**slide:** [Bukti](<https://github.com/arzhaload/KIPP-arzha/blob/9651810748c261da63865bb6c7a84c9e5e354d31/portfolio/UAS/slides.qmd>). Lima bagian memuat target, audit klaim dan batas skenario; jargon padat dan belum mengembangkan nilai pengguna secara ringkas.
+
+**K1 Kesesuaian audiens dan tujuan:** Tutorial menanggapi kebutuhan pembaca paper teknis
+
+**K2 Makna, struktur dan bukti:** Membedakan SPECTER/BM25, periode studi dan poin persentase dari PDF asli
+
+**K4 Mendengarkan, dialog dan adaptasi:** Pemisahan skenario vs pengguna nyata jelas tetapi dialog pengguna individual belum ditunjukkan lengkap
+
+**K5 Partisipasi dan tindak lanjut:** Menyelaraskan tautan/status dan pekerjaan lanjutan lintas artefak
+
+**K6 Akuntabilitas komunikasi:** Mengoreksi klaim uji lapangan menjadi skenario dan menjaga batas verifikasi
+
+**Bukti kontribusi:** [DOC-04-01](<https://github.com/arzhaload/KIPP-arzha/blob/9651810748c261da63865bb6c7a84c9e5e354d31/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-04-02](<https://github.com/arzhaload/KIPP-arzha/blob/9651810748c261da63865bb6c7a84c9e5e354d31/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-04-03](<https://github.com/arzhaload/KIPP-arzha/blob/9651810748c261da63865bb6c7a84c9e5e354d31/portfolio/UAS/03-showcase.qmd>); [DOC-04-04](<https://github.com/arzhaload/KIPP-arzha/blob/9651810748c261da63865bb6c7a84c9e5e354d31/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-04-05](<https://github.com/arzhaload/KIPP-arzha/blob/9651810748c261da63865bb6c7a84c9e5e354d31/portfolio/UAS/index.qmd>); [PR-13](<https://github.com/azral1962/kipp-triune-academic-commons/pull/13/files>); [PR-70](<https://github.com/azral1962/kipp-triune-academic-commons/pull/70/files>).
+
+### 18225011 — Azka Atha'Us Salam {#uas-18225011}
+
+**Artefak tematik:** C-V01 dan Visualization Agent: bagian masalah/target/keputusan/evaluasi.
+
+**Learning path:** LP05: penyusunan dan penyelarasan durasi PR55. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 4 | 4 |
+| slide | 4 | 4 | 3 | 4 | 4 | 3,80 |
+| Proyek | 4 | 4 | 3 | 3 | 4 | 3,56 |
+
+**paper:** [Bukti](<https://github.com/athus1104/repo/blob/2ac19f4e4a4d8f569e1d82ff0db624ce4e4c865e/portfolio/UAS/paper-taida.qmd>). Target semua angka tertelusur dan 4/5 jawaban; contoh koreksi persen/poin; uji dan batas; aksi 25 menit serta Issue50.
+
+**slide:** [Bukti](<https://github.com/athus1104/repo/blob/2ac19f4e4a4d8f569e1d82ff0db624ce4e4c865e/portfolio/UAS/slide-5-menit.qmd>). Target dan kriteria jelas; koreksi konkret dan batas presentasi belum diuji; CTA tiga angka dan kanal umpan balik.
+
+**K1 Kesesuaian audiens dan tujuan:** Empat wawancara menghasilkan kebutuhan angka-terlacak, panduan dan kepadatan visual
+
+**K2 Makna, struktur dan bukti:** Menjelaskan hasil, distorsi dan koreksi klaim semua disiplin
+
+**K4 Mendengarkan, dialog dan adaptasi:** Menjawab review Olsen dan Jevon per poin dengan perubahan terperiksa
+
+**K5 Partisipasi dan tindak lanjut:** Membagi tugas dan dependensi Tim09/10 serta meminta pemeriksaan ulang
+
+**K6 Akuntabilitas komunikasi:** Mengakui batas uji dan mengoreksi arah review serta versi infografik
+
+**Bukti kontribusi:** [DOC-05-01](<https://github.com/athus1104/repo/blob/2ac19f4e4a4d8f569e1d82ff0db624ce4e4c865e/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-05-02](<https://github.com/athus1104/repo/blob/2ac19f4e4a4d8f569e1d82ff0db624ce4e4c865e/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-05-03](<https://github.com/athus1104/repo/blob/2ac19f4e4a4d8f569e1d82ff0db624ce4e4c865e/portfolio/UAS/03-showcase.qmd>); [DOC-05-04](<https://github.com/athus1104/repo/blob/2ac19f4e4a4d8f569e1d82ff0db624ce4e4c865e/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-05-05](<https://github.com/athus1104/repo/blob/2ac19f4e4a4d8f569e1d82ff0db624ce4e4c865e/portfolio/UAS/index.qmd>); [PR-9](<https://github.com/azral1962/kipp-triune-academic-commons/pull/9/files>); [PR-11](<https://github.com/azral1962/kipp-triune-academic-commons/pull/11/files>); [PR-55](<https://github.com/azral1962/kipp-triune-academic-commons/pull/55/files>); [PR-22](<https://github.com/azral1962/kipp-triune-academic-commons/pull/22/files>); [KOM-9-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/9#issuecomment-7468111983>); [KOM-11-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/11#issuecomment-7457032301>); [KOM-22-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/22#pullrequestreview-6209483078>).
+
+### 18225013 — Ahmad Ibrahim Alhakim {#uas-18225013}
+
+**Artefak tematik:** K-R01: pelengkap, uji dan revisi; draf awal Kezia.
+
+**Learning path:** Tidak ada kontribusi LP langsung; modul terhubung LP02. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 3 | 4 | 4 | 4 | 3 | 3,60 |
+| slide | 3 | 4 | 4 | 3 | 3 | 3,40 |
+| Proyek | 3 | 3 | 3 | 3 | 4 | 3,12 |
+
+**paper:** [Bukti](<https://github.com/Rawrwrwr/Hikumikum/blob/cd4200c32d44f90fdc83c79f56fdcd4f2f8363ad/portfolio/UAS/paper.qmd>). Kontras judul EEG dan hasil ANT, Three-Pass, dua pengguna dan batas kuantitatif; akses modul dan audit PDF.
+
+**slide:** [Bukti](<https://github.com/Rawrwrwr/Hikumikum/blob/cd4200c32d44f90fdc83c79f56fdcd4f2f8363ad/portfolio/UAS/slides.qmd>). Enam bagian jelas, contoh koreksi nyata; manfaat diuji dua pengguna, batas metode kurang terlihat pada slide.
+
+**K1 Kesesuaian audiens dan tujuan:** Discovery tiga mahasiswa dan dua uji pembaca mengarahkan modul
+
+**K2 Makna, struktur dan bukti:** Konsep baca paper dan contoh klaim berbatas serta status PDF/metadata jelas
+
+**K4 Mendengarkan, dialog dan adaptasi:** Menjawab Grasella per poin dan memperbaiki redaksi soal
+
+**K5 Partisipasi dan tindak lanjut:** Review dan uji diikuti perbaikan serta permintaan pengecekan
+
+**K6 Akuntabilitas komunikasi:** Memperjelas 1559 responden adalah gabungan dua survei dan memeriksa DOI
+
+**Bukti kontribusi:** [DOC-06-01](<https://github.com/Rawrwrwr/Hikumikum/blob/cd4200c32d44f90fdc83c79f56fdcd4f2f8363ad/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-06-02](<https://github.com/Rawrwrwr/Hikumikum/blob/cd4200c32d44f90fdc83c79f56fdcd4f2f8363ad/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-06-03](<https://github.com/Rawrwrwr/Hikumikum/blob/cd4200c32d44f90fdc83c79f56fdcd4f2f8363ad/portfolio/UAS/03-showcase.qmd>); [DOC-06-04](<https://github.com/Rawrwrwr/Hikumikum/blob/cd4200c32d44f90fdc83c79f56fdcd4f2f8363ad/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-06-05](<https://github.com/Rawrwrwr/Hikumikum/blob/cd4200c32d44f90fdc83c79f56fdcd4f2f8363ad/portfolio/UAS/index.qmd>); [PR-40](<https://github.com/azral1962/kipp-triune-academic-commons/pull/40/files>); [KOM-40-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/40#issuecomment-7455338164>).
+
+### 18225015 — Nathanael Louis Cahyono {#uas-18225015}
+
+**Artefak tematik:** S-W01: outline dari pertanyaan penelitian; review S-W02.
+
+**Learning path:** Tidak ada penulisan LP langsung; tutorial selaras LP03. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 3 | 3,80 |
+| slide | 4 | 4 | 4 | 4 | 3 | 3,80 |
+| Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
+
+**paper:** [Bukti](<https://github.com/nathanaellouis/kipp-students/blob/98426b1dbc03f376b6796d709f54817a1924d465/portfolio/UAS/paper.qmd>). Target outline mandiri terukur; uji15/16 dan revisi alasan/sumber; ajakan15–30 menit menjumlah30 menit dan proses penuh40 menit.
+
+**slide:** [Bukti](<https://github.com/nathanaellouis/kipp-students/blob/98426b1dbc03f376b6796d709f54817a1924d465/portfolio/UAS/slides.qmd>). Target40 menit, bukti revisi dan batas satu penguji; CTA15 menit hanya dua langkah tetapi langsung target rubrik lengkap.
+
+**K1 Kesesuaian audiens dan tujuan:** Penguji menunjukkan kesulitan tesis dan argumen tandingan yang ditanggapi tutorial
+
+**K2 Makna, struktur dan bukti:** Enam langkah dengan outline dan jejak keputusan jelas
+
+**K4 Mendengarkan, dialog dan adaptasi:** Menerima blocker privasi Omerio dan meninjau kelemahan S-W02
+
+**K5 Partisipasi dan tindak lanjut:** Menganonimkan penguji serta meminta pengecekan ulang
+
+**K6 Akuntabilitas komunikasi:** Referensi dan kontribusi ditautkan, koreksi identitas reviewer dan privasi tercatat
+
+**Bukti kontribusi:** [DOC-07-01](<https://github.com/nathanaellouis/kipp-students/blob/98426b1dbc03f376b6796d709f54817a1924d465/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-07-02](<https://github.com/nathanaellouis/kipp-students/blob/98426b1dbc03f376b6796d709f54817a1924d465/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-07-03](<https://github.com/nathanaellouis/kipp-students/blob/98426b1dbc03f376b6796d709f54817a1924d465/portfolio/UAS/03-showcase.qmd>); [DOC-07-04](<https://github.com/nathanaellouis/kipp-students/blob/98426b1dbc03f376b6796d709f54817a1924d465/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-07-05](<https://github.com/nathanaellouis/kipp-students/blob/98426b1dbc03f376b6796d709f54817a1924d465/portfolio/UAS/index.qmd>); [PR-44](<https://github.com/azral1962/kipp-triune-academic-commons/pull/44/files>); [PR-42](<https://github.com/azral1962/kipp-triune-academic-commons/pull/42/files>); [KOM-44-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/44#issuecomment-7457076092>); [KOM-42-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/42#pullrequestreview-6210138547>).
+
+### 18225017 — Muhammad Aquilla Arizqy {#uas-18225017}
+
+**Artefak tematik:** P-V02: teks prompt v0.1 dan koreksi v0.2; pengujian dibagi dengan Olsen.
+
+**Learning path:** Tidak ada kontribusi langsung LP terpisah. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 3 | 3,80 |
+| slide | 4 | 4 | 4 | 3 | 3 | 3,60 |
+| Proyek | 3 | 4 | 3 | 3 | 4 | 3,38 |
+
+**paper:** [Bukti](<https://github.com/matematikal/kipp-studentt/blob/e2f496a72dea9305f66b7f57bd0e55c5b575bf36/portfolio/UAS/paper.qmd>). Pembaruan UAS dosen, 13 Desember 2026. Target: mahasiswa S1, sudah membaca paper dan menyusun draf, keluaran lima menit. Attention: contoh konkret penambahan ilustrasi dan Action yang gagal pada T1. Interest: tiga janji, alternatif kegagalan dan alur audit–TAIDA–skrip–cek. Desire: T1–T3, kegagalan v0.2, batas satu paper/satu run dan perbandingan lintas model. Action: alur pakai/cek ada; perintah menolak minimal satu saran AI belum dikondisikan pada kesalahan sehingga 3. Pemeriksaan ulang 13 Desember: commit repo masih e2f496a72dea; blob paper 6ff97a00efc0 dan slide a68b24957728 sama. Proyek tertulis [3,4,3,3,4]. K2 naik dari 3 ke 4: uji ulang v0.2 menimbang kegagalan yang tetap tersisa, membedakan efek revisi dari efek perubahan model, dan menautkan keluaran mentah. K1/K4/K5 tetap 3; uji pengguna luar tim masih berupa kit kosong, bukan hasil. K6 tetap 4 untuk identifikasi/koreksi kekeliruan dengan deklarasi bantuan AI. Kontribusi Aquilla berupa teks prompt/revisi; struktur/pengujian v0.1 oleh Olsen tidak diklaim sebagai karya tunggal. Blob 6ff97a00efc03d6f04d6a144a1c3de12009e0a84
+
+**slide:** [Bukti](<https://github.com/matematikal/kipp-studentt/blob/e2f496a72dea9305f66b7f57bd0e55c5b575bf36/portfolio/UAS/slides.qmd>). Pembaruan UAS dosen, 13 Desember 2026. Target: audiens/prasyarat dan hasil lima menit jelas. Attention: klaim dilebihkan/fakta ditambah/slide penuh dengan contoh. Interest: mekanisme empat langkah dan pembagian keputusan manusia. Desire: temuan v0.1 berbatas; catatan slide masih menyebut v0.2 belum diuji ulang meskipun paper/log sudah mengujinya. Action: langkah pakai/cek jelas, tetapi penolakan satu saran masih diwajibkan tanpa syarat kesalahan. Blob a68b2495772880a8681cc465f0749635bdb0b4b6
+
+**Bukti proyek pemeriksaan ulang:** [Bukti 1](<https://github.com/matematikal/kipp-studentt/blob/e2f496a72dea9305f66b7f57bd0e55c5b575bf36/portfolio/UAS/paper.qmd>); [Bukti 2](<https://github.com/matematikal/kipp-studentt/blob/e2f496a72dea9305f66b7f57bd0e55c5b575bf36/portfolio/UAS/slides.qmd>); [Bukti 3](<https://github.com/matematikal/kipp-studentt/blob/e2f496a72dea9305f66b7f57bd0e55c5b575bf36/portfolio/UAS/01-penugasan-kontribusi.qmd>); [Bukti 4](<https://github.com/matematikal/kipp-studentt/blob/e2f496a72dea9305f66b7f57bd0e55c5b575bf36/portfolio/UAS/02-review-dan-uji.qmd>); [Bukti 5](<https://github.com/matematikal/kipp-studentt/blob/e2f496a72dea9305f66b7f57bd0e55c5b575bf36/portfolio/UAS/04-refleksi-individual.qmd>); [Bukti 6](<https://github.com/matematikal/kipp-studentt/blob/e2f496a72dea9305f66b7f57bd0e55c5b575bf36/portfolio/UAS/bukti/kit-uji/uji-pengguna-luar-tim.md>); [Bukti 7](<https://github.com/matematikal/kipp-studentt/blob/e2f496a72dea9305f66b7f57bd0e55c5b575bf36/portfolio/UAS/bukti/kit-uji/uji-v02-T1-T3.md>).
+
+**K1 Kesesuaian audiens dan tujuan:** Pemeriksaan ulang 13 Desember: commit repo masih e2f496a72dea; blob paper 6ff97a00efc0 dan slide a68b24957728 sama. Proyek tertulis [3,4,3,3,4]. K2 naik dari 3 ke 4: uji ulang v0.2 menimbang kegagalan yang tetap tersisa, membedakan efek revisi dari efek perubahan model, dan menautkan keluaran mentah. K1/K4/K5 tetap 3; uji pengguna luar tim masih berupa kit kosong, bukan hasil. K6 tetap 4 untuk identifikasi/koreksi kekeliruan dengan deklarasi bantuan AI. Kontribusi Aquilla berupa teks prompt/revisi; struktur/pengujian v0.1 oleh Olsen tidak diklaim sebagai karya tunggal.
+
+**K2 Makna, struktur dan bukti:** Pemeriksaan ulang 13 Desember: commit repo masih e2f496a72dea; blob paper 6ff97a00efc0 dan slide a68b24957728 sama. Proyek tertulis [3,4,3,3,4]. K2 naik dari 3 ke 4: uji ulang v0.2 menimbang kegagalan yang tetap tersisa, membedakan efek revisi dari efek perubahan model, dan menautkan keluaran mentah. K1/K4/K5 tetap 3; uji pengguna luar tim masih berupa kit kosong, bukan hasil. K6 tetap 4 untuk identifikasi/koreksi kekeliruan dengan deklarasi bantuan AI. Kontribusi Aquilla berupa teks prompt/revisi; struktur/pengujian v0.1 oleh Olsen tidak diklaim sebagai karya tunggal.
+
+**K4 Mendengarkan, dialog dan adaptasi:** Pemeriksaan ulang 13 Desember: commit repo masih e2f496a72dea; blob paper 6ff97a00efc0 dan slide a68b24957728 sama. Proyek tertulis [3,4,3,3,4]. K2 naik dari 3 ke 4: uji ulang v0.2 menimbang kegagalan yang tetap tersisa, membedakan efek revisi dari efek perubahan model, dan menautkan keluaran mentah. K1/K4/K5 tetap 3; uji pengguna luar tim masih berupa kit kosong, bukan hasil. K6 tetap 4 untuk identifikasi/koreksi kekeliruan dengan deklarasi bantuan AI. Kontribusi Aquilla berupa teks prompt/revisi; struktur/pengujian v0.1 oleh Olsen tidak diklaim sebagai karya tunggal.
+
+**K5 Partisipasi dan tindak lanjut:** Pemeriksaan ulang 13 Desember: commit repo masih e2f496a72dea; blob paper 6ff97a00efc0 dan slide a68b24957728 sama. Proyek tertulis [3,4,3,3,4]. K2 naik dari 3 ke 4: uji ulang v0.2 menimbang kegagalan yang tetap tersisa, membedakan efek revisi dari efek perubahan model, dan menautkan keluaran mentah. K1/K4/K5 tetap 3; uji pengguna luar tim masih berupa kit kosong, bukan hasil. K6 tetap 4 untuk identifikasi/koreksi kekeliruan dengan deklarasi bantuan AI. Kontribusi Aquilla berupa teks prompt/revisi; struktur/pengujian v0.1 oleh Olsen tidak diklaim sebagai karya tunggal.
+
+**K6 Akuntabilitas komunikasi:** Pemeriksaan ulang 13 Desember: commit repo masih e2f496a72dea; blob paper 6ff97a00efc0 dan slide a68b24957728 sama. Proyek tertulis [3,4,3,3,4]. K2 naik dari 3 ke 4: uji ulang v0.2 menimbang kegagalan yang tetap tersisa, membedakan efek revisi dari efek perubahan model, dan menautkan keluaran mentah. K1/K4/K5 tetap 3; uji pengguna luar tim masih berupa kit kosong, bukan hasil. K6 tetap 4 untuk identifikasi/koreksi kekeliruan dengan deklarasi bantuan AI. Kontribusi Aquilla berupa teks prompt/revisi; struktur/pengujian v0.1 oleh Olsen tidak diklaim sebagai karya tunggal.
+
+**Bukti kontribusi:** [DOC-08-01](<https://github.com/matematikal/kipp-studentt/blob/ff558dc10b51546121891dc3328641df91b95bf4/_triune-siap-pr/topics/05-visualization-presentation/03-ai-prompts/05-03-02-p-v02.qmd>); [DOC-08-02](<https://github.com/matematikal/kipp-studentt/blob/ff558dc10b51546121891dc3328641df91b95bf4/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-08-03](<https://github.com/matematikal/kipp-studentt/blob/ff558dc10b51546121891dc3328641df91b95bf4/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-08-04](<https://github.com/matematikal/kipp-studentt/blob/ff558dc10b51546121891dc3328641df91b95bf4/portfolio/UAS/03-showcase.qmd>); [DOC-08-05](<https://github.com/matematikal/kipp-studentt/blob/ff558dc10b51546121891dc3328641df91b95bf4/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-08-06](<https://github.com/matematikal/kipp-studentt/blob/ff558dc10b51546121891dc3328641df91b95bf4/portfolio/UAS/index.qmd>); [PR-59](<https://github.com/azral1962/kipp-triune-academic-commons/pull/59/files>).
+
+### 18225021 — Ihsan Fadhlih Akbar {#uas-18225021}
+
+**Artefak tematik:** Agent Package tema06 dan bahan showcase; integrasi tema.
+
+**Learning path:** LP06: penyusun utama sisi Tim11. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 3 | 4 | 4 | 3 | 4 | 3,60 |
+| slide | 3 | 4 | 4 | 3 | 4 | 3,60 |
+| Proyek | 3 | 3 | 3 | 3 | 4 | 3,12 |
+
+**paper:** [Bukti](<https://github.com/frnkensteinn/kipp-students/blob/739657a28229b86cfe9b7bb7c7705d0f2d18b555/portfolio/UAS/05-paper-taida.qmd>). Tenggat38 jam, akar penyebab dan dua putaran; CTA45 menit rinci; kronologi catatan dua minggu sejak3Des perlu verifikasi pada commit awalDes.
+
+**slide:** [Bukti](<https://github.com/frnkensteinn/kipp-students/blob/739657a28229b86cfe9b7bb7c7705d0f2d18b555/portfolio/UAS/06-slide-taida.qmd>). Hook38 jam, Pareto dan matriks, kegagalan putaran1; aksi spreadsheet45 menit; kronologi bukti perlu moderasi.
+
+**K1 Kesesuaian audiens dan tujuan:** Sasaran mahasiswa awal dengan tenggat menumpuk dan keputusan yang dapat diuji
+
+**K2 Makna, struktur dan bukti:** Urutan artefak, PUDAL dan asesmen berbatas jelas
+
+**K4 Mendengarkan, dialog dan adaptasi:** Menjawab review Daffa dengan tabel temuan-tanggapan-revisi
+
+**K5 Partisipasi dan tindak lanjut:** Memperbarui serah-terima Tim12 dan menyatakan bagian belum diperbaiki
+
+**K6 Akuntabilitas komunikasi:** Membedakan ilustrasi, uji prompt dan hasil lapangan serta batas data
+
+**Bukti kontribusi:** [DOC-09-01](<https://github.com/frnkensteinn/kipp-students/blob/739657a28229b86cfe9b7bb7c7705d0f2d18b555/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-09-02](<https://github.com/frnkensteinn/kipp-students/blob/739657a28229b86cfe9b7bb7c7705d0f2d18b555/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-09-03](<https://github.com/frnkensteinn/kipp-students/blob/739657a28229b86cfe9b7bb7c7705d0f2d18b555/portfolio/UAS/03-showcase.qmd>); [DOC-09-04](<https://github.com/frnkensteinn/kipp-students/blob/739657a28229b86cfe9b7bb7c7705d0f2d18b555/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-09-05](<https://github.com/frnkensteinn/kipp-students/blob/739657a28229b86cfe9b7bb7c7705d0f2d18b555/portfolio/UAS/index.qmd>); [PR-7](<https://github.com/azral1962/kipp-triune-academic-commons/pull/7/files>); [KOM-7-4](<https://github.com/azral1962/kipp-triune-academic-commons/pull/7#issuecomment-7466183583>).
+
+### 18225025 — Rulyansyah Fajar Ramadhan {#uas-18225025}
+
+**Artefak tematik:** C-R01: second verification sepuluh paper dan uji eksternal UR4.
+
+**Learning path:** Tidak ada penulisan LP langsung; integrasi kasus mendukung LP02. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | BT | BT | BT | BT | BT | BT |
+| slide | BT | BT | BT | BT | BT | BT |
+| Proyek | 3 | 4 | 3 | 3 | 4 | 3,38 |
+
+**paper:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**slide:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**K1 Kesesuaian audiens dan tujuan:** Uji UR4 dipakai menilai penggunaan matriks/sintesis oleh pembaca luar
+
+**K2 Makna, struktur dan bukti:** Melengkapi lokasi bukti dan menimbang model temporal serta koreksi statistik
+
+**K4 Mendengarkan, dialog dan adaptasi:** Menindaklanjuti checklist dan masukan penguji pada C-R01
+
+**K5 Partisipasi dan tindak lanjut:** Menyatakan pengambilalihan pekerjaan, membuka Issue73 dan PR74
+
+**K6 Akuntabilitas komunikasi:** Pemeriksaan kedua dan batas hasil penelitian terdokumentasi
+
+**Bukti kontribusi:** [DOC-10-01](<https://github.com/Rulyansyahfr/kipp-students/blob/fce05f33f9fff74dc02a5c45ae53b1f32f39e62b/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-10-02](<https://github.com/Rulyansyahfr/kipp-students/blob/fce05f33f9fff74dc02a5c45ae53b1f32f39e62b/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-10-03](<https://github.com/Rulyansyahfr/kipp-students/blob/fce05f33f9fff74dc02a5c45ae53b1f32f39e62b/portfolio/UAS/03-showcase.qmd>); [DOC-10-04](<https://github.com/Rulyansyahfr/kipp-students/blob/fce05f33f9fff74dc02a5c45ae53b1f32f39e62b/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-10-05](<https://github.com/Rulyansyahfr/kipp-students/blob/fce05f33f9fff74dc02a5c45ae53b1f32f39e62b/portfolio/UAS/index.qmd>); [PR-74](<https://github.com/azral1962/kipp-triune-academic-commons/pull/74/files>); [PR-70](<https://github.com/azral1962/kipp-triune-academic-commons/pull/70/files>); [KOM-70-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/70#issuecomment-7473912309>).
+
+### 18225029 — Fakhri Athallah Dwi Andeo {#uas-18225029}
+
+**Artefak tematik:** C-C01: bagian Tim07 dan integrasi data sintetis.
+
+**Learning path:** LP04: penyusunan sisi Tim07 dan integrasi durasi. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 4 | 4 |
+| slide | 4 | 4 | 4 | 3 | 3 | 3,60 |
+| Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
+
+**paper:** [Bukti](<https://github.com/Fkkhrri/kipp-students/blob/7a26aa104bd7e2fd95f1f231d3ce460d022c28c3/portfolio/UAS/paper-taida.qmd>). Peta status ASK, pesan operasional, antisipasi keberatan, audit150→142 dan batas nonkausal; CTA tiga pemeriksaan.
+
+**slide:** [Bukti](<https://github.com/Fkkhrri/kipp-students/blob/7a26aa104bd7e2fd95f1f231d3ce460d022c28c3/portfolio/UAS/slide-taida.qmd>). TAIDA eksplisit, sanity check dan P-C02; audiens jelas; klaim tanpa memperlambat belum diukur dan tindak lanjut tanpa durasi.
+
+**K1 Kesesuaian audiens dan tujuan:** Menargetkan mahasiswa pemula agar kode yang berjalan tidak dianggap pasti benar
+
+**K2 Makna, struktur dan bukti:** Menghubungkan 150 baris, 142 unik dan r0.727 dengan assert serta batas asosiasi
+
+**K4 Mendengarkan, dialog dan adaptasi:** Masukan mitra mengubah durasi dan rujukan integrasi
+
+**K5 Partisipasi dan tindak lanjut:** Pembagian artefak/dependensi dua tim dan sprint dinyatakan
+
+**K6 Akuntabilitas komunikasi:** Data sintetis, AI dan pemeriksaan angka dinyatakan, uji eksternal masih terbatas
+
+**Bukti kontribusi:** [DOC-11-01](<https://github.com/Fkkhrri/kipp-students/blob/7a26aa104bd7e2fd95f1f231d3ce460d022c28c3/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-11-02](<https://github.com/Fkkhrri/kipp-students/blob/7a26aa104bd7e2fd95f1f231d3ce460d022c28c3/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-11-03](<https://github.com/Fkkhrri/kipp-students/blob/7a26aa104bd7e2fd95f1f231d3ce460d022c28c3/portfolio/UAS/03-showcase.qmd>); [DOC-11-04](<https://github.com/Fkkhrri/kipp-students/blob/7a26aa104bd7e2fd95f1f231d3ce460d022c28c3/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-11-05](<https://github.com/Fkkhrri/kipp-students/blob/7a26aa104bd7e2fd95f1f231d3ce460d022c28c3/portfolio/UAS/index.qmd>); [PR-16](<https://github.com/azral1962/kipp-triune-academic-commons/pull/16/files>).
+
+### 18225033 — Faiq Fadhlul Bahri {#uas-18225033}
+
+**Artefak tematik:** K-W01: melengkapi draf Grasella; review K-W02.
+
+**Learning path:** Tidak ada kontribusi LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 3 | 2 | 3,40 |
+| slide | 4 | 4 | 4 | 3 | 4 | 3,80 |
+| Proyek | 3 | 3 | 3 | 3 | 4 | 3,12 |
+
+**paper:** [Bukti](<https://github.com/Gunther25/kipp-Students/blob/fddc0fbf0fa77bf49f2fd6f30e11a9ddb2f286a4/portfolio/UAS/paper-taida.qmd>). Pembaruan UAS dosen, 13 Desember 2026. Target: mahasiswa S1 semester 2–6 dan keluaran struktur/argumen operasional. Attention: kontras tulisan AI fasih dengan argumen yang rapuh. Interest: mekanisme IMRaD/Toulmin serta alternatif penggunaan AI. Desire: temuan U03 dan perbaikan tersedia, tetapi uraian audit terpotong. Action: hanya ajakan umum di abstrak; berkas berakhir di tengah 3.2 sebelum protokol rinci. Proyek tertulis dipertahankan [3,3,3,3,4]. PR38 mengatribusikan draf awal kepada Grasella dan pelengkapan/revisi kepada Faiq. Koreksi sitasi dan uji U03 mendukung akuntabilitas. Klaim seluruh LP03 tidak diatribusikan otomatis kepada Faiq. Blob ec7bca400dc8fab4e403d2e5a39f2d0502a24b77
+
+**slide:** [Bukti](<https://github.com/Gunther25/kipp-Students/blob/fddc0fbf0fa77bf49f2fd6f30e11a9ddb2f286a4/portfolio/UAS/slide-taida.qmd>). Pembaruan UAS dosen, 13 Desember 2026. Target: audiens/prasyarat dan keluaran 25 menit. Attention: kesenjangan adopsi/pelatihan dan contoh masalah relevan. Interest: alur Triune dan IMRaD/Toulmin menghubungkan masalah-manfaat. Desire: kegagalan warrant/backing dan batas sampel disebut; trade-off 15–20 menit belum diukur. Action: langkah 0–5,5–15,15–25 menit, keluaran, self-check dan Issues/Discussions. Blob 1ce3087a8d8bf4ab6d35593bbd52b023ff9cb5a3
+
+**K1 Kesesuaian audiens dan tujuan:** Proyek tertulis dipertahankan [3,3,3,3,4]. PR38 mengatribusikan draf awal kepada Grasella dan pelengkapan/revisi kepada Faiq. Koreksi sitasi dan uji U03 mendukung akuntabilitas. Klaim seluruh LP03 tidak diatribusikan otomatis kepada Faiq.
+
+**K2 Makna, struktur dan bukti:** Proyek tertulis dipertahankan [3,3,3,3,4]. PR38 mengatribusikan draf awal kepada Grasella dan pelengkapan/revisi kepada Faiq. Koreksi sitasi dan uji U03 mendukung akuntabilitas. Klaim seluruh LP03 tidak diatribusikan otomatis kepada Faiq.
+
+**K4 Mendengarkan, dialog dan adaptasi:** Proyek tertulis dipertahankan [3,3,3,3,4]. PR38 mengatribusikan draf awal kepada Grasella dan pelengkapan/revisi kepada Faiq. Koreksi sitasi dan uji U03 mendukung akuntabilitas. Klaim seluruh LP03 tidak diatribusikan otomatis kepada Faiq.
+
+**K5 Partisipasi dan tindak lanjut:** Proyek tertulis dipertahankan [3,3,3,3,4]. PR38 mengatribusikan draf awal kepada Grasella dan pelengkapan/revisi kepada Faiq. Koreksi sitasi dan uji U03 mendukung akuntabilitas. Klaim seluruh LP03 tidak diatribusikan otomatis kepada Faiq.
+
+**K6 Akuntabilitas komunikasi:** Proyek tertulis dipertahankan [3,3,3,3,4]. PR38 mengatribusikan draf awal kepada Grasella dan pelengkapan/revisi kepada Faiq. Koreksi sitasi dan uji U03 mendukung akuntabilitas. Klaim seluruh LP03 tidak diatribusikan otomatis kepada Faiq.
+
+**Bukti kontribusi:** [DOC-12-01](<https://github.com/Gunther25/kipp-Students/blob/811adb03cd9438a2015c182af73e71bb6ce00e6a/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-12-02](<https://github.com/Gunther25/kipp-Students/blob/811adb03cd9438a2015c182af73e71bb6ce00e6a/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-12-03](<https://github.com/Gunther25/kipp-Students/blob/811adb03cd9438a2015c182af73e71bb6ce00e6a/portfolio/UAS/03-showcase.qmd>); [DOC-12-04](<https://github.com/Gunther25/kipp-Students/blob/811adb03cd9438a2015c182af73e71bb6ce00e6a/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-12-05](<https://github.com/Gunther25/kipp-Students/blob/811adb03cd9438a2015c182af73e71bb6ce00e6a/portfolio/UAS/index.qmd>); [PR-38](<https://github.com/azral1962/kipp-triune-academic-commons/pull/38/files>); [PR-41](<https://github.com/azral1962/kipp-triune-academic-commons/pull/41/files>); [KOM-38-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/38#issuecomment-7455431167>); [KOM-41-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/41#pullrequestreview-6209756172>).
+
+### 18225035 — Akmal Nararya Hasan {#uas-18225035}
+
+**Artefak tematik:** K-P02: penulis, hitung ulang dan uji U05; review K-P01.
+
+**Learning path:** Tidak ada penulisan LP langsung; modul tahap Decide. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 3 | 3,80 |
+| slide | 4 | 4 | 4 | 3 | 3 | 3,60 |
+| Proyek | 3 | 4 | 4 | 3 | 4 | 3,62 |
+
+**paper:** [Bukti](<https://github.com/eckmeel/repo/blob/0855576a32e87a3cd0ec2c8ab844b3dccaaf441a/portfolio/UAS/05-paper-taida-k-p02.qmd>). Target3 alternatif45 menit; sensitivitas10variasi; ilustrasi dan satu penguji dibedakan; CTA tanpa waktu/kanal respons.
+
+**slide:** [Bukti](<https://github.com/eckmeel/repo/blob/0855576a32e87a3cd0ec2c8ab844b3dccaaf441a/portfolio/UAS/06-slide-k-p02.qmd>). Matriks dan contoh normalisasi jelas; hasil ilustrasi diberi label, batas uji satu penguji; CTA belum waktu/kanal.
+
+**K1 Kesesuaian audiens dan tujuan:** Uji U05 dan tujuan keputusan tanpa menyerahkan pilihan pada AI jelas
+
+**K2 Makna, struktur dan bukti:** Matriks, sensitivitas dan alasan alternatif dijelaskan dengan batas
+
+**K4 Mendengarkan, dialog dan adaptasi:** Mengklarifikasi salah baca baris diff sebagai placeholder sambil menerima koreksi yang sah
+
+**K5 Partisipasi dan tindak lanjut:** Tabel status per temuan dan usulan soal lanjutan operasional
+
+**K6 Akuntabilitas komunikasi:** Membedakan ilustrasi/wawancara dan menandai bukti spreadsheet yang belum dilampirkan
+
+**Bukti kontribusi:** [DOC-13-01](<https://github.com/eckmeel/repo/blob/0855576a32e87a3cd0ec2c8ab844b3dccaaf441a/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-13-02](<https://github.com/eckmeel/repo/blob/0855576a32e87a3cd0ec2c8ab844b3dccaaf441a/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-13-03](<https://github.com/eckmeel/repo/blob/0855576a32e87a3cd0ec2c8ab844b3dccaaf441a/portfolio/UAS/03-showcase.qmd>); [DOC-13-04](<https://github.com/eckmeel/repo/blob/0855576a32e87a3cd0ec2c8ab844b3dccaaf441a/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-13-05](<https://github.com/eckmeel/repo/blob/0855576a32e87a3cd0ec2c8ab844b3dccaaf441a/portfolio/UAS/index.qmd>); [PR-28](<https://github.com/azral1962/kipp-triune-academic-commons/pull/28/files>); [PR-8](<https://github.com/azral1962/kipp-triune-academic-commons/pull/8/files>); [KOM-28-6](<https://github.com/azral1962/kipp-triune-academic-commons/pull/28#issuecomment-7465942661>); [KOM-28-7](<https://github.com/azral1962/kipp-triune-academic-commons/pull/28#issuecomment-7488921409>); [KOM-8-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/8#pullrequestreview-6210013049>).
+
+### 18225039 — Obert Chandra {#uas-18225039}
+
+**Artefak tematik:** C-V01: verifikasi angka/infografik; review C-C01.
+
+**Learning path:** Tidak ada kontribusi LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 3 | 3,80 |
+| slide | 4 | 4 | 4 | 4 | 3 | 3,80 |
+| Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
+
+**paper:** [Bukti](<https://github.com/Eira2510/kipp/blob/56dbccd667eed84fae2ab889c89a4fe3d73b2c94/portfolio/UAS/paper.qmd>). Contoh semua disiplin, VKS12angka dan audit dua arah; kesimpulan checklist, belum menetapkan waktu aksi awal.
+
+**slide:** [Bukti](<https://github.com/Eira2510/kipp/blob/56dbccd667eed84fae2ab889c89a4fe3d73b2c94/portfolio/UAS/slides.qmd>). Kontras klaim dan label hasil ukur/turunan; checklist5langkah; banyak bagian melebihi rencana tujuh slide.
+
+**K1 Kesesuaian audiens dan tujuan:** Visual ditujukan pembaca paper yang perlu akurasi ringkasan
+
+**K2 Makna, struktur dan bukti:** Tabel tugas dan jejak perbaikan C-V01 mengatribusikan verifikasi pada Obert
+
+**K4 Mendengarkan, dialog dan adaptasi:** Memeriksa ulang diff lalu menerima klarifikasi Faisal
+
+**K5 Partisipasi dan tindak lanjut:** Keputusan approve setelah koreksi dan ruang kerja dependensi jelas
+
+**K6 Akuntabilitas komunikasi:** Mengakui salah baca template di diff dan meralat penilaian
+
+**Bukti kontribusi:** [DOC-14-01](<https://github.com/Eira2510/kipp/blob/56dbccd667eed84fae2ab889c89a4fe3d73b2c94/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-14-02](<https://github.com/Eira2510/kipp/blob/56dbccd667eed84fae2ab889c89a4fe3d73b2c94/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-14-03](<https://github.com/Eira2510/kipp/blob/56dbccd667eed84fae2ab889c89a4fe3d73b2c94/portfolio/UAS/03-showcase.qmd>); [DOC-14-04](<https://github.com/Eira2510/kipp/blob/56dbccd667eed84fae2ab889c89a4fe3d73b2c94/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-14-05](<https://github.com/Eira2510/kipp/blob/56dbccd667eed84fae2ab889c89a4fe3d73b2c94/portfolio/UAS/index.qmd>); [PR-9](<https://github.com/azral1962/kipp-triune-academic-commons/pull/9/files>); [PR-21](<https://github.com/azral1962/kipp-triune-academic-commons/pull/21/files>); [KOM-21-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/21#pullrequestreview-6209719965>); [KOM-21-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/21#pullrequestreview-6210763745>).
+
+### 18225041 — Azka Fathiyya Haryadi {#uas-18225041}
+
+**Artefak tematik:** C-C01: dua visual pendukung heatmap dan scatter.
+
+**Learning path:** Tidak ada kontribusi LP langsung yang terpisah. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 2 | 3 | 3 | 2 | 2 | 2,40 |
+| slide | 2 | 3 | 3 | 2 | 2 | 2,40 |
+| Proyek | 3 | 3 | BT | 2 | 3 | BT |
+
+**paper:** [Bukti](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/paper-UAS.qmd>). Kajian echo chamber dan tabel TAIDA sebagai contoh; belum konsisten menjadi pesan persuasif spesifik; placeholder metode masih ada.
+
+**slide:** [Bukti](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/slide-UAS.qmd>). Konsep/PASK dan TAIDA dijelaskan; ajakan cek klaim umum, belum tindakan awal terukur dan manfaat teruji.
+
+**K1 Kesesuaian audiens dan tujuan:** Visual ditujukan pembaca kasus hubungan data akademik
+
+**K2 Makna, struktur dan bukti:** Heatmap/scatter menautkan r0.727 ke dataset dan kasus
+
+**K4 Mendengarkan, dialog dan adaptasi:** Belum ditemukan respons individual terhadap reviewer
+
+**K5 Partisipasi dan tindak lanjut:** Unggah aset terhubung kasus tetapi tindak lanjut individual belum lengkap
+
+**K6 Akuntabilitas komunikasi:** Atribusi pembuat dan data sintetis ada, rerun oleh reviewer belum dilakukan
+
+**Bukti kontribusi:** [DOC-15-01](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-15-02](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-15-03](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/03-showcase.qmd>); [DOC-15-04](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-15-05](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/index.qmd>); [PR-17](<https://github.com/azral1962/kipp-triune-academic-commons/pull/17/files>); [PR-16](<https://github.com/azral1962/kipp-triune-academic-commons/pull/16/files>).
+
+### 18225043 — Muhammad Daffa Aprilianto {#uas-18225043}
+
+**Artefak tematik:** Integrasi K-P02/S-P02/P-P02 dan showcase Tim12; bukan penulis semua modul.
+
+**Learning path:** LP06: review dan usulan penyelarasan tahap D, bukan penulis utama. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 4 | 4 |
+| slide | 4 | 4 | 4 | 4 | 3 | 3,80 |
+| Proyek | 3 | 4 | 4 | 4 | 4 | 3,81 |
+
+**paper:** [Bukti](<https://github.com/DaffaAprilianto-160407/kipp-students/blob/69ab4aedcbe8e02e957101d4de78f7eeec50d9b1/portfolio/UAS/paper-taida.qmd>). Target empat kemampuan; uji sensitivitas dan kegagalan prompt; CTA15–30 menit dengan kanal Issue/PR.
+
+**slide:** [Bukti](<https://github.com/DaffaAprilianto-160407/kipp-students/blob/69ab4aedcbe8e02e957101d4de78f7eeec50d9b1/portfolio/UAS/slide-5-menit.qmd>). Hook pilihkan saja, mekanisme dan batas satu kasus; judul15 menit berbeda notes15–30 menit.
+
+**K1 Kesesuaian audiens dan tujuan:** Memetakan serah-terima kebutuhan Tim11 ke keputusan Tim12
+
+**K2 Makna, struktur dan bukti:** Menghitung ulang selisih U04 serta batas bobot dan label fakta/asumsi
+
+**K4 Mendengarkan, dialog dan adaptasi:** Membandingkan prompt tim dengan Agent Package dan mengusulkan koreksi rinci
+
+**K5 Partisipasi dan tindak lanjut:** Mengatur branch anggota, integrasi dan pembagian tindak lanjut lintas tim
+
+**K6 Akuntabilitas komunikasi:** Membedakan CI lokal dari Actions kosong dan memperbaiki pembulatan
+
+**Bukti kontribusi:** [DOC-16-01](<https://github.com/DaffaAprilianto-160407/kipp-students/blob/69ab4aedcbe8e02e957101d4de78f7eeec50d9b1/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-16-02](<https://github.com/DaffaAprilianto-160407/kipp-students/blob/69ab4aedcbe8e02e957101d4de78f7eeec50d9b1/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-16-03](<https://github.com/DaffaAprilianto-160407/kipp-students/blob/69ab4aedcbe8e02e957101d4de78f7eeec50d9b1/portfolio/UAS/03-showcase.qmd>); [DOC-16-04](<https://github.com/DaffaAprilianto-160407/kipp-students/blob/69ab4aedcbe8e02e957101d4de78f7eeec50d9b1/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-16-05](<https://github.com/DaffaAprilianto-160407/kipp-students/blob/69ab4aedcbe8e02e957101d4de78f7eeec50d9b1/portfolio/UAS/index.qmd>); [PR-28](<https://github.com/azral1962/kipp-triune-academic-commons/pull/28/files>); [PR-7](<https://github.com/azral1962/kipp-triune-academic-commons/pull/7/files>); [KOM-7-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/7#pullrequestreview-6210105091>); [KOM-7-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/7#issuecomment-7457599069>); [KOM-7-5](<https://github.com/azral1962/kipp-triune-academic-commons/pull/7#pullrequestreview-6214379682>); [KOM-7-7](<https://github.com/azral1962/kipp-triune-academic-commons/pull/7#issuecomment-7487410566>).
+
+### 18225047 — Rijal Kholis Al-Ausath {#uas-18225047}
+
+**Artefak tematik:** Koordinasi C-W01; review P-V02/C-V01/Agent06.
+
+**Learning path:** LP03: uji U01, penilaian rubrik dan integrasi. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 4 | 4 |
+| slide | 4 | 4 | 4 | 4 | 4 | 4 |
+| Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
+
+**paper:** [Bukti](<https://github.com/ouksigen/kipp-students/blob/551d27f61c5df7d39749ae970f7bc9a2d22f5ad4/portfolio/UAS/paper.qmd>). Target tulisan800–1500 kata; sembilan kesalahan; uji19/20 dan18/20 dibatasi walkthrough; CTA satu paragraf dan PR57.
+
+**slide:** [Bukti](<https://github.com/ouksigen/kipp-students/blob/551d27f61c5df7d39749ae970f7bc9a2d22f5ad4/portfolio/UAS/slides.qmd>). Lima bagian memisahkan mekanisme dan bukti terbatas; langkah konkret satu paragraf dan satu sitasi.
+
+**K1 Kesesuaian audiens dan tujuan:** Alur menanggapi kebiasaan menyalin AI dan kebutuhan kepemilikan argumen
+
+**K2 Makna, struktur dan bukti:** Pemetaan indikator/sesi serta batas walkthrough ada
+
+**K4 Mendengarkan, dialog dan adaptasi:** Review memuat temuan konkret model/Action dan ditanggapi penulis
+
+**K5 Partisipasi dan tindak lanjut:** Uji alur dan pembagian tugas menjadi langkah revisi
+
+**K6 Akuntabilitas komunikasi:** Transparan walkthrough ringkas, tetapi review LP06 menyebut angka ilustrasi seolah hasil wawancara
+
+**Bukti kontribusi:** [DOC-17-01](<https://github.com/ouksigen/kipp-students/blob/551d27f61c5df7d39749ae970f7bc9a2d22f5ad4/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-17-02](<https://github.com/ouksigen/kipp-students/blob/551d27f61c5df7d39749ae970f7bc9a2d22f5ad4/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-17-03](<https://github.com/ouksigen/kipp-students/blob/551d27f61c5df7d39749ae970f7bc9a2d22f5ad4/portfolio/UAS/03-showcase.qmd>); [DOC-17-04](<https://github.com/ouksigen/kipp-students/blob/551d27f61c5df7d39749ae970f7bc9a2d22f5ad4/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-17-05](<https://github.com/ouksigen/kipp-students/blob/551d27f61c5df7d39749ae970f7bc9a2d22f5ad4/portfolio/UAS/index.qmd>); [PR-57](<https://github.com/azral1962/kipp-triune-academic-commons/pull/57/files>); [PR-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/2/files>); [PR-59](<https://github.com/azral1962/kipp-triune-academic-commons/pull/59/files>); [PR-62](<https://github.com/azral1962/kipp-triune-academic-commons/pull/62/files>); [PR-7](<https://github.com/azral1962/kipp-triune-academic-commons/pull/7/files>); [KOM-2-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/2#discussion_r4749598024>); [KOM-2-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/2#pullrequestreview-6125532443>); [KOM-59-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/59#pullrequestreview-6211840911>); [KOM-62-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/62#pullrequestreview-6215228313>); [KOM-7-6](<https://github.com/azral1962/kipp-triune-academic-commons/pull/7#pullrequestreview-6224316217>).
+
+### 18225049 — Cecilia Maura Ciptami P {#uas-18225049}
+
+**Artefak tematik:** S-L02: penulis disebut PR52; review S-L01.
+
+**Learning path:** LP01: review daftar sumber, bukan penulis. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 3 | 4 | 4 | 3 | 4 | 3,60 |
+| slide | 3 | 4 | 3 | 3 | 3 | 3,20 |
+| Proyek | 3 | 2 | 3 | 3 | 2 | 2,62 |
+
+**paper:** [Bukti](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/Paper.qmd>). Paradoks Bayes90%→15,4%, siklus paralel dan batas belum empiris; pretest/posttest jeda2hari serta umpan balik.
+
+**slide:** [Bukti](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/Slide.qmd>). Hook Bayes dan siklus formatif; CTA akses/praktik/evaluasi kurang rinci dibanding paper.
+
+**K1 Kesesuaian audiens dan tujuan:** Latihan Bayes menargetkan diagnosis miskonsepsi bukan hafalan
+
+**K2 Makna, struktur dan bukti:** Prosedur ada tetapi status uji/validasi masih belum tersedia
+
+**K4 Mendengarkan, dialog dan adaptasi:** Masukan troubleshooting di #46 ditindaklanjuti penulis
+
+**K5 Partisipasi dan tindak lanjut:** Meminta sumber LP01 dan isu tutor yang dapat ditindaklanjuti
+
+**K6 Akuntabilitas komunikasi:** Sumber dan verifikasi sebagian, belum ada bukti uji mandiri S-L02
+
+**Bukti kontribusi:** [DOC-18-01](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-18-02](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-18-03](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/03-showcase.qmd>); [DOC-18-04](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-18-05](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/index.qmd>); [PR-52](<https://github.com/azral1962/kipp-triune-academic-commons/pull/52/files>); [PR-46](<https://github.com/azral1962/kipp-triune-academic-commons/pull/46/files>); [PR-63](<https://github.com/azral1962/kipp-triune-academic-commons/pull/63/files>); [KOM-46-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/46#discussion_r4817164266>); [KOM-46-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/46#discussion_r4817170526>); [KOM-46-6](<https://github.com/azral1962/kipp-triune-academic-commons/pull/46#discussion_r4817174784>); [KOM-46-7](<https://github.com/azral1962/kipp-triune-academic-commons/pull/46#pullrequestreview-6211185464>); [KOM-63-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/63#discussion_r4819825286>); [KOM-63-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/63#pullrequestreview-6214405645>).
+
+### 18225051 — Jevon Cleverivello Aritonang {#uas-18225051}
+
+**Artefak tematik:** K-V02 dan review C-V01.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 3 | 3 | 3 | 2 | 3 | 2,80 |
+| slide | 3 | 3 | 3 | 2 | 2 | 2,60 |
+| Proyek | 3 | 3 | 3 | 3 | 2 | 2,88 |
+
+**paper:** [Bukti](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UAS/bukti/paper.qmd>). Pembaruan UAS dosen, 13 Desember 2026. Target: mahasiswa Informatika ITB tahun pertama/kedua dan kesulitan adaptasi jelas; perubahan sasaran belum berindikator operasional. Attention: contoh tugas, praktikum dan ujian dekat dengan sasaran; belum ada kasus/data spesifik yang diuji. Interest: active recall, spaced repetition, time blocking, peer learning dan AI dijelaskan relevansinya; belum dibandingkan secara mendalam. Desire: manfaat masih normatif tanpa hasil uji, trade-off atau batas penerapan yang cukup. Action: tantangan tujuh hari, sesi harian, catatan progres dan evaluasi memberi langkah awal layak; durasi dan cara cek pemahaman belum rinci. Proyek tertulis [3,3,3,3,2]. P1=3: sasaran dan contoh audiens teknis/nonteknis sesuai. P2 naik 2 ke 3: K-V02 berisi alur konsep, contoh CNN berlabel ilustrasi, latihan dengan indikator dan rujukan; belum ada hasil uji nyata. P3=3: review PR #9 memberi empat koreksi spesifik lalu review lanjutan menyetujui tindak lanjut; dua review terverifikasi atas akun jevoncleverr. P4=3: latihan/evaluasi dan tindak lanjut PR jelas, uji pengguna K-V02 masih direncanakan. P5=2: deklarasi AI ada, tetapi metadata ai_usage masih belum diisi dan portfolio showcase memakai TAIDA foresight yang berbeda dari Target–Attention–Interest–Desire–Action pada materi. Rencana dan contoh pertanyaan showcase tidak diperlakukan sebagai pelaksanaan aktual. Tidak ditemukan bukti kontribusi learning path individual baru; nilai bukan nilai tim. Blob 71f412aea977ae711a204db3f267441c65c05657
+
+**slide:** [Bukti](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UAS/bukti/PPT.qmd>). Pembaruan UAS dosen, 13 Desember 2026. Target: sasaran dan konteks perkuliahan sesuai; indikator masih umum. Attention: pertanyaan tugas menumpuk relevan, belum disertai kasus/bukti spesifik. Interest: lima metode dan manfaatnya jelas; kedalaman mekanisme masih dasar. Desire: janji pemahaman, keseimbangan dan kepercayaan diri masih normatif; tidak ada bukti atau trade-off. Action: enam anjuran umum dan evaluasi mingguan; tantangan tujuh hari pada paper tidak ikut diwujudkan dalam deck. Blob 5ca8c887cf89b11db854e3235b7bdd64ecdb8ff8
+
+**Bukti proyek pemeriksaan ulang:** [Bukti 1](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UAS/01-penugasan-kontribusi.qmd>); [Bukti 2](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UAS/02-review-dan-uji.qmd>); [Bukti 3](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UAS/03-showcase.qmd>); [Bukti 4](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UAS/04-refleksi-individual.qmd>); [Bukti 5](<https://github.com/athus1104/kipp-triune-academic-commons/blob/d1c8eb584655fb129516b2d1993e2761875501ee/topics/05-visualization-presentation/01-knowledge/05-01-02-k-v02.qmd>); [Bukti 6](<https://github.com/azral1962/kipp-triune-academic-commons/pull/9#pullrequestreview-6214213835>); [Bukti 7](<https://github.com/azral1962/kipp-triune-academic-commons/pull/9#pullrequestreview-6214298187>).
+
+**K1 Kesesuaian audiens dan tujuan:** Proyek tertulis [3,3,3,3,2]. P1=3: sasaran dan contoh audiens teknis/nonteknis sesuai. P2 naik 2 ke 3: K-V02 berisi alur konsep, contoh CNN berlabel ilustrasi, latihan dengan indikator dan rujukan; belum ada hasil uji nyata. P3=3: review PR #9 memberi empat koreksi spesifik lalu review lanjutan menyetujui tindak lanjut; dua review terverifikasi atas akun jevoncleverr. P4=3: latihan/evaluasi dan tindak lanjut PR jelas, uji pengguna K-V02 masih direncanakan. P5=2: deklarasi AI ada, tetapi metadata ai_usage masih belum diisi dan portfolio showcase memakai TAIDA foresight yang berbeda dari Target–Attention–Interest–Desire–Action pada materi. Rencana dan contoh pertanyaan showcase tidak diperlakukan sebagai pelaksanaan aktual. Tidak ditemukan bukti kontribusi learning path individual baru; nilai bukan nilai tim.
+
+**K2 Makna, struktur dan bukti:** Proyek tertulis [3,3,3,3,2]. P1=3: sasaran dan contoh audiens teknis/nonteknis sesuai. P2 naik 2 ke 3: K-V02 berisi alur konsep, contoh CNN berlabel ilustrasi, latihan dengan indikator dan rujukan; belum ada hasil uji nyata. P3=3: review PR #9 memberi empat koreksi spesifik lalu review lanjutan menyetujui tindak lanjut; dua review terverifikasi atas akun jevoncleverr. P4=3: latihan/evaluasi dan tindak lanjut PR jelas, uji pengguna K-V02 masih direncanakan. P5=2: deklarasi AI ada, tetapi metadata ai_usage masih belum diisi dan portfolio showcase memakai TAIDA foresight yang berbeda dari Target–Attention–Interest–Desire–Action pada materi. Rencana dan contoh pertanyaan showcase tidak diperlakukan sebagai pelaksanaan aktual. Tidak ditemukan bukti kontribusi learning path individual baru; nilai bukan nilai tim.
+
+**K4 Mendengarkan, dialog dan adaptasi:** Proyek tertulis [3,3,3,3,2]. P1=3: sasaran dan contoh audiens teknis/nonteknis sesuai. P2 naik 2 ke 3: K-V02 berisi alur konsep, contoh CNN berlabel ilustrasi, latihan dengan indikator dan rujukan; belum ada hasil uji nyata. P3=3: review PR #9 memberi empat koreksi spesifik lalu review lanjutan menyetujui tindak lanjut; dua review terverifikasi atas akun jevoncleverr. P4=3: latihan/evaluasi dan tindak lanjut PR jelas, uji pengguna K-V02 masih direncanakan. P5=2: deklarasi AI ada, tetapi metadata ai_usage masih belum diisi dan portfolio showcase memakai TAIDA foresight yang berbeda dari Target–Attention–Interest–Desire–Action pada materi. Rencana dan contoh pertanyaan showcase tidak diperlakukan sebagai pelaksanaan aktual. Tidak ditemukan bukti kontribusi learning path individual baru; nilai bukan nilai tim.
+
+**K5 Partisipasi dan tindak lanjut:** Proyek tertulis [3,3,3,3,2]. P1=3: sasaran dan contoh audiens teknis/nonteknis sesuai. P2 naik 2 ke 3: K-V02 berisi alur konsep, contoh CNN berlabel ilustrasi, latihan dengan indikator dan rujukan; belum ada hasil uji nyata. P3=3: review PR #9 memberi empat koreksi spesifik lalu review lanjutan menyetujui tindak lanjut; dua review terverifikasi atas akun jevoncleverr. P4=3: latihan/evaluasi dan tindak lanjut PR jelas, uji pengguna K-V02 masih direncanakan. P5=2: deklarasi AI ada, tetapi metadata ai_usage masih belum diisi dan portfolio showcase memakai TAIDA foresight yang berbeda dari Target–Attention–Interest–Desire–Action pada materi. Rencana dan contoh pertanyaan showcase tidak diperlakukan sebagai pelaksanaan aktual. Tidak ditemukan bukti kontribusi learning path individual baru; nilai bukan nilai tim.
+
+**K6 Akuntabilitas komunikasi:** Proyek tertulis [3,3,3,3,2]. P1=3: sasaran dan contoh audiens teknis/nonteknis sesuai. P2 naik 2 ke 3: K-V02 berisi alur konsep, contoh CNN berlabel ilustrasi, latihan dengan indikator dan rujukan; belum ada hasil uji nyata. P3=3: review PR #9 memberi empat koreksi spesifik lalu review lanjutan menyetujui tindak lanjut; dua review terverifikasi atas akun jevoncleverr. P4=3: latihan/evaluasi dan tindak lanjut PR jelas, uji pengguna K-V02 masih direncanakan. P5=2: deklarasi AI ada, tetapi metadata ai_usage masih belum diisi dan portfolio showcase memakai TAIDA foresight yang berbeda dari Target–Attention–Interest–Desire–Action pada materi. Rencana dan contoh pertanyaan showcase tidak diperlakukan sebagai pelaksanaan aktual. Tidak ditemukan bukti kontribusi learning path individual baru; nilai bukan nilai tim.
+
+**Bukti kontribusi:** [DOC-19-01](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-19-02](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-19-03](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UAS/03-showcase.qmd>); [DOC-19-04](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-19-05](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UAS/index.qmd>); [PR-56](<https://github.com/azral1962/kipp-triune-academic-commons/pull/56/files>); [PR-9](<https://github.com/azral1962/kipp-triune-academic-commons/pull/9/files>); [KOM-9-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/9#pullrequestreview-6214213835>); [KOM-9-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/9#pullrequestreview-6214298187>).
+
+### 18225053 — Muhammad Razka Adhitya {#uas-18225053}
+
+**Artefak tematik:** C-P01: penulis kasus dan revisi review.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | BT | BT | BT | BT | BT | BT |
+| slide | BT | BT | BT | BT | BT | BT |
+| Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
+
+**paper:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**slide:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**K1 Kesesuaian audiens dan tujuan:** Masalah tenggat dan kebutuhan keputusan dijelaskan spesifik
+
+**K2 Makna, struktur dan bukti:** Matriks dan PUDAL dibatasi sebagai kasus ilustrasi
+
+**K4 Mendengarkan, dialog dan adaptasi:** Revisi #72 menjawab Davin/Rosianna soal sumber uji dan skor
+
+**K5 Partisipasi dan tindak lanjut:** Menambahkan tabel sumber serta memisahkan hasil nyata dan ilustrasi
+
+**K6 Akuntabilitas komunikasi:** Label ilustrasi membaik, tetapi tautan uji masih TODO dan data belum konsisten antarmodul
+
+**Bukti kontribusi:** [PR-35](<https://github.com/azral1962/kipp-triune-academic-commons/pull/35/files>); [PR-72](<https://github.com/azral1962/kipp-triune-academic-commons/pull/72/files>).
+
+### 18225055 — Dimas Nurizki Falah {#uas-18225055}
+
+**Artefak tematik:** C-W01: uji bersama dan koordinasi bagian dialihkan.
+
+**Learning path:** LP03: uji U02 bagian Sesi3, bukan seluruh alur. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 3 | 4 | 4 | 4 | 3 | 3,60 |
+| slide | 3 | 4 | 4 | 4 | 3 | 3,60 |
+| Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
+
+**paper:** [Bukti](<https://github.com/dimasrizkk/kipp-students/blob/25335e6e8699a1760389b2e9da4bc38a69d1e30c/portfolio/UAS/paper.qmd>). Versi paralel LP03 dengan CTA dan batas sama; tidak dihitung sebagai bukti ganda.
+
+**slide:** [Bukti](<https://github.com/dimasrizkk/kipp-students/blob/25335e6e8699a1760389b2e9da4bc38a69d1e30c/portfolio/UAS/slide-uas.qmd>). LP03 memperbarui U02=18/20; tetap membatasi sampel dan reliabilitas; CTA perlu durasi realistis.
+
+**K1 Kesesuaian audiens dan tujuan:** Uji berfokus kebutuhan pengguna merevisi argumen dengan P-W02
+
+**K2 Makna, struktur dan bukti:** Catatan U02 memisahkan apa yang dicoba dan tidak dicoba
+
+**K4 Mendengarkan, dialog dan adaptasi:** Mencatat kebingungan dan saran mengubah panduan revisi
+
+**K5 Partisipasi dan tindak lanjut:** Menyerahkan hasil dan menunggu penilaian Tim06, bukan mengklaim menyelesaikan semua sesi
+
+**K6 Akuntabilitas komunikasi:** Jujur Sesi1–2 dan cek sitasi tidak dilakukan
+
+**Bukti kontribusi:** [DOC-21-01](<https://github.com/dimasrizkk/kipp-students/blob/25335e6e8699a1760389b2e9da4bc38a69d1e30c/portfolio/UAS/index.qmd>); [PR-60](<https://github.com/azral1962/kipp-triune-academic-commons/pull/60/files>); [PR-39](<https://github.com/azral1962/kipp-triune-academic-commons/pull/39/files>).
+
+### 18225057 — Tio Christian Doly Silitonga {#uas-18225057}
+
+**Artefak tematik:** P-C02; review C-C01.
+
+**Learning path:** Tidak ada penulisan LP langsung; review LP04 di PR16. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 3 | 3 | 3 | 2 | 2 | 2,60 |
+| slide | 3 | 3 | 3 | 2 | 2 | 2,60 |
+| Proyek | 3 | 4 | 3 | 3 | 4 | 3,38 |
+
+**paper:** [Bukti](<https://github.com/YooFromLV/kipp-students/blob/b25c41c02f41d1107b264cdbf3a41f40f84c2f49/portfolio/UAS/bukti/paper.qmd>). TAIDA tentang kendali nalar; Desire normatif martabat, Action komitmen umum belum langkah awal dengan waktu/indikator.
+
+**slide:** [Bukti](<https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UAS/bukti/PPT.qmd>). Ditemukan di bukti/PPT.qmd; konsep kontrolAI dan komitmen umum, Desire normatif dan Action belum indikator/waktu.
+
+**K1 Kesesuaian audiens dan tujuan:** Prompt menanggapi pengguna yang menyamakan korelasi dengan kausalitas
+
+**K2 Makna, struktur dan bukti:** Membandingkan imputasi/eksklusi dan batas input n yang hilang
+
+**K4 Mendengarkan, dialog dan adaptasi:** Menjawab empat saran Kafka dan menambah skenario input tidak lengkap
+
+**K5 Partisipasi dan tindak lanjut:** Menyelaraskan indikator, output dan permintaan review ulang
+
+**K6 Akuntabilitas komunikasi:** Batas statistik dan metadata pembersihan dilaporkan, penanda cite pada portfolio belum rapi
+
+**Bukti kontribusi:** [DOC-22-01](<https://github.com/YooFromLV/kipp-students/blob/b25c41c02f41d1107b264cdbf3a41f40f84c2f49/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-22-02](<https://github.com/YooFromLV/kipp-students/blob/b25c41c02f41d1107b264cdbf3a41f40f84c2f49/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-22-03](<https://github.com/YooFromLV/kipp-students/blob/b25c41c02f41d1107b264cdbf3a41f40f84c2f49/portfolio/UAS/03-showcase.qmd>); [DOC-22-04](<https://github.com/YooFromLV/kipp-students/blob/b25c41c02f41d1107b264cdbf3a41f40f84c2f49/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-22-05](<https://github.com/YooFromLV/kipp-students/blob/b25c41c02f41d1107b264cdbf3a41f40f84c2f49/portfolio/UAS/index.qmd>); [PR-33](<https://github.com/azral1962/kipp-triune-academic-commons/pull/33/files>); [PR-16](<https://github.com/azral1962/kipp-triune-academic-commons/pull/16/files>); [KOM-33-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/33#issuecomment-7462389279>); [KOM-16-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/16#issuecomment-7453272205>).
+
+### 18225059 — Keisha Nazla Ananta Putri {#uas-18225059}
+
+**Artefak tematik:** C-R01: integrasi sisi Tim04 dan discovery.
+
+**Learning path:** LP02: pengembangan versi integrasi PR68. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 3 | 4 | 3,80 |
+| slide | 4 | 4 | 4 | 3 | 4 | 3,80 |
+| Proyek | 3 | 3 | 2 | 3 | 3 | 2,75 |
+
+**paper:** [Bukti](<https://github.com/keishaanazla-glitch/kipp-students/blob/e5835c5a47aab327b7f4fd180d367220624bc8a9/portfolio/UAS/paper.qmd>). Target penunda tugas, hook23.00→08.00, mekanisme emosi dan jika–maka dengan batas; latihan3+3+4+5menit.
+
+**slide:** [Bukti](<https://github.com/keishaanazla-glitch/kipp-students/blob/e5835c5a47aab327b7f4fd180d367220624bc8a9/portfolio/UAS/slides.qmd>). Skenario dekat audiens, solusi3langkah, batas bukan obat ajaib dan CTA15menit spesifik.
+
+**K1 Kesesuaian audiens dan tujuan:** Wawancara R1–R3 mengarahkan kebutuhan pencarian, istilah dan sintesis
+
+**K2 Makna, struktur dan bukti:** Mengintegrasikan kompetensi-TAIDA-PUDAL dengan artefak dan batas bukti
+
+**K4 Mendengarkan, dialog dan adaptasi:** Dokumentasi review ada tetapi pertukaran individual dan uji alur penuh belum lengkap
+
+**K5 Partisipasi dan tindak lanjut:** Urutan sesi dan hasil kerja operasional, sebagian quality gate menunggu
+
+**K6 Akuntabilitas komunikasi:** Tidak mengklaim validator telah berjalan tanpa keluaran terminal
+
+**Bukti kontribusi:** [DOC-23-01](<https://github.com/keishaanazla-glitch/kipp-students/blob/e5835c5a47aab327b7f4fd180d367220624bc8a9/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-23-02](<https://github.com/keishaanazla-glitch/kipp-students/blob/e5835c5a47aab327b7f4fd180d367220624bc8a9/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-23-03](<https://github.com/keishaanazla-glitch/kipp-students/blob/e5835c5a47aab327b7f4fd180d367220624bc8a9/portfolio/UAS/03-showcase.qmd>); [DOC-23-04](<https://github.com/keishaanazla-glitch/kipp-students/blob/e5835c5a47aab327b7f4fd180d367220624bc8a9/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-23-05](<https://github.com/keishaanazla-glitch/kipp-students/blob/e5835c5a47aab327b7f4fd180d367220624bc8a9/portfolio/UAS/index.qmd>); [PR-68](<https://github.com/azral1962/kipp-triune-academic-commons/pull/68/files>); [PR-14](<https://github.com/azral1962/kipp-triune-academic-commons/pull/14/files>).
+
+### 18225061 — Olsen Danilson Sitohang {#uas-18225061}
+
+**Artefak tematik:** P-V02: struktur, uji T1–T3; C-V01: slide dan skrip serta review silang.
+
+**Learning path:** LP05: draf integrasi sisi Tim10, PR59. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 3 | 4 | 3,80 |
+| slide | 4 | 4 | 4 | 3 | 3 | 3,60 |
+| Proyek | 3 | 4 | 3 | 3 | 4 | 3,38 |
+
+**paper:** [Bukti](<https://github.com/CPU-61/kipp-students/blob/9bff580d57d76b66858276c82ace2fb9f552a0bc/portfolio/UAS/paper.qmd>). Target angka/durasi jelas, jebakan interpretasi dan skenarioT1–T3; batas ilustrasi; panduan30menit.
+
+**slide:** [Bukti](<https://github.com/CPU-61/kipp-students/blob/9bff580d57d76b66858276c82ace2fb9f552a0bc/portfolio/UAS/slides.qmd>). Hook risiko angka, target100%; hasil04:42 dilaporkan, bukan bukti pembicara ini; CTA15menit berbeda paper30menit.
+
+**K1 Kesesuaian audiens dan tujuan:** Menghubungkan kebutuhan wawancara ke paket visual dan presentasi
+
+**K2 Makna, struktur dan bukti:** Verifikasi angka Freeman, pembedaan hasil ukur vs perkiraan serta batas sumber
+
+**K4 Mendengarkan, dialog dan adaptasi:** Review Agent/P-V01 menghasilkan klarifikasi keluaran dan penghentian input kurang
+
+**K5 Partisipasi dan tindak lanjut:** Koordinasi dependensi dan reviewer serta follow-up jelas
+
+**K6 Akuntabilitas komunikasi:** Atribusi teks Aquilla, pengujian sendiri dan batas T1 dibedakan, durasi 4:42 adalah laporan, bukan observasi suara
+
+**Bukti kontribusi:** [DOC-24-01](<https://github.com/CPU-61/kipp-students/blob/9bff580d57d76b66858276c82ace2fb9f552a0bc/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-24-02](<https://github.com/CPU-61/kipp-students/blob/9bff580d57d76b66858276c82ace2fb9f552a0bc/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-24-03](<https://github.com/CPU-61/kipp-students/blob/9bff580d57d76b66858276c82ace2fb9f552a0bc/portfolio/UAS/03-showcase.qmd>); [DOC-24-04](<https://github.com/CPU-61/kipp-students/blob/9bff580d57d76b66858276c82ace2fb9f552a0bc/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-24-05](<https://github.com/CPU-61/kipp-students/blob/9bff580d57d76b66858276c82ace2fb9f552a0bc/portfolio/UAS/index.qmd>); [PR-59](<https://github.com/azral1962/kipp-triune-academic-commons/pull/59/files>); [PR-62](<https://github.com/azral1962/kipp-triune-academic-commons/pull/62/files>); [PR-11](<https://github.com/azral1962/kipp-triune-academic-commons/pull/11/files>); [PR-45](<https://github.com/azral1962/kipp-triune-academic-commons/pull/45/files>); [PR-57](<https://github.com/azral1962/kipp-triune-academic-commons/pull/57/files>); [KOM-11-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/11#pullrequestreview-6209690012>); [KOM-45-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/45#pullrequestreview-6212172980>); [KOM-57-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/57#pullrequestreview-6211371327>).
+
+### 18225063 — Eka Suci Ramadhani {#uas-18225063}
+
+**Artefak tematik:** Indeks tema04 dan koordinasi paket Tim08; review P-C01.
+
+**Learning path:** LP04: jalur lanjutan Tim08 dan integrasi. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 3 | 3 | 4 | 3,60 |
+| slide | 4 | 3 | 3 | 3 | 4 | 3,40 |
+| Proyek | 3 | 3 | 3 | 4 | 3 | 3,19 |
+
+**paper:** [Bukti](<https://github.com/lvdis29/kipp-suci/blob/26b40a49c5069eeee3d7063d4879377e2a17b0bc/portfolio/UAS/Paper_TAIDA_Eka%20Suci%20Ramadhani.qmd>). Tiga langkah sitasi, data model2023 berbatas; manfaat realistis belum uji; latihan5referensi dan catat lolos.
+
+**slide:** [Bukti](<https://github.com/lvdis29/kipp-suci/blob/26b40a49c5069eeee3d7063d4879377e2a17b0bc/portfolio/UAS/Slide_TAIDA_Eka%20Suci%20Ramadhani.qmd>). Tiga langkah dan5referensi; label636sitasi per model berpotensi mengaburkan total gabungan studi; batas2023 dinyatakan.
+
+**K1 Kesesuaian audiens dan tujuan:** Discovery tiga mahasiswa mengarahkan kebutuhan validasi hasil
+
+**K2 Makna, struktur dan bukti:** Kompetensi, dataset sintetis dan rubrik reproduksibilitas terhubung
+
+**K4 Mendengarkan, dialog dan adaptasi:** Menjawab Azka bahwa aset notebook menunggu PR Rafi
+
+**K5 Partisipasi dan tindak lanjut:** Mengatur urutan merge/dependensi dan membantu anggota dengan pembagian branch
+
+**K6 Akuntabilitas komunikasi:** Menyatakan asal angka dan AI, status reviewed tidak otomatis membuktikan mutu semua modul
+
+**Bukti kontribusi:** [DOC-25-01](<https://github.com/lvdis29/kipp-suci/blob/26b40a49c5069eeee3d7063d4879377e2a17b0bc/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-25-02](<https://github.com/lvdis29/kipp-suci/blob/26b40a49c5069eeee3d7063d4879377e2a17b0bc/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-25-03](<https://github.com/lvdis29/kipp-suci/blob/26b40a49c5069eeee3d7063d4879377e2a17b0bc/portfolio/UAS/03-showcase.qmd>); [DOC-25-04](<https://github.com/lvdis29/kipp-suci/blob/26b40a49c5069eeee3d7063d4879377e2a17b0bc/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-25-05](<https://github.com/lvdis29/kipp-suci/blob/26b40a49c5069eeee3d7063d4879377e2a17b0bc/portfolio/UAS/index.qmd>); [PR-22](<https://github.com/azral1962/kipp-triune-academic-commons/pull/22/files>); [PR-20](<https://github.com/azral1962/kipp-triune-academic-commons/pull/20/files>); [PR-5](<https://github.com/azral1962/kipp-triune-academic-commons/pull/5/files>); [KOM-22-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/22#issuecomment-7457498711>); [KOM-20-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/20#pullrequestreview-6203075475>).
+
+### 18225065 — Sarah Christine R. Tambunan {#uas-18225065}
+
+**Artefak tematik:** S-V01: tutorial dan uji pembaca; review S-C02.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 3 | 4 | 4 | 3 | 3 | 3,40 |
+| slide | BT | BT | BT | BT | BT | BT |
+| Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
+
+**paper:** [Bukti](<https://github.com/sarah-chreta/kipp-students/blob/f2a2f22f503b297b59204bb5267ac179a2c8a60b/portfolio/UAS/paper.qmd>). Paradoks efisiensi vs belajar, bukti risiko/manfaat seimbang; THINK konseptual belum diuji; coba tugas berikutnya tanpa waktu/kanal.
+
+**slide:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**K1 Kesesuaian audiens dan tujuan:** Tutorial ditujukan pemula memilih grafik dan sumbu jujur
+
+**K2 Makna, struktur dan bukti:** Contoh salah/benar dan prosedur membantu, status uji di modul belum sinkron LP05
+
+**K4 Mendengarkan, dialog dan adaptasi:** Review Rafi mengklarifikasi ambang inklusif dan pilihan imputasi
+
+**K5 Partisipasi dan tindak lanjut:** Memeriksa ulang revisi sebelum approve
+
+**K6 Akuntabilitas komunikasi:** Mengakui peran uji dan data dummy, namun catatan reviewer/uji di modul sendiri masih tertinggal
+
+**Bukti kontribusi:** [DOC-26-01](<https://github.com/sarah-chreta/kipp-students/blob/f2a2f22f503b297b59204bb5267ac179a2c8a60b/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-26-02](<https://github.com/sarah-chreta/kipp-students/blob/f2a2f22f503b297b59204bb5267ac179a2c8a60b/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-26-03](<https://github.com/sarah-chreta/kipp-students/blob/f2a2f22f503b297b59204bb5267ac179a2c8a60b/portfolio/UAS/03-showcase.qmd>); [DOC-26-04](<https://github.com/sarah-chreta/kipp-students/blob/f2a2f22f503b297b59204bb5267ac179a2c8a60b/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-26-05](<https://github.com/sarah-chreta/kipp-students/blob/f2a2f22f503b297b59204bb5267ac179a2c8a60b/portfolio/UAS/index.qmd>); [PR-27](<https://github.com/azral1962/kipp-triune-academic-commons/pull/27/files>); [PR-29](<https://github.com/azral1962/kipp-triune-academic-commons/pull/29/files>); [PR-55](<https://github.com/azral1962/kipp-triune-academic-commons/pull/55/files>); [KOM-29-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/29#pullrequestreview-6211121330>); [KOM-29-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/29#pullrequestreview-6214512745>).
+
+### 18225067 — Davin Manuel Halim {#uas-18225067}
+
+**Artefak tematik:** Uji paket tema06, showcase bagian3–5, review C-P01.
+
+**Learning path:** Tidak ada penulisan LP langsung; hasil uji mendukung LP06. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 3 | 4 | 4 | 4 | 4 | 3,80 |
+| slide | 3 | 4 | 4 | 4 | 4 | 3,80 |
+| Proyek | 3 | 3 | 3 | 3 | 4 | 3,12 |
+
+**paper:** [Bukti](<https://github.com/Kyaolp/kipp-students/blob/7be938d8fcc8e033b28728a45fa906cea8df2f01/portfolio/UAS/paper-taida-davin.qmd>). Tiga artefak berurutan, kegagalan akar3 dan revisi; contoh ilustrasi diberi batas; aksi20menit rinci.
+
+**slide:** [Bukti](<https://github.com/Kyaolp/kipp-students/blob/7be938d8fcc8e033b28728a45fa906cea8df2f01/portfolio/UAS/slide-taida-davin.qmd>). Hook janganAIpilih, mekanisme kriteria, kegagalan/hasil dan batas; aksi20menit serta PR.
+
+**K1 Kesesuaian audiens dan tujuan:** Dua pengguna di luar tim menguji dukungan keputusan
+
+**K2 Makna, struktur dan bukti:** Memisahkan uji awal showcase dari pengujian lanjutan P-P02
+
+**K4 Mendengarkan, dialog dan adaptasi:** Review Davin dan pemeriksaan ulang mengarahkan koreksi sumber/pernyataan
+
+**K5 Partisipasi dan tindak lanjut:** Menandai catatan non-blocking dan pekerjaan yang belum dilakukan
+
+**K6 Akuntabilitas komunikasi:** Memilih menulis tidak tercatat daripada menebak serta memisahkan hasil nyata/ilustrasi
+
+**Bukti kontribusi:** [DOC-27-01](<https://github.com/Kyaolp/kipp-students/blob/7be938d8fcc8e033b28728a45fa906cea8df2f01/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-27-02](<https://github.com/Kyaolp/kipp-students/blob/7be938d8fcc8e033b28728a45fa906cea8df2f01/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-27-03](<https://github.com/Kyaolp/kipp-students/blob/7be938d8fcc8e033b28728a45fa906cea8df2f01/portfolio/UAS/03-showcase.qmd>); [DOC-27-04](<https://github.com/Kyaolp/kipp-students/blob/7be938d8fcc8e033b28728a45fa906cea8df2f01/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-27-05](<https://github.com/Kyaolp/kipp-students/blob/7be938d8fcc8e033b28728a45fa906cea8df2f01/portfolio/UAS/index.qmd>); [PR-28](<https://github.com/azral1962/kipp-triune-academic-commons/pull/28/files>); [PR-35](<https://github.com/azral1962/kipp-triune-academic-commons/pull/35/files>); [KOM-35-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/35#pullrequestreview-6210121938>); [KOM-35-8](<https://github.com/azral1962/kipp-triune-academic-commons/pull/35#pullrequestreview-6215103881>).
+
+### 18225069 — Winda Naila Nur Aisyah {#uas-18225069}
+
+**Artefak tematik:** C-L01: penilai kedua, keputusan/etika dan koordinasi; pembuka PR52–54 bukan penulis tunggal.
+
+**Learning path:** LP01: penyusun bersama Rosianna menurut kredit. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 3 | 4 | 4 | 4 | 3 | 3,60 |
+| slide | 3 | 4 | 4 | 4 | 3 | 3,60 |
+| Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
+
+**paper:** [Bukti](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UAS/paper.qmd>). Target sumber belajar reusable; Bayes dan pre3→7,5, gain0,64; CTA coba/perbaiki belum seoperasional langkah berwaktu.
+
+**slide:** [Bukti](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UAS/slides.qmd>). AlurTAIDA dan hasil/batas jelas, notes ajak soal tanpaAI; langkah awal belum waktu/output sejelas target.
+
+**K1 Kesesuaian audiens dan tujuan:** Kebutuhan belajar mandiri tanpa paham semu terhubung uji
+
+**K2 Makna, struktur dan bukti:** Membedakan peningkatan skor dengan kemandirian peserta
+
+**K4 Mendengarkan, dialog dan adaptasi:** Tanggapan/revisi refleksi dan usulan latihan kritik AI tercatat
+
+**K5 Partisipasi dan tindak lanjut:** Mengoordinasikan review dan bahan showcase dengan tugas spesifik
+
+**K6 Akuntabilitas komunikasi:** Mengakui S4 belum penuh dan keterbatasan empat peserta
+
+**Bukti kontribusi:** [DOC-28-01](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-28-02](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-28-03](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UAS/03-showcase.qmd>); [DOC-28-04](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-28-05](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UAS/index.qmd>); [PR-61](<https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files>); [PR-63](<https://github.com/azral1962/kipp-triune-academic-commons/pull/63/files>); [PR-71](<https://github.com/azral1962/kipp-triune-academic-commons/pull/71/files>); [PR-54](<https://github.com/azral1962/kipp-triune-academic-commons/pull/54/files>); [PR-53](<https://github.com/azral1962/kipp-triune-academic-commons/pull/53/files>); [PR-52](<https://github.com/azral1962/kipp-triune-academic-commons/pull/52/files>); [KOM-61-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/61#issuecomment-7469131490>).
+
+### 18225071 — Michelle Nataneilla {#uas-18225071}
+
+**Artefak tematik:** P-W01: pengembangan prompt; review awal P-W02.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 3 | 3 | 4 | 3 | 3 | 3,20 |
+| slide | 4 | 4 | 4 | 3 | 3 | 3,60 |
+| Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
+
+**paper:** [Bukti](<https://github.com/minei114/kipp-students/blob/a84b9c3546444232797c9359077934ecfb34affc/portfolio/UAS/paper_topic3.qmd>). PW01/CW01 dan9temuan; panduan15–30menit, cakupan seluruh draf luas; target pembaca belum spesifik.
+
+**slide:** [Bukti](<https://github.com/minei114/kipp-students/blob/main/portfolio/UAS/slide_topic3.pdf>). PDF tambahan: target800–1500kata, contoh102→50 dan9kesalahan; batas uji luarbelum; quickstart15menit cakupan luas.
+
+**K1 Kesesuaian audiens dan tujuan:** Prompt menargetkan kebutuhan outline dari pertanyaan penelitian
+
+**K2 Makna, struktur dan bukti:** Aturan klarifikasi/outline/sitasi dan log versi terstruktur
+
+**K4 Mendengarkan, dialog dan adaptasi:** Masukan Davindra mengubah V2 dan review Michelle mengubah rubrik P-W02
+
+**K5 Partisipasi dan tindak lanjut:** Tindak lanjut dokumentasi/indikator dapat dilaksanakan
+
+**K6 Akuntabilitas komunikasi:** Pengujian dan AI diungkapkan, bukti efektivitas eksternal belum cukup
+
+**Bukti kontribusi:** [DOC-29-01](<https://github.com/minei114/kipp-students/blob/a84b9c3546444232797c9359077934ecfb34affc/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-29-02](<https://github.com/minei114/kipp-students/blob/a84b9c3546444232797c9359077934ecfb34affc/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-29-03](<https://github.com/minei114/kipp-students/blob/a84b9c3546444232797c9359077934ecfb34affc/portfolio/UAS/03-showcase.qmd>); [DOC-29-04](<https://github.com/minei114/kipp-students/blob/a84b9c3546444232797c9359077934ecfb34affc/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-29-05](<https://github.com/minei114/kipp-students/blob/a84b9c3546444232797c9359077934ecfb34affc/portfolio/UAS/index.qmd>); [PR-15](<https://github.com/azral1962/kipp-triune-academic-commons/pull/15/files>); [PR-37](<https://github.com/azral1962/kipp-triune-academic-commons/pull/37/files>).
+
+### 18225075 — Davindra Rasya Nugroho {#uas-18225075}
+
+**Artefak tematik:** P-W02: penulis V1–V3 dan sembilan uji internal.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 3 | 3 | 4 | 4 | 3 | 3,40 |
+| slide | 3 | 3 | 4 | 4 | 3 | 3,40 |
+| Proyek | 3 | 4 | 3 | 3 | 4 | 3,38 |
+
+**paper:** [Bukti](<https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/Paper_TAIDA_P-W02_Davindra.pdf>). PDF tambahanPW02:24→7 pertanyaan, batas bukan efektivitas menulis; labelAudience/Intent/Design tetapi fungsi pesan jelas; CTA tanpa waktu.
+
+**slide:** [Bukti](<https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/Slide_Deck_TAIDA_P-W02_Canva.pdf>). 11slide, hasil24→7 dan rubrik draft bukan prompt dijelaskan; aksi4langkah PR37 tanpa durasi.
+
+**K1 Kesesuaian audiens dan tujuan:** Kritik membantu kepemilikan draf bukan mengambil alih penulisan
+
+**K2 Makna, struktur dan bukti:** Membedakan skenario, versi, skor dan N/A tanpa klaim efektivitas belajar
+
+**K4 Mendengarkan, dialog dan adaptasi:** Masukan Michelle di WhatsApp menghasilkan indikator dan aturan N/A
+
+**K5 Partisipasi dan tindak lanjut:** Mendokumentasikan langkah revisi dan batas review formal yang belum dilakukan
+
+**K6 Akuntabilitas komunikasi:** Menjaga hasil gagal dan menjelaskan AI serta pemeriksaan manusia
+
+**Bukti kontribusi:** [DOC-30-01](<https://github.com/davindrarn-commits/repo/blob/64c0c941a7e05876f062bf86efa1444e9c6eb1de/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-30-02](<https://github.com/davindrarn-commits/repo/blob/64c0c941a7e05876f062bf86efa1444e9c6eb1de/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-30-03](<https://github.com/davindrarn-commits/repo/blob/64c0c941a7e05876f062bf86efa1444e9c6eb1de/portfolio/UAS/03-showcase.qmd>); [DOC-30-04](<https://github.com/davindrarn-commits/repo/blob/64c0c941a7e05876f062bf86efa1444e9c6eb1de/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-30-05](<https://github.com/davindrarn-commits/repo/blob/64c0c941a7e05876f062bf86efa1444e9c6eb1de/portfolio/UAS/index.qmd>); [PR-37](<https://github.com/azral1962/kipp-triune-academic-commons/pull/37/files>).
+
+### 18225077 — Aqila Zahra Athaya {#uas-18225077}
+
+**Artefak tematik:** P-P02: penulis v0.1–0.3, uji dan review P-P01.
+
+**Learning path:** Tidak ada penulisan LP langsung; usulan penyelarasan tahap D. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 4 | 4 |
+| slide | 4 | 4 | 4 | 4 | 3 | 3,80 |
+| Proyek | 3 | 4 | 4 | 3 | 4 | 3,62 |
+
+**paper:** [Bukti](<https://github.com/qilooooow/kipp-students/blob/50147c76df2a09aef1a8945810eff38765a204ea/portfolio/UAS/paper-taida-p-p02.qmd>). Target≥3alternatif, batasAI, uji lintasmodel dan revisi; CTAmulai satu akar, skor sendiri dan Issue51.
+
+**slide:** [Bukti](<https://github.com/qilooooow/kipp-students/blob/50147c76df2a09aef1a8945810eff38765a204ea/portfolio/UAS/slide-p-p02.qmd>). Target30menit, bukti40/40 dibatasi; judul15menit dengan notes15–30 perlu konsisten.
+
+**K1 Kesesuaian audiens dan tujuan:** Penguji U07 dan kebutuhan keputusan milik pengguna mengarahkan prompt
+
+**K2 Makna, struktur dan bukti:** Kriteria V1–V7, sensitivitas dan batas penilaian AI terperinci
+
+**K4 Mendengarkan, dialog dan adaptasi:** Mengelola masukan bobot negatif/akar penyebab hilang dan klarifikasi status data
+
+**K5 Partisipasi dan tindak lanjut:** v0.3 mengatur Learn berbeda dan persetujuan bobot sebelum skor
+
+**K6 Akuntabilitas komunikasi:** Menyimpan kegagalan v0.1 dan membedakan data asli dari paket pilihan uji
+
+**Bukti kontribusi:** [DOC-31-01](<https://github.com/qilooooow/kipp-students/blob/50147c76df2a09aef1a8945810eff38765a204ea/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-31-02](<https://github.com/qilooooow/kipp-students/blob/50147c76df2a09aef1a8945810eff38765a204ea/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-31-03](<https://github.com/qilooooow/kipp-students/blob/50147c76df2a09aef1a8945810eff38765a204ea/portfolio/UAS/03-showcase.qmd>); [DOC-31-04](<https://github.com/qilooooow/kipp-students/blob/50147c76df2a09aef1a8945810eff38765a204ea/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-31-05](<https://github.com/qilooooow/kipp-students/blob/50147c76df2a09aef1a8945810eff38765a204ea/portfolio/UAS/index.qmd>); [PR-28](<https://github.com/azral1962/kipp-triune-academic-commons/pull/28/files>); [PR-30](<https://github.com/azral1962/kipp-triune-academic-commons/pull/30/files>); [PR-6](<https://github.com/azral1962/kipp-triune-academic-commons/pull/6/files>); [KOM-28-4](<https://github.com/azral1962/kipp-triune-academic-commons/pull/28#issuecomment-7459497608>); [KOM-30-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/30#pullrequestreview-6209726199>); [KOM-30-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/30#pullrequestreview-6211371175>).
+
+### 18225081 — Owen Reyhan Martua Pasaribu {#uas-18225081}
+
+**Artefak tematik:** S-P02: penulis, hitung ulang; review S-P01.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 4 | 4 |
+| slide | 4 | 4 | 4 | 4 | 3 | 3,80 |
+| Proyek | 3 | 4 | 3 | 3 | 4 | 3,38 |
+
+**paper:** [Bukti](<https://github.com/Owen2907/kipp-students/blob/a20e2a0ba8a4fbc31ac06f61386324be7a97ede1/portfolio/UAS/paper-taida-s-p02.qmd>). Targetmatriks/sensitivitas60menit, ajakan subset15–30menit; temuan0,06 dan pengguna sasaran belum diuji dinyatakan.
+
+**slide:** [Bukti](<https://github.com/Owen2907/kipp-students/blob/a20e2a0ba8a4fbc31ac06f61386324be7a97ede1/portfolio/UAS/slide-s-p02.qmd>). Target hasil dan matriks jelas, batasU06; judul15menit kurang selaras cakupan perhitungan dan paper15–30.
+
+**K1 Kesesuaian audiens dan tujuan:** Tutorial mendukung pemula memilih dengan kriteria milik sendiri
+
+**K2 Makna, struktur dan bukti:** Total berbobot, sensitivitas dan titik impas dijelaskan dan diuji ulang reviewer
+
+**K4 Mendengarkan, dialog dan adaptasi:** Menanggapi Agastya dan mengecek koreksi Sabrina sebelum approve
+
+**K5 Partisipasi dan tindak lanjut:** Menghubungkan serah-terima kasus dan rencana uji pengguna
+
+**K6 Akuntabilitas komunikasi:** Jujur uji U06 belum dilakukan dan membedakan reviewer dari penguji masalah sendiri
+
+**Bukti kontribusi:** [DOC-32-01](<https://github.com/Owen2907/kipp-students/blob/a20e2a0ba8a4fbc31ac06f61386324be7a97ede1/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-32-02](<https://github.com/Owen2907/kipp-students/blob/a20e2a0ba8a4fbc31ac06f61386324be7a97ede1/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-32-03](<https://github.com/Owen2907/kipp-students/blob/a20e2a0ba8a4fbc31ac06f61386324be7a97ede1/portfolio/UAS/03-showcase.qmd>); [DOC-32-04](<https://github.com/Owen2907/kipp-students/blob/a20e2a0ba8a4fbc31ac06f61386324be7a97ede1/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-32-05](<https://github.com/Owen2907/kipp-students/blob/a20e2a0ba8a4fbc31ac06f61386324be7a97ede1/portfolio/UAS/index.qmd>); [PR-28](<https://github.com/azral1962/kipp-triune-academic-commons/pull/28/files>); [PR-31](<https://github.com/azral1962/kipp-triune-academic-commons/pull/31/files>); [KOM-28-5](<https://github.com/azral1962/kipp-triune-academic-commons/pull/28#issuecomment-7459898569>); [KOM-31-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/31#pullrequestreview-6210327734>); [KOM-31-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/31#issuecomment-7470171018>).
+
+### 18225085 — Muhammad Faisal Ramadhan {#uas-18225085}
+
+**Artefak tematik:** C-C01: ruang integrasi Tim08 dan review S-C01.
+
+**Learning path:** Tidak ada penulisan LP langsung; kasus mendukung LP04. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | BT | BT | BT | BT | BT | BT |
+| slide | BT | BT | BT | BT | BT | BT |
+| Proyek | 3 | 3 | 4 | 3 | 3 | 3,25 |
+
+**paper:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**slide:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**K1 Kesesuaian audiens dan tujuan:** Kasus ditujukan mahasiswa lintas prodi belajar verifikasi analisis
+
+**K2 Makna, struktur dan bukti:** Menghubungkan notebook, dataset dan keterbatasan kausal
+
+**K4 Mendengarkan, dialog dan adaptasi:** Mengklarifikasi temuan review yang membaca baris terhapus dan menjelaskan validator hanya struktural
+
+**K5 Partisipasi dan tindak lanjut:** Memisahkan ruang kerja agar integrasi dua tim tidak konflik
+
+**K6 Akuntabilitas komunikasi:** Menyatakan batas reproduksi dan referensi, status register perlu diselaraskan
+
+**Bukti kontribusi:** [PR-21](<https://github.com/azral1962/kipp-triune-academic-commons/pull/21/files>); [PR-18](<https://github.com/azral1962/kipp-triune-academic-commons/pull/18/files>); [KOM-21-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/21#issuecomment-7457127050>); [KOM-18-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/18#pullrequestreview-6203059263>); [KOM-18-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/18#pullrequestreview-6210446434>); [KOM-18-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/18#pullrequestreview-6210447161>).
+
+### 18225087 — Muhammad Nabil Aizar Ramadhan {#uas-18225087}
+
+**Artefak tematik:** P-C01: penulis, dua skenario dan revisi.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 3 | 3,80 |
+| slide | 4 | 4 | 4 | 4 | 3 | 3,80 |
+| Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
+
+**paper:** [Bukti](<https://github.com/mnabilaizar/kipp-students/blob/e61b11f893a1c6aefd2cf95106ddad7e857fc15c/portfolio/UAS/paper-p-c01.qmd>). Prompt6komponen dan98→142; batas dataset/stoprule; aksi adopsi perlu memperjelas langkah awal dan waktu.
+
+**slide:** [Bukti](<https://github.com/mnabilaizar/kipp-students/blob/e61b11f893a1c6aefd2cf95106ddad7e857fc15c/portfolio/UAS/slides-p-c01.qmd>). Target, kegagalan senyap, snippet dan batas; tiga langkah adopsi konkret tanpa durasi/balikhasil.
+
+**K1 Kesesuaian audiens dan tujuan:** Menargetkan pemula yang menyalin kode tanpa memeriksa domain
+
+**K2 Makna, struktur dan bukti:** Enam komponen prompt dan log jebakan IPK terhubung data sintetis
+
+**K4 Mendengarkan, dialog dan adaptasi:** Saran Eka menghasilkan snippet output yang dapat diamati
+
+**K5 Partisipasi dan tindak lanjut:** Revisi constraint dan kriteria verifikasi memberi tindakan konkret
+
+**K6 Akuntabilitas komunikasi:** Menyatakan AI/data sintetis dan validasi manusia, uji belajar eksternal terbatas
+
+**Bukti kontribusi:** [DOC-34-01](<https://github.com/mnabilaizar/kipp-students/blob/e61b11f893a1c6aefd2cf95106ddad7e857fc15c/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-34-02](<https://github.com/mnabilaizar/kipp-students/blob/e61b11f893a1c6aefd2cf95106ddad7e857fc15c/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-34-03](<https://github.com/mnabilaizar/kipp-students/blob/e61b11f893a1c6aefd2cf95106ddad7e857fc15c/portfolio/UAS/03-showcase.qmd>); [DOC-34-04](<https://github.com/mnabilaizar/kipp-students/blob/e61b11f893a1c6aefd2cf95106ddad7e857fc15c/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-34-05](<https://github.com/mnabilaizar/kipp-students/blob/e61b11f893a1c6aefd2cf95106ddad7e857fc15c/portfolio/UAS/index.qmd>); [PR-20](<https://github.com/azral1962/kipp-triune-academic-commons/pull/20/files>).
+
+### 18225091 — Muhammad Orkhan {#uas-18225091}
+
+**Artefak tematik:** K-L02: penulis di PR53 dan review K-L01.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 4 | 4 |
+| slide | 4 | 4 | 4 | 4 | 4 | 4 |
+| Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
+
+**paper:** [Bukti](<https://github.com/vescentongit/kipp-students/blob/24b302c7420d784f5801ffe63f6817676d5d0e19/portfolio/UAS/paper.qmd>). Pembaruan UAS dosen, 13 Desember 2026. Target: keluaran menjelaskan arah kondisi/penyebut tanpa AI operasional. Attention: kontras sensitivitas 90% dan peluang setelah tes positif. Interest: hubungan keyakinan, alasan dan hasil serta contoh Bayes. Desire: contoh 8/26 dan hasil bersama 3 ke 7,5/10 dengan batas efek modul belum terpisah. Action: protokol 15 menit, keluaran tabel/koreksi dan jalur diskusi. Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim. Blob 03f17dbb75933748ab577e65515de2cc06605aef
+
+**slide:** [Bukti](<https://github.com/vescentongit/kipp-students/blob/24b302c7420d784f5801ffe63f6817676d5d0e19/portfolio/UAS/slides.qmd>). Pembaruan UAS dosen, 13 Desember 2026. Target: pemula, tujuan lima menit dan keluaran alasan/penyebut. Attention: 80% vs 30,77% dan tabel 2×2 konkret. Interest: alternatif penyebut 8/10,8/100,8/26 terhubung dengan miskonsepsi. Desire: dua dari empat pengguna, kegagalan kritik chatbot dan batas atribusi dampak. Action: latihan 15 menit mengubah prevalensi serta memeriksa koreksi 50%. Blob 3ca10b32b595aa9184e50a71f7588f2711cf190d
+
+**K1 Kesesuaian audiens dan tujuan:** Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim.
+
+**K2 Makna, struktur dan bukti:** Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim.
+
+**K4 Mendengarkan, dialog dan adaptasi:** Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim.
+
+**K5 Partisipasi dan tindak lanjut:** Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim.
+
+**K6 Akuntabilitas komunikasi:** Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim.
+
+**Bukti kontribusi:** [DOC-35-01](<https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-35-02](<https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-35-03](<https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UAS/03-showcase.qmd>); [DOC-35-04](<https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-35-05](<https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UAS/index.qmd>); [PR-53](<https://github.com/azral1962/kipp-triune-academic-commons/pull/53/files>); [PR-23](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23/files>); [KOM-23-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4817041339>); [KOM-23-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#pullrequestreview-6211025180>); [KOM-23-5](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#pullrequestreview-6214436378>); [KOM-23-6](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4819898990>); [KOM-23-7](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4819898994>); [KOM-23-8](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4819898996>).
+
+### 18225093 — Agastya Tristan Dhaniswara {#uas-18225093}
+
+**Artefak tematik:** S-L01: penulis dan revisi; review K-P02/S-P02.
+
+**Learning path:** Tidak ada penulisan LP langsung; tutorial dipakai LP01. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 3 | 4 | 4 | 4 | 4 | 3,80 |
+| slide | 3 | 4 | 4 | 4 | 3 | 3,60 |
+| Proyek | 3 | 4 | 3 | 3 | 4 | 3,38 |
+
+**paper:** [Bukti](<https://github.com/AgastyaTristan/kipp-students/blob/942f29f182f7920b6416c2fbedef5e84335a3f00/portfolio/UAS/paper-taida.qmd>). T digantiTrust tetapi target mahasiswa dan kompetensi tetap hadir; tabel1000orang, kelemahan tutor, latihan berjejak.
+
+**slide:** [Bukti](<https://github.com/AgastyaTristan/kipp-students/blob/942f29f182f7920b6416c2fbedef5e84335a3f00/portfolio/UAS/slides-taida.qmd>). Trust bukanTarget namun mahasiswa tujuan jelas;18slide≈14menit tidak sesuai lima menit, Action harus dipadatkan.
+
+**K1 Kesesuaian audiens dan tujuan:** Empat peserta dan review menunjukkan kebutuhan langkah cek AI eksplisit
+
+**K2 Makna, struktur dan bukti:** Transkrip14giliran dan angka Bayes diperiksa, gain dibatasi
+
+**K4 Mendengarkan, dialog dan adaptasi:** Tiga komentar Maura mengubah troubleshooting dan pemeriksaan jawaban
+
+**K5 Partisipasi dan tindak lanjut:** Menguji ulang hitungan spreadsheet rekan dan memberi dua langkah perbaikan
+
+**K6 Akuntabilitas komunikasi:** Menyatakan hasil S4 tetap rendah, tidak menyamakan kenaikan skor dengan mandiri
+
+**Bukti kontribusi:** [DOC-36-01](<https://github.com/AgastyaTristan/kipp-students/blob/942f29f182f7920b6416c2fbedef5e84335a3f00/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-36-02](<https://github.com/AgastyaTristan/kipp-students/blob/942f29f182f7920b6416c2fbedef5e84335a3f00/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-36-03](<https://github.com/AgastyaTristan/kipp-students/blob/942f29f182f7920b6416c2fbedef5e84335a3f00/portfolio/UAS/03-showcase.qmd>); [DOC-36-04](<https://github.com/AgastyaTristan/kipp-students/blob/942f29f182f7920b6416c2fbedef5e84335a3f00/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-36-05](<https://github.com/AgastyaTristan/kipp-students/blob/942f29f182f7920b6416c2fbedef5e84335a3f00/portfolio/UAS/index.qmd>); [PR-46](<https://github.com/azral1962/kipp-triune-academic-commons/pull/46/files>); [PR-28](<https://github.com/azral1962/kipp-triune-academic-commons/pull/28/files>); [PR-61](<https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files>); [KOM-46-8](<https://github.com/azral1962/kipp-triune-academic-commons/pull/46#discussion_r4818135908>); [KOM-46-10](<https://github.com/azral1962/kipp-triune-academic-commons/pull/46#discussion_r4818136358>); [KOM-28-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/28#pullrequestreview-6210427684>).
+
+### 18225095 — Tirta Wening Putri Harsono {#uas-18225095}
+
+**Artefak tematik:** C-L01: pilot FormA, perekrutan/persetujuan dan fasilitasi; review P-R01 tercatat.
+
+**Learning path:** Tidak ada penulisan LP langsung; pilot mendukung LP01. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | BT | BT | BT | BT | BT | BT |
+| slide | BT | BT | BT | BT | BT | BT |
+| Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
+
+**paper:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**slide:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**K1 Kesesuaian audiens dan tujuan:** Merekrut peserta belum belajar probstat dan meminta persetujuan
+
+**K2 Makna, struktur dan bukti:** Catatan pilot mengidentifikasi soal/durasi yang perlu disesuaikan
+
+**K4 Mendengarkan, dialog dan adaptasi:** Masukan peserta pada soal dan waktu disampaikan untuk perbaikan
+
+**K5 Partisipasi dan tindak lanjut:** Fasilitasi sesi dan perbaikan instrumen teratribusi dalam kasus
+
+**K6 Akuntabilitas komunikasi:** Kredit dan refleksi ada, catatan individual/transkrip penuh belum tersedia
+
+**Bukti kontribusi:** [DOC-37-01](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-37-02](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-37-03](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UAS/03-showcase.qmd>); [DOC-37-04](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-37-05](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UAS/index.qmd>); [PR-61](<https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files>); [PR-71](<https://github.com/azral1962/kipp-triune-academic-commons/pull/71/files>); [PR-12](<https://github.com/azral1962/kipp-triune-academic-commons/pull/12/files>).
+
+### 18225097 — Fayza Kamilia {#uas-18225097}
+
+**Artefak tematik:** S-V02: penulis, dua uji pengguna, review K-V01/S-V01.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 4 | 4 |
+| slide | 4 | 4 | 4 | 4 | 4 | 4 |
+| Proyek | 4 | 4 | 4 | 3 | 4 | 3,81 |
+
+**paper:** [Bukti](<https://github.com/g7zel/kipp-students/blob/77a812acb0bf66ee64a019610cd2ab3346565e59/portfolio/UAS/paper-taida-murni.qmd>). Pembaruan UAS dosen, 13 Desember 2026. Target: mahasiswa S1 pengguna AI; tiga keluaran terukur, satu tugas minggu ini dan penjelasan ulang besok tanpa catatan. Attention: kontras latihan +48% dan ujian tanpa AI -17% disertai populasi, konteks dan sumber, bukan sekadar slogan. Interest: contoh perintah jawaban jadi dibanding petunjuk, mekanisme retrieval/umpan balik serta alternatif tutor dan batas studi dijelaskan. Desire: tabel koreksi dua arah, keputusan saran AI, dua penguji dan kegagalan durasi; biaya 10–15 menit dan batas generalisasi dipisahkan dari bukti hasil belajar. Action: empat langkah, pemicu minggu ini, catatan terima/tolak, penjelasan 2–3 menit besok serta tabel hasil dan jalur komentar PR #26. Proyek tertulis [4,4,4,3,4]. P1=4: prasyarat, keluaran dan durasi untuk pengguna S1 operasional serta disesuaikan sesudah masukan. P2=4: tutorial sembilan langkah, contoh sumber, koreksi makna dan batas dua pengguna jelas. P3 naik 3 ke 4: reviewer menyoroti estimasi dan rubrik, Fayza menjawab rinci, merevisi menjadi 25 menit/indikator terukur lalu meminta pemeriksaan ulang; komentar persetujuan terverifikasi. Masukan pengguna tentang PDF terbuka dan kesalahan paper ditindaklanjuti. P4=3 dipertahankan: hasil, langkah dan tindak lanjut jelas; belum ada bukti kuat pengelolaan kepentingan berbeda menjadi keputusan bersama yang ditinjau ulang. P5=4: mengoreksi empat pergeseran kata AI, menjelaskan keputusan terima/tolak dan keterbatasan uji. Instruksi tutorial masih mewajibkan satu penolakan AI tanpa syarat; ini dicatat sebagai batas. Tidak mengklaim kontribusi K-V02/P-V02 milik rekan atau seluruh learning path sebagai karya pribadi. Blob 0f5357f949b7d3a5df205ad2ab2446ac0cbbabb6
+
+**slide:** [Bukti](<https://github.com/g7zel/kipp-students/blob/77a812acb0bf66ee64a019610cd2ab3346565e59/portfolio/UAS/slides-ai-belajar.qmd>). Pembaruan UAS dosen, 13 Desember 2026. Target: audiens S1, satu tugas minggu ini dan pemeriksaan esok hari sejalan dengan ajakan akhir. Attention: kontras AI biasa/tutor dengan angka, sumber dan batas satu sekolah membuat persoalan dapat diperiksa. Interest: data retrieval, contoh kebiasaan dan catatan pembicara menghubungkan usaha mandiri dengan penggunaan AI sebagai pemeriksa. Desire: koreksi dua arah pada S-V02, durasi penguji 7 menit ke 4:55, biaya dan batas dua penguji dinyatakan; uji tutorial dibedakan dari uji hasil belajar. Action: pilih tugas, 10–15 menit mandiri, cek saran ke sumber, jelaskan 2–3 menit besok dan catat hasil; jalur masukan PR tersedia. Blob 67ee4fb0bff4b9f1e13f385062122f76c83b1bbd
+
+**Bukti proyek pemeriksaan ulang:** [Bukti 1](<https://github.com/g7zel/kipp-students/blob/77a812acb0bf66ee64a019610cd2ab3346565e59/portfolio/UAS/01-penugasan-kontribusi.qmd>); [Bukti 2](<https://github.com/g7zel/kipp-students/blob/77a812acb0bf66ee64a019610cd2ab3346565e59/portfolio/UAS/02-review-dan-uji.qmd>); [Bukti 3](<https://github.com/g7zel/kipp-students/blob/77a812acb0bf66ee64a019610cd2ab3346565e59/portfolio/UAS/03-showcase.qmd>); [Bukti 4](<https://github.com/g7zel/kipp-students/blob/77a812acb0bf66ee64a019610cd2ab3346565e59/portfolio/UAS/04-refleksi-individual.qmd>); [Bukti 5](<https://github.com/athus1104/kipp-triune-academic-commons/blob/030a8efa2bbb651c373d9089c485af0d801cf9ed/topics/05-visualization-presentation/02-skills/05-02-02-s-v02.qmd>); [Bukti 6](<https://github.com/azral1962/kipp-triune-academic-commons/pull/26#issuecomment-7455199026>); [Bukti 7](<https://github.com/azral1962/kipp-triune-academic-commons/pull/26#issuecomment-7455247980>).
+
+**K1 Kesesuaian audiens dan tujuan:** Proyek tertulis [4,4,4,3,4]. P1=4: prasyarat, keluaran dan durasi untuk pengguna S1 operasional serta disesuaikan sesudah masukan. P2=4: tutorial sembilan langkah, contoh sumber, koreksi makna dan batas dua pengguna jelas. P3 naik 3 ke 4: reviewer menyoroti estimasi dan rubrik, Fayza menjawab rinci, merevisi menjadi 25 menit/indikator terukur lalu meminta pemeriksaan ulang; komentar persetujuan terverifikasi. Masukan pengguna tentang PDF terbuka dan kesalahan paper ditindaklanjuti. P4=3 dipertahankan: hasil, langkah dan tindak lanjut jelas; belum ada bukti kuat pengelolaan kepentingan berbeda menjadi keputusan bersama yang ditinjau ulang. P5=4: mengoreksi empat pergeseran kata AI, menjelaskan keputusan terima/tolak dan keterbatasan uji. Instruksi tutorial masih mewajibkan satu penolakan AI tanpa syarat; ini dicatat sebagai batas. Tidak mengklaim kontribusi K-V02/P-V02 milik rekan atau seluruh learning path sebagai karya pribadi.
+
+**K2 Makna, struktur dan bukti:** Proyek tertulis [4,4,4,3,4]. P1=4: prasyarat, keluaran dan durasi untuk pengguna S1 operasional serta disesuaikan sesudah masukan. P2=4: tutorial sembilan langkah, contoh sumber, koreksi makna dan batas dua pengguna jelas. P3 naik 3 ke 4: reviewer menyoroti estimasi dan rubrik, Fayza menjawab rinci, merevisi menjadi 25 menit/indikator terukur lalu meminta pemeriksaan ulang; komentar persetujuan terverifikasi. Masukan pengguna tentang PDF terbuka dan kesalahan paper ditindaklanjuti. P4=3 dipertahankan: hasil, langkah dan tindak lanjut jelas; belum ada bukti kuat pengelolaan kepentingan berbeda menjadi keputusan bersama yang ditinjau ulang. P5=4: mengoreksi empat pergeseran kata AI, menjelaskan keputusan terima/tolak dan keterbatasan uji. Instruksi tutorial masih mewajibkan satu penolakan AI tanpa syarat; ini dicatat sebagai batas. Tidak mengklaim kontribusi K-V02/P-V02 milik rekan atau seluruh learning path sebagai karya pribadi.
+
+**K4 Mendengarkan, dialog dan adaptasi:** Proyek tertulis [4,4,4,3,4]. P1=4: prasyarat, keluaran dan durasi untuk pengguna S1 operasional serta disesuaikan sesudah masukan. P2=4: tutorial sembilan langkah, contoh sumber, koreksi makna dan batas dua pengguna jelas. P3 naik 3 ke 4: reviewer menyoroti estimasi dan rubrik, Fayza menjawab rinci, merevisi menjadi 25 menit/indikator terukur lalu meminta pemeriksaan ulang; komentar persetujuan terverifikasi. Masukan pengguna tentang PDF terbuka dan kesalahan paper ditindaklanjuti. P4=3 dipertahankan: hasil, langkah dan tindak lanjut jelas; belum ada bukti kuat pengelolaan kepentingan berbeda menjadi keputusan bersama yang ditinjau ulang. P5=4: mengoreksi empat pergeseran kata AI, menjelaskan keputusan terima/tolak dan keterbatasan uji. Instruksi tutorial masih mewajibkan satu penolakan AI tanpa syarat; ini dicatat sebagai batas. Tidak mengklaim kontribusi K-V02/P-V02 milik rekan atau seluruh learning path sebagai karya pribadi.
+
+**K5 Partisipasi dan tindak lanjut:** Proyek tertulis [4,4,4,3,4]. P1=4: prasyarat, keluaran dan durasi untuk pengguna S1 operasional serta disesuaikan sesudah masukan. P2=4: tutorial sembilan langkah, contoh sumber, koreksi makna dan batas dua pengguna jelas. P3 naik 3 ke 4: reviewer menyoroti estimasi dan rubrik, Fayza menjawab rinci, merevisi menjadi 25 menit/indikator terukur lalu meminta pemeriksaan ulang; komentar persetujuan terverifikasi. Masukan pengguna tentang PDF terbuka dan kesalahan paper ditindaklanjuti. P4=3 dipertahankan: hasil, langkah dan tindak lanjut jelas; belum ada bukti kuat pengelolaan kepentingan berbeda menjadi keputusan bersama yang ditinjau ulang. P5=4: mengoreksi empat pergeseran kata AI, menjelaskan keputusan terima/tolak dan keterbatasan uji. Instruksi tutorial masih mewajibkan satu penolakan AI tanpa syarat; ini dicatat sebagai batas. Tidak mengklaim kontribusi K-V02/P-V02 milik rekan atau seluruh learning path sebagai karya pribadi.
+
+**K6 Akuntabilitas komunikasi:** Proyek tertulis [4,4,4,3,4]. P1=4: prasyarat, keluaran dan durasi untuk pengguna S1 operasional serta disesuaikan sesudah masukan. P2=4: tutorial sembilan langkah, contoh sumber, koreksi makna dan batas dua pengguna jelas. P3 naik 3 ke 4: reviewer menyoroti estimasi dan rubrik, Fayza menjawab rinci, merevisi menjadi 25 menit/indikator terukur lalu meminta pemeriksaan ulang; komentar persetujuan terverifikasi. Masukan pengguna tentang PDF terbuka dan kesalahan paper ditindaklanjuti. P4=3 dipertahankan: hasil, langkah dan tindak lanjut jelas; belum ada bukti kuat pengelolaan kepentingan berbeda menjadi keputusan bersama yang ditinjau ulang. P5=4: mengoreksi empat pergeseran kata AI, menjelaskan keputusan terima/tolak dan keterbatasan uji. Instruksi tutorial masih mewajibkan satu penolakan AI tanpa syarat; ini dicatat sebagai batas. Tidak mengklaim kontribusi K-V02/P-V02 milik rekan atau seluruh learning path sebagai karya pribadi.
+
+**Bukti kontribusi:** [DOC-38-01](<https://github.com/g7zel/kipp-students/blob/be7e22a75578df4f550281eec8fa5b3fe2af5cf3/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-38-02](<https://github.com/g7zel/kipp-students/blob/be7e22a75578df4f550281eec8fa5b3fe2af5cf3/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-38-03](<https://github.com/g7zel/kipp-students/blob/be7e22a75578df4f550281eec8fa5b3fe2af5cf3/portfolio/UAS/03-showcase.qmd>); [DOC-38-04](<https://github.com/g7zel/kipp-students/blob/be7e22a75578df4f550281eec8fa5b3fe2af5cf3/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-38-05](<https://github.com/g7zel/kipp-students/blob/be7e22a75578df4f550281eec8fa5b3fe2af5cf3/portfolio/UAS/index.qmd>); [PR-26](<https://github.com/azral1962/kipp-triune-academic-commons/pull/26/files>); [PR-25](<https://github.com/azral1962/kipp-triune-academic-commons/pull/25/files>); [PR-27](<https://github.com/azral1962/kipp-triune-academic-commons/pull/27/files>); [KOM-26-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/26#issuecomment-7455199026>); [KOM-25-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/25#pullrequestreview-6210687392>); [KOM-27-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/27#pullrequestreview-6209550377>).
+
+### 18225099 — Lana Dzakira Cahyadi {#uas-18225099}
+
+**Artefak tematik:** C-V01: tugas Lana masih TODO pada sumber yang diperiksa.
+
+**Learning path:** Tidak ada kontribusi langsung terverifikasi. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | BT | BT | BT | BT | BT | BT |
+| slide | BT | BT | BT | BT | BT | BT |
+| Proyek | BT | BT | BT | BT | BT | BT |
+
+**paper:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**slide:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**K1 Kesesuaian audiens dan tujuan:** Bukti individual belum cukup
+
+**K2 Makna, struktur dan bukti:** Nama/peran saja tidak membuktikan pelaksanaan
+
+**K4 Mendengarkan, dialog dan adaptasi:** Tidak ditemukan dialog/revisi individual
+
+**K5 Partisipasi dan tindak lanjut:** Tugas yang direncanakan belum menjadi bukti tindakan
+
+**K6 Akuntabilitas komunikasi:** Tidak ada dasar skor kemampuan, BT bukan nol
+
+**Bukti kontribusi:** [PR-9](<https://github.com/azral1962/kipp-triune-academic-commons/pull/9/files>).
+
+### 18225101 — Natasha Aurellia {#uas-18225101}
+
+**Artefak tematik:** K-V01: penulis dan revisi; review K-C02.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 4 | 4 |
+| slide | 4 | 4 | 4 | 3 | 4 | 3,80 |
+| Proyek | 4 | 4 | 3 | 3 | 4 | 3,56 |
+
+**paper:** [Bukti](<https://github.com/snowberi/kipp-students/blob/11e13e6f64319fba8e6c26892d9749fda80cff72/portfolio/UAS/paper-taida-kv01_1.qmd>). Sumbu77 dan3,6%, tujuh prinsip, bukti pengguna dan batas; aksi satu grafik sebelumkumpul serta PR25.
+
+**slide:** [Bukti](<https://github.com/snowberi/kipp-students/blob/11e13e6f64319fba8e6c26892d9749fda80cff72/portfolio/UAS/slide-taida-kv01_2.qmd>). Audience–Intent–Design sebagai label; fungsiTAIDA tetap jelas melalui kontras grafis, uji luar dan CTA satu grafik.
+
+**K1 Kesesuaian audiens dan tujuan:** Uji pembaca mengubah judul pesan dan kejelasan visual
+
+**K2 Makna, struktur dan bukti:** Membandingkan distribusi/skala dan menimbang klaim yang tidak bersumber
+
+**K4 Mendengarkan, dialog dan adaptasi:** Masukan Fayza direspons melalui perubahan contoh dan taksonomi
+
+**K5 Partisipasi dan tindak lanjut:** Review K-C02 memberi tindak lanjut yang operasional
+
+**K6 Akuntabilitas komunikasi:** Menghapus generalisasi tanpa bukti dan membedakan data dummy dari hasil nyata
+
+**Bukti kontribusi:** [DOC-40-01](<https://github.com/snowberi/kipp-students/blob/11e13e6f64319fba8e6c26892d9749fda80cff72/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-40-02](<https://github.com/snowberi/kipp-students/blob/11e13e6f64319fba8e6c26892d9749fda80cff72/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-40-03](<https://github.com/snowberi/kipp-students/blob/11e13e6f64319fba8e6c26892d9749fda80cff72/portfolio/UAS/03-showcase.qmd>); [DOC-40-04](<https://github.com/snowberi/kipp-students/blob/11e13e6f64319fba8e6c26892d9749fda80cff72/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-40-05](<https://github.com/snowberi/kipp-students/blob/11e13e6f64319fba8e6c26892d9749fda80cff72/portfolio/UAS/index.qmd>); [PR-25](<https://github.com/azral1962/kipp-triune-academic-commons/pull/25/files>); [PR-32](<https://github.com/azral1962/kipp-triune-academic-commons/pull/32/files>); [KOM-25-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/25#issuecomment-7468121852>); [KOM-32-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/32#pullrequestreview-6210451661>).
+
+### 18225103 — Muhammad Rizqi Azhar {#uas-18225103}
+
+**Artefak tematik:** K-W02: melengkapi draf Grasella, uji U04; review K-W01.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 4 | 4 |
+| slide | 4 | 4 | 4 | 4 | 4 | 4 |
+| Proyek | 3 | 4 | 3 | 3 | 4 | 3,38 |
+
+**paper:** [Bukti](<https://github.com/Zunpen/kipp-students/blob/a8566d18a16051c38b36977eb23a34039e318706/portfolio/UAS/paper.qmd>). Target tiga kemampuan45menit; ada/akurat/cocok, ujiU04 dan batas satu orang; CTAmodul/teman.
+
+**slide:** [Bukti](<https://github.com/Zunpen/kipp-students/blob/a8566d18a16051c38b36977eb23a34039e318706/portfolio/UAS/slides.qmd>). DOIterbuka belumcocok; target dan alur protokol, bukti/batas serta aksi45menit berkanal.
+
+**K1 Kesesuaian audiens dan tujuan:** Uji pembaca protokol sitasi menargetkan kebutuhan verifikasi
+
+**K2 Makna, struktur dan bukti:** Membedakan ada-akurat-cocok dan perubahan klaim/sumber
+
+**K4 Mendengarkan, dialog dan adaptasi:** Masukan Faiq menghasilkan konsistensi keputusan dan status
+
+**K5 Partisipasi dan tindak lanjut:** Memberi koreksi rujukan K-W01 dan catatan uji yang dapat ditinjau
+
+**K6 Akuntabilitas komunikasi:** Memverifikasi rujukan, atribusi AI dan koreksi inkonsistensi di modul
+
+**Bukti kontribusi:** [DOC-41-01](<https://github.com/Zunpen/kipp-students/blob/a8566d18a16051c38b36977eb23a34039e318706/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-41-02](<https://github.com/Zunpen/kipp-students/blob/a8566d18a16051c38b36977eb23a34039e318706/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-41-03](<https://github.com/Zunpen/kipp-students/blob/a8566d18a16051c38b36977eb23a34039e318706/portfolio/UAS/03-showcase.qmd>); [DOC-41-04](<https://github.com/Zunpen/kipp-students/blob/a8566d18a16051c38b36977eb23a34039e318706/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-41-05](<https://github.com/Zunpen/kipp-students/blob/a8566d18a16051c38b36977eb23a34039e318706/portfolio/UAS/index.qmd>); [PR-41](<https://github.com/azral1962/kipp-triune-academic-commons/pull/41/files>); [PR-38](<https://github.com/azral1962/kipp-triune-academic-commons/pull/38/files>); [KOM-38-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/38#issuecomment-7455229894>).
+
+### 18225107 — Muhammad Kafka Ghaisan Yusuf {#uas-18225107}
+
+**Artefak tematik:** P-V01: prompt, wawancara R05 dan review P-C02.
+
+**Learning path:** Tidak ada penulisan LP langsung; workflow Agent tema05. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 3 | 4 | 4 | 3 | 3,60 |
+| slide | 4 | 3 | 4 | 4 | 3 | 3,60 |
+| Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
+
+**paper:** [Bukti](<https://github.com/Mkafkaa/repo/blob/main/portfolio/UAS/paper-taida-kafka.pdf>). PV01 targetakurasi danVKS,30/35 berbatas danv03belum diuji; CTA satu paper danIssue49 belum waktu.
+
+**slide:** [Bukti](<https://github.com/Mkafkaa/repo/blob/main/portfolio/UAS/slide-taida-5-menit-kafka.pdf>). Lima slide, Audience/Intent/Design namun masalah–mekanisme–bukti–aksi berfungsi; batasv03 jelas.
+
+**K1 Kesesuaian audiens dan tujuan:** Wawancara R05 serta kebutuhan visual akurat mengarahkan prompt
+
+**K2 Makna, struktur dan bukti:** Empat skenario dan penolakan visual menyesatkan terdokumentasi
+
+**K4 Mendengarkan, dialog dan adaptasi:** Menanggapi Olsen dan memberi empat saran audit P-C02
+
+**K5 Partisipasi dan tindak lanjut:** Rencana penghentian input kurang dan retest spesifik
+
+**K6 Akuntabilitas komunikasi:** Dokumentasi model/validasi akhir masih belum konsisten, tidak diberi4
+
+**Bukti kontribusi:** [DOC-42-01](<https://github.com/Mkafkaa/repo/blob/f2dd655f50331eef1fc494d5aa4a5f2fa2ed55e1/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-42-02](<https://github.com/Mkafkaa/repo/blob/f2dd655f50331eef1fc494d5aa4a5f2fa2ed55e1/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-42-03](<https://github.com/Mkafkaa/repo/blob/f2dd655f50331eef1fc494d5aa4a5f2fa2ed55e1/portfolio/UAS/03-showcase.qmd>); [DOC-42-04](<https://github.com/Mkafkaa/repo/blob/f2dd655f50331eef1fc494d5aa4a5f2fa2ed55e1/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-42-05](<https://github.com/Mkafkaa/repo/blob/f2dd655f50331eef1fc494d5aa4a5f2fa2ed55e1/portfolio/UAS/index.qmd>); [PR-45](<https://github.com/azral1962/kipp-triune-academic-commons/pull/45/files>); [PR-33](<https://github.com/azral1962/kipp-triune-academic-commons/pull/33/files>); [KOM-45-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/45#issuecomment-7470635248>); [KOM-33-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/33#pullrequestreview-6212077196>).
+
+### 18225113 — Naufal Rasya {#uas-18225113}
+
+**Artefak tematik:** K-R02: commit7251c39 akun palnopal18 dikonfirmasi portfolio.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 2 | 3 | 3 | 3 | 2 | 2,60 |
+| slide | 2 | 3 | 3 | 3 | 2 | 2,60 |
+| Proyek | 3 | 3 | BT | 2 | 2 | BT |
+
+**paper:** [Bukti](<https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/Paper.pdf>). Laporan deskriptif literatur, enam uji dan batas; sasaran perubahan belum tegas, rekomendasi belum quickstart; sumber/tautan masih diminta dilengkapi.
+
+**slide:** [Bukti](<https://github.com/NaufalRasya/kipp-students/blob/main/portfolio/UAS/Slide%20Deck%20KIPP>). 10slide deskriptif Tim04; alur5langkah danbukti, CTA berhenti rekomendasi tanpa langkah spesifik berwaktu/kanal.
+
+**K1 Kesesuaian audiens dan tujuan:** Strategi kata kunci/database sesuai kebutuhan pencari literatur
+
+**K2 Makna, struktur dan bukti:** Struktur materi dan contoh validasi sumber ada
+
+**K4 Mendengarkan, dialog dan adaptasi:** Belum ada interaksi adaptif individual yang cukup
+
+**K5 Partisipasi dan tindak lanjut:** Langkah pencarian operasional tetapi tindak lanjut review/uji belum ada
+
+**K6 Akuntabilitas komunikasi:** Deklarasi masih meminta penulis memeriksa sumber dan quality gate belum terisi
+
+**Bukti kontribusi:** [DOC-43-01](<https://github.com/NaufalRasya/kipp-students/blob/2b7d15138f6f0b69a12af49cbdbc770e71e2eaee/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-43-02](<https://github.com/NaufalRasya/kipp-students/blob/2b7d15138f6f0b69a12af49cbdbc770e71e2eaee/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-43-03](<https://github.com/NaufalRasya/kipp-students/blob/2b7d15138f6f0b69a12af49cbdbc770e71e2eaee/portfolio/UAS/03-showcase.qmd>); [DOC-43-04](<https://github.com/NaufalRasya/kipp-students/blob/2b7d15138f6f0b69a12af49cbdbc770e71e2eaee/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-43-05](<https://github.com/NaufalRasya/kipp-students/blob/2b7d15138f6f0b69a12af49cbdbc770e71e2eaee/portfolio/UAS/index.qmd>); [PR-67](<https://github.com/azral1962/kipp-triune-academic-commons/pull/67/files>); [COMMIT-NAUFAL](<https://github.com/azral1962/kipp-triune-academic-commons/commit/7251c39796bb72d5e03411e9a8b30a35271fcfd0>).
+
+### 18225117 — Omerio Orlando Manalu {#uas-18225117}
+
+**Artefak tematik:** S-W02: penulis; review S-W01 dan pemeriksaan ulang.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 3 | 4 | 3,80 |
+| slide | 4 | 4 | 4 | 3 | 4 | 3,80 |
+| Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
+
+**paper:** [Bukti](<https://github.com/florycasta/kipp-students/blob/a9adda79d708881ce079c559a89c47ed8fe238b5/portfolio/UAS/paper.qmd>). Target revisiparagraf15–30menit, tujuhlangkah; buktiLP bukan uji mandiriSW02 dibatasi; aksi satu paragraf dan PR42.
+
+**slide:** [Bukti](<https://github.com/florycasta/kipp-students/blob/a9adda79d708881ce079c559a89c47ed8fe238b5/portfolio/UAS/slides.qmd>). Lima slide, mekanisme/temuanreview, jujur uji mandiri belum; CTA satu paragraf dan catatanrevisi.
+
+**K1 Kesesuaian audiens dan tujuan:** Tiga wawancara diarahkan ke koherensi dan kepemilikan revisi
+
+**K2 Makna, struktur dan bukti:** Tujuh langkah dan contoh sebelum/sesudah jelas, uji nyata belum ada
+
+**K4 Mendengarkan, dialog dan adaptasi:** Menyampaikan blocker privasi dan memeriksa koreksi Nathanael
+
+**K5 Partisipasi dan tindak lanjut:** Keputusan approve dan rujukan commit setelah koreksi jelas
+
+**K6 Akuntabilitas komunikasi:** Menjaga anonimitas, membedakan diperiksa dari diuji ke pengguna
+
+**Bukti kontribusi:** [PR-42](<https://github.com/azral1962/kipp-triune-academic-commons/pull/42/files>); [PR-44](<https://github.com/azral1962/kipp-triune-academic-commons/pull/44/files>); [KOM-44-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/44#pullrequestreview-6210196284>); [KOM-44-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/44#issuecomment-7467952484>).
+
+### 18222041 — Kezia Caren Cahyadi {#uas-18222041}
+
+**Artefak tematik:** Nama di C-W01, tugas dialihkan menurut catatan tim.
+
+**Learning path:** Tidak ada kontribusi langsung terverifikasi. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | BT | BT | BT | BT | BT | BT |
+| slide | BT | BT | BT | BT | BT | BT |
+| Proyek | BT | BT | BT | BT | BT | BT |
+
+**paper:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**slide:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**K1 Kesesuaian audiens dan tujuan:** Bukti proyek tematik individual belum tersedia
+
+**K2 Makna, struktur dan bukti:** Halaman UAS lama bukan bukti kontribusi kasus ini
+
+**K4 Mendengarkan, dialog dan adaptasi:** Catatan tidak dapat dihubungi tidak menjadi skor kemampuan
+
+**K5 Partisipasi dan tindak lanjut:** Tidak ada tindakan yang cukup terverifikasi
+
+**K6 Akuntabilitas komunikasi:** BT bukan penalti administratif
+
+**Bukti kontribusi:** [DOC-47-01](<https://github.com/keziachyd/kipp-students/blob/e8db8843337145b19993da148dd8b6501e32a10a/portfolio/UAS/01-sosok-kompetensi.qmd>); [DOC-47-02](<https://github.com/keziachyd/kipp-students/blob/e8db8843337145b19993da148dd8b6501e32a10a/portfolio/UAS/02-intraself.qmd>); [DOC-47-03](<https://github.com/keziachyd/kipp-students/blob/e8db8843337145b19993da148dd8b6501e32a10a/portfolio/UAS/03-brief-proyek.qmd>); [DOC-47-04](<https://github.com/keziachyd/kipp-students/blob/e8db8843337145b19993da148dd8b6501e32a10a/portfolio/UAS/04-stakeholder.qmd>); [DOC-47-05](<https://github.com/keziachyd/kipp-students/blob/e8db8843337145b19993da148dd8b6501e32a10a/portfolio/UAS/index.qmd>); [PR-39](<https://github.com/azral1962/kipp-triune-academic-commons/pull/39/files>).
+
+### 18223103 — Muhammad Dhafin Faidhulhaq {#uas-18223103}
+
+**Artefak tematik:** Nama pada C-R01 tetapi bagian spesifik dan hash masih placeholder.
+
+**Learning path:** LP02: disebut membantu, bagian individual belum terverifikasi. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | BT | BT | BT | BT | BT | BT |
+| slide | BT | BT | BT | BT | BT | BT |
+| Proyek | BT | BT | BT | BT | BT | BT |
+
+**paper:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**slide:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**K1 Kesesuaian audiens dan tujuan:** Identitas kontribusi belum cukup
+
+**K2 Makna, struktur dan bukti:** Placeholder bagian spesifik tidak cukup untuk skor
+
+**K4 Mendengarkan, dialog dan adaptasi:** Tidak ada interaksi individual terverifikasi
+
+**K5 Partisipasi dan tindak lanjut:** Nama anggota tidak membuktikan tindakan
+
+**K6 Akuntabilitas komunikasi:** Perlu konfirmasi atribusi, BT bukan nol
+
+**Bukti kontribusi:** [PR-14](<https://github.com/azral1962/kipp-triune-academic-commons/pull/14/files>).
+
+### 18225005 — Virdhi Yastana Buma {#uas-18225005}
+
+**Artefak tematik:** C-L01: TAIDA/dampak diharapkan dan review K-V02.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 3 | 4 | 4 | 3 | 3 | 3,40 |
+| slide | 3 | 4 | 4 | 3 | 3 | 3,40 |
+| Proyek | 3 | 3 | 3 | 3 | 4 | 3,12 |
+
+**paper:** [Bukti](<https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UAS/05-paper-taida.qmd>). Paradoks90%→22%, C-L01 dan kriteria; hasil pengguna aktual belum ditampilkan rinci; CTA30menit takpisah posttest jeda.
+
+**slide:** [Bukti](<https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UAS/06-slide-taida.qmd>). Hook kuat, mekanisme PUDAL, indikator bukan hasil; CTA FormA–FormB30menit perlu batasi latihan awal.
+
+**K1 Kesesuaian audiens dan tujuan:** Menghubungkan kebutuhan pengguna dengan cara mengukur dampak
+
+**K2 Makna, struktur dan bukti:** Mengubah uraian hasil menjadi dampak diharapkan sesuai status bukti
+
+**K4 Mendengarkan, dialog dan adaptasi:** Review Jevon menyebut rujukan TAIDA, AI dan uji yang belum lengkap
+
+**K5 Partisipasi dan tindak lanjut:** Usulan review konkret walau tindak lanjut penulis belum tercatat
+
+**K6 Akuntabilitas komunikasi:** Mengoreksi overclaim sendiri dan membatasi bagian yang dikerjakan
+
+**Bukti kontribusi:** [DOC-49-01](<https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-49-02](<https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-49-03](<https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UAS/03-showcase.qmd>); [DOC-49-04](<https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-49-05](<https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UAS/index.qmd>); [PR-61](<https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files>); [PR-56](<https://github.com/azral1962/kipp-triune-academic-commons/pull/56/files>); [KOM-56-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/56#pullrequestreview-6213579177>).
+
+### 18225019 — Fathir Mulya Gibran {#uas-18225019}
+
+**Artefak tematik:** S-R02: penulis tutorial, skrip dan uji U01/U02.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 4 | 4 |
+| slide | 4 | 4 | 4 | 4 | 4 | 4 |
+| Proyek | 3 | 3 | 3 | 3 | 4 | 3,12 |
+
+**paper:** [Bukti](<https://github.com/fathirmulbran-wq/kipp-students/blob/7ddfccb1014495570153cf487501bf448e6f6039/portfolio/UAS/paper-taida-s-r02-revisi.qmd>). SR02 matriks6langkah dan manfaat takoverpromise; uji teknis/fiktif dipisah; CTAdua baris15menit.
+
+**slide:** [Bukti](<https://github.com/fathirmulbran-wq/kipp-students/blob/7ddfccb1014495570153cf487501bf448e6f6039/portfolio/UAS/slides-s-r02-revisi.qmd>). Versirevisi: kandidatvoid bukan otomatisgap, cek manual fokus berulang; CTAdua baris dan DOI.
+
+**K1 Kesesuaian audiens dan tujuan:** Dua penguji mengungkap kebutuhan limitations dan keluaran lengkap
+
+**K2 Makna, struktur dan bukti:** Matriks, gap dan data latihan dibedakan dari temuan nyata
+
+**K4 Mendengarkan, dialog dan adaptasi:** Review skrip/tutorial menghasilkan perbaikan label dan contoh
+
+**K5 Partisipasi dan tindak lanjut:** Mengubah instruksi/rubrik dan memberi langkah praktik konkret
+
+**K6 Akuntabilitas komunikasi:** Mengakui bantuan AI penguji serta melabeli data latihan fiktif dan batas generalisasi
+
+**Bukti kontribusi:** [DOC-50-01](<https://github.com/fathirmulbran-wq/kipp-students/blob/7ddfccb1014495570153cf487501bf448e6f6039/portfolio/UAS/index.qmd>); [PR-69](<https://github.com/azral1962/kipp-triune-academic-commons/pull/69/files>).
+
+### 18225023 — Maximillian Jose Andreas A {#uas-18225023}
+
+**Artefak tematik:** S-C01: tutorial, notebook dan visual teratribusi.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 4 | 4 |
+| slide | 4 | 4 | 4 | 4 | 4 | 4 |
+| Proyek | 3 | 3 | 2 | 3 | 3 | 2,75 |
+
+**paper:** [Bukti](<https://github.com/ilovecomputer-python/kipp-students/blob/17740f4e73f70b4f3ca4f85b363b69c39862617a/portfolio/UAS/paper.qmd>). Target20menit dan2assert, hook44hilang, bukti98→142 dan batas sintetis; CTArestart/rerun/data sendiri.
+
+**slide:** [Bukti](<https://github.com/ilovecomputer-python/kipp-students/blob/17740f4e73f70b4f3ca4f85b363b69c39862617a/portfolio/UAS/slides.qmd>). Target, masalah, lima langkah, bukti dan batas; aksi20menit langsung notebook dan Issue.
+
+**K1 Kesesuaian audiens dan tujuan:** Sasaran pemula memeriksa kode dan hasil analisis
+
+**K2 Makna, struktur dan bukti:** Notebook dan enam assert membuat angka dan prosedur terlacak
+
+**K4 Mendengarkan, dialog dan adaptasi:** Review Faisal ada tetapi respons individual substantif belum lengkap
+
+**K5 Partisipasi dan tindak lanjut:** Prosedur menghasilkan aset terhubung kasus, uji pengguna masih rencana
+
+**K6 Akuntabilitas komunikasi:** Menyebut data sintetis, AI dan eksekusi, dokumentasi PR di modul masih tertinggal
+
+**Bukti kontribusi:** [DOC-51-01](<https://github.com/ilovecomputer-python/kipp-students/blob/17740f4e73f70b4f3ca4f85b363b69c39862617a/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-51-02](<https://github.com/ilovecomputer-python/kipp-students/blob/17740f4e73f70b4f3ca4f85b363b69c39862617a/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-51-03](<https://github.com/ilovecomputer-python/kipp-students/blob/17740f4e73f70b4f3ca4f85b363b69c39862617a/portfolio/UAS/03-showcase.qmd>); [DOC-51-04](<https://github.com/ilovecomputer-python/kipp-students/blob/17740f4e73f70b4f3ca4f85b363b69c39862617a/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-51-05](<https://github.com/ilovecomputer-python/kipp-students/blob/17740f4e73f70b4f3ca4f85b363b69c39862617a/portfolio/UAS/index.qmd>); [PR-18](<https://github.com/azral1962/kipp-triune-academic-commons/pull/18/files>).
+
+### 18225027 — Pelangi Putri Sanyoto {#uas-18225027}
+
+**Artefak tematik:** P-P01: penulis/revisi dan review S-V02.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 4 | 4 |
+| slide | 3 | 4 | 4 | 4 | 4 | 3,80 |
+| Proyek | 3 | 3 | 3 | 3 | 4 | 3,12 |
+
+**paper:** [Bukti](<https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UAS/paper.qmd>). PUDAL untuktahun1–2, tiga kebutuhanbeda, bukti2/3 tidak digeneralisasi; orientasi15–30menit eksplisit.
+
+**slide:** [Bukti](<https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UAS/slide.qmd>). Pesan lima bagian dan tiga kebutuhan; batas2/3 serta CTA15menit dengan audit F/A/H dan kritik rekan.
+
+**K1 Kesesuaian audiens dan tujuan:** Dua pengguna masalah akademik sendiri memberi masukan kegunaan
+
+**K2 Makna, struktur dan bukti:** Batas klarifikasi, input minimum dan skenario T1–T3 jelas
+
+**K4 Mendengarkan, dialog dan adaptasi:** Menanggapi Aqila tentang tanggal/validasi dan memberi review rubrik Fayza
+
+**K5 Partisipasi dan tindak lanjut:** Revisi per temuan dan pemeriksaan ulang dihubungkan PR
+
+**K6 Akuntabilitas komunikasi:** Mengoreksi deklarasi pencarian literatur serta memisahkan uji model dan pengguna
+
+**Bukti kontribusi:** [DOC-52-01](<https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-52-02](<https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-52-03](<https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UAS/03-showcase.qmd>); [DOC-52-04](<https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-52-05](<https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UAS/index.qmd>); [PR-30](<https://github.com/azral1962/kipp-triune-academic-commons/pull/30/files>); [PR-26](<https://github.com/azral1962/kipp-triune-academic-commons/pull/26/files>); [KOM-30-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/30#issuecomment-7459241507>); [KOM-26-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/26#issuecomment-7454902752>); [KOM-26-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/26#issuecomment-7455247980>).
+
+### 18225037 — Ragawa Bhramastya Aquila S {#uas-18225037}
+
+**Artefak tematik:** K-C01: penulis/revisi berdasarkan eksekusi reviewer.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 4 | 4 |
+| slide | 4 | 4 | 4 | 4 | 4 | 4 |
+| Proyek | 3 | 3 | 3 | 3 | 4 | 3,12 |
+
+**paper:** [Bukti](<https://github.com/aduadu17/kipp-students/blob/30bf04c731172cda5a21ee9ce0b834d21d13bb81/portfolio/UAS/paper-taida.qmd>). TAIDA peta kesiapan, hook31%hilang dan3titikperiksa; manfaat/batas dan aksi menyambung workflow.
+
+**slide:** [Bukti](<https://github.com/aduadu17/kipp-students/blob/main/portfolio/UAS/bukti/slide-taida.pdf>). PDFtambahan: kondisi sasaran/risiko,31%datahilang,3titikperiksa danharga median; aksi2assert serta catatbaris, keberatan/batas eksplisit.
+
+**K1 Kesesuaian audiens dan tujuan:** Modul menargetkan miskonsepsi kode berjalan berarti data benar
+
+**K2 Makna, struktur dan bukti:** Konsep domain dan deduplikasi jelas, angka soal awal salah lalu dikoreksi
+
+**K4 Mendengarkan, dialog dan adaptasi:** Menerima Rafi, menjalankan ulang dan memperbaiki soal
+
+**K5 Partisipasi dan tindak lanjut:** Keputusan 103 baris vs98unik dijelaskan agar dapat direproduksi
+
+**K6 Akuntabilitas komunikasi:** Mengakui kesalahan sendiri dan konsekuensi deduplikasi terhadap klaim hasil
+
+**Bukti kontribusi:** [DOC-53-01](<https://github.com/aduadu17/kipp-students/blob/30bf04c731172cda5a21ee9ce0b834d21d13bb81/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-53-02](<https://github.com/aduadu17/kipp-students/blob/30bf04c731172cda5a21ee9ce0b834d21d13bb81/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-53-03](<https://github.com/aduadu17/kipp-students/blob/30bf04c731172cda5a21ee9ce0b834d21d13bb81/portfolio/UAS/03-showcase.qmd>); [DOC-53-04](<https://github.com/aduadu17/kipp-students/blob/30bf04c731172cda5a21ee9ce0b834d21d13bb81/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-53-05](<https://github.com/aduadu17/kipp-students/blob/30bf04c731172cda5a21ee9ce0b834d21d13bb81/portfolio/UAS/index.qmd>); [PR-19](<https://github.com/azral1962/kipp-triune-academic-commons/pull/19/files>).
+
+### 18225045 — Tristan Anthony Wijaya {#uas-18225045}
+
+**Artefak tematik:** P-R02: penulis v0.1–v0.3 dan review lintas artefak.
+
+**Learning path:** LP02: review status/rujukan, bukan penulis utama. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 3 | 4 | 4 | 3 | 4 | 3,60 |
+| slide | 3 | 3 | 3 | 3 | 3 | 3 |
+| Proyek | 3 | 4 | 3 | 3 | 4 | 3,38 |
+
+**paper:** [Bukti](<https://github.com/tristanaw1/kipp-students/blob/6d4e5e756f0e1f7c8afa7a1114faef5ecf5c7b0e/portfolio/UAS/bukti/paper/paper-pesan-taida.qmd>). Perancangan pesan akademik, teori lalu kasus sintesis/atensi; bukti terbatas dinyatakan dan CTA kecil yang dapat diperiksa.
+
+**slide:** [Bukti](<https://github.com/tristanaw1/kipp-students/blob/6d4e5e756f0e1f7c8afa7a1114faef5ecf5c7b0e/portfolio/UAS/bukti/slide/slide-pesan-taida.qmd>). Deck pesan menguraikan tiga problem dan teoriTAIDA sebelum kasus; pesan inti kurang ringkas untuk5menit.
+
+**K1 Kesesuaian audiens dan tujuan:** Discovery kebutuhan sintesis menjadi target prompt
+
+**K2 Makna, struktur dan bukti:** Enam uji terpisah dan retest membedakan baseline dari prompt dan memeriksa DOI
+
+**K4 Mendengarkan, dialog dan adaptasi:** Review K-R01/LP02 mengusulkan koreksi status serta instrumen
+
+**K5 Partisipasi dan tindak lanjut:** Pagar bukti dan tindak lanjut dari input minim operasional
+
+**K6 Akuntabilitas komunikasi:** Menyimpan versi gagal dan batas uji sintetis, checklist PR belum terisi
+
+**Bukti kontribusi:** [DOC-54-01](<https://github.com/tristanaw1/kipp-students/blob/6d4e5e756f0e1f7c8afa7a1114faef5ecf5c7b0e/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-54-02](<https://github.com/tristanaw1/kipp-students/blob/6d4e5e756f0e1f7c8afa7a1114faef5ecf5c7b0e/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-54-03](<https://github.com/tristanaw1/kipp-students/blob/6d4e5e756f0e1f7c8afa7a1114faef5ecf5c7b0e/portfolio/UAS/03-showcase.qmd>); [DOC-54-04](<https://github.com/tristanaw1/kipp-students/blob/6d4e5e756f0e1f7c8afa7a1114faef5ecf5c7b0e/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-54-05](<https://github.com/tristanaw1/kipp-students/blob/6d4e5e756f0e1f7c8afa7a1114faef5ecf5c7b0e/portfolio/UAS/index.qmd>); [PR-67](<https://github.com/azral1962/kipp-triune-academic-commons/pull/67/files>); [PR-66](<https://github.com/azral1962/kipp-triune-academic-commons/pull/66/files>); [PR-40](<https://github.com/azral1962/kipp-triune-academic-commons/pull/40/files>); [KOM-66-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/66#issuecomment-7483638784>); [KOM-40-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/40#issuecomment-7483661929>).
+
+### 18225073 — Sabrina Aurelyn Sibarani {#uas-18225073}
+
+**Artefak tematik:** S-P01: penulis, revisi dua uji pengguna dan templat.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 3 | 4 | 3,80 |
+| slide | 4 | 4 | 4 | 3 | 4 | 3,80 |
+| Proyek | 4 | 4 | 3 | 3 | 4 | 3,56 |
+
+**paper:** [Bukti](<https://github.com/sabsibb/kipp-students/blob/3fa57c5314f11116517160a688ccbce7bd56772c/portfolio/UAS/05-paper.qmd>). Target2–3hipotesis, tiga keluhan nyata,5Whys/Ishikawa/Pareto; batas efektivitas; catat 2 minggu / 20 catatan.
+
+**slide:** [Bukti](<https://github.com/sabsibb/kipp-students/blob/3fa57c5314f11116517160a688ccbce7bd56772c/portfolio/UAS/06-slide.qmd>). Lima slide dan metafora navigator menjaga peran; CTAwaktu/pencatatan danPR31.
+
+**K1 Kesesuaian audiens dan tujuan:** Perbedaan pengguna teknik/manajemen menghasilkan jalur data kecil
+
+**K2 Makna, struktur dan bukti:** Membedakan ingatan, dugaan penyebab dan kode kendala dengan contoh
+
+**K4 Mendengarkan, dialog dan adaptasi:** Menanggapi Owen dan adaptasi dari sesi A ke sesi B tercatat
+
+**K5 Partisipasi dan tindak lanjut:** Menyediakan templat siap pakai dan langkah revisi yang bisa dicek
+
+**K6 Akuntabilitas komunikasi:** Mengakui hanya dua orang, revisi B belum retest dan konflik angka Pareto antarmodul
+
+**Bukti kontribusi:** [DOC-55-01](<https://github.com/sabsibb/kipp-students/blob/3fa57c5314f11116517160a688ccbce7bd56772c/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-55-02](<https://github.com/sabsibb/kipp-students/blob/3fa57c5314f11116517160a688ccbce7bd56772c/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-55-03](<https://github.com/sabsibb/kipp-students/blob/3fa57c5314f11116517160a688ccbce7bd56772c/portfolio/UAS/03-showcase.qmd>); [DOC-55-04](<https://github.com/sabsibb/kipp-students/blob/3fa57c5314f11116517160a688ccbce7bd56772c/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-55-05](<https://github.com/sabsibb/kipp-students/blob/3fa57c5314f11116517160a688ccbce7bd56772c/portfolio/UAS/index.qmd>); [PR-31](<https://github.com/azral1962/kipp-triune-academic-commons/pull/31/files>); [PR-75](<https://github.com/azral1962/kipp-triune-academic-commons/pull/75/files>); [KOM-31-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/31#issuecomment-7466660981>); [KOM-75-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/75#issuecomment-7476215284>).
+
+### 18225079 — Grasella {#uas-18225079}
+
+**Artefak tematik:** C-W01, Writing Agent dan draf awal K-W01/K-W02; bukan semua revisi anggota.
+
+**Learning path:** LP03: draf utama bersama Rijal. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 3 | 3,80 |
+| slide | 4 | 4 | 4 | 4 | 3 | 3,80 |
+| Proyek | 3 | 4 | 3 | 4 | 4 | 3,56 |
+
+**paper:** [Bukti](<https://github.com/grasella07/kipp-students/blob/de2785d55c84a6a94b3a5e1bbe3052339f015b6f/portfolio/UAS/paper-taida-kontribusi.qmd>). Target asesor/LCberikut, empat risiko dan keputusan konkret, hasil serta revisi; aksi perlu menajamkan satu keluaran pembaca.
+
+**slide:** [Bukti](<https://github.com/grasella07/kipp-students/blob/de2785d55c84a6a94b3a5e1bbe3052339f015b6f/portfolio/UAS/slides-taida-kontribusi.qmd>). Koordinasi dua tim, data dan kritik yangubah karya, batas bukti; aksi tiga pelajaran perlu prioritas.
+
+**K1 Kesesuaian audiens dan tujuan:** Menghubungkan kebutuhan penulis dengan urutan argumen, cek sumber dan revisi
+
+**K2 Makna, struktur dan bukti:** Sembilan jejak koreksi dan enam paper diperiksa dengan batas akses
+
+**K4 Mendengarkan, dialog dan adaptasi:** Review Rijal/Winda menghasilkan revisi kasus dan tata kerja
+
+**K5 Partisipasi dan tindak lanjut:** Mengelola tugas yang dialihkan serta integrasi dua tim dan uji
+
+**K6 Akuntabilitas komunikasi:** Membedakan teks lengkap, abstrak dan preprint, mengoreksi overclaim
+
+**Bukti kontribusi:** [PR-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/2/files>); [PR-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/3/files>); [PR-4](<https://github.com/azral1962/kipp-triune-academic-commons/pull/4/files>); [PR-39](<https://github.com/azral1962/kipp-triune-academic-commons/pull/39/files>); [PR-40](<https://github.com/azral1962/kipp-triune-academic-commons/pull/40/files>); [KOM-40-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/40#issuecomment-7454773100>).
+
+### 18225083 — Rosianna Maria Aviv Silalahi {#uas-18225083}
+
+**Artefak tematik:** C-L01, Learning Agent, instrumen dan review C-P01.
+
+**Learning path:** LP01: penyusun dan revisi pascareview. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 4 | 4 |
+| slide | 4 | 4 | 4 | 4 | 4 | 4 |
+| Proyek | 4 | 4 | 3 | 4 | 4 | 3,75 |
+
+**paper:** [Bukti](<https://github.com/rosianna-maria/kipp-students/blob/69e9240f0480b3b9777b8440d1bdc54ff9ec2677/portfolio/UAS/paper.qmd>). Person/character/situation, Bayes22%, hasil S4takcapai jujur; hambatanwaktu/usaha/risiko dijawab aksi15menit.
+
+**slide:** [Bukti](<https://github.com/rosianna-maria/kipp-students/blob/69e9240f0480b3b9777b8440d1bdc54ff9ec2677/portfolio/UAS/slides.qmd>). TAIDA fungsional, hasil vs targetterpisah danbatas4peserta; tiga langkah berhambatan/output.
+
+**K1 Kesesuaian audiens dan tujuan:** Wawancara/pilot/uji mengarahkan bahasa awam dan kebutuhan latihan kritik AI
+
+**K2 Makna, struktur dan bukti:** Menimbang pre/post empat peserta tanpa mengklaim generalisasi
+
+**K4 Mendengarkan, dialog dan adaptasi:** Menindaklanjuti Orkhan/Maura/Daffa dan meminta label ilustrasi pada C-P01
+
+**K5 Partisipasi dan tindak lanjut:** Mengintegrasikan peran dua tim dan perubahan setelah merge dengan rujukan jelas
+
+**K6 Akuntabilitas komunikasi:** Mengoreksi soal Bayes dan memisahkan peningkatan skor dari penguasaan mandiri
+
+**Bukti kontribusi:** [DOC-57-01](<https://github.com/rosianna-maria/kipp-students/blob/69e9240f0480b3b9777b8440d1bdc54ff9ec2677/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-57-02](<https://github.com/rosianna-maria/kipp-students/blob/69e9240f0480b3b9777b8440d1bdc54ff9ec2677/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-57-03](<https://github.com/rosianna-maria/kipp-students/blob/69e9240f0480b3b9777b8440d1bdc54ff9ec2677/portfolio/UAS/03-showcase.qmd>); [DOC-57-04](<https://github.com/rosianna-maria/kipp-students/blob/69e9240f0480b3b9777b8440d1bdc54ff9ec2677/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-57-05](<https://github.com/rosianna-maria/kipp-students/blob/69e9240f0480b3b9777b8440d1bdc54ff9ec2677/portfolio/UAS/index.qmd>); [PR-61](<https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files>); [PR-63](<https://github.com/azral1962/kipp-triune-academic-commons/pull/63/files>); [PR-64](<https://github.com/azral1962/kipp-triune-academic-commons/pull/64/files>); [PR-71](<https://github.com/azral1962/kipp-triune-academic-commons/pull/71/files>); [PR-35](<https://github.com/azral1962/kipp-triune-academic-commons/pull/35/files>); [PR-23](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23/files>); [KOM-61-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/61#issuecomment-7471750874>); [KOM-61-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/61#issuecomment-7471759021>); [KOM-35-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/35#discussion_r4816480631>); [KOM-35-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/35#discussion_r4816493895>); [KOM-35-4](<https://github.com/azral1962/kipp-triune-academic-commons/pull/35#discussion_r4816496421>); [KOM-35-5](<https://github.com/azral1962/kipp-triune-academic-commons/pull/35#discussion_r4816506225>); [KOM-35-6](<https://github.com/azral1962/kipp-triune-academic-commons/pull/35#discussion_r4816507905>); [KOM-35-7](<https://github.com/azral1962/kipp-triune-academic-commons/pull/35#pullrequestreview-6210261970>); [KOM-35-9](<https://github.com/azral1962/kipp-triune-academic-commons/pull/35#issuecomment-7471796398>); [KOM-23-9](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#issuecomment-7473675881>).
+
+### 18225089 — Ariya Nanda Harimawan {#uas-18225089}
+
+**Artefak tematik:** K-C02: penulis dan review C-C01/visual.
+
+**Learning path:** Tidak ada penulisan LP langsung; review durasi LP04. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 3 | 4 | 4 | 3 | 3 | 3,40 |
+| slide | 3 | 4 | 4 | 3 | 3 | 3,40 |
+| Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
+
+**paper:** [Bukti](<https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/paper-taida-reproducibilitas-colab.docx>). MemakaiTAIDA foresight Tracking–Analysing–Imaging–Deciding–Acting; fungsi pesan masalahCSV dan solusi jelas; paket belum diimplementasi, aksi ditujukan pemilik.
+
+**slide:** [Bukti](<https://github.com/SG22Ariya/kipp-students/blob/main/portfolio/UAS/slide-deck-taida-reproducibilitas-colab-scrapbook.pptx>). 11slide foresight bukanTAIDAkelas; hookRunall dan bukti2penguji gagal jelas; rencana pemilik dengan indikator, belum quickstart audiens.
+
+**K1 Kesesuaian audiens dan tujuan:** Modul menargetkan pengguna yang memerlukan interpretasi dan reproduksi
+
+**K2 Makna, struktur dan bukti:** Perbandingan imputasi/asosiasi dan penjelasan statistik berbatas
+
+**K4 Mendengarkan, dialog dan adaptasi:** Menanggapi Natasha dengan homoskedastisitas dan pesan assert
+
+**K5 Partisipasi dan tindak lanjut:** Mengusulkan penyelarasan durasi serta pekerjaan rerun yang belum bisa dilakukan
+
+**K6 Akuntabilitas komunikasi:** Jujur Python belum tersedia dan belum mengklaim uji pengguna, verifikasi sebagian
+
+**Bukti kontribusi:** [PR-32](<https://github.com/azral1962/kipp-triune-academic-commons/pull/32/files>); [PR-16](<https://github.com/azral1962/kipp-triune-academic-commons/pull/16/files>); [PR-17](<https://github.com/azral1962/kipp-triune-academic-commons/pull/17/files>); [KOM-32-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/32#issuecomment-7463571817>); [KOM-16-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/16#pullrequestreview-6208761838>); [KOM-17-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/17#pullrequestreview-6208767787>).
+
+### 18225105 — Athaillah Akmalu Ramadhan {#uas-18225105}
+
+**Artefak tematik:** C-L01: pencatatan sesi, tabel data dan evaluasi teratribusi.
+
+**Learning path:** Tidak ada penulisan LP langsung; data mendukung LP01. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | BT | BT | BT | BT | BT | BT |
+| slide | BT | BT | BT | BT | BT | BT |
+| Proyek | 3 | 3 | BT | 3 | 3 | BT |
+
+**paper:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**slide:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**K1 Kesesuaian audiens dan tujuan:** Pencatatan menyokong penilaian pemahaman pengguna anonim
+
+**K2 Makna, struktur dan bukti:** Tabel per peserta dan rata-rata membantu evaluasi berbatas
+
+**K4 Mendengarkan, dialog dan adaptasi:** Belum ada dialog adaptif individual yang dapat ditelusuri
+
+**K5 Partisipasi dan tindak lanjut:** Menyiapkan format data dan menjelaskan rencana pencatatan lebih terstruktur
+
+**K6 Akuntabilitas komunikasi:** Kredit/refleksi ada, bukti berasal catatan tim bukan riwayat akun sendiri
+
+**Bukti kontribusi:** [PR-61](<https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files>); [PR-71](<https://github.com/azral1962/kipp-triune-academic-commons/pull/71/files>).
+
+### 18225109 — Banu Agil Triyanto {#uas-18225109}
+
+**Artefak tematik:** P-L01: penulis/revisi dan review P-P02.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 3 | 4 | 4 | 4 | 3 | 3,60 |
+| slide | 3 | 4 | 4 | 4 | 3 | 3,60 |
+| Proyek | 3 | 4 | 4 | 3 | 4 | 3,62 |
+
+**paper:** [Bukti](<https://github.com/justbanu/kipp-students/blob/91b98b2fd894e23b4f864e2e7a0b1a31808825c6/portfolio/UAS/paper.qmd>). Contohpeluang80% dan tutor,4/4vs0/4 dengan batas satu giliran; cara coba dan tindaklanjut tanpa waktu.
+
+**slide:** [Bukti](<https://github.com/justbanu/kipp-students/blob/91b98b2fd894e23b4f864e2e7a0b1a31808825c6/portfolio/UAS/slides.qmd>). Audiens diajak menentukanpenyebut,80/260 dan bukti4skenario; aksi v06 perlu waktu/hasil awal lebih terukur.
+
+**K1 Kesesuaian audiens dan tujuan:** Review pengguna/rekan mengubah prompt dari Bayes khusus ke tutor umum
+
+**K2 Makna, struktur dan bukti:** Baseline Sokratik dan isi/format dipisah, input soal vs upaya dibedakan
+
+**K4 Mendengarkan, dialog dan adaptasi:** Mengelola keberatan Daffa dan mengusulkan contoh bobot negatif pada P-P02
+
+**K5 Partisipasi dan tindak lanjut:** v0.5/v0.6 menunjukkan langkah revisi dan retest konkret
+
+**K6 Akuntabilitas komunikasi:** Mengakui batas model dan tidak menyamakan keluaran simulasi dengan kemampuan mahasiswa
+
+**Bukti kontribusi:** [DOC-60-01](<https://github.com/justbanu/kipp-students/blob/91b98b2fd894e23b4f864e2e7a0b1a31808825c6/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-60-02](<https://github.com/justbanu/kipp-students/blob/91b98b2fd894e23b4f864e2e7a0b1a31808825c6/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-60-03](<https://github.com/justbanu/kipp-students/blob/91b98b2fd894e23b4f864e2e7a0b1a31808825c6/portfolio/UAS/03-showcase.qmd>); [DOC-60-04](<https://github.com/justbanu/kipp-students/blob/91b98b2fd894e23b4f864e2e7a0b1a31808825c6/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-60-05](<https://github.com/justbanu/kipp-students/blob/91b98b2fd894e23b4f864e2e7a0b1a31808825c6/portfolio/UAS/index.qmd>); [PR-24](<https://github.com/azral1962/kipp-triune-academic-commons/pull/24/files>); [PR-28](<https://github.com/azral1962/kipp-triune-academic-commons/pull/28/files>); [KOM-28-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/28#pullrequestreview-6210283350>).
+
+### 18225115 — Muhammad Rafi Fadillah {#uas-18225115}
+
+**Artefak tematik:** S-C02: penulis tutorial/notebook dan review K-C01.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 3 | 3,80 |
+| slide | 4 | 4 | 4 | 4 | 3 | 3,80 |
+| Proyek | 3 | 4 | 3 | 3 | 4 | 3,38 |
+
+**paper:** [Bukti](<https://github.com/Muhrafifad/kipp-students/blob/e3b9a664733e56e1b448ef44e4045a03ca858c36/portfolio/UAS/paper.qmd>). Target notebook/verifikasi, hook4dari5imputasi, five stages dan batas; instal+rerun10menit bergantung kesiapan.
+
+**slide:** [Bukti](<https://github.com/Muhrafifad/kipp-students/blob/e3b9a664733e56e1b448ef44e4045a03ca858c36/portfolio/UAS/slide-taida.qmd>). Hookresidu/imputasi danmekanismeassert jelas; aksi10menit termasukinstal perlu prasyarat eksplisit.
+
+**K1 Kesesuaian audiens dan tujuan:** Uji Colab dan review memperjelas kebutuhan pembaca interpretasi hasil
+
+**K2 Makna, struktur dan bukti:** Membandingkan skenario A–C dan alasan imputasi serta visual
+
+**K4 Mendengarkan, dialog dan adaptasi:** Menanggapi Sarah per poin dan mengecek ulang koreksi Ragawa
+
+**K5 Partisipasi dan tindak lanjut:** Mengubah ambang, troubleshooting dan tata letak lalu meminta re-review
+
+**K6 Akuntabilitas komunikasi:** Membuktikan soal103baris/98unik melalui eksekusi dan mengakui keterbatasan library
+
+**Bukti kontribusi:** [DOC-61-01](<https://github.com/Muhrafifad/kipp-students/blob/e3b9a664733e56e1b448ef44e4045a03ca858c36/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-61-02](<https://github.com/Muhrafifad/kipp-students/blob/e3b9a664733e56e1b448ef44e4045a03ca858c36/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-61-03](<https://github.com/Muhrafifad/kipp-students/blob/e3b9a664733e56e1b448ef44e4045a03ca858c36/portfolio/UAS/03-showcase.qmd>); [DOC-61-04](<https://github.com/Muhrafifad/kipp-students/blob/e3b9a664733e56e1b448ef44e4045a03ca858c36/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-61-05](<https://github.com/Muhrafifad/kipp-students/blob/e3b9a664733e56e1b448ef44e4045a03ca858c36/portfolio/UAS/index.qmd>); [PR-29](<https://github.com/azral1962/kipp-triune-academic-commons/pull/29/files>); [PR-19](<https://github.com/azral1962/kipp-triune-academic-commons/pull/19/files>); [KOM-29-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/29#issuecomment-7467119974>); [KOM-19-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/19#pullrequestreview-6207598643>); [KOM-19-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/19#pullrequestreview-6210653797>).
+
+### 18225119 — Mouristio R. A. K. L. Praing {#uas-18225119}
+
+**Artefak tematik:** K-P01: penulis/revisi dan uji tiga mahasiswa.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | 4 | 4 | 4 | 4 | 3 | 3,80 |
+| slide | 4 | 4 | 4 | 4 | 3 | 3,80 |
+| Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
+
+**paper:** [Bukti](<https://github.com/csd-hub/kipp-students/blob/f426e11e65d449bf1f09c29d67645951e1f13868/portfolio/UAS/paper-k-p01.qmd>). Targetproblemstatement5kriteria,3keluhan, uji3pengguna dengan kelemahan Soal2/3; aksi7langkah15–30menit perlu prioritas.
+
+**slide:** [Bukti](<https://github.com/csd-hub/kipp-students/blob/main/portfolio/UAS/showcase-k-p01.qmd>). Ditemukan showcase-k-p01.qmd; target5kriteria, uji3orang dengan kegagalan dicatat, aksi15–30menit perlu prioritas.
+
+**K1 Kesesuaian audiens dan tujuan:** Tiga pengguna menunjukkan kebingungan membedakan masalah dan solusi
+
+**K2 Makna, struktur dan bukti:** Konsep problem/need dan latihan jelas dengan batas data
+
+**K4 Mendengarkan, dialog dan adaptasi:** Review Akmal dan jawaban penguji mengarahkan revisi soal
+
+**K5 Partisipasi dan tindak lanjut:** Perubahan soal dan catatan uji dapat diperiksa, belum retest
+
+**K6 Akuntabilitas komunikasi:** Mengakui versi soal yang diuji dan durasi perkiraan, status ilustrasi/wawancara lintasfile belum konsisten
+
+**Bukti kontribusi:** [DOC-62-01](<https://github.com/csd-hub/kipp-students/blob/f426e11e65d449bf1f09c29d67645951e1f13868/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-62-02](<https://github.com/csd-hub/kipp-students/blob/f426e11e65d449bf1f09c29d67645951e1f13868/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-62-03](<https://github.com/csd-hub/kipp-students/blob/f426e11e65d449bf1f09c29d67645951e1f13868/portfolio/UAS/03-showcase.qmd>); [DOC-62-04](<https://github.com/csd-hub/kipp-students/blob/f426e11e65d449bf1f09c29d67645951e1f13868/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-62-05](<https://github.com/csd-hub/kipp-students/blob/f426e11e65d449bf1f09c29d67645951e1f13868/portfolio/UAS/index.qmd>); [PR-8](<https://github.com/azral1962/kipp-triune-academic-commons/pull/8/files>).
+
+### 18225123 — Leroy Keane Muhammad Del Oro A {#uas-18225123}
+
+**Artefak tematik:** Tidak ditemukan kontribusi tematik individual pada sumber yang diperiksa.
+
+**Learning path:** Tidak ada kontribusi langsung terverifikasi. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | BT | BT | BT | BT | BT | BT |
+| slide | BT | BT | BT | BT | BT | BT |
+| Proyek | BT | BT | BT | BT | BT | BT |
+
+**paper:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**slide:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**K1 Kesesuaian audiens dan tujuan:** Belum cukup bukti
+
+**K2 Makna, struktur dan bukti:** Belum cukup bukti
+
+**K4 Mendengarkan, dialog dan adaptasi:** Belum cukup bukti
+
+**K5 Partisipasi dan tindak lanjut:** Belum cukup bukti
+
+**K6 Akuntabilitas komunikasi:** BT bukan nol
+
+**Bukti kontribusi:** BT — belum ada rujukan eksternal yang dapat ditautkan.
+
+### 18225121 — Farrel Garuda Haryono {#uas-18225121}
+
+**Artefak tematik:** K-L01: penulis awal dan review K-P02.
+
+**Learning path:** Tidak ada penulisan LP langsung. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | BT | BT | BT | BT | BT | BT |
+| slide | BT | BT | BT | BT | BT | BT |
+| Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
+
+**paper:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**slide:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**K1 Kesesuaian audiens dan tujuan:** Materi paham semu menargetkan mahasiswa pemula
+
+**K2 Makna, struktur dan bukti:** Contoh Bayes dan sumber terhubung, hitungan reviewer diperiksa
+
+**K4 Mendengarkan, dialog dan adaptasi:** Menerima saran kunci lipat dan meminta cek ulang
+
+**K5 Partisipasi dan tindak lanjut:** Review rekan memberi koreksi terarah, beberapa temuan ternyata salah baca diff
+
+**K6 Akuntabilitas komunikasi:** Menghitung ulang contoh dan menyebut DOI yang belum dibuka langsung
+
+**Bukti kontribusi:** [PR-23](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23/files>); [PR-28](<https://github.com/azral1962/kipp-triune-academic-commons/pull/28/files>); [KOM-23-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4817378533>); [KOM-28-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/28#pullrequestreview-6210411052>).
+
+### 18225111 — Putu Nasya Adfarizka Winarta {#uas-18225111}
+
+**Artefak tematik:** C-R01: penyempurnaan draf commit4152b0f, bukan kontribusi Kezia pada portfolio.
+
+**Learning path:** Tidak ada penulisan LP langsung terverifikasi. Penulisan, integrasi dan review dibedakan sesuai bukti; keanggotaan tim tidak otomatis berarti menyusun seluruh karya.
+
+| Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
+|---|---|---|---|---|---|---|
+| paper | BT | BT | BT | BT | BT | BT |
+| slide | BT | BT | BT | BT | BT | BT |
+| Proyek | 3 | 3 | BT | 2 | 3 | BT |
+
+**paper:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**slide:** BT. Belum cukup bukti artefak yang dapat dinilai.
+
+**K1 Kesesuaian audiens dan tujuan:** Draf memetakan kebutuhan pengguna literatur dengan skenario
+
+**K2 Makna, struktur dan bukti:** Merapikan struktur/integrasi dan membedakan klaim sumber
+
+**K4 Mendengarkan, dialog dan adaptasi:** Portfolio refleksi menyebut nama anggota lain sehingga tidak dipakai sebagai bukti dialog Nasya
+
+**K5 Partisipasi dan tindak lanjut:** Rancangan evaluasi ada tetapi uji/review independen belum dilakukan
+
+**K6 Akuntabilitas komunikasi:** Commit Archilune dan kredit C-R01 mengonfirmasi bagian sendiri serta batas AI
+
+**Bukti kontribusi:** [DOC-65-01](<https://github.com/Archilune/kipp-students/blob/8588ca4a997340c5092100300616a96383a2990d/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-65-02](<https://github.com/Archilune/kipp-students/blob/8588ca4a997340c5092100300616a96383a2990d/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-65-03](<https://github.com/Archilune/kipp-students/blob/8588ca4a997340c5092100300616a96383a2990d/portfolio/UAS/03-showcase.qmd>); [DOC-65-04](<https://github.com/Archilune/kipp-students/blob/8588ca4a997340c5092100300616a96383a2990d/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-65-05](<https://github.com/Archilune/kipp-students/blob/8588ca4a997340c5092100300616a96383a2990d/portfolio/UAS/index.qmd>); [PR-14](<https://github.com/azral1962/kipp-triune-academic-commons/pull/14/files>); [COMMIT-NASYA](<https://github.com/azral1962/kipp-triune-academic-commons/commit/4152b0f6879dde7f2f01c924bb809386a7eb9cd9>).

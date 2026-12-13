@@ -1,0 +1,5 @@
+/.quarto/
+/_book/
+/render.log
+/index.tex
+**/*.quarto_ipynb

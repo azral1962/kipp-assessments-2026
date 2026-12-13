@@ -1,0 +1,67 @@
+# Prinsip dan rubrik penilaian {#sec-rubrik}
+
+## Prinsip bersama
+
+Nilai tinggi diberikan ketika bukti menunjukkan kemampuan yang sesuai CPMK. Panjang dokumen, banyaknya istilah, desain slide, jumlah commit, ekstraversi atau kode personalitas tidak menggantikan kemampuan komunikasi. Skor dihubungkan ke kutipan, giliran percakapan, bagian dokumen, komentar atau revisi yang dapat diperiksa.
+
+| Skor | Arti operasional |
+|---|---|
+| 0 | Ada kesempatan dan respons aktual menunjukkan kemampuan belum muncul atau bertentangan dengan prinsip dasar. |
+| 1 | Sebagian kemampuan muncul, tetapi ada kekeliruan penting atau ketergantungan besar pada arahan. |
+| 2 | Dasar benar/dilakukan, tetapi belum konsisten atau unsur penting terlewat. |
+| 3 | Kompeten: benar, mandiri, sesuai konteks dan didukung bukti. |
+| 4 | Sangat kompeten pada kompleksitas lebih tinggi, dengan alternatif, batas dan konsekuensi. |
+| BT | Bukti atau kesempatan belum cukup; tidak sama dengan nol. |
+
+Skor nol tidak diterapkan diam-diam pada instrumen yang semula memakai 1–4/BT. Buku mempertahankan skor yang sudah ada dan tidak melakukan penilaian ulang di luar keputusan pemeriksaan sebelumnya.
+
+## Rubrik penjelasan prinsip
+
+| Kriteria tugas | Bobot |
+|---|---:|
+| Ketepatan konsep | 35% |
+| Penjelasan cara kerja prinsip | 25% |
+| Analisis konteks | 25% |
+| Dasar bukti dan penalaran | 15% |
+
+Kriteria membedakan menyebut istilah dari menjelaskan bagaimana prinsip bekerja, kapan sesuai, serta apa batasnya. Pada tabel mingguan yang diterima hanya terdapat satu skor per tugas; empat skor kriteria tersebut **tidak direka kembali**. Deskriptor lengkap dipertahankan pada @sec-instrumen.
+
+## Rubrik demonstrasi UTS
+
+Enam dimensi berbobot sama: tujuan/konteks; persepsi/validasi; pemilihan dan urutan repertoar; eksekusi jelas/peduli/konsisten; evaluasi/adaptasi; refleksi dan lesson learned.
+
+Sebagai jangkar, skor 2 pada validasi berarti dugaan penting masih belum diperiksa; skor 3 memerlukan pemeriksaan dugaan dari respons aktual; skor 4 menunjukkan koreksi dugaan keliru sambil mempertimbangkan ketidakpastian. Pada adaptasi, menyatakan akan berubah belum setara dengan memperagakan perubahan dan memeriksa responsnya. Setiap sesi memerlukan enam skor yang sah untuk menghasilkan nilai sesi.
+
+## Subrubrik TAIDA paper dan slide
+
+TAIDA pada asesmen ini berarti **Target, Attention, Interest, Desire, Action** dalam rancangan pesan komunikasi. Fungsi pesan diperiksa, bukan sekadar keberadaan lima label. Masing-masing tahap berbobot **20%**. Subrubrik ini merupakan operasionalisasi khusus penilaian paper/slide, bukan enam kriteria presentasi UAS lengkap. @taida2026
+
+| Tahap | Skor 1 | Skor 2 | Skor 3 | Skor 4 |
+|---|---|---|---|---|
+| Target | Sasaran kabur | Sasaran ada, tujuan umum | Audiens dan perubahan sesuai konteks | Prasyarat, keluaran atau indikator sasaran operasional |
+| Attention | Pembuka tidak relevan | Masalah umum | Pembuka/masalah relevan bagi sasaran | Kasus, kontras atau bukti spesifik langsung dapat diperiksa |
+| Interest | Istilah/fitur tanpa hubungan | Hubungan solusi sebagian | Mekanisme dan relevansi jelas | Mekanisme, alternatif dan contoh menghubungkan masalah–manfaat |
+| Desire | Janji tanpa dasar | Manfaat normatif | Manfaat realistis dengan alasan dan batas | Nilai diperjelas dengan bukti, trade-off atau kegagalan secara proporsional |
+| Action | Permintaan tindakan kabur | Saran/komitmen umum | Langkah layak dan hasil awal jelas | Langkah spesifik dengan waktu/pemicu, keluaran, pemeriksaan atau jalur respons |
+
+Paper dan slide dinilai terpisah, lalu digabung per jenis artefak yang terukur. Keberadaan beberapa versi tidak menambah bobot. Kepanjangan TAIDA yang berbeda pada karya tidak dihukum otomatis; kesesuaian fungsi pesan terhadap tugas diperiksa.
+
+## Rubrik proyek tertulis
+
+Ketetapan khusus artefak tematik dan learning path mengecualikan aspek penyampaian lisan/nonverbal bagi seluruh peserta. Lima bobot tersisa dinormalisasi dari 80% ke 100%:
+
+| Kriteria tertulis | Bobot |
+|---|---:|
+| Audiens dan tujuan | 18,75% |
+| Makna, struktur dan bukti | 25% |
+| Mendengarkan, dialog dan adaptasi melalui interaksi tertulis | 25% |
+| Partisipasi dan tindak lanjut | 18,75% |
+| Akuntabilitas komunikasi | 12,5% |
+
+Review substantif, tanggapan atas keberatan, revisi, keputusan dan tindak lanjut dapat menjadi bukti tertulis. Menghapus aspek lisan tidak berarti menghapus kriteria tertulis yang masih BT secara individual. Kelima kriteria tetap harus terukur untuk memperoleh skor proyek lengkap. @rubrik2026
+
+## Status validitas dan penetapan
+
+Pada 12 Desember 2026, dosen secara eksplisit menetapkan adopsi usulan AI untuk masing-masing lima sesi UTS Keisha (18225059) dan Rijal (18225047). Keputusan tercatat pada @sec-adopsi-keisha dan @sec-adopsi-rijal; tidak otomatis diberlakukan kepada mahasiswa lain dan tidak mengubah keterbatasan transkripnya.
+
+Keselarasan isi ditunjukkan melalui peta CPMK–bukti–rubrik. Hal itu belum membuktikan validitas empiris atau kesepakatan antarpenilai. Nilai resmi tetap memerlukan penetapan dosen. Dugaan penggunaan AI tidak dijadikan penalti tanpa bukti; kontribusi mahasiswa dan bantuan AI dibedakan saat membaca sumber. Contoh jangkar dalam buku menjelaskan perbedaan deskriptor, bukan laporan uji reliabilitas yang telah dilakukan.

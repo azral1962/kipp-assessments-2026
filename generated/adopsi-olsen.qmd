@@ -1,0 +1,15 @@
+## Adopsi penilaian ulang UTS Olsen — 12 Desember 2026 {#sec-adopsi-olsen-bab}
+
+Atas instruksi dosen, usulan penilaian ulang independen UTS Olsen Danilson Sitohang (18225061) diadopsi sebagai nilai. Sesi1 tetap 17/24. Empat sesi profesional yang sebelumnya BT karena kolom tautan CSV kosong kini dinilai dari laporan bernomor NIM pada repo CPU-61/kipp-students. Skor berasal dari pemeriksaan transkrip, bukan menyalin angka usulan AI dalam laporan.
+
+Sesi2b paling kuat dalam perubahan pendekatan setelah usulan Elsa. Pada sesi2a, penggantian tes API dengan mock belum disertai penjelasan batas kesimpulan. Pada sesi3a, jaminan fail-safe 100% dan data tidak hilang belum dijelaskan dasar serta batasnya. Pada sesi3b, angka kinerja dan fitur kontrol disampaikan sebagai fakta tanpa dasar pengujian yang ditampilkan. Refleksi belum cukup mengoreksi klaim keberhasilan penuh atau menunjukkan batas transfer. Kesepakatan tokoh AI tidak membuktikan ketepatan teknis. Laporan juga mengandung kesalahan hitung: 22/24 × 100 seharusnya 91,67, bukan 100.
+
+| Sesi | D1 | D2 | D3 | D4 | D5 | D6 | Nilai /100 |
+|---|---|---|---|---|---|---|---|
+| uts-1 | 3 | 2 | 3 | 3 | 3 | 3 | 70,83 |
+| uts-2a | 3 | 3 | 3 | 2 | 2 | 2 | 62,50 |
+| uts-2b | 3 | 3 | 4 | 3 | 3 | 2 | 75 |
+| uts-3a | 3 | 3 | 3 | 2 | 3 | 2 | 66,67 |
+| uts-3b | 3 | 3 | 3 | 2 | 3 | 2 | 66,67 |
+
+CPMK2 **70,83/100**; CPMK4 dari UTS **67,71/100**. CPMK4 semester = 50% UTS + 50% UAS = **78,07/100**. Dengan CPMK1 dan CPMK3 masing-masing 100, nilai akhir **87,23/100 (AB)**. Makalah serta nilai administratif UTS tetap BT. Bukti berupa simulasi tertulis. [Keputusan dan alasan per dimensi](data/adopsi-ai-18225061.json).
