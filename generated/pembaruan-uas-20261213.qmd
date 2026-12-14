@@ -1,14 +1,15 @@
-## Pembaruan UAS — 13 Desember 2026
+## Riwayat pembaruan UAS — 13–14 Desember 2026
 
-Tabel berikut memakai nilai semester terkini setelah adopsi pemeriksaan ulang UTS, termasuk Jevon, Ragawa dan Fayza. Pemeriksaan ulang UAS terbaru mencakup Jevon (18225051), Fayza (18225097) dan Aquilla (18225017; koreksi NIM 18226017 dikonfirmasi dosen). Skor Aquilla dipertahankan karena commit dan blob sumber tetap sama. Nilai mingguan dan UTS dipertahankan saat pembaruan UAS. UAS menilai aspek tertulis; performa lisan/nonverbal tidak disimpulkan dari paper/slide.
+Tabel berikut memakai nilai semester terkini setelah pembaruan mingguan dan penilaian ulang UTS. Pemeriksaan UAS 14 Desember mencakup Erin (18225003), menggantikan paper/slide lama dengan karya C-R01 terbaru. Pembaruan sebelumnya mencakup Orkhan, Faiq, Jevon, Fayza dan Aquilla (18225017; koreksi NIM dikonfirmasi dosen). UAS menilai aspek tertulis; performa lisan/nonverbal tidak disimpulkan dari paper/slide. Nilai pada tabel merupakan hasil terkini, bukan snapshot historis setiap keputusan.
 
 | NIM | Paper /100 | Slide /100 | Proyek /100 | UAS /100 | CPMK4 /100 | Akhir /100 | Huruf |
 |---|---|---|---|---|---|---|---|
 | 18225017 | 95 | 90 | 84,38 | 88,44 | 80,68 | 83,36 | AB |
 | 18225033 | 85 | 95 | 78,12 | 84,06 | 74,84 | 87,46 | AB |
-| 18225091 | 100 | 100 | 75 | 87,50 | 90,62 | 80,99 | AB |
+| 18225091 | 100 | 100 | 75 | 87,50 | 90,62 | 69,88 | BC |
 | 18225051 | 70 | 65 | 71,88 | 69,69 | 65,57 | 70,56 | B |
 | 18225097 | 100 | 100 | 95,31 | 97,66 | 92,06 | 96,97 | A |
+| 18225003 | 95 | 85 | 75 | 82,50 | 88,65 | 94,04 | A |
 
 ### 18225017 — Muhammad Aquilla Arizqy
 
@@ -59,3 +60,14 @@ Proyek tertulis [4,4,4,3,4]. P1=4: prasyarat, keluaran dan durasi untuk pengguna
 **slide**: skor Target–Attention–Interest–Desire–Action 4, 4, 4, 4, 4. Target: audiens S1, satu tugas minggu ini dan pemeriksaan esok hari sejalan dengan ajakan akhir. Attention: kontras AI biasa/tutor dengan angka, sumber dan batas satu sekolah membuat persoalan dapat diperiksa. Interest: data retrieval, contoh kebiasaan dan catatan pembicara menghubungkan usaha mandiri dengan penggunaan AI sebagai pemeriksa. Desire: koreksi dua arah pada S-V02, durasi penguji 7 menit ke 4:55, biaya dan batas dua penguji dinyatakan; uji tutorial dibedakan dari uji hasil belajar. Action: pilih tugas, 10–15 menit mandiri, cek saran ke sumber, jelaskan 2–3 menit besok dan catat hasil; jalur masukan PR tersedia. [Bukti versi yang diperiksa](<https://github.com/g7zel/kipp-students/blob/77a812acb0bf66ee64a019610cd2ab3346565e59/portfolio/UAS/slides-ai-belajar.qmd>).
 
 **Bukti kontribusi proyek:** [Bukti 1](<https://github.com/g7zel/kipp-students/blob/77a812acb0bf66ee64a019610cd2ab3346565e59/portfolio/UAS/01-penugasan-kontribusi.qmd>); [Bukti 2](<https://github.com/g7zel/kipp-students/blob/77a812acb0bf66ee64a019610cd2ab3346565e59/portfolio/UAS/02-review-dan-uji.qmd>); [Bukti 3](<https://github.com/g7zel/kipp-students/blob/77a812acb0bf66ee64a019610cd2ab3346565e59/portfolio/UAS/03-showcase.qmd>); [Bukti 4](<https://github.com/g7zel/kipp-students/blob/77a812acb0bf66ee64a019610cd2ab3346565e59/portfolio/UAS/04-refleksi-individual.qmd>); [Bukti 5](<https://github.com/athus1104/kipp-triune-academic-commons/blob/030a8efa2bbb651c373d9089c485af0d801cf9ed/topics/05-visualization-presentation/02-skills/05-02-02-s-v02.qmd>); [Bukti 6](<https://github.com/azral1962/kipp-triune-academic-commons/pull/26#issuecomment-7455199026>); [Bukti 7](<https://github.com/azral1962/kipp-triune-academic-commons/pull/26#issuecomment-7455247980>).
+
+
+### 18225003 — Erin Cherryl Angela
+
+Proyek tertulis [3,4,2,3,3] dipertahankan. P1=3: evaluasi P-R01 sesuai kebutuhan pembaca statistik dan batas input. P2=4: evaluasi independen Erin membandingkan Uji 1–3 serta baseline B1/B2, membedakan N EEG 45 dari 48, hasil tidak signifikan dan batas interpretasi. P3=2: komentar/approval Erin dan pembaruan dokumentasi tersedia, tetapi percakapan yang menunjukkan respons adaptif terhadap masukan belum cukup untuk skor 3. P4=3: tindak lanjut nomor halaman, gambar, suplemen dan uji berulang jelas. P5=3: atribusi dan batas pemeriksaan dijelaskan; status COMPLETE pada komentar bertentangan dengan berkas draft dan uji pengguna yang tetap berlabel skenario. Tidak menyalin hasil kerja Kezia/Ruly/Tirta atau seluruh C-R01/learning path sebagai kemampuan individual Erin. Empat halaman portfolio UAS awal masih template; bukti substantif menggunakan paper/slide baru serta evaluasi teratribusi pada P-R01.
+
+**paper**: skor Target–Attention–Interest–Desire–Action 4, 4, 4, 4, 3. Target: mahasiswa S1 penyusun tinjauan pustaka; enam keluaran dan matriks/sintesis dapat ditelusuri sesuai kebutuhan. Attention: dilema sepuluh ringkasan tanpa sintesis, tiga referensi fiktif pada wawancara dan kebutuhan berbeda menjadi kasus spesifik. Interest: membedakan ringkasan/sintesis, korelasi/kausalitas, AI langsung vs alur verifikasi; enam artefak terhubung dengan fungsi dan contoh. Desire: contoh hasil Xie/Yan/Luo, hasil tidak signifikan, pemeriksaan kedua, skenario U01–U03 dan satu pengguna nyata UR4 dipisahkan; keterbatasan dan uji ulang belum dilakukan dinyatakan. Action=3: tujuh langkah, cek minimal tiga klaim, matriks dan satu paragraf sintesis serta jalur Issue/PR jelas. Estimasi 15–30 menit untuk dua paper belum dibuktikan oleh uji 17 menit yang lebih sempit; tautan langsung artefak belum operasional dalam ajakan. [Bukti versi yang diperiksa](<https://github.com/SilinderPejal/kipp-students/blob/0b4fe436c2699760bdaee66af578f17124348b9f/portfolio/UAS/05-paper.qmd>).
+
+**slide**: skor Target–Attention–Interest–Desire–Action 3, 4, 4, 3, 3. Target=3: mahasiswa S1 dan keluaran sintesis jelas, tetapi prasyarat/indikator hasil awal belum dirinci pada deck. Attention: masalah sepuluh paper, tiga referensi palsu dan kebutuhan wawancara konkret. Interest: diagram alur enam artefak, perbandingan AI langsung dengan verifikasi bertahap, peran manusia dan contoh penelitian jelas. Desire=3: pemeriksaan kedua dan UR4 17 menit/3 indikator ditampilkan; catatan akhir membatasi generalisasi, tetapi biaya/trade-off dan kegagalan/revisi U01–U03 belum dijelaskan sekuat paper. Action=3: alur pilih topik–validasi–matriks–sintesis–periksa layak; waktu, keluaran awal minimum dan kanal respons spesifik belum dirinci. [Bukti versi yang diperiksa](<https://github.com/SilinderPejal/kipp-students/blob/0b4fe436c2699760bdaee66af578f17124348b9f/portfolio/UAS/06-slide.qmd>).
+
+**Bukti kontribusi proyek:** [Bukti 1](<https://github.com/kazei0/kipp-triune-academic-commons/blob/e9cc836091012c0091c9bb54d448f06e0897e52f/topics/02-literature-research/03-ai-prompts/02-03-01-p-r01.qmd>); [Bukti 2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/12>).

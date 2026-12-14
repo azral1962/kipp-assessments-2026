@@ -1,37 +1,10 @@
-## Pembaruan nilai mingguan — 13 Desember 2026, 19.36 WIB
+## Pembaruan nilai mingguan terbaru
 
-Sumber: `assessments/bahan/nilai-sementara.md`. Sebanyak 182 skor pada 40 peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. UTS dan UAS tetap. Tabel berikut menunjukkan dampak pada nilai akhir; mahasiswa yang masih BT tetap dilaporkan pada lampiran rekap.
+Diperbarui: 14-12-2026 06:47 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
+
+Sumber: `assessments/bahan/nilai-sementara.md`. Sebanyak 15 skor pada 3 peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. Tabel berikut mengisolasi dampak pembaruan mingguan sebelum penilaian ulang UTS/UAS Erin; hasil akhir terkini seluruh mahasiswa ada pada lampiran rekap. Penurunan skor sumber diterapkan sebagaimana kenaikan; nilai tidak ditahan pada angka lama.
 
 | NIM | Nama | Akhir sebelumnya | Akhir terkini | Huruf terkini |
 |---|---|---|---|---|
-| 18222009 | Daffa Ramadhan Elengi | 81,34 | 88,63 | AB |
-| 18225011 | Azka Atha'Us Salam | 91,52 | 92,91 | A |
-| 18225013 | Ahmad Ibrahim Alhakim | 85,39 | 90,95 | A |
-| 18225017 | Muhammad Aquilla Arizqy | 81,28 | 83,36 | AB |
-| 18225029 | Fakhri Athallah Dwi Andeo | 83,93 | 89,49 | AB |
-| 18225035 | Akmal Nararya Hasan | 86,27 | 91,13 | A |
-| 18225039 | Obert Chandra | 88,62 | 92,79 | A |
-| 18225041 | Azka Fathiyya Haryadi | 60,83 | 69,17 | BC |
-| 18225049 | Cecilia Maura Ciptami P | 67,96 | 71,44 | B |
-| 18225051 | Jevon Cleverivello Aritonang | 62,23 | 70,56 | B |
-| 18225053 | Muhammad Razka Adhitya | 70,44 | 80,86 | AB |
-| 18225055 | Dimas Nurizki Falah | 80,76 | 83,88 | AB |
-| 18225057 | Tio Christian Doly Silitonga | 90,50 | 91,19 | A |
-| 18225059 | Keisha Nazla Ananta Putri | 87,06 | 91,22 | A |
-| 18225065 | Sarah Christine R. Tambunan | 79,44 | 85,00 | AB |
-| 18225067 | Davin Manuel Halim | 70,85 | 78,49 | B |
-| 18225077 | Aqila Zahra Athaya | 82,07 | 89,01 | AB |
-| 18225081 | Owen Reyhan Martua Pasaribu | 92,88 | 96,00 | A |
-| 18225085 | Muhammad Faisal Ramadhan | 80,73 | 84,90 | AB |
-| 18225091 | Muhammad Orkhan | 74,74 | 80,99 | AB |
-| 18225093 | Agastya Tristan Dhaniswara | 71,17 | 83,67 | AB |
-| 18225101 | Natasha Aurellia | 80,59 | 85,59 | AB |
-| 18225103 | Muhammad Rizqi Azhar | 76,58 | 84,92 | AB |
-| 18225107 | Muhammad Kafka Ghaisan Yusuf | 78,72 | 83,58 | AB |
-| 18225019 | Fathir Mulya Gibran | 87,39 | 92,25 | A |
-| 18225023 | Maximillian Jose Andreas A | 76,00 | 87,80 | AB |
-| 18225073 | Sabrina Aurelyn Sibarani | 77,17 | 84,12 | AB |
-| 18225079 | Grasella | 89,80 | 91,19 | A |
-| 18225089 | Ariya Nanda Harimawan | 69,20 | 85,17 | AB |
-| 18225109 | Banu Agil Triyanto | 90,63 | 92,72 | A |
-| 18225111 | Putu Nasya Adfarizka Winarta | 75 | 81,25 | AB |
+| 18225091 | Muhammad Orkhan | 80,99 | 69,88 | BC |
+| 18225019 | Fathir Mulya Gibran | 92,25 | 91,56 | A |

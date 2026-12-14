@@ -6,7 +6,7 @@ Tabel [nilai tugas mingguan](bahan/nilai-sementara.md) merupakan skor yang diber
 
 Isian yang belum bernilai diperlakukan sebagai BT. Penanda kosong/rusak pada tabel sumber tidak dibaca sebagai skor nol. Nilai total pada sumber disimpan untuk rekonsiliasi, bukan dipakai sebagai pengganti rata-rata tugas yang relevan bagi CPMK.
 
-Pembaruan terakhir memakai tabel sumber **13 Desember 2026 pukul 19.36 WIB**: 182 skor pada 40 peserta direvisi. CPMK1, CPMK3 dan nilai akhir dihitung ulang; skor UTS dan UAS dipertahankan. Rincian perubahan nilai akhir tersedia pada lampiran audit, sedangkan seluruh nilai terkini tersedia pada lampiran tugas dan rekap CPMK.
+Pembaruan terakhir memakai tabel sumber **14 Desember 2026 pukul 06.47 WIB**: 15 skor pada tiga peserta direvisi. CPMK1, CPMK3 dan nilai akhir dihitung ulang. Pembaruan skor mingguan tidak mengubah UTS/UAS; pemeriksaan ulang UTS/UAS Erin dilaporkan terpisah. Rincian perubahan nilai akhir tersedia pada lampiran audit, sedangkan seluruh nilai terkini tersedia pada lampiran tugas dan rekap CPMK.
 
 ## Topik, pemetaan dan keputusan penggunaan
 

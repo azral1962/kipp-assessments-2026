@@ -1,11 +1,11 @@
 | Sumber | Awal SHA256 (16 karakter) |
 |---|---|
-| outputs/ rekap-nilai-kipp-20261211/ rekap-nilai-akhir-kipp.xlsx | `937a2a683693dfd7` |
+| outputs/ rekap-nilai-kipp-20261211/ rekap-nilai-akhir-kipp.xlsx | `baa8b5a469075202` |
 | outputs/ penilaian-portal-cpmk4-20261211/ penilaian-kontribusi-cpmk4.xlsx | `6ed4da5f4411843d` |
 | rubrik.md | `d007e49107474587` |
 | peserta.csv | `17cf7e81826b9ec9` |
 | assessments/ bahan/ Mata Kuliah _ SIX.pdf | `b8d7dcd96963be73` |
-| assessments/ bahan/ nilai-sementara.md | `566f5fa91e30b379` |
+| assessments/ bahan/ nilai-sementara.md | `196fa4d7838cebe5` |
 | assessment-uts/ recheck-cpmk2/ decisions.json | `b5330df22b58c205` |
 | assessment-uts/ recheck-cpmk2/ verification.json | `8e42f1c5bd75cf50` |
 | assessment-portal/ final-data.json | `fdfad6ec168b811d` |
@@ -32,6 +32,7 @@
 | assessment-taida/ update-uas-jfa-20261213/ 18225017.json | `6aa6775fb53a0de5` |
 | assessment-taida/ update-uas-jfa-20261213/ 18225051.json | `e423fa28f951fa13` |
 | assessment-taida/ update-uas-jfa-20261213/ 18225097.json | `57bd60f8d5fafc72` |
+| assessment-taida/ update-uas-18225003-20261214/ 18225003.json | `716abc26ac5dbe43` |
 | assessment-taida/ update-uas-jfa-20261213/ source-check.json | `51e8acb2dea2cb91` |
 | assessment-taida/ update-uas-jfa-20261213/ verification.json | `a691d924b853ca10` |
 | assessment-uts/ adopt-seven-20261213/ 18225003.json | `eb4526be5c981d4a` |
@@ -41,5 +42,10 @@
 | assessment-uts/ adopt-seven-20261213/ 18225063.json | `928ac2735a2fd18c` |
 | assessment-uts/ adopt-seven-20261213/ 18225077.json | `8705c608a75e9fcf` |
 | assessment-uts/ adopt-seven-20261213/ 18225091.json | `c7c9014f4aafa92b` |
-| assessment-portal/ refresh-weekly-20261213-1936/ input.json | `43d8bbca90554c9f` |
-| assessment-portal/ refresh-weekly-20261213-1936/ verification.json | `a6920e443d21ae20` |
+| assessment-portal/ refresh-weekly-20261214-0647/ input.json | `580f0507287743f8` |
+| assessment-portal/ refresh-weekly-20261214-0647/ verification.json | `1a21230f2bc4a5fc` |
+| assessment-uts/ recheck-18225003-20261214/ 18225003.json | `b824f7e304ab0f3e` |
+| assessment-uts/ recheck-18225003-20261214/ source-check.json | `1b46e68b61410063` |
+| assessment-uts/ recheck-18225003-20261214/ verification.json | `c1ade79f56b96f4d` |
+| assessment-taida/ update-uas-18225003-20261214/ source-check.json | `ef7e702b15f53305` |
+| assessment-taida/ update-uas-18225003-20261214/ verification.json | `0d90266608851f10` |

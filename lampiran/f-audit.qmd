@@ -87,13 +87,13 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
-| uts-1 | [Bukti](<https://github.com/SilinderPejal/kipp-students/blob/6e7298665d2f6653317c8624c45699d2be8a2467/portfolio/UTS/hasil_1_18225003.qmd>) | `6e7298665d2f` |
-| uts-2a | [Bukti](<https://github.com/SilinderPejal/kipp-students/blob/6e7298665d2f6653317c8624c45699d2be8a2467/portfolio/UTS/hasil_2a_18225003.qmd>) | `6e7298665d2f` |
-| uts-2b | [Bukti](<https://github.com/SilinderPejal/kipp-students/blob/6e7298665d2f6653317c8624c45699d2be8a2467/portfolio/UTS/hasil_2b_18225003.qmd>) | `6e7298665d2f` |
-| uts-3a | [Bukti](<https://github.com/SilinderPejal/kipp-students/blob/6e7298665d2f6653317c8624c45699d2be8a2467/portfolio/UTS/hasil_3a_18225003.qmd>) | `6e7298665d2f` |
-| uts-3b | [Bukti](<https://github.com/SilinderPejal/kipp-students/blob/6e7298665d2f6653317c8624c45699d2be8a2467/portfolio/UTS/hasil_3b_18225003.qmd>) | `6e7298665d2f` |
-| paper | [Bukti](<https://github.com/SilinderPejal/kipp-students/blob/13beedb4032b95911df47d7cd472468f9643783c/portfolio/UAS/05-paper.qmd>) | `13beedb4032b` |
-| slide | [Bukti](<https://github.com/SilinderPejal/kipp-students/blob/13beedb4032b95911df47d7cd472468f9643783c/portfolio/UAS/06-slide.qmd>) | `13beedb4032b` |
+| uts-1 | [Bukti](<https://github.com/SilinderPejal/kipp-students/blob/0b4fe436c2699760bdaee66af578f17124348b9f/portfolio/UTS/hasil_1_18225003.qmd>) | `0b4fe436c269` |
+| uts-2a | [Bukti](<https://github.com/SilinderPejal/kipp-students/blob/0b4fe436c2699760bdaee66af578f17124348b9f/portfolio/UTS/hasil_2a_18225003.qmd>) | `0b4fe436c269` |
+| uts-2b | [Bukti](<https://github.com/SilinderPejal/kipp-students/blob/0b4fe436c2699760bdaee66af578f17124348b9f/portfolio/UTS/hasil_2b_18225003.qmd>) | `0b4fe436c269` |
+| uts-3a | [Bukti](<https://github.com/SilinderPejal/kipp-students/blob/0b4fe436c2699760bdaee66af578f17124348b9f/portfolio/UTS/hasil_3a_18225003.qmd>) | `0b4fe436c269` |
+| uts-3b | [Bukti](<https://github.com/SilinderPejal/kipp-students/blob/0b4fe436c2699760bdaee66af578f17124348b9f/portfolio/UTS/hasil_3b_18225003.qmd>) | `0b4fe436c269` |
+| paper | [Bukti](<https://github.com/SilinderPejal/kipp-students/blob/0b4fe436c2699760bdaee66af578f17124348b9f/portfolio/UAS/05-paper.qmd>) | `0b4fe436c269` |
+| slide | [Bukti](<https://github.com/SilinderPejal/kipp-students/blob/0b4fe436c2699760bdaee66af578f17124348b9f/portfolio/UAS/06-slide.qmd>) | `0b4fe436c269` |
 
 ### 18225007 — Ammar Zharif Fakhrudin
 
@@ -942,17 +942,18 @@ CPMK2 **70,83/100**; CPMK4 dari UTS **67,71/100**. CPMK4 semester = 50% UTS + 50
 
 Tautan main yang diberikan dosen untuk NIM 18225057 diperiksa ulang. Blob `8f121bbce503` masih sama dengan pemeriksaan sebelumnya. Berkas berakhir di tengah baris Action pada tabel TAIDA; transkrip dialog diri, respons, revisi pesan, uji ulang dan refleksi yang dirujuk U001–U004 belum ditampilkan. Skor parsial **3, 2, 2, BT, BT, 2** dipertahankan. **CPMK2 dan nilai akhir tetap BT, bukan nol.** Ini adalah hasil pemeriksaan kelengkapan bukti, bukan pemberian skor nol. [Berkas yang diperiksa](https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UTS/hasil_1_18225057.qmd).
 
-## Pembaruan UAS — 13 Desember 2026
+## Riwayat pembaruan UAS — 13–14 Desember 2026
 
-Tabel berikut memakai nilai semester terkini setelah adopsi pemeriksaan ulang UTS, termasuk Jevon, Ragawa dan Fayza. Pemeriksaan ulang UAS terbaru mencakup Jevon (18225051), Fayza (18225097) dan Aquilla (18225017; koreksi NIM 18226017 dikonfirmasi dosen). Skor Aquilla dipertahankan karena commit dan blob sumber tetap sama. Nilai mingguan dan UTS dipertahankan saat pembaruan UAS. UAS menilai aspek tertulis; performa lisan/nonverbal tidak disimpulkan dari paper/slide.
+Tabel berikut memakai nilai semester terkini setelah pembaruan mingguan dan penilaian ulang UTS. Pemeriksaan UAS 14 Desember mencakup Erin (18225003), menggantikan paper/slide lama dengan karya C-R01 terbaru. Pembaruan sebelumnya mencakup Orkhan, Faiq, Jevon, Fayza dan Aquilla (18225017; koreksi NIM dikonfirmasi dosen). UAS menilai aspek tertulis; performa lisan/nonverbal tidak disimpulkan dari paper/slide. Nilai pada tabel merupakan hasil terkini, bukan snapshot historis setiap keputusan.
 
 | NIM | Paper /100 | Slide /100 | Proyek /100 | UAS /100 | CPMK4 /100 | Akhir /100 | Huruf |
 |---|---|---|---|---|---|---|---|
 | 18225017 | 95 | 90 | 84,38 | 88,44 | 80,68 | 83,36 | AB |
 | 18225033 | 85 | 95 | 78,12 | 84,06 | 74,84 | 87,46 | AB |
-| 18225091 | 100 | 100 | 75 | 87,50 | 90,62 | 80,99 | AB |
+| 18225091 | 100 | 100 | 75 | 87,50 | 90,62 | 69,88 | BC |
 | 18225051 | 70 | 65 | 71,88 | 69,69 | 65,57 | 70,56 | B |
 | 18225097 | 100 | 100 | 95,31 | 97,66 | 92,06 | 96,97 | A |
+| 18225003 | 95 | 85 | 75 | 82,50 | 88,65 | 94,04 | A |
 
 ### 18225017 — Muhammad Aquilla Arizqy
 
@@ -1005,13 +1006,26 @@ Proyek tertulis [4,4,4,3,4]. P1=4: prasyarat, keluaran dan durasi untuk pengguna
 **Bukti kontribusi proyek:** [Bukti 1](<https://github.com/g7zel/kipp-students/blob/77a812acb0bf66ee64a019610cd2ab3346565e59/portfolio/UAS/01-penugasan-kontribusi.qmd>); [Bukti 2](<https://github.com/g7zel/kipp-students/blob/77a812acb0bf66ee64a019610cd2ab3346565e59/portfolio/UAS/02-review-dan-uji.qmd>); [Bukti 3](<https://github.com/g7zel/kipp-students/blob/77a812acb0bf66ee64a019610cd2ab3346565e59/portfolio/UAS/03-showcase.qmd>); [Bukti 4](<https://github.com/g7zel/kipp-students/blob/77a812acb0bf66ee64a019610cd2ab3346565e59/portfolio/UAS/04-refleksi-individual.qmd>); [Bukti 5](<https://github.com/athus1104/kipp-triune-academic-commons/blob/030a8efa2bbb651c373d9089c485af0d801cf9ed/topics/05-visualization-presentation/02-skills/05-02-02-s-v02.qmd>); [Bukti 6](<https://github.com/azral1962/kipp-triune-academic-commons/pull/26#issuecomment-7455199026>); [Bukti 7](<https://github.com/azral1962/kipp-triune-academic-commons/pull/26#issuecomment-7455247980>).
 
 
+### 18225003 — Erin Cherryl Angela
+
+Proyek tertulis [3,4,2,3,3] dipertahankan. P1=3: evaluasi P-R01 sesuai kebutuhan pembaca statistik dan batas input. P2=4: evaluasi independen Erin membandingkan Uji 1–3 serta baseline B1/B2, membedakan N EEG 45 dari 48, hasil tidak signifikan dan batas interpretasi. P3=2: komentar/approval Erin dan pembaruan dokumentasi tersedia, tetapi percakapan yang menunjukkan respons adaptif terhadap masukan belum cukup untuk skor 3. P4=3: tindak lanjut nomor halaman, gambar, suplemen dan uji berulang jelas. P5=3: atribusi dan batas pemeriksaan dijelaskan; status COMPLETE pada komentar bertentangan dengan berkas draft dan uji pengguna yang tetap berlabel skenario. Tidak menyalin hasil kerja Kezia/Ruly/Tirta atau seluruh C-R01/learning path sebagai kemampuan individual Erin. Empat halaman portfolio UAS awal masih template; bukti substantif menggunakan paper/slide baru serta evaluasi teratribusi pada P-R01.
+
+**paper**: skor Target–Attention–Interest–Desire–Action 4, 4, 4, 4, 3. Target: mahasiswa S1 penyusun tinjauan pustaka; enam keluaran dan matriks/sintesis dapat ditelusuri sesuai kebutuhan. Attention: dilema sepuluh ringkasan tanpa sintesis, tiga referensi fiktif pada wawancara dan kebutuhan berbeda menjadi kasus spesifik. Interest: membedakan ringkasan/sintesis, korelasi/kausalitas, AI langsung vs alur verifikasi; enam artefak terhubung dengan fungsi dan contoh. Desire: contoh hasil Xie/Yan/Luo, hasil tidak signifikan, pemeriksaan kedua, skenario U01–U03 dan satu pengguna nyata UR4 dipisahkan; keterbatasan dan uji ulang belum dilakukan dinyatakan. Action=3: tujuh langkah, cek minimal tiga klaim, matriks dan satu paragraf sintesis serta jalur Issue/PR jelas. Estimasi 15–30 menit untuk dua paper belum dibuktikan oleh uji 17 menit yang lebih sempit; tautan langsung artefak belum operasional dalam ajakan. [Bukti versi yang diperiksa](<https://github.com/SilinderPejal/kipp-students/blob/0b4fe436c2699760bdaee66af578f17124348b9f/portfolio/UAS/05-paper.qmd>).
+
+**slide**: skor Target–Attention–Interest–Desire–Action 3, 4, 4, 3, 3. Target=3: mahasiswa S1 dan keluaran sintesis jelas, tetapi prasyarat/indikator hasil awal belum dirinci pada deck. Attention: masalah sepuluh paper, tiga referensi palsu dan kebutuhan wawancara konkret. Interest: diagram alur enam artefak, perbandingan AI langsung dengan verifikasi bertahap, peran manusia dan contoh penelitian jelas. Desire=3: pemeriksaan kedua dan UR4 17 menit/3 indikator ditampilkan; catatan akhir membatasi generalisasi, tetapi biaya/trade-off dan kegagalan/revisi U01–U03 belum dijelaskan sekuat paper. Action=3: alur pilih topik–validasi–matriks–sintesis–periksa layak; waktu, keluaran awal minimum dan kanal respons spesifik belum dirinci. [Bukti versi yang diperiksa](<https://github.com/SilinderPejal/kipp-students/blob/0b4fe436c2699760bdaee66af578f17124348b9f/portfolio/UAS/06-slide.qmd>).
+
+**Bukti kontribusi proyek:** [Bukti 1](<https://github.com/kazei0/kipp-triune-academic-commons/blob/e9cc836091012c0091c9bb54d448f06e0897e52f/topics/02-literature-research/03-ai-prompts/02-03-01-p-r01.qmd>); [Bukti 2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/12>).
+
+
 ## Adopsi pemeriksaan ulang UTS tujuh mahasiswa — 13 Desember 2026
 
 Atas instruksi dosen, penilaian ulang independen pada bukti versi terbaru diterapkan. Pemeriksaan ulang commit dan blob menunjukkan bukti belum berubah sejak penilaian 13 Desember. Nilai semester pada tabel berikut memakai nilai mingguan terbaru dan UAS terkini, sedangkan skor sesi UTS tetap. Ada 34 sesi numerik dan satu sesi BT: UTS2a Aqila berupa rekonstruksi ilustratif, bukan bukti performa aktual. Makalah dan nilai administratif UTS tetap BT.
 
+Untuk anggota yang diperiksa ulang sesudah adopsi awal, tabel sesi dan alasan berikut memakai keputusan terbaru; khusus Erin, pemeriksaan 14 Desember menggantikan UTS1 lama.
+
 | NIM | UTS1 /100 | UTS2a | UTS2b | UTS3a | UTS3b |
 |---|---|---|---|---|---|
-| 18225003 | 70,83 | 91,67 | 95,83 | 95,83 | 95,83 |
+| 18225003 | 87,50 | 91,67 | 95,83 | 95,83 | 95,83 |
 | 18225015 | 100 | 62,50 | 62,50 | 66,67 | 70,83 |
 | 18225017 | 75 | 83,33 | 75 | 66,67 | 66,67 |
 | 18225057 | 100 | 83,33 | 75 | 79,17 | 70,83 |
@@ -1021,25 +1035,25 @@ Atas instruksi dosen, penilaian ulang independen pada bukti versi terbaru ditera
 
 | NIM | CPMK2 /100 | CPMK4 UTS /100 | CPMK4 semester /100 | Akhir /100 | Huruf |
 |---|---|---|---|---|---|
-| 18225003 | 70,83 | 94,79 | 82,40 | 88,31 | AB |
+| 18225003 | 87,50 | 94,79 | 88,65 | 94,04 | A |
 | 18225015 | 100 | 65,62 | 75,31 | 93,83 | A |
 | 18225017 | 75 | 72,92 | 80,68 | 83,36 | AB |
 | 18225057 | 100 | 77,08 | 75,89 | 91,19 | A |
 | 18225063 | 87,50 | 83,33 | 83,46 | 92,05 | A |
 | 18225077 | 66,67 | 84,72 | 89,39 | 89,01 | AB |
-| 18225091 | 83,33 | 93,75 | 90,62 | 80,99 | AB |
+| 18225091 | 83,33 | 93,75 | 90,62 | 69,88 | BC |
 
 ### 18225003 — Erin Cherryl Angela
 
-**uts-1**: U-A05 dan U-A06 kini memperlihatkan dialog diri, respons dan langkah fokus 20 menit. Namun uji ulang U009–U011 diarahkan kepada Dimas; belum memperagakan uji ulang diri pada hambatan baru. D5 tetap 2; tujuan, eksekusi dan refleksi diberi 3. [Bukti versi yang diperiksa](<https://github.com/SilinderPejal/kipp-students/blob/6e7298665d2f6653317c8624c45699d2be8a2467/portfolio/UTS/hasil_1_18225003.qmd>).
+**uts-1**: UTS1 versi baru: U006–U007 memperlihatkan pesan diri, keraguan dan revisi dari rasa bersalah ke langkah 10 menit serta komunikasi kelompok. U013–U014 kini memuat retest diri pada energi terbatas. D1=4: menyeimbangkan tanggung jawab kelompok, kapasitas dan mutu. D2=3: mengakui asumsi dan keterbatasan pengalaman, tetapi penyebab hambatan belum digali tuntas sebelum solusi. D3=3: urutan relevan; U011 mengakui menawarkan solusi terlalu cepat. D4=4: pesan diri konsisten peduli sekaligus tegas saat tertekan. D5=3: pendekatan diubah dan retest dirumuskan; respons diri sesudah retest/hasil pelaksanaan belum diperiksa. D6=4: U011/U014/U015 membandingkan pesan awal, revisi, retest serta batas transfer pengalaman diri ke Dimas. Ini skor independen 21/24, bukan menyalin usulan AI 23/24 dalam dokumen. [Bukti versi yang diperiksa](<https://github.com/SilinderPejal/kipp-students/blob/0b4fe436c2699760bdaee66af578f17124348b9f/portfolio/UTS/hasil_1_18225003.qmd>).
 
-**uts-2a**: U002–U011 memeriksa kebutuhan Ali serta menahan kesimpulan yang melampaui data. U-R01–U-R04 menanggapi analisis konkret dan meminta revisi tiga kalimat. Tujuan operasional awal belum terkunci; refleksi kuat tetapi transfer lintas konteks belum diperagakan sehingga D1/D6=3. [Bukti versi yang diperiksa](<https://github.com/SilinderPejal/kipp-students/blob/6e7298665d2f6653317c8624c45699d2be8a2467/portfolio/UTS/hasil_2a_18225003.qmd>).
+**uts-2a**: Blob sumber identik dengan pemeriksaan 13 Desember; skor dipertahankan. U002–U011 memeriksa kebutuhan Ali serta menahan kesimpulan yang melampaui data. U-R01–U-R04 menanggapi analisis konkret dan meminta revisi tiga kalimat. Tujuan operasional awal belum terkunci; refleksi kuat tetapi transfer lintas konteks belum diperagakan sehingga D1/D6=3. [Bukti versi yang diperiksa](<https://github.com/SilinderPejal/kipp-students/blob/0b4fe436c2699760bdaee66af578f17124348b9f/portfolio/UTS/hasil_2a_18225003.qmd>).
 
-**uts-2b**: U003–U008 mengakui pekerjaan tambahan Elsa dan membagi tanggung jawab. U010–U011 menyesuaikan ketika anggota hanya mampu mengambil bagian kecil; tidak mengembalikan seluruh beban pada Elsa. Refleksi spesifik, transfer lintas konteks masih terbatas. [Bukti versi yang diperiksa](<https://github.com/SilinderPejal/kipp-students/blob/6e7298665d2f6653317c8624c45699d2be8a2467/portfolio/UTS/hasil_2b_18225003.qmd>).
+**uts-2b**: Blob sumber identik dengan pemeriksaan 13 Desember; skor dipertahankan. U003–U008 mengakui pekerjaan tambahan Elsa dan membagi tanggung jawab. U010–U011 menyesuaikan ketika anggota hanya mampu mengambil bagian kecil; tidak mengembalikan seluruh beban pada Elsa. Refleksi spesifik, transfer lintas konteks masih terbatas. [Bukti versi yang diperiksa](<https://github.com/SilinderPejal/kipp-students/blob/0b4fe436c2699760bdaee66af578f17124348b9f/portfolio/UTS/hasil_2b_18225003.qmd>).
 
-**uts-3a**: U002–U005 menggali kebutuhan dan menunda AI; U010–U011 memperbaiki alur label dan penanggung jawab saat lupa memperbarui status. Menjaga ketepatan informasi tanpa menyalahkan staf. Refleksi mengakui keterbatasan penerapan. [Bukti versi yang diperiksa](<https://github.com/SilinderPejal/kipp-students/blob/6e7298665d2f6653317c8624c45699d2be8a2467/portfolio/UTS/hasil_3a_18225003.qmd>).
+**uts-3a**: Blob sumber identik dengan pemeriksaan 13 Desember; skor dipertahankan. U002–U005 menggali kebutuhan dan menunda AI; U010–U011 memperbaiki alur label dan penanggung jawab saat lupa memperbarui status. Menjaga ketepatan informasi tanpa menyalahkan staf. Refleksi mengakui keterbatasan penerapan. [Bukti versi yang diperiksa](<https://github.com/SilinderPejal/kipp-students/blob/0b4fe436c2699760bdaee66af578f17124348b9f/portfolio/UTS/hasil_3a_18225003.qmd>).
 
-**uts-3b**: U002–U005 menetapkan baseline, dampak dan risiko; U010/U014 membandingkan pertanyaan sejenis dan staf yang sama; U015 memisahkan templat awal dari koreksi manual. Bukti mendukung adaptasi kompleks; refleksi transfer lintas konteks belum kuat. [Bukti versi yang diperiksa](<https://github.com/SilinderPejal/kipp-students/blob/6e7298665d2f6653317c8624c45699d2be8a2467/portfolio/UTS/hasil_3b_18225003.qmd>).
+**uts-3b**: Blob sumber identik dengan pemeriksaan 13 Desember; skor dipertahankan. U002–U005 menetapkan baseline, dampak dan risiko; U010/U014 membandingkan pertanyaan sejenis dan staf yang sama; U015 memisahkan templat awal dari koreksi manual. Bukti mendukung adaptasi kompleks; refleksi transfer lintas konteks belum kuat. [Bukti versi yang diperiksa](<https://github.com/SilinderPejal/kipp-students/blob/0b4fe436c2699760bdaee66af578f17124348b9f/portfolio/UTS/hasil_3b_18225003.qmd>).
 
 
 ### 18225015 — Nathanael Louis Cahyono
@@ -1122,40 +1136,13 @@ Atas instruksi dosen, penilaian ulang independen pada bukti versi terbaru ditera
 
 Khusus Tio, UTS1 versi lengkap menggantikan keputusan historis 12 Desember yang masih BT. Khusus Aquilla, lampiran praktik tertulis turut dipertimbangkan tanpa mengklaim bahwa rekaman audio telah diperiksa. Seluruhnya merupakan penilaian bukti tertulis/simulasi; hasil teknis atau performa lisan nyata tidak otomatis terbukti.
 
-## Pembaruan nilai mingguan — 13 Desember 2026, 19.36 WIB
+## Pembaruan nilai mingguan terbaru
 
-Sumber: `assessments/bahan/nilai-sementara.md`. Sebanyak 182 skor pada 40 peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. UTS dan UAS tetap. Tabel berikut menunjukkan dampak pada nilai akhir; mahasiswa yang masih BT tetap dilaporkan pada lampiran rekap.
+Diperbarui: 14-12-2026 06:47 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
+
+Sumber: `assessments/bahan/nilai-sementara.md`. Sebanyak 15 skor pada 3 peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. Tabel berikut mengisolasi dampak pembaruan mingguan sebelum penilaian ulang UTS/UAS Erin; hasil akhir terkini seluruh mahasiswa ada pada lampiran rekap. Penurunan skor sumber diterapkan sebagaimana kenaikan; nilai tidak ditahan pada angka lama.
 
 | NIM | Nama | Akhir sebelumnya | Akhir terkini | Huruf terkini |
 |---|---|---|---|---|
-| 18222009 | Daffa Ramadhan Elengi | 81,34 | 88,63 | AB |
-| 18225011 | Azka Atha'Us Salam | 91,52 | 92,91 | A |
-| 18225013 | Ahmad Ibrahim Alhakim | 85,39 | 90,95 | A |
-| 18225017 | Muhammad Aquilla Arizqy | 81,28 | 83,36 | AB |
-| 18225029 | Fakhri Athallah Dwi Andeo | 83,93 | 89,49 | AB |
-| 18225035 | Akmal Nararya Hasan | 86,27 | 91,13 | A |
-| 18225039 | Obert Chandra | 88,62 | 92,79 | A |
-| 18225041 | Azka Fathiyya Haryadi | 60,83 | 69,17 | BC |
-| 18225049 | Cecilia Maura Ciptami P | 67,96 | 71,44 | B |
-| 18225051 | Jevon Cleverivello Aritonang | 62,23 | 70,56 | B |
-| 18225053 | Muhammad Razka Adhitya | 70,44 | 80,86 | AB |
-| 18225055 | Dimas Nurizki Falah | 80,76 | 83,88 | AB |
-| 18225057 | Tio Christian Doly Silitonga | 90,50 | 91,19 | A |
-| 18225059 | Keisha Nazla Ananta Putri | 87,06 | 91,22 | A |
-| 18225065 | Sarah Christine R. Tambunan | 79,44 | 85,00 | AB |
-| 18225067 | Davin Manuel Halim | 70,85 | 78,49 | B |
-| 18225077 | Aqila Zahra Athaya | 82,07 | 89,01 | AB |
-| 18225081 | Owen Reyhan Martua Pasaribu | 92,88 | 96,00 | A |
-| 18225085 | Muhammad Faisal Ramadhan | 80,73 | 84,90 | AB |
-| 18225091 | Muhammad Orkhan | 74,74 | 80,99 | AB |
-| 18225093 | Agastya Tristan Dhaniswara | 71,17 | 83,67 | AB |
-| 18225101 | Natasha Aurellia | 80,59 | 85,59 | AB |
-| 18225103 | Muhammad Rizqi Azhar | 76,58 | 84,92 | AB |
-| 18225107 | Muhammad Kafka Ghaisan Yusuf | 78,72 | 83,58 | AB |
-| 18225019 | Fathir Mulya Gibran | 87,39 | 92,25 | A |
-| 18225023 | Maximillian Jose Andreas A | 76,00 | 87,80 | AB |
-| 18225073 | Sabrina Aurelyn Sibarani | 77,17 | 84,12 | AB |
-| 18225079 | Grasella | 89,80 | 91,19 | A |
-| 18225089 | Ariya Nanda Harimawan | 69,20 | 85,17 | AB |
-| 18225109 | Banu Agil Triyanto | 90,63 | 92,72 | A |
-| 18225111 | Putu Nasya Adfarizka Winarta | 75 | 81,25 | AB |
+| 18225091 | Muhammad Orkhan | 80,99 | 69,88 | BC |
+| 18225019 | Fathir Mulya Gibran | 92,25 | 91,56 | A |
