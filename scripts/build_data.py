@@ -32,10 +32,14 @@ ADMAP.update(SEVEN)
 ERIN_UTS_PATH=R/'assessment-uts/recheck-18225003-20261214/18225003.json'
 if ERIN_UTS_PATH.exists():
  a=read(ERIN_UTS_PATH);ADMAP[a['nim']]=a
+TIRTA_UTS_PATH=R/'assessment-uts/recheck-18225095-20261214/18225095.json'
+if TIRTA_UTS_PATH.exists():
+ a=read(TIRTA_UTS_PATH);ADMAP[a['nim']]=a
 snapshot_date=AD['date']if AD else'2026-12-11'
 UASPATHS=sorted((R/'assessment-taida/update-uas-20261213').glob('[0-9]*.json'))
 UASPATHS+=sorted((R/'assessment-taida/update-uas-jfa-20261213').glob('[0-9]*.json'))
 UASPATHS+=sorted((R/'assessment-taida/update-uas-18225003-20261214').glob('[0-9]*.json'))
+UASPATHS+=sorted((R/'assessment-taida/update-uas-18225095-20261214').glob('[0-9]*.json'))
 UASMAP={a['nim']:a for a in map(read,UASPATHS)}
 if UASMAP:snapshot_date='2026-12-13'
 snapshot_date=max([snapshot_date]+[a['date']for a in ADMAP.values()]+[a['date']for a in UASMAP.values()])
@@ -135,11 +139,13 @@ inputs.extend(SEVENPATHS)
 WEEKLY_AUDIT=max(p.parent for p in (R/'assessment-portal').glob('refresh-weekly-*/verification.json'))
 inputs.extend(p for p in [WEEKLY_AUDIT/'input.json',WEEKLY_AUDIT/'verification.json']if p.exists())
 inputs.extend(p for p in [ERIN_UTS_PATH,ERIN_UTS_PATH.parent/'source-check.json',ERIN_UTS_PATH.parent/'verification.json',R/'assessment-taida/update-uas-18225003-20261214/source-check.json',R/'assessment-taida/update-uas-18225003-20261214/verification.json']if p.exists())
+inputs.extend(p for p in [TIRTA_UTS_PATH,TIRTA_UTS_PATH.parent/'sources.json',TIRTA_UTS_PATH.parent/'adoption-verification.json']if p.exists())
 manifest={'snapshot_date':snapshot_date,'timezone':'Asia/Jakarta','status':'Penilaian berbantuan AI; usulan AI Keisha dan Rijal serta penilaian ulang independen Ihsan serta Olsen diadopsi dosen 12 Desember 2026; kasus lain mengikuti status moderasi sebelumnya','workbook':'rekap-nilai-akhir-kipp.xlsx','source_files':[{'path':p.relative_to(R).as_posix(),'sha256':sha(p),'bytes':p.stat().st_size}for p in inputs],'reconciliation':{'passed':True,'students':63,'rows_preserved':65,'workbook_formula_errors':0,'all_student_results_reconciled':True,'source_workbooks_modified':False},'statistics':stats}
 if UASMAP:manifest['status']='Snapshot 13 Desember 2026: tugas mingguan terbaru dan pembaruan UAS Orkhan, Faiq, Aquilla telah diterapkan. Usulan pemeriksaan ulang UTS tujuh mahasiswa tanggal 13 Desember belum diadopsi.'
 if SEVEN:manifest['status']='Snapshot 13 Desember 2026: skor mingguan terkini, pembaruan UAS tiga mahasiswa, dan penilaian ulang UTS tujuh mahasiswa telah diterapkan atas instruksi dosen. BT dipertahankan untuk bukti yang belum cukup.'
 if (R/'assessment-taida/update-uas-jfa-20261213/verification.json').exists():manifest['status']='Snapshot 13 Desember 2026: tugas mingguan terkini, adopsi UTS termasuk Jevon/Ragawa/Fayza, serta pemeriksaan ulang UAS Jevon/Fayza/Aquilla telah diterapkan atas instruksi dosen. Aquilla dikonfirmasi sebagai NIM 18225017. BT tetap bukan nol.'
 if ERIN_UTS_PATH.exists():manifest['status']='Snapshot 14 Desember 2026: pembaruan tugas mingguan pukul 06.47 WIB serta penilaian ulang independen UTS/UAS Erin (18225003) diterapkan atas instruksi dosen. Nilai mahasiswa lain hanya berubah mengikuti pembaruan skor mingguan. BT bukan nol.'
+if TIRTA_UTS_PATH.exists():manifest['status']='Snapshot 14 Desember 2026: '+read(WEEKLY_AUDIT/'input.json')['source_updated']+' Nilai UTS/UAS Erin dan Tirta yang telah diadopsi dosen dipertahankan. UTS3b Tirta tetap BT; atribusi artikel UAS dicatat. BT bukan nol.'
 write(DATA/'snapshot.json',json.dumps({'manifest':manifest,'records':records,'project_sources':list(source_by.values()),'artifacts':PROJECT['artifacts']},ensure_ascii=False,indent=2))
 write(DATA/'formulas.json',json.dumps(formulas,ensure_ascii=False,indent=2));write(DATA/'manifest.json',json.dumps(manifest,ensure_ascii=False,indent=2))
 with (DATA/'rekap-mahasiswa.csv').open('w',encoding='utf-8-sig',newline='')as h:
@@ -272,7 +278,7 @@ Sesi2b paling kuat dalam perubahan pendekatan setelah usulan Elsa. Pada sesi2a, 
 t+='\n## Pemeriksaan ulang UTS-1 Tio — 12 Desember 2026\n\n'+('Tautan main yang diberikan dosen untuk NIM 18225057 diperiksa ulang. Blob `8f121bbce503` masih sama dengan pemeriksaan sebelumnya. Berkas berakhir di tengah baris Action pada tabel TAIDA; transkrip dialog diri, respons, revisi pesan, uji ulang dan refleksi yang dirujuk U001–U004 belum ditampilkan. Skor parsial **3, 2, 2, BT, BT, 2** dipertahankan. **CPMK2 dan nilai akhir tetap BT, bukan nol.** Ini adalah hasil pemeriksaan kelengkapan bukti, bukan pemberian skor nol. [Berkas yang diperiksa](https://github.com/YooFromLV/kipp-students/blob/main/portfolio/UTS/hasil_1_18225057.qmd).\n')
 if UASMAP:
  update_text='## Pembaruan UAS — 13 Desember 2026\n\nNilai UAS Orkhan, Faiq dan Aquilla diperbarui atas instruksi dosen. Tugas mingguan dan UTS memakai nilai yang tercatat; usulan pemeriksaan ulang UTS tujuh mahasiswa belum diadopsi. Khusus Orkhan, CPMK4 dari UTS masih BT sehingga CPMK4 semester saat ini hanya bersumber dari UAS.\n\n'
- if SEVEN:update_text='## Riwayat pembaruan UAS — 13–14 Desember 2026\n\nTabel berikut memakai nilai semester terkini setelah pembaruan mingguan dan penilaian ulang UTS. Pemeriksaan UAS 14 Desember mencakup Erin (18225003), menggantikan paper/slide lama dengan karya C-R01 terbaru. Pembaruan sebelumnya mencakup Orkhan, Faiq, Jevon, Fayza dan Aquilla (18225017; koreksi NIM dikonfirmasi dosen). UAS menilai aspek tertulis; performa lisan/nonverbal tidak disimpulkan dari paper/slide. Nilai pada tabel merupakan hasil terkini, bukan snapshot historis setiap keputusan.\n\n'
+ if SEVEN:update_text='## Riwayat pembaruan UAS — 13–14 Desember 2026\n\nTabel berikut memakai nilai semester terkini setelah pembaruan mingguan dan penilaian ulang UTS. Pemeriksaan UAS 14 Desember mencakup Tirta (18225095) dengan rancangan promosi artikel colorism serta Erin (18225003) dengan karya C-R01 terbaru, menggantikan bukti paper/slide sebelumnya. Pembaruan sebelumnya mencakup Orkhan, Faiq, Jevon, Fayza dan Aquilla (18225017; koreksi NIM dikonfirmasi dosen). UAS menilai aspek tertulis; performa lisan/nonverbal tidak disimpulkan dari paper/slide. Nilai pada tabel merupakan hasil terkini, bukan snapshot historis setiap keputusan.\n\n'
  current={r['nim']:r for r in records}
  update_text+=table(['NIM','Paper /100','Slide /100','Proyek /100','UAS /100','CPMK4 /100','Akhir /100','Huruf'],[[a['nim'],fmt(a['artifacts'][0]['score4']*25),fmt(a['artifacts'][1]['score4']*25),fmt(a['project_score4']*25),fmt(a['uas4']*25),fmt(current[a['nim']]['cpmk'][3]*25),fmt(current[a['nim']]['final100']),current[a['nim']]['letter']] for a in UASMAP.values()])
  for a in UASMAP.values():
@@ -297,9 +303,15 @@ if SEVEN:
 if (WEEKLY_AUDIT/'verification.json').exists():
  wa=read(WEEKLY_AUDIT/'verification.json');wi=read(WEEKLY_AUDIT/'input.json')
  assert wi['source_sha256']==sha(B/'bahan/nilai-sementara.md')
- weekly_text='## Pembaruan nilai mingguan terbaru\n\n'+wi['source_updated']+'\n\nSumber: `assessments/bahan/nilai-sementara.md`. Sebanyak '+str(wa['changed_scores'])+' skor pada '+str(wa['students_changed'])+' peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. Tabel berikut mengisolasi dampak pembaruan mingguan sebelum penilaian ulang UTS/UAS Erin; hasil akhir terkini seluruh mahasiswa ada pada lampiran rekap. Penurunan skor sumber diterapkan sebagaimana kenaikan; nilai tidak ditahan pada angka lama.\n\n'
+ weekly_text='## Pembaruan nilai mingguan terbaru\n\n'+wi['source_updated']+'\n\nSumber: `assessments/bahan/nilai-sementara.md`. Sebanyak '+str(wa['changed_scores'])+' skor pada '+str(wa['students_changed'])+' peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. Tabel berikut mengisolasi dampak pembaruan mingguan dengan UTS/UAS yang telah diadopsi tetap; hasil akhir terkini seluruh mahasiswa ada pada lampiran rekap. Penurunan skor sumber diterapkan sebagaimana kenaikan; nilai tidak ditahan pada angka lama.\n\n'
  weekly_text+=table(['NIM','Nama','Akhir sebelumnya','Akhir terkini','Huruf terkini'],[[x['nim'],esc(x['name']),fmt(x['before']),fmt(x['after']),x['grade']]for x in wa['final_changes']])
  include('pembaruan-mingguan-20261213-1936',weekly_text);t+='\n'+weekly_text
+if TIRTA_UTS_PATH.exists():
+ a=ADMAP['18225095'];cur=next(r for r in records if r['nim']=='18225095')
+ t+='\n## Adopsi UTS/UAS Tirta — 14 Desember 2026\n\nKelima laporan UTS terbaru beridentitas Tirta menggantikan template/contoh lama. Empat sesi lengkap dinilai; UTS3b memiliki lima dimensi numerik dan refleksi BT karena transkrip berhenti pada U007. Skor AI dalam laporan tidak disalin. CPMK4-UTS memakai tiga sesi profesional lengkap, dengan cakupan 3/4. Makalah dan nilai administratif UTS tetap BT.\n\n'
+ t+=table(['Sesi','D1','D2','D3','D4','D5','D6','Nilai /100'],[[s['sesi']]+[fmt(x)for x in s['scores']]+[fmt(s['score4']*25)if numeric(s['score4'])else'BT']for s in a['sessions']])
+ for s in a['sessions']:t+='\n**'+s['sesi']+'**: '+s['reason']+' '+link(s['url'],'Bukti')+'.\n\n'
+ t+='CPMK2 **'+fmt(cur['cpmk'][1]*25)+'/100**; CPMK4 semester **'+fmt(cur['cpmk'][3]*25)+'/100**; nilai akhir **'+fmt(cur['final100'])+'/100 ('+cur['letter']+')**. Catatan atribusi artikel UAS dan alasan TAIDA tersedia pada lampiran UAS. Nilai rancangan promosi tidak mengesahkan kepengarangan artikel sumber.\n'
 write(APP/'f-audit.qmd',t)
 
 include('manifest',table(['Sumber','Awal SHA256 (16 karakter)'],[[esc(x['path']).replace('/','/ '),f"`{x['sha256'][:16]}`"]for x in manifest['source_files']]))

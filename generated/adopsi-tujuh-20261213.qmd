@@ -22,7 +22,7 @@ Untuk anggota yang diperiksa ulang sesudah adopsi awal, tabel sesi dan alasan be
 | 18225057 | 100 | 77,08 | 75,89 | 91,19 | A |
 | 18225063 | 87,50 | 83,33 | 83,46 | 92,05 | A |
 | 18225077 | 66,67 | 84,72 | 89,39 | 89,01 | AB |
-| 18225091 | 83,33 | 93,75 | 90,62 | 69,88 | BC |
+| 18225091 | 83,33 | 93,75 | 90,62 | 80,99 | AB |
 
 ### 18225003 — Erin Cherryl Angela
 

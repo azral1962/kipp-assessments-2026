@@ -1,13 +1,13 @@
 {
   "snapshot_date": "2026-12-14",
   "timezone": "Asia/Jakarta",
-  "status": "Snapshot 14 Desember 2026: pembaruan tugas mingguan pukul 06.47 WIB serta penilaian ulang independen UTS/UAS Erin (18225003) diterapkan atas instruksi dosen. Nilai mahasiswa lain hanya berubah mengikuti pembaruan skor mingguan. BT bukan nol.",
+  "status": "Snapshot 14 Desember 2026: Diperbarui: 14-12-2026 10:52 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv. Nilai UTS/UAS Erin dan Tirta yang telah diadopsi dosen dipertahankan. UTS3b Tirta tetap BT; atribusi artikel UAS dicatat. BT bukan nol.",
   "workbook": "rekap-nilai-akhir-kipp.xlsx",
   "source_files": [
     {
       "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
-      "sha256": "baa8b5a469075202831e50a2c31f37ac169a15f0247a3d13d0d675dd6de3c0db",
-      "bytes": 200221
+      "sha256": "96ecb2af9925594f8590bba33b6630885e9b082156cc750388f59d36c2d35574",
+      "bytes": 201785
     },
     {
       "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
@@ -31,7 +31,7 @@
     },
     {
       "path": "assessments/bahan/nilai-sementara.md",
-      "sha256": "196fa4d7838cebe5553f29e80b7d814a86466055f105c0777821db72a84f7700",
+      "sha256": "68246a2d1ba4d73e0fc0c0a8de34a5f64d7005a0632ce9682cc0fc1d25c10e43",
       "bytes": 7849
     },
     {
@@ -170,6 +170,11 @@
       "bytes": 108132
     },
     {
+      "path": "assessment-taida/update-uas-18225095-20261214/18225095.json",
+      "sha256": "1773eb156bd8f99e118b3ea55e6617c619babf06ccdb82ed7f2d303c120a5984",
+      "bytes": 24930
+    },
+    {
       "path": "assessment-taida/update-uas-jfa-20261213/source-check.json",
       "sha256": "51e8acb2dea2cb9115a096a5e9084db1762095df96515c8dc68158f79c2605eb",
       "bytes": 235289
@@ -215,13 +220,13 @@
       "bytes": 188077
     },
     {
-      "path": "assessment-portal/refresh-weekly-20261214-0647/input.json",
-      "sha256": "580f0507287743f813e922ab04f249243b612133f22ceac61981ad712abecd69",
-      "bytes": 23274
+      "path": "assessment-portal/refresh-weekly-20261214-1052/input.json",
+      "sha256": "8290b8a553d34d2ba086dc559a00ab253b25238aca29e8dd9e29658887c588dd",
+      "bytes": 22559
     },
     {
-      "path": "assessment-portal/refresh-weekly-20261214-0647/verification.json",
-      "sha256": "1a21230f2bc4a5fc5259d2dce18031e4251e7d5c8e1e2201b6861a49b7e0f5dc",
+      "path": "assessment-portal/refresh-weekly-20261214-1052/verification.json",
+      "sha256": "c736dd59c375780644559801cb033a946ec099bc9a512421e0ecabc9480f2c9c",
       "bytes": 661
     },
     {
@@ -248,6 +253,21 @@
       "path": "assessment-taida/update-uas-18225003-20261214/verification.json",
       "sha256": "0d90266608851f10f1fecc91a68870445b642d75422806bdea34e7c175295b22",
       "bytes": 887
+    },
+    {
+      "path": "assessment-uts/recheck-18225095-20261214/18225095.json",
+      "sha256": "e133365e641d2592c797b6f0984e99ff154ff1a7efb44507bba4197b1a5ceb29",
+      "bytes": 229729
+    },
+    {
+      "path": "assessment-uts/recheck-18225095-20261214/sources.json",
+      "sha256": "6cffb617635954ea4e6b592f4d4069912f9e14058a55429685380cef9ae9b33a",
+      "bytes": 246194
+    },
+    {
+      "path": "assessment-uts/recheck-18225095-20261214/adoption-verification.json",
+      "sha256": "5e65cf086367eff70131ca938bbb0c6f335b00f1ca6ace3f2a551a05664801e3",
+      "bytes": 277
     }
   ],
   "reconciliation": {
@@ -262,37 +282,37 @@
     "peserta_csv": 65,
     "mahasiswa": 63,
     "nonmahasiswa": 2,
-    "nilai_akhir_lengkap": 50,
-    "BT_nilai_akhir": 13,
+    "nilai_akhir_lengkap": 51,
+    "BT_nilai_akhir": 12,
     "huruf": {
-      "AB": 20,
+      "AB": 22,
       "A": 25,
-      "BT": 13,
-      "BC": 2,
+      "BT": 12,
+      "BC": 1,
       "B": 3
     },
     "CPMK_numerik": [
       58,
-      53,
+      54,
       57,
       60
     ],
     "CPMK_BT": [
       5,
-      10,
+      9,
       6,
       3
     ],
     "pages_tercantum": 60,
     "UTS_admin_terukur": 0,
     "UTS_sesi_terukur": [
-      53,
-      48,
-      46,
-      46,
+      54,
+      49,
+      47,
+      47,
       44
     ],
-    "UAS_TAIDA_terukur": 51,
+    "UAS_TAIDA_terukur": 52,
     "UAS_proyek_terukur": 55,
     "UAS_aspek_terukur": 57
   }

@@ -2,7 +2,6 @@
 |---|---|---|---|
 | 18225025 | Rulyansyah Fajar Ramadhan | CPMK2 | Template hasil_1.qmd tidak berubah; identitas dan transkrip belum terisi. |
 | 18225075 | Davindra Rasya Nugroho | CPMK2 | Berkas parsial tidak berubah; refleksi mahasiswa tidak tersedia sehingga dimensi6 tetap BT. |
-| 18225095 | Tirta Wening Putri Harsono | CPMK2 | Template hasil_1.qmd tidak berubah; tidak ditemukan pengganti beridentitas mahasiswa. |
 | 18225099 | Lana Dzakira Cahyadi | CPMK2, CPMK3, CPMK4 | Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. Laporan ringkasan tanpa kutipan/transkrip dialog diri untuk memeriksa eksekusi Seluruh sesi profesional UTS dan kedua aspek UAS masih BT. |
 | 18225113 | Naufal Rasya | CPMK2 | Berkas parsial tidak berubah; ringkasan tanpa transkrip yang memadai. Tautan bernomor NIM belum memiliki berkas pada cabang yang diperiksa. |
 | 18222041 | Kezia Caren Cahyadi | CPMK1, CPMK2, CPMK3, CPMK4 | A02–A04 belum memiliki skor numerik. Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. Template hasil_1.qmd tidak berubah; alternatif UAS intrapersonal juga placeholder. Seluruh sesi profesional UTS dan kedua aspek UAS masih BT. |

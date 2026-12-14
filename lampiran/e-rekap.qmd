@@ -40,9 +40,9 @@ Semua skor CPMK dan rata-rata berskala /4; nilai akhir berskala /100. Rata-rata 
 | 18225081 | 4 | 3,83 | 4 | 3,53 | 3,84 | 4/4 | 96,00 | A |
 | 18225085 | 3,67 | 3,33 | 3,33 | 3,25 | 3,40 | 4/4 | 84,90 | AB |
 | 18225087 | 4 | 3,67 | 4 | 3,64 | 3,83 | 4/4 | 95,65 | A |
-| 18225091 | 2 | 3,33 | 2,22 | 3,62 | 2,80 | 4/4 | 69,88 | BC |
+| 18225091 | 3 | 3,33 | 3 | 3,62 | 3,24 | 4/4 | 80,99 | AB |
 | 18225093 | 4 | 2,50 | 3,89 | 3,00 | 3,35 | 4/4 | 83,67 | AB |
-| 18225095 | 3 | BT | 3,56 | 3 | 3,19 | 3/4 | BT | BT |
+| 18225095 | 3 | 3,33 | 3,56 | 3,25 | 3,29 | 4/4 | 82,14 | AB |
 | 18225097 | 4 | 3,83 | 4 | 3,68 | 3,88 | 4/4 | 96,97 | A |
 | 18225099 | 2 | BT | BT | BT | 2 | 1/4 | BT | BT |
 | 18225101 | 3 | 3,50 | 3,60 | 3,59 | 3,42 | 4/4 | 85,59 | AB |
@@ -53,7 +53,7 @@ Semua skor CPMK dan rata-rata berskala /4; nilai akhir berskala /100. Rata-rata 
 | 18222041 | BT | BT | BT | BT | BT | 0/4 | BT | BT |
 | 18223103 | BT | 2,17 | BT | 2,58 | 2,38 | 2/4 | BT | BT |
 | 18225005 | BT | 2,50 | BT | 3,26 | 2,88 | 2/4 | BT | BT |
-| 18225019 | 4 | 3,50 | 3,56 | 3,59 | 3,66 | 4/4 | 91,56 | A |
+| 18225019 | 4 | 3,50 | 3,78 | 3,59 | 3,72 | 4/4 | 92,95 | A |
 | 18225023 | 4 | 3 | 3,78 | 3,27 | 3,51 | 4/4 | 87,80 | AB |
 | 18225027 | 4 | BT | 4 | 3,51 | 3,84 | 3/4 | BT | BT |
 | 18225037 | 4 | 4 | 4 | 3,78 | 3,95 | 4/4 | 98,63 | A |
@@ -110,7 +110,7 @@ Semua skor CPMK dan rata-rata berskala /4; nilai akhir berskala /100. Rata-rata 
 | 18225087 | Muhammad Nabil Aizar Ramadhan | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225091 | Muhammad Orkhan | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225093 | Agastya Tristan Dhaniswara | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
-| 18225095 | Tirta Wening Putri Harsono | 1/2 instrumen; UTS 0/4 sesi; UAS 1/2 aspek |
+| 18225095 | Tirta Wening Putri Harsono | 2/2 instrumen; UTS 3/4 sesi; UAS 2/2 aspek |
 | 18225097 | Fayza Kamilia | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225099 | Lana Dzakira Cahyadi | 0/2 instrumen; UTS 0/4 sesi; UAS 0/2 aspek |
 | 18225101 | Natasha Aurellia | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |

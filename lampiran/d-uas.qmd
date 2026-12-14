@@ -42,7 +42,7 @@ Angka di sini adalah aspek UAS yang berkontribusi pada CPMK4. Skor rancangan pes
 | 18225087 | 3,80 | 3,80 | 3,80 | 3 | 3,40 | 85 |
 | 18225091 | 4 | 4 | 4 | 3 | 3,50 | 87,50 |
 | 18225093 | 3,80 | 3,60 | 3,70 | 3,38 | 3,54 | 88,44 |
-| 18225095 | BT | BT | BT | 3 | 3 | 75 |
+| 18225095 | 3 | 2,80 | 2,90 | 3 | 2,95 | 73,75 |
 | 18225097 | 4 | 4 | 4 | 3,81 | 3,91 | 97,66 |
 | 18225099 | BT | BT | BT | BT | BT | BT |
 | 18225101 | 4 | 3,80 | 3,90 | 3,56 | 3,73 | 93,28 |
@@ -1096,23 +1096,23 @@ P1 audiens; P2 makna/bukti; P3 dialog tertulis; P4 tindak lanjut; P5 akuntabilit
 
 | Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
 |---|---|---|---|---|---|---|
-| paper | BT | BT | BT | BT | BT | BT |
-| slide | BT | BT | BT | BT | BT | BT |
+| paper | 3 | 3 | 3 | 3 | 3 | 3 |
+| slide | 3 | 3 | 3 | 2 | 3 | 2,80 |
 | Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
 
-**paper:** BT. Belum cukup bukti artefak yang dapat dinilai.
+**paper:** [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UAS/05-paper.qmd>). Pembaruan UAS dosen, 2026-12-14. Audiens dan perubahan relevan; pembuka colorism dekat sasaran, mekanisme siklus jelas. Manfaat, risiko dan batas disampaikan tetapi belum ada uji. Action berupa tahap distribusi, diskusi, evaluasi tanpa waktu/ambang operasional. Perbedaan kepanjangan TAIDA tidak dihukum otomatis; fungsi persuasi yang dinilai. Proyek tertulis 75/100 dipertahankan dari asesmen terdahulu, tidak dinilai ulang dari klaim tim. Artikel Medium pada referensi berpenulis Angela, E.C. dan akun SilinderPejal, sementara narasi menyebut artikel yang saya kembangkan. Usulan TAIDA menilai rancangan promosi dalam dokumen, bukan mengesahkan kepengarangan artikel sumber. Presentasi lisan tidak dinilai. Blob d9e092ea4e3dc5540d3782b07eac96fb3c9332b9
 
-**slide:** BT. Belum cukup bukti artefak yang dapat dinilai.
+**slide:** [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UAS/06-slide-deck.qmd>). Pembaruan UAS dosen, 2026-12-14. Audiens dan mekanisme sesuai; manfaat masih normatif. Tahap distribusi, kolaborasi dan evaluasi jelas tetapi belum ada keluaran awal terjadwal atau hasil uji. Blob 1959a81aff3b7fe195d4ffb358b587ca763a0dc5
 
-**K1 Kesesuaian audiens dan tujuan:** Merekrut peserta belum belajar probstat dan meminta persetujuan
+**K1 Kesesuaian audiens dan tujuan:** Proyek tertulis 75/100 dipertahankan dari asesmen terdahulu, tidak dinilai ulang dari klaim tim. Artikel Medium pada referensi berpenulis Angela, E.C. dan akun SilinderPejal, sementara narasi menyebut artikel yang saya kembangkan. Usulan TAIDA menilai rancangan promosi dalam dokumen, bukan mengesahkan kepengarangan artikel sumber. Presentasi lisan tidak dinilai.
 
-**K2 Makna, struktur dan bukti:** Catatan pilot mengidentifikasi soal/durasi yang perlu disesuaikan
+**K2 Makna, struktur dan bukti:** Proyek tertulis 75/100 dipertahankan dari asesmen terdahulu, tidak dinilai ulang dari klaim tim. Artikel Medium pada referensi berpenulis Angela, E.C. dan akun SilinderPejal, sementara narasi menyebut artikel yang saya kembangkan. Usulan TAIDA menilai rancangan promosi dalam dokumen, bukan mengesahkan kepengarangan artikel sumber. Presentasi lisan tidak dinilai.
 
-**K4 Mendengarkan, dialog dan adaptasi:** Masukan peserta pada soal dan waktu disampaikan untuk perbaikan
+**K4 Mendengarkan, dialog dan adaptasi:** Proyek tertulis 75/100 dipertahankan dari asesmen terdahulu, tidak dinilai ulang dari klaim tim. Artikel Medium pada referensi berpenulis Angela, E.C. dan akun SilinderPejal, sementara narasi menyebut artikel yang saya kembangkan. Usulan TAIDA menilai rancangan promosi dalam dokumen, bukan mengesahkan kepengarangan artikel sumber. Presentasi lisan tidak dinilai.
 
-**K5 Partisipasi dan tindak lanjut:** Fasilitasi sesi dan perbaikan instrumen teratribusi dalam kasus
+**K5 Partisipasi dan tindak lanjut:** Proyek tertulis 75/100 dipertahankan dari asesmen terdahulu, tidak dinilai ulang dari klaim tim. Artikel Medium pada referensi berpenulis Angela, E.C. dan akun SilinderPejal, sementara narasi menyebut artikel yang saya kembangkan. Usulan TAIDA menilai rancangan promosi dalam dokumen, bukan mengesahkan kepengarangan artikel sumber. Presentasi lisan tidak dinilai.
 
-**K6 Akuntabilitas komunikasi:** Kredit dan refleksi ada, catatan individual/transkrip penuh belum tersedia
+**K6 Akuntabilitas komunikasi:** Proyek tertulis 75/100 dipertahankan dari asesmen terdahulu, tidak dinilai ulang dari klaim tim. Artikel Medium pada referensi berpenulis Angela, E.C. dan akun SilinderPejal, sementara narasi menyebut artikel yang saya kembangkan. Usulan TAIDA menilai rancangan promosi dalam dokumen, bukan mengesahkan kepengarangan artikel sumber. Presentasi lisan tidak dinilai.
 
 **Bukti kontribusi:** [DOC-37-01](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-37-02](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-37-03](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UAS/03-showcase.qmd>); [DOC-37-04](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-37-05](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UAS/index.qmd>); [PR-61](<https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files>); [PR-71](<https://github.com/azral1962/kipp-triune-academic-commons/pull/71/files>); [PR-12](<https://github.com/azral1962/kipp-triune-academic-commons/pull/12/files>).
 

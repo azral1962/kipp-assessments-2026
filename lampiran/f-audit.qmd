@@ -43,7 +43,6 @@ Pemeriksaan 11 Desember 2026 menghasilkan 16 CPMK2 numerik baru dan 12 tetap BT.
 |---|---|---|---|
 | 18225025 | Rulyansyah Fajar Ramadhan | CPMK2 | Template hasil_1.qmd tidak berubah; identitas dan transkrip belum terisi. |
 | 18225075 | Davindra Rasya Nugroho | CPMK2 | Berkas parsial tidak berubah; refleksi mahasiswa tidak tersedia sehingga dimensi6 tetap BT. |
-| 18225095 | Tirta Wening Putri Harsono | CPMK2 | Template hasil_1.qmd tidak berubah; tidak ditemukan pengganti beridentitas mahasiswa. |
 | 18225099 | Lana Dzakira Cahyadi | CPMK2, CPMK3, CPMK4 | Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. Laporan ringkasan tanpa kutipan/transkrip dialog diri untuk memeriksa eksekusi Seluruh sesi profesional UTS dan kedua aspek UAS masih BT. |
 | 18225113 | Naufal Rasya | CPMK2 | Berkas parsial tidak berubah; ringkasan tanpa transkrip yang memadai. Tautan bernomor NIM belum memiliki berkas pada cabang yang diperiksa. |
 | 18222041 | Kezia Caren Cahyadi | CPMK1, CPMK2, CPMK3, CPMK4 | A02–A04 belum memiliki skor numerik. Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. Template hasil_1.qmd tidak berubah; alternatif UAS intrapersonal juga placeholder. Seluruh sesi profesional UTS dan kedua aspek UAS masih BT. |
@@ -495,13 +494,13 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
-| uts-1 | [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UTS/hasil_1.qmd>) | `ab4283a9e9bf` |
-| uts-2a | [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UTS/hasil_2a.qmd>) | `ab4283a9e9bf` |
-| uts-2b | [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UTS/hasil_2b.qmd>) | `ab4283a9e9bf` |
-| uts-3a | [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UTS/hasil_3a.qmd>) | `ab4283a9e9bf` |
-| uts-3b | [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UTS/hasil_3b.qmd>) | `ab4283a9e9bf` |
-| paper | BT | BT |
-| slide | BT | BT |
+| uts-1 | [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_1.qmd>) | `298301289e35` |
+| uts-2a | [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_2a.qmd>) | `298301289e35` |
+| uts-2b | [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_2b.qmd>) | `298301289e35` |
+| uts-3a | [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_3a.qmd>) | `298301289e35` |
+| uts-3b | [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_3b.qmd>) | `298301289e35` |
+| paper | [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UAS/05-paper.qmd>) | `298301289e35` |
+| slide | [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UAS/06-slide-deck.qmd>) | `298301289e35` |
 
 ### 18225097 — Fayza Kamilia
 
@@ -944,16 +943,17 @@ Tautan main yang diberikan dosen untuk NIM 18225057 diperiksa ulang. Blob `8f121
 
 ## Riwayat pembaruan UAS — 13–14 Desember 2026
 
-Tabel berikut memakai nilai semester terkini setelah pembaruan mingguan dan penilaian ulang UTS. Pemeriksaan UAS 14 Desember mencakup Erin (18225003), menggantikan paper/slide lama dengan karya C-R01 terbaru. Pembaruan sebelumnya mencakup Orkhan, Faiq, Jevon, Fayza dan Aquilla (18225017; koreksi NIM dikonfirmasi dosen). UAS menilai aspek tertulis; performa lisan/nonverbal tidak disimpulkan dari paper/slide. Nilai pada tabel merupakan hasil terkini, bukan snapshot historis setiap keputusan.
+Tabel berikut memakai nilai semester terkini setelah pembaruan mingguan dan penilaian ulang UTS. Pemeriksaan UAS 14 Desember mencakup Tirta (18225095) dengan rancangan promosi artikel colorism serta Erin (18225003) dengan karya C-R01 terbaru, menggantikan bukti paper/slide sebelumnya. Pembaruan sebelumnya mencakup Orkhan, Faiq, Jevon, Fayza dan Aquilla (18225017; koreksi NIM dikonfirmasi dosen). UAS menilai aspek tertulis; performa lisan/nonverbal tidak disimpulkan dari paper/slide. Nilai pada tabel merupakan hasil terkini, bukan snapshot historis setiap keputusan.
 
 | NIM | Paper /100 | Slide /100 | Proyek /100 | UAS /100 | CPMK4 /100 | Akhir /100 | Huruf |
 |---|---|---|---|---|---|---|---|
 | 18225017 | 95 | 90 | 84,38 | 88,44 | 80,68 | 83,36 | AB |
 | 18225033 | 85 | 95 | 78,12 | 84,06 | 74,84 | 87,46 | AB |
-| 18225091 | 100 | 100 | 75 | 87,50 | 90,62 | 69,88 | BC |
+| 18225091 | 100 | 100 | 75 | 87,50 | 90,62 | 80,99 | AB |
 | 18225051 | 70 | 65 | 71,88 | 69,69 | 65,57 | 70,56 | B |
 | 18225097 | 100 | 100 | 95,31 | 97,66 | 92,06 | 96,97 | A |
 | 18225003 | 95 | 85 | 75 | 82,50 | 88,65 | 94,04 | A |
+| 18225095 | 75 | 70 | 75 | 73,75 | 81,32 | 82,14 | AB |
 
 ### 18225017 — Muhammad Aquilla Arizqy
 
@@ -1017,6 +1017,15 @@ Proyek tertulis [3,4,2,3,3] dipertahankan. P1=3: evaluasi P-R01 sesuai kebutuhan
 **Bukti kontribusi proyek:** [Bukti 1](<https://github.com/kazei0/kipp-triune-academic-commons/blob/e9cc836091012c0091c9bb54d448f06e0897e52f/topics/02-literature-research/03-ai-prompts/02-03-01-p-r01.qmd>); [Bukti 2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/12>).
 
 
+### 18225095 — Tirta Wening Putri Harsono
+
+Proyek tertulis 75/100 dipertahankan dari asesmen terdahulu, tidak dinilai ulang dari klaim tim. Artikel Medium pada referensi berpenulis Angela, E.C. dan akun SilinderPejal, sementara narasi menyebut artikel yang saya kembangkan. Usulan TAIDA menilai rancangan promosi dalam dokumen, bukan mengesahkan kepengarangan artikel sumber. Presentasi lisan tidak dinilai.
+
+**paper**: skor Target–Attention–Interest–Desire–Action 3, 3, 3, 3, 3. Audiens dan perubahan relevan; pembuka colorism dekat sasaran, mekanisme siklus jelas. Manfaat, risiko dan batas disampaikan tetapi belum ada uji. Action berupa tahap distribusi, diskusi, evaluasi tanpa waktu/ambang operasional. Perbedaan kepanjangan TAIDA tidak dihukum otomatis; fungsi persuasi yang dinilai. [Bukti versi yang diperiksa](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UAS/05-paper.qmd>).
+
+**slide**: skor Target–Attention–Interest–Desire–Action 3, 3, 3, 2, 3. Audiens dan mekanisme sesuai; manfaat masih normatif. Tahap distribusi, kolaborasi dan evaluasi jelas tetapi belum ada keluaran awal terjadwal atau hasil uji. [Bukti versi yang diperiksa](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UAS/06-slide-deck.qmd>).
+
+
 ## Adopsi pemeriksaan ulang UTS tujuh mahasiswa — 13 Desember 2026
 
 Atas instruksi dosen, penilaian ulang independen pada bukti versi terbaru diterapkan. Pemeriksaan ulang commit dan blob menunjukkan bukti belum berubah sejak penilaian 13 Desember. Nilai semester pada tabel berikut memakai nilai mingguan terbaru dan UAS terkini, sedangkan skor sesi UTS tetap. Ada 34 sesi numerik dan satu sesi BT: UTS2a Aqila berupa rekonstruksi ilustratif, bukan bukti performa aktual. Makalah dan nilai administratif UTS tetap BT.
@@ -1041,7 +1050,7 @@ Untuk anggota yang diperiksa ulang sesudah adopsi awal, tabel sesi dan alasan be
 | 18225057 | 100 | 77,08 | 75,89 | 91,19 | A |
 | 18225063 | 87,50 | 83,33 | 83,46 | 92,05 | A |
 | 18225077 | 66,67 | 84,72 | 89,39 | 89,01 | AB |
-| 18225091 | 83,33 | 93,75 | 90,62 | 69,88 | BC |
+| 18225091 | 83,33 | 93,75 | 90,62 | 80,99 | AB |
 
 ### 18225003 — Erin Cherryl Angela
 
@@ -1138,11 +1147,39 @@ Khusus Tio, UTS1 versi lengkap menggantikan keputusan historis 12 Desember yang 
 
 ## Pembaruan nilai mingguan terbaru
 
-Diperbarui: 14-12-2026 06:47 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
+Diperbarui: 14-12-2026 10:52 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
 
-Sumber: `assessments/bahan/nilai-sementara.md`. Sebanyak 15 skor pada 3 peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. Tabel berikut mengisolasi dampak pembaruan mingguan sebelum penilaian ulang UTS/UAS Erin; hasil akhir terkini seluruh mahasiswa ada pada lampiran rekap. Penurunan skor sumber diterapkan sebagaimana kenaikan; nilai tidak ditahan pada angka lama.
+Sumber: `assessments/bahan/nilai-sementara.md`. Sebanyak 10 skor pada 2 peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. Tabel berikut mengisolasi dampak pembaruan mingguan dengan UTS/UAS yang telah diadopsi tetap; hasil akhir terkini seluruh mahasiswa ada pada lampiran rekap. Penurunan skor sumber diterapkan sebagaimana kenaikan; nilai tidak ditahan pada angka lama.
 
 | NIM | Nama | Akhir sebelumnya | Akhir terkini | Huruf terkini |
 |---|---|---|---|---|
-| 18225091 | Muhammad Orkhan | 80,99 | 69,88 | BC |
-| 18225019 | Fathir Mulya Gibran | 92,25 | 91,56 | A |
+| 18225091 | Muhammad Orkhan | 69,88 | 80,99 | AB |
+| 18225019 | Fathir Mulya Gibran | 91,56 | 92,95 | A |
+
+## Adopsi UTS/UAS Tirta — 14 Desember 2026
+
+Kelima laporan UTS terbaru beridentitas Tirta menggantikan template/contoh lama. Empat sesi lengkap dinilai; UTS3b memiliki lima dimensi numerik dan refleksi BT karena transkrip berhenti pada U007. Skor AI dalam laporan tidak disalin. CPMK4-UTS memakai tiga sesi profesional lengkap, dengan cakupan 3/4. Makalah dan nilai administratif UTS tetap BT.
+
+| Sesi | D1 | D2 | D3 | D4 | D5 | D6 | Nilai /100 |
+|---|---|---|---|---|---|---|---|
+| uts-1 | 4 | 3 | 4 | 3 | 3 | 3 | 83,33 |
+| uts-2a | 4 | 4 | 4 | 3 | 4 | 4 | 95,83 |
+| uts-2b | 4 | 3 | 4 | 3 | 4 | 3 | 87,50 |
+| uts-3a | 3 | 3 | 4 | 3 | 4 | 3 | 83,33 |
+| uts-3b | 3 | 3 | 3 | 2 | 3 | BT | BT |
+
+**uts-1**: U005–U008 memperlihatkan dialog diri keras, reframing dan respons diri; U009/U010 serta U016 menyusun langkah 10 menit, pemicu, batas energi dan kegagalan. D1/D3=4 untuk konflik tujuan dan alternatif; D2/D4/D5=3 karena validasi awal sebagian ringkasan dan rencana/hasil retest masih hipotetis. D6=3: evaluasi Fajar spesifik, transfer aktual terbatas. [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_1.qmd>).
+
+
+**uts-2a**: U003–U007 mengoreksi pembagian tidak adil, menjaga ruang ide, perkiraan vs janji dan titik pemeriksaan. U010–U011 retest memberi bantuan kerangka tanpa mengambil alih analisis. D4=3: pembukaan meminta tenggat sebelum kapasitas. U014 menghubungkan pembelajaran Cyntia ke dialog diri dengan batas eksplisit. [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_2a.qmd>).
+
+
+**uts-2b**: U002–U006 mengakui pekerjaan tidak terlihat dan membuat ritme pelaporan. U008–U009 mengakui balasan terlambat dan mengubah kelonggaran menjadi batas dua kali geser. D2/D4/D6=3: belum menggali kepadatan aktual; kalimat 'yang bikin kamu jadi masalah kalau diem' dan inferensi motif/kepercayaan pada U010 terlalu mutlak. [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_2b.qmd>).
+
+
+**uts-3a**: U003–U012 menunda solusi, menyiapkan percakapan staf serta teach-back. U014–U015 menyesuaikan saat staf mengungkap pencatatan ganda dan pesanan telepon. D1/D2/D4=3: diagnosis 'satu akar' belum cukup diuji; menjanjikan tidak ada langkah tambahan sebelum kelayakan diketahui; waktu tindak lanjut 'nggak lama' belum operasional. D3/D5=4 untuk perubahan urutan dan retest kompleks; D6=3 karena generalisasi 'nahan diri alat jualan paling kuat' melampaui satu simulasi. [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_3a.qmd>).
+
+
+**uts-3b**: U003–U007 memfokuskan telepon dan menyesuaikan catatan ke kolom HP, baseline frekuensi keraguan dan uji seminggu. D4=2: mengaku melewati dua menit, menjanjikan 'nggak ada yang kelewat', 'nggak ada yang rugi' sebelum uji. D6=BT: transkrip berhenti pada U007; refleksi pada bagian D tidak disertai giliran refleksi mahasiswa. Tidak menyalin nilai AI 22/24 atau konfirmasi U017 yang tidak ada pada transkrip. [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_3b.qmd>).
+
+CPMK2 **83,33/100**; CPMK4 semester **81,32/100**; nilai akhir **82,14/100 (AB)**. Catatan atribusi artikel UAS dan alasan TAIDA tersedia pada lampiran UAS. Nilai rancangan promosi tidak mengesahkan kepengarangan artikel sumber.

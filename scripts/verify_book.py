@@ -2,7 +2,9 @@
 import collections,hashlib,json,pathlib,re,urllib.parse,subprocess
 from lxml import html,etree
 from pypdf import PdfReader
-B=pathlib.Path(__file__).resolve().parents[1];R=B.parent;OUT=B/'_book'
+B=pathlib.Path(__file__).resolve().parents[1];R=B.parent
+output_match=re.search(r'^\s+output-dir:\s*([^\r\n#]+)',(B/'_quarto.yml').read_text(encoding='utf-8'),re.M)
+OUT=B/(output_match.group(1).strip().strip('\"\'')if output_match else'_book')
 d=json.loads((B/'data/snapshot.json').read_text(encoding='utf-8'));m=d['manifest'];rs=[r for r in d['records']if r['kind']=='Mahasiswa']
 assert len(rs)==63 and len({r['nim']for r in rs})==63
 for x in m['source_files']:assert hashlib.sha256((R/x['path']).read_bytes()).hexdigest()==x['sha256'],x['path']

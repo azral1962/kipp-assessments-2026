@@ -1,5 +1,5 @@
 | Aspek | Terukur | BT |
 |---|---|---|
-| TAIDA paper/slide | 51 | 12 |
+| TAIDA paper/slide | 52 | 11 |
 | Proyek tertulis | 55 | 8 |
 | Gabungan aspek UAS | 57 | 6 |

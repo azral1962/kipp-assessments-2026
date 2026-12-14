@@ -40,7 +40,7 @@ Semua skor berskala /4. BT bukan nol. A08 merupakan UTS dan tidak terdapat dalam
 | 18225081 | 4 | 4 | 4 | 4 | 4 | BT | BT |
 | 18225085 | 3 | 3 | 4 | 4 | 3 | 3 | 3 |
 | 18225087 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
-| 18225091 | 3 | 2 | 2 | 2 | 3 | 3 | 2 |
+| 18225091 | 3 | 3 | 3 | 3 | 3 | 3 | 2 |
 | 18225093 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 | 18225095 | 3 | 3 | 3 | 3 | 4 | 3 | 4 |
 | 18225097 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
@@ -108,7 +108,7 @@ Semua skor berskala /4. BT bukan nol. A08 merupakan UTS dan tidak terdapat dalam
 | 18225081 | BT | BT | BT | 4 | 4 | 4 | 4 |
 | 18225085 | 3 | 4 | 3 | 4 | 3 | 4 | BT |
 | 18225087 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
-| 18225091 | 2 | 2 | 2 | 2 | 2 | 2 | 4 |
+| 18225091 | 3 | 3 | 3 | 3 | 4 | 3 | 4 |
 | 18225093 | 4 | 4 | 4 | 4 | 3 | 4 | 4 |
 | 18225095 | 4 | 3 | 3 | 4 | 4 | 4 | 4 |
 | 18225097 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
@@ -121,7 +121,7 @@ Semua skor berskala /4. BT bukan nol. A08 merupakan UTS dan tidak terdapat dalam
 | 18222041 | BT | BT | BT | BT | BT | BT | BT |
 | 18223103 | BT | BT | BT | BT | BT | BT | BT |
 | 18225005 | BT | BT | BT | BT | BT | BT | BT |
-| 18225019 | 4 | 2 | 2 | 4 | 4 | 4 | 4 |
+| 18225019 | 4 | 4 | 2 | 4 | 4 | 4 | 4 |
 | 18225023 | 4 | 4 | 4 | 3 | 4 | 4 | 4 |
 | 18225027 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 | 18225037 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
@@ -176,7 +176,7 @@ Semua skor berskala /4. BT bukan nol. A08 merupakan UTS dan tidak terdapat dalam
 | 18225081 | Owen Reyhan Martua Pasaribu | 4 | 3/3 | 4 | 4/9 |
 | 18225085 | Muhammad Faisal Ramadhan | 3,67 | 3/3 | 3,33 | 9/9 |
 | 18225087 | Muhammad Nabil Aizar Ramadhan | 4 | 3/3 | 4 | 9/9 |
-| 18225091 | Muhammad Orkhan | 2 | 3/3 | 2,22 | 9/9 |
+| 18225091 | Muhammad Orkhan | 3 | 3/3 | 3 | 9/9 |
 | 18225093 | Agastya Tristan Dhaniswara | 4 | 3/3 | 3,89 | 9/9 |
 | 18225095 | Tirta Wening Putri Harsono | 3 | 3/3 | 3,56 | 9/9 |
 | 18225097 | Fayza Kamilia | 4 | 3/3 | 4 | 9/9 |
@@ -189,7 +189,7 @@ Semua skor berskala /4. BT bukan nol. A08 merupakan UTS dan tidak terdapat dalam
 | 18222041 | Kezia Caren Cahyadi | BT | 0/3 | BT | 0/9 |
 | 18223103 | Muhammad Dhafin Faidhulhaq | BT | 0/3 | BT | 0/9 |
 | 18225005 | Virdhi Yastana Buma | BT | 0/3 | BT | 0/9 |
-| 18225019 | Fathir Mulya Gibran | 4 | 3/3 | 3,56 | 9/9 |
+| 18225019 | Fathir Mulya Gibran | 4 | 3/3 | 3,78 | 9/9 |
 | 18225023 | Maximillian Jose Andreas A | 4 | 3/3 | 3,78 | 9/9 |
 | 18225027 | Pelangi Putri Sanyoto | 4 | 3/3 | 4 | 9/9 |
 | 18225037 | Ragawa Bhramastya Aquila S | 4 | 3/3 | 4 | 9/9 |

@@ -1,10 +1,10 @@
 ## Pembaruan nilai mingguan terbaru
 
-Diperbarui: 14-12-2026 06:47 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
+Diperbarui: 14-12-2026 10:52 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
 
-Sumber: `assessments/bahan/nilai-sementara.md`. Sebanyak 15 skor pada 3 peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. Tabel berikut mengisolasi dampak pembaruan mingguan sebelum penilaian ulang UTS/UAS Erin; hasil akhir terkini seluruh mahasiswa ada pada lampiran rekap. Penurunan skor sumber diterapkan sebagaimana kenaikan; nilai tidak ditahan pada angka lama.
+Sumber: `assessments/bahan/nilai-sementara.md`. Sebanyak 10 skor pada 2 peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. Tabel berikut mengisolasi dampak pembaruan mingguan dengan UTS/UAS yang telah diadopsi tetap; hasil akhir terkini seluruh mahasiswa ada pada lampiran rekap. Penurunan skor sumber diterapkan sebagaimana kenaikan; nilai tidak ditahan pada angka lama.
 
 | NIM | Nama | Akhir sebelumnya | Akhir terkini | Huruf terkini |
 |---|---|---|---|---|
-| 18225091 | Muhammad Orkhan | 80,99 | 69,88 | BC |
-| 18225019 | Fathir Mulya Gibran | 92,25 | 91,56 | A |
+| 18225091 | Muhammad Orkhan | 69,88 | 80,99 | AB |
+| 18225019 | Fathir Mulya Gibran | 91,56 | 92,95 | A |

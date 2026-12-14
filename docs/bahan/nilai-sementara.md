@@ -1,6 +1,6 @@
 # Daftar Nilai Sementara Hasil Asesmen
 
-Diperbarui: 14-12-2026 06:47 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
+Diperbarui: 14-12-2026 10:52 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
 
 Nilai asesmen mingguan menggunakan skala 1–4. Tanda — berarti belum ada nilai tercatat, bukan nol. Total merupakan jumlah nilai mingguan yang tercatat, tidak termasuk A08. UTS W08 menggunakan penilaian terpisah pada skala 0–100 dan tidak ditampilkan dalam tabel mingguan ini. Kolom mingguan yang seluruhnya kosong tidak ditampilkan.
 
@@ -20,7 +20,7 @@ Jumlah peserta: 65; sudah memiliki nilai mingguan: 59; belum memiliki nilai ming
 | 10 | 18225013 | Ahmad Ibrahim Alhakim | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 11 | 18225015 | Nathanael Louis Cahyono | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 12 | 18225017 | Muhammad Aquilla Arizqy | 3 | 3 | 3 | 4 | 4 | 3 | 3 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 49 |
-| 13 | 18225019 | Fathir Mulya Gibran | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 2 | 2 | 4 | 4 | 4 | 4 | 52 |
+| 13 | 18225019 | Fathir Mulya Gibran | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 2 | 4 | 4 | 4 | 4 | 54 |
 | 14 | 18225021 | Ihsan Fadhlih Akbar | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 15 | 18225023 | Maximillian Jose Andreas A | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 4 | 4 | 4 | 3 | 4 | 4 | 4 | 54 |
 | 16 | 18225025 | Rulyansyah Fajar Ramadhan | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
@@ -55,7 +55,7 @@ Jumlah peserta: 65; sudah memiliki nilai mingguan: 59; belum memiliki nilai ming
 | 45 | 18225085 | Muhammad Faisal Ramadhan | 3 | 3 | 4 | 4 | 3 | 3 | 3 | 3 | 4 | 3 | 4 | 3 | 4 | — | 44 |
 | 46 | 18225087 | Muhammad Nabil Aizar Ramadhan | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 47 | 18225089 | Ariya Nanda Harimawan | 4 | 4 | 4 | 3 | 4 | 4 | 4 | 2 | 2 | 2 | 3 | 2 | 3 | — | 41 |
-| 48 | 18225091 | Muhammad Orkhan | 3 | 2 | 2 | 2 | 3 | 3 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 4 | 33 |
+| 48 | 18225091 | Muhammad Orkhan | 3 | 3 | 3 | 3 | 3 | 3 | 2 | 3 | 3 | 3 | 3 | 4 | 3 | 4 | 43 |
 | 49 | 18225093 | Agastya Tristan Dhaniswara | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 4 | 4 | 55 |
 | 50 | 18225095 | Tirta Wening Putri Harsono | 3 | 3 | 3 | 3 | 4 | 3 | 4 | 4 | 3 | 3 | 4 | 4 | 4 | 4 | 49 |
 | 51 | 18225097 | Fayza Kamilia | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |

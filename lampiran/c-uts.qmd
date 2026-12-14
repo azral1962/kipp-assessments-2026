@@ -42,7 +42,7 @@ Skor sesi dan kontribusi CPMK berskala /4. M adalah nilai makalah pra-UTS /100, 
 | 18225087 | 3,67 | 3,83 | 4 | 3,83 | 3,83 | BT | BT |
 | 18225091 | 3,33 | 3,83 | 3,50 | 3,67 | 4 | BT | BT |
 | 18225093 | 2,50 | 2,67 | 2,33 | 2,33 | 2,50 | BT | BT |
-| 18225095 | BT | BT | BT | BT | BT | BT | BT |
+| 18225095 | 3,33 | 3,83 | 3,50 | 3,33 | BT | BT | BT |
 | 18225097 | 3,83 | 3,17 | 3,33 | 3,67 | 3,67 | BT | BT |
 | 18225099 | BT | BT | BT | BT | BT | BT | BT |
 | 18225101 | 3,50 | 3,33 | 3,50 | 3,33 | 3,67 | BT | BT |
@@ -110,7 +110,7 @@ Skor sesi dan kontribusi CPMK berskala /4. M adalah nilai makalah pra-UTS /100, 
 | 18225087 | Muhammad Nabil Aizar Ramadhan | 3,67 | 3,88 | 4/4 |
 | 18225091 | Muhammad Orkhan | 3,33 | 3,75 | 4/4 |
 | 18225093 | Agastya Tristan Dhaniswara | 2,50 | 2,46 | 4/4 |
-| 18225095 | Tirta Wening Putri Harsono | BT | BT | 0/4 |
+| 18225095 | Tirta Wening Putri Harsono | 3,33 | 3,56 | 3/4 |
 | 18225097 | Fayza Kamilia | 3,83 | 3,46 | 4/4 |
 | 18225099 | Lana Dzakira Cahyadi | BT | BT | 0/4 |
 | 18225101 | Natasha Aurellia | 3,50 | 3,46 | 4/4 |
@@ -938,23 +938,23 @@ Makalah pra-UTS: [Sumber makalah](<https://github.com/AgastyaTristan/kipp-studen
 
 | Sesi | D1 | D2 | D3 | D4 | D5 | D6 | Skor /4 |
 |---|---|---|---|---|---|---|---|
-| uts-1 | BT | BT | BT | BT | BT | BT | BT |
-| uts-2a | BT | BT | BT | BT | BT | BT | BT |
-| uts-2b | BT | BT | BT | BT | BT | BT | BT |
-| uts-3a | BT | BT | BT | BT | BT | BT | BT |
-| uts-3b | BT | BT | BT | BT | BT | BT | BT |
+| uts-1 | 4 | 3 | 4 | 3 | 3 | 3 | 3,33 |
+| uts-2a | 4 | 4 | 4 | 3 | 4 | 4 | 3,83 |
+| uts-2b | 4 | 3 | 4 | 3 | 4 | 3 | 3,50 |
+| uts-3a | 3 | 3 | 4 | 3 | 4 | 3 | 3,33 |
+| uts-3b | 3 | 3 | 3 | 2 | 3 | BT | BT |
 
 Makalah pra-UTS: [Sumber makalah](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UTS/paper.qmd>); nilai resmi: BT.
 
-**uts-1 — BT/100.** [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UTS/hasil_1.qmd>). BT — belum ada bukti pengganti. Periksa ulang 11 Des 2026. Template hasil_1.qmd tidak berubah; tidak ditemukan pengganti beridentitas mahasiswa.. Penilaian CPMK2 hanya konteks2.1; bukan bukti keluarga/sahabat atau performa lisan. Skor usulan AI dalam laporan tidak disalin.
+**uts-1 — 83,33/100.** [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_1.qmd>). Penilaian ulang AI diadopsi dosen — 2026-12-14. U005–U008 memperlihatkan dialog diri keras, reframing dan respons diri; U009/U010 serta U016 menyusun langkah 10 menit, pemicu, batas energi dan kegagalan. D1/D3=4 untuk konflik tujuan dan alternatif; D2/D4/D5=3 karena validasi awal sebagian ringkasan dan rencana/hasil retest masih hipotetis. D6=3: evaluasi Fajar spesifik, transfer aktual terbatas. Batas: Bukti teks/simulasi; UTS3b D6 tetap BT karena refleksi mahasiswa belum tersedia. Makalah dan nilai administratif UTS tetap BT. Blob: d1c7363052ec4daf242b57343ceae18d4b73c152
 
-**uts-2a — BT/100.** [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UTS/hasil_2a.qmd>). Tidak memadai/atribusi belum sah. Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.
+**uts-2a — 95,83/100.** [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_2a.qmd>). Penilaian ulang AI diadopsi dosen — 2026-12-14. U003–U007 mengoreksi pembagian tidak adil, menjaga ruang ide, perkiraan vs janji dan titik pemeriksaan. U010–U011 retest memberi bantuan kerangka tanpa mengambil alih analisis. D4=3: pembukaan meminta tenggat sebelum kapasitas. U014 menghubungkan pembelajaran Cyntia ke dialog diri dengan batas eksplisit. Batas: Bukti teks/simulasi; UTS3b D6 tetap BT karena refleksi mahasiswa belum tersedia. Makalah dan nilai administratif UTS tetap BT. Blob: b84daba2c60e8b78bed1bf9ad2ab30842dd94f80
 
-**uts-2b — BT/100.** [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UTS/hasil_2b.qmd>). Tidak memadai/atribusi belum sah. Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.
+**uts-2b — 87,50/100.** [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_2b.qmd>). Penilaian ulang AI diadopsi dosen — 2026-12-14. U002–U006 mengakui pekerjaan tidak terlihat dan membuat ritme pelaporan. U008–U009 mengakui balasan terlambat dan mengubah kelonggaran menjadi batas dua kali geser. D2/D4/D6=3: belum menggali kepadatan aktual; kalimat 'yang bikin kamu jadi masalah kalau diem' dan inferensi motif/kepercayaan pada U010 terlalu mutlak. Batas: Bukti teks/simulasi; UTS3b D6 tetap BT karena refleksi mahasiswa belum tersedia. Makalah dan nilai administratif UTS tetap BT. Blob: 3a4c2b1aed9d01d4f8797e410d62f1fbe49b5460
 
-**uts-3a — BT/100.** [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UTS/hasil_3a.qmd>). Tidak memadai/atribusi belum sah. Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.
+**uts-3a — 83,33/100.** [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_3a.qmd>). Penilaian ulang AI diadopsi dosen — 2026-12-14. U003–U012 menunda solusi, menyiapkan percakapan staf serta teach-back. U014–U015 menyesuaikan saat staf mengungkap pencatatan ganda dan pesanan telepon. D1/D2/D4=3: diagnosis 'satu akar' belum cukup diuji; menjanjikan tidak ada langkah tambahan sebelum kelayakan diketahui; waktu tindak lanjut 'nggak lama' belum operasional. D3/D5=4 untuk perubahan urutan dan retest kompleks; D6=3 karena generalisasi 'nahan diri alat jualan paling kuat' melampaui satu simulasi. Batas: Bukti teks/simulasi; UTS3b D6 tetap BT karena refleksi mahasiswa belum tersedia. Makalah dan nilai administratif UTS tetap BT. Blob: 16305d30411f2ab41ca998c9e3b6c6b7cb42e6e8
 
-**uts-3b — BT/100.** [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UTS/hasil_3b.qmd>). Tidak memadai/atribusi belum sah. Berkas cocok dengan contoh lokal yang mengatasnamakan Ali Baba/07381119; tidak dapat diatribusikan kepada mahasiswa pada baris CSV ini.
+**uts-3b — BT/100.** [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_3b.qmd>). Penilaian ulang AI diadopsi dosen — 2026-12-14. U003–U007 memfokuskan telepon dan menyesuaikan catatan ke kolom HP, baseline frekuensi keraguan dan uji seminggu. D4=2: mengaku melewati dua menit, menjanjikan 'nggak ada yang kelewat', 'nggak ada yang rugi' sebelum uji. D6=BT: transkrip berhenti pada U007; refleksi pada bagian D tidak disertai giliran refleksi mahasiswa. Tidak menyalin nilai AI 22/24 atau konfirmasi U017 yang tidak ada pada transkrip. Batas: Bukti teks/simulasi; UTS3b D6 tetap BT karena refleksi mahasiswa belum tersedia. Makalah dan nilai administratif UTS tetap BT. Blob: 6f781d27f277ed7f506f7cbd9de22e8e0473c78a
 
 ### 18225097 — Fayza Kamilia {#uts-18225097}
 
