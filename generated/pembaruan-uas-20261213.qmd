@@ -6,11 +6,12 @@ Tabel berikut memakai nilai semester terkini setelah pembaruan mingguan dan peni
 |---|---|---|---|---|---|---|---|
 | 18225017 | 95 | 90 | 84,38 | 88,44 | 80,68 | 83,36 | AB |
 | 18225033 | 85 | 95 | 78,12 | 84,06 | 74,84 | 87,46 | AB |
-| 18225091 | 100 | 100 | 75 | 87,50 | 90,62 | 80,99 | AB |
-| 18225051 | 70 | 65 | 71,88 | 69,69 | 65,57 | 70,56 | B |
+| 18225091 | 100 | 100 | 75 | 87,50 | 90,62 | 81,68 | AB |
+| 18225051 | 70 | 65 | 71,88 | 69,69 | 65,57 | 71,60 | B |
 | 18225097 | 100 | 100 | 95,31 | 97,66 | 92,06 | 96,97 | A |
 | 18225003 | 95 | 85 | 75 | 82,50 | 88,65 | 94,04 | A |
-| 18225095 | 75 | 70 | 75 | 73,75 | 81,32 | 82,14 | AB |
+| 18225095 | 75 | 70 | 75 | 73,75 | 79,06 | 81,57 | AB |
+| 18225023 | 100 | 100 | 82,81 | 91,41 | 85,29 | 88,68 | AB |
 
 ### 18225017 — Muhammad Aquilla Arizqy
 
@@ -81,3 +82,14 @@ Proyek tertulis 75/100 dipertahankan dari asesmen terdahulu, tidak dinilai ulang
 **paper**: skor Target–Attention–Interest–Desire–Action 3, 3, 3, 3, 3. Audiens dan perubahan relevan; pembuka colorism dekat sasaran, mekanisme siklus jelas. Manfaat, risiko dan batas disampaikan tetapi belum ada uji. Action berupa tahap distribusi, diskusi, evaluasi tanpa waktu/ambang operasional. Perbedaan kepanjangan TAIDA tidak dihukum otomatis; fungsi persuasi yang dinilai. [Bukti versi yang diperiksa](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UAS/05-paper.qmd>).
 
 **slide**: skor Target–Attention–Interest–Desire–Action 3, 3, 3, 2, 3. Audiens dan mekanisme sesuai; manfaat masih normatif. Tahap distribusi, kolaborasi dan evaluasi jelas tetapi belum ada keluaran awal terjadwal atau hasil uji. [Bukti versi yang diperiksa](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UAS/06-slide-deck.qmd>).
+
+
+### 18225023 — Maximillian Jose Andreas A
+
+P1=4: sasaran pemula, prasyarat, tujuan 20 menit/dua assert serta adaptasi pembuka/penjelasan alasan setelah review. P2=3: panduan, notebook dan output terhubung dengan aturan domain dan batas data sintetis; keberhasilan enam assert tidak otomatis menjamin semua interpretasi/keutuhan data dan belum ada evaluasi luas. P3=3: masukan reviewer spesifik dipetakan ke revisi; notebook commit b795ae0 mengonfirmasi perbaikan, diikuti approval reviewer. Bukti cukup untuk respons/adaptasi tertulis, belum negosiasi keberatan kompleks berulang. P4=3: keluaran, tindak lanjut dan daftar sisa pekerjaan operasional; uji minimal dua pengguna luar Tim07/08 masih rencana. P5=4: kebocoran path diidentifikasi dan diperbaiki, referensi/kesimpulan ditambahkan, batas sintetis/imputasi/korelasi dijelaskan. Notebook mencantumkan Maximillian dan Fakhri sebagai penyusun bersama; tidak diklaim sebagai karya tunggal atau penulisan learning path. Batas: Nilai TAIDA adalah rancangan pesan tertulis, bukan observasi lisan/nonverbal atau pengukuran dampak pengguna. Notebook dibaca, bukan dieksekusi ulang. Kontribusi learning path langsung belum terverifikasi.
+
+**paper**: skor Target–Attention–Interest–Desire–Action 4, 4, 4, 4, 4. Target 20 menit, lima langkah dan dua assert operasional. Attention: kode tanpa error membuang 44 mahasiswa dan meloloskan nilai mustahil. Interest: mekanisme desimal koma, duplikasi, karantina dan imputasi dijelaskan. Desire: hasil 98 ke 142, enam assert serta batas data sintetis, imputasi dan korelasi disampaikan. Action: notebook tertaut, Restart & Run All, cek hasil, data sendiri dan Issue/PR. [Bukti versi yang diperiksa](<https://github.com/ilovecomputer-python/kipp-students/blob/9d9dcf0c24aa152d87853f14b67069e4e16dbfee/portfolio/UAS/paper.qmd>).
+
+**slide**: skor Target–Attention–Interest–Desire–Action 4, 4, 4, 4, 4. Target 20 menit, lima langkah dan dua assert operasional. Attention: kode tanpa error membuang 44 mahasiswa dan meloloskan nilai mustahil. Interest: mekanisme desimal koma, duplikasi, karantina dan imputasi dijelaskan. Desire: hasil 98 ke 142, enam assert serta batas data sintetis, imputasi dan korelasi disampaikan. Action: notebook tertaut, Restart & Run All, cek hasil, data sendiri dan Issue/PR. [Bukti versi yang diperiksa](<https://github.com/ilovecomputer-python/kipp-students/blob/9d9dcf0c24aa152d87853f14b67069e4e16dbfee/portfolio/UAS/slides.qmd>).
+
+**Bukti kontribusi proyek:** [Bukti 1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/18>); [Bukti 2](<https://github.com/Fkkhrri/uas-kipp-triune-academic-commons/commit/b795ae028b58efba29ee4e27b41b7fe985dd4bf4>).

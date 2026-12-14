@@ -1,13 +1,13 @@
 {
   "snapshot_date": "2026-12-14",
   "timezone": "Asia/Jakarta",
-  "status": "Snapshot 14 Desember 2026: Diperbarui: 14-12-2026 10:52 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv. Nilai UTS/UAS Erin dan Tirta yang telah diadopsi dosen dipertahankan. UTS3b Tirta tetap BT; atribusi artikel UAS dicatat. BT bukan nol. UTS1 Pelangi (18225027) terbaru diadopsi 19/24; CPMK2 dan nilai akhir kini numerik. Empat sesi UTS lainnya tetap BT.",
+  "status": "Snapshot 14 Desember 2026: Diperbarui: 14-12-2026 19:43 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv. Nilai UTS/UAS Erin dan Tirta yang telah diadopsi dosen dipertahankan. UTS3b Tirta dikoreksi menjadi 17/24 berdasarkan refleksi bagian D; atribusi artikel UAS dicatat. BT bukan nol. UTS1 Pelangi (18225027) terbaru diadopsi 19/24; CPMK2 dan nilai akhir kini numerik. Empat sesi UTS lainnya tetap BT. UAS Maximillian (18225023) diperbarui sesuai keputusan dosen; nilai mingguan dan UTS lain dipertahankan.",
   "workbook": "rekap-nilai-akhir-kipp.xlsx",
   "source_files": [
     {
       "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
-      "sha256": "353f44f98836d4ec6796359cf3c50d25701138d437757ee274abc83aac1238d3",
-      "bytes": 202514
+      "sha256": "d201a860f700e9f7625db48e40766ad524dffebaacfbd3f964fb8860e16698fd",
+      "bytes": 203192
     },
     {
       "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
@@ -31,7 +31,7 @@
     },
     {
       "path": "assessments/bahan/nilai-sementara.md",
-      "sha256": "68246a2d1ba4d73e0fc0c0a8de34a5f64d7005a0632ce9682cc0fc1d25c10e43",
+      "sha256": "a8156aee1dca5ba01bd16892f7933ec4b15778ad47733398425449f45562d9ea",
       "bytes": 7849
     },
     {
@@ -175,6 +175,11 @@
       "bytes": 24930
     },
     {
+      "path": "assessment-taida/update-uas-18225023-20261214/18225023.json",
+      "sha256": "caa981357f12b9fb0495c33f1a52c2db4afa1d067b9ddea6ab3ea9e4277194a3",
+      "bytes": 46638
+    },
+    {
       "path": "assessment-taida/update-uas-jfa-20261213/source-check.json",
       "sha256": "51e8acb2dea2cb9115a096a5e9084db1762095df96515c8dc68158f79c2605eb",
       "bytes": 235289
@@ -220,14 +225,14 @@
       "bytes": 188077
     },
     {
-      "path": "assessment-portal/refresh-weekly-20261214-1052/input.json",
-      "sha256": "8290b8a553d34d2ba086dc559a00ab253b25238aca29e8dd9e29658887c588dd",
-      "bytes": 22559
+      "path": "assessment-portal/refresh-weekly-20261214-1943/input.json",
+      "sha256": "fab7c35d4a6e891b0186eec79b21865fbc2d7ba192354964fb7ef8fe656388d2",
+      "bytes": 25455
     },
     {
-      "path": "assessment-portal/refresh-weekly-20261214-1052/verification.json",
-      "sha256": "c736dd59c375780644559801cb033a946ec099bc9a512421e0ecabc9480f2c9c",
-      "bytes": 661
+      "path": "assessment-portal/refresh-weekly-20261214-1943/verification.json",
+      "sha256": "dcf3a4101dd638f20c98d134b9f559a451e231bde54c2300a215fc86a32eaafb",
+      "bytes": 2206
     },
     {
       "path": "assessment-uts/recheck-18225003-20261214/18225003.json",
@@ -270,6 +275,26 @@
       "bytes": 277
     },
     {
+      "path": "assessment-uts/recheck-18225095-20261214/adopt-refleksi-3b/adoption.json",
+      "sha256": "a6ae649cbee2337852c2c2ebc83bb2b6698578358597c60d0ecb616e0bde51e7",
+      "bytes": 1000
+    },
+    {
+      "path": "assessment-uts/recheck-18225095-20261214/adopt-refleksi-3b/verification.json",
+      "sha256": "0db5e6da31534b394f545810b30a05236ee5059805e913efbd047ab474a84bfe",
+      "bytes": 211
+    },
+    {
+      "path": "assessment-taida/recheck-18225023-20261214/sources.json",
+      "sha256": "1fc4cc426093d4355d608c2f82269a9c6cd63fac3cee86d67f40e254b768662a",
+      "bytes": 564580
+    },
+    {
+      "path": "assessment-taida/update-uas-18225023-20261214/verification.json",
+      "sha256": "f9057fa41fb80787af95e512f810805dab6bd7af9ce5a4d82648adf3c6b86994",
+      "bytes": 617
+    },
+    {
       "path": "assessment-uts/recheck-18225027-uts1-20261214/usulan.json",
       "sha256": "528d21e1dff0a7abb1182c619ea8eaa97c1b847bb2dd64a28708374f9228d246",
       "bytes": 52086
@@ -300,11 +325,10 @@
     "nilai_akhir_lengkap": 52,
     "BT_nilai_akhir": 11,
     "huruf": {
-      "AB": 22,
-      "A": 26,
+      "AB": 21,
+      "A": 27,
       "BT": 11,
-      "BC": 1,
-      "B": 3
+      "B": 4
     },
     "CPMK_numerik": [
       58,
@@ -325,7 +349,7 @@
       49,
       47,
       47,
-      44
+      45
     ],
     "UAS_TAIDA_terukur": 52,
     "UAS_proyek_terukur": 55,

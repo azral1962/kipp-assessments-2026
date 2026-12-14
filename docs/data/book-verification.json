@@ -1,7 +1,7 @@
 {
   "passed": true,
   "html_pages": 19,
-  "local_links_checked": 1189,
+  "local_links_checked": 1191,
   "broken_local_links": 0,
   "student_appendix_coverage": {
     "a-peserta": 63,
@@ -20,11 +20,10 @@
     "nilai_akhir_lengkap": 52,
     "BT_nilai_akhir": 11,
     "huruf": {
-      "AB": 22,
-      "A": 26,
+      "AB": 21,
+      "A": 27,
       "BT": 11,
-      "BC": 1,
-      "B": 3
+      "B": 4
     },
     "CPMK_numerik": [
       58,
@@ -45,16 +44,16 @@
       49,
       47,
       47,
-      44
+      45
     ],
     "UAS_TAIDA_terukur": 52,
     "UAS_proyek_terukur": 55,
     "UAS_aspek_terukur": 57
   },
   "pdf": {
-    "pages": 179,
+    "pages": 183,
     "all_63_NIM_present": true,
-    "bytes": 684803,
+    "bytes": 696286,
     "horizontal_page_overflows": 0
   }
 }

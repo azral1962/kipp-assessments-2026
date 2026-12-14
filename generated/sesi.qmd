@@ -4,5 +4,5 @@
 | UTS2a | 49 | 14 |
 | UTS2b | 47 | 16 |
 | UTS3a | 47 | 16 |
-| UTS3b | 44 | 19 |
+| UTS3b | 45 | 18 |
 | Nilai UTS administratif | 0 | 63 |

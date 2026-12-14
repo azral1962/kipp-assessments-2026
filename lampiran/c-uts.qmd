@@ -42,7 +42,7 @@ Skor sesi dan kontribusi CPMK berskala /4. M adalah nilai makalah pra-UTS /100, 
 | 18225087 | 3,67 | 3,83 | 4 | 3,83 | 3,83 | BT | BT |
 | 18225091 | 3,33 | 3,83 | 3,50 | 3,67 | 4 | BT | BT |
 | 18225093 | 2,50 | 2,67 | 2,33 | 2,33 | 2,50 | BT | BT |
-| 18225095 | 3,33 | 3,83 | 3,50 | 3,33 | BT | BT | BT |
+| 18225095 | 3,33 | 3,83 | 3,50 | 3,33 | 2,83 | BT | BT |
 | 18225097 | 3,83 | 3,17 | 3,33 | 3,67 | 3,67 | BT | BT |
 | 18225099 | BT | BT | BT | BT | BT | BT | BT |
 | 18225101 | 3,50 | 3,33 | 3,50 | 3,33 | 3,67 | BT | BT |
@@ -110,7 +110,7 @@ Skor sesi dan kontribusi CPMK berskala /4. M adalah nilai makalah pra-UTS /100, 
 | 18225087 | Muhammad Nabil Aizar Ramadhan | 3,67 | 3,88 | 4/4 |
 | 18225091 | Muhammad Orkhan | 3,33 | 3,75 | 4/4 |
 | 18225093 | Agastya Tristan Dhaniswara | 2,50 | 2,46 | 4/4 |
-| 18225095 | Tirta Wening Putri Harsono | 3,33 | 3,56 | 3/4 |
+| 18225095 | Tirta Wening Putri Harsono | 3,33 | 3,38 | 4/4 |
 | 18225097 | Fayza Kamilia | 3,83 | 3,46 | 4/4 |
 | 18225099 | Lana Dzakira Cahyadi | BT | BT | 0/4 |
 | 18225101 | Natasha Aurellia | 3,50 | 3,46 | 4/4 |
@@ -942,7 +942,7 @@ Makalah pra-UTS: [Sumber makalah](<https://github.com/AgastyaTristan/kipp-studen
 | uts-2a | 4 | 4 | 4 | 3 | 4 | 4 | 3,83 |
 | uts-2b | 4 | 3 | 4 | 3 | 4 | 3 | 3,50 |
 | uts-3a | 3 | 3 | 4 | 3 | 4 | 3 | 3,33 |
-| uts-3b | 3 | 3 | 3 | 2 | 3 | BT | BT |
+| uts-3b | 3 | 3 | 3 | 2 | 3 | 3 | 2,83 |
 
 Makalah pra-UTS: [Sumber makalah](<https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UTS/paper.qmd>); nilai resmi: BT.
 
@@ -954,7 +954,7 @@ Makalah pra-UTS: [Sumber makalah](<https://github.com/1py1h9fg8/kipp-students/bl
 
 **uts-3a — 83,33/100.** [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_3a.qmd>). Penilaian ulang AI diadopsi dosen — 2026-12-14. U003–U012 menunda solusi, menyiapkan percakapan staf serta teach-back. U014–U015 menyesuaikan saat staf mengungkap pencatatan ganda dan pesanan telepon. D1/D2/D4=3: diagnosis 'satu akar' belum cukup diuji; menjanjikan tidak ada langkah tambahan sebelum kelayakan diketahui; waktu tindak lanjut 'nggak lama' belum operasional. D3/D5=4 untuk perubahan urutan dan retest kompleks; D6=3 karena generalisasi 'nahan diri alat jualan paling kuat' melampaui satu simulasi. Batas: Bukti teks/simulasi; UTS3b D6 tetap BT karena refleksi mahasiswa belum tersedia. Makalah dan nilai administratif UTS tetap BT. Blob: 16305d30411f2ab41ca998c9e3b6c6b7cb42e6e8
 
-**uts-3b — BT/100.** [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_3b.qmd>). Penilaian ulang AI diadopsi dosen — 2026-12-14. U003–U007 memfokuskan telepon dan menyesuaikan catatan ke kolom HP, baseline frekuensi keraguan dan uji seminggu. D4=2: mengaku melewati dua menit, menjanjikan 'nggak ada yang kelewat', 'nggak ada yang rugi' sebelum uji. D6=BT: transkrip berhenti pada U007; refleksi pada bagian D tidak disertai giliran refleksi mahasiswa. Tidak menyalin nilai AI 22/24 atau konfirmasi U017 yang tidak ada pada transkrip. Batas: Bukti teks/simulasi; UTS3b D6 tetap BT karena refleksi mahasiswa belum tersedia. Makalah dan nilai administratif UTS tetap BT. Blob: 6f781d27f277ed7f506f7cbd9de22e8e0473c78a
+**uts-3b — 70,83/100.** [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_3b.qmd>). Koreksi refleksi diadopsi dosen — 14 Desember 2026. Bagian D secara eksplisit berjudul Refleksi dan lesson learned mahasiswa dan memuat diagnosis, stimulus/respons, batas transfer dan pelajaran berbasis AI004–AI007/U006/U007. Rubrik tidak mewajibkan refleksi berbentuk giliran dialog U tersendiri. Keputusan D6 BT sebelumnya terlalu ketat; D6=3. Skor lima dimensi lain dipertahankan. Catatan U017 yang tidak terlihat dan inkonsistensi kelengkapan tetap batas dokumentasi, bukan alasan otomatis meniadakan refleksi tertulis. Blob: 6f781d27f277ed7f506f7cbd9de22e8e0473c78a
 
 ### 18225097 — Fayza Kamilia {#uts-18225097}
 
