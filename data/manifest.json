@@ -1,13 +1,13 @@
 {
   "snapshot_date": "2026-12-14",
   "timezone": "Asia/Jakarta",
-  "status": "Snapshot 14 Desember 2026: Diperbarui: 14-12-2026 10:52 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv. Nilai UTS/UAS Erin dan Tirta yang telah diadopsi dosen dipertahankan. UTS3b Tirta tetap BT; atribusi artikel UAS dicatat. BT bukan nol.",
+  "status": "Snapshot 14 Desember 2026: Diperbarui: 14-12-2026 10:52 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv. Nilai UTS/UAS Erin dan Tirta yang telah diadopsi dosen dipertahankan. UTS3b Tirta tetap BT; atribusi artikel UAS dicatat. BT bukan nol. UTS1 Pelangi (18225027) terbaru diadopsi 19/24; CPMK2 dan nilai akhir kini numerik. Empat sesi UTS lainnya tetap BT.",
   "workbook": "rekap-nilai-akhir-kipp.xlsx",
   "source_files": [
     {
       "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
-      "sha256": "96ecb2af9925594f8590bba33b6630885e9b082156cc750388f59d36c2d35574",
-      "bytes": 201785
+      "sha256": "353f44f98836d4ec6796359cf3c50d25701138d437757ee274abc83aac1238d3",
+      "bytes": 202514
     },
     {
       "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
@@ -268,6 +268,21 @@
       "path": "assessment-uts/recheck-18225095-20261214/adoption-verification.json",
       "sha256": "5e65cf086367eff70131ca938bbb0c6f335b00f1ca6ace3f2a551a05664801e3",
       "bytes": 277
+    },
+    {
+      "path": "assessment-uts/recheck-18225027-uts1-20261214/usulan.json",
+      "sha256": "528d21e1dff0a7abb1182c619ea8eaa97c1b847bb2dd64a28708374f9228d246",
+      "bytes": 52086
+    },
+    {
+      "path": "assessment-uts/recheck-18225027-uts1-20261214/adoption.json",
+      "sha256": "f590085b5c107801e3440ad98852d5875f70e78ded24aaf6747717a2249f9984",
+      "bytes": 236
+    },
+    {
+      "path": "assessment-uts/recheck-18225027-uts1-20261214/verification.json",
+      "sha256": "6e28cfd955ad220aa43d15f95ede67dc68b71c6855b365a8d4d683555413707b",
+      "bytes": 347
     }
   ],
   "reconciliation": {
@@ -282,31 +297,31 @@
     "peserta_csv": 65,
     "mahasiswa": 63,
     "nonmahasiswa": 2,
-    "nilai_akhir_lengkap": 51,
-    "BT_nilai_akhir": 12,
+    "nilai_akhir_lengkap": 52,
+    "BT_nilai_akhir": 11,
     "huruf": {
       "AB": 22,
-      "A": 25,
-      "BT": 12,
+      "A": 26,
+      "BT": 11,
       "BC": 1,
       "B": 3
     },
     "CPMK_numerik": [
       58,
-      54,
+      55,
       57,
       60
     ],
     "CPMK_BT": [
       5,
-      9,
+      8,
       6,
       3
     ],
     "pages_tercantum": 60,
     "UTS_admin_terukur": 0,
     "UTS_sesi_terukur": [
-      54,
+      55,
       49,
       47,
       47,

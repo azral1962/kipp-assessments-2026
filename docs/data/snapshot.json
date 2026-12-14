@@ -2,13 +2,13 @@
   "manifest": {
     "snapshot_date": "2026-12-14",
     "timezone": "Asia/Jakarta",
-    "status": "Snapshot 14 Desember 2026: Diperbarui: 14-12-2026 10:52 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv. Nilai UTS/UAS Erin dan Tirta yang telah diadopsi dosen dipertahankan. UTS3b Tirta tetap BT; atribusi artikel UAS dicatat. BT bukan nol.",
+    "status": "Snapshot 14 Desember 2026: Diperbarui: 14-12-2026 10:52 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv. Nilai UTS/UAS Erin dan Tirta yang telah diadopsi dosen dipertahankan. UTS3b Tirta tetap BT; atribusi artikel UAS dicatat. BT bukan nol. UTS1 Pelangi (18225027) terbaru diadopsi 19/24; CPMK2 dan nilai akhir kini numerik. Empat sesi UTS lainnya tetap BT.",
     "workbook": "rekap-nilai-akhir-kipp.xlsx",
     "source_files": [
       {
         "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
-        "sha256": "96ecb2af9925594f8590bba33b6630885e9b082156cc750388f59d36c2d35574",
-        "bytes": 201785
+        "sha256": "353f44f98836d4ec6796359cf3c50d25701138d437757ee274abc83aac1238d3",
+        "bytes": 202514
       },
       {
         "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
@@ -269,6 +269,21 @@
         "path": "assessment-uts/recheck-18225095-20261214/adoption-verification.json",
         "sha256": "5e65cf086367eff70131ca938bbb0c6f335b00f1ca6ace3f2a551a05664801e3",
         "bytes": 277
+      },
+      {
+        "path": "assessment-uts/recheck-18225027-uts1-20261214/usulan.json",
+        "sha256": "528d21e1dff0a7abb1182c619ea8eaa97c1b847bb2dd64a28708374f9228d246",
+        "bytes": 52086
+      },
+      {
+        "path": "assessment-uts/recheck-18225027-uts1-20261214/adoption.json",
+        "sha256": "f590085b5c107801e3440ad98852d5875f70e78ded24aaf6747717a2249f9984",
+        "bytes": 236
+      },
+      {
+        "path": "assessment-uts/recheck-18225027-uts1-20261214/verification.json",
+        "sha256": "6e28cfd955ad220aa43d15f95ede67dc68b71c6855b365a8d4d683555413707b",
+        "bytes": 347
       }
     ],
     "reconciliation": {
@@ -283,31 +298,31 @@
       "peserta_csv": 65,
       "mahasiswa": 63,
       "nonmahasiswa": 2,
-      "nilai_akhir_lengkap": 51,
-      "BT_nilai_akhir": 12,
+      "nilai_akhir_lengkap": 52,
+      "BT_nilai_akhir": 11,
       "huruf": {
         "AB": 22,
-        "A": 25,
-        "BT": 12,
+        "A": 26,
+        "BT": 11,
         "BC": 1,
         "B": 3
       },
       "CPMK_numerik": [
         58,
-        54,
+        55,
         57,
         60
       ],
       "CPMK_BT": [
         5,
-        9,
+        8,
         6,
         3
       ],
       "pages_tercantum": 60,
       "UTS_admin_terukur": 0,
       "UTS_sesi_terukur": [
-        54,
+        55,
         49,
         47,
         47,
@@ -15582,7 +15597,7 @@
         "line": 27
       },
       "uts": {
-        "score2": "BT",
+        "score2": 3.1666666666666665,
         "score4": "BT",
         "count4": 0,
         "admin100": "BT",
@@ -15592,22 +15607,32 @@
           {
             "sesi": "uts-1",
             "scores": [
+              4,
               3,
-              2,
-              2,
               3,
-              "BT",
-              2
+              3,
+              3,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "BT — belum ada bukti pengganti",
-            "url": "https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UTS/hasil_1.qmd",
-            "note": "Periksa ulang 11 Des 2026. Berkas parsial tidak berubah; bukti evaluasi/adaptasi belum tersedia sehingga dimensi5 tetap BT.. Penilaian CPMK2 hanya konteks2.1; bukan bukti keluarga/sahabat atau performa lisan. Skor usulan AI dalam laporan tidak disalin.",
-            "sha256": "ca80d3fa58ef95541fd8f572067715f54cfcb22cecebc998831fe3e3f9470560",
-            "locators": [],
-            "sheet_detail_row": 343
+            "sum24": 19,
+            "score": 3.1666666666666665,
+            "nilai100": 79.16666666666666,
+            "status": "Penilaian ulang independen diadopsi dosen — 2026-12-14",
+            "url": "https://github.com/pelangips/kipp-students/blob/8d3e3e777dafd26da875bf5c5aa9a2df78952cd5/portfolio/UTS/hasil_1.qmd",
+            "note": "D1=4. U002–U003 mengelola konflik kualitas/tenggat, beban tim dan batas kapasitas diri, dengan target dan pilihan mitigasi eksplisit. D2=3. U003 mengenali kecemasan/over-commitment; U005 mengubah dugaan Budi dari keras kepala menjadi kebutuhan prosedur setelah AI004. Namun kesimpulan psikologis relatif pasti dari satu respons, bukan validasi tuntas dengan pertanyaan lanjutan. D3=3. Self-talk, validasi, pembatasan scope dan Plan B relevan serta berurutan. Retest belum menunjukkan alternatif jika SOP tiga jam atau asumsi kapasitas anggota cadangan tidak sesuai kondisi. D4=3. U003/U004/U006 jelas, peduli terhadap burnout dan bertanggung jawab. Instruksi tidak membuka percakapan selama tiga jam berisiko melewatkan balasan/kendala yang diminta; trigger otomatis belum mengecek kapasitas penerima tugas cadangan. D5=3. U006 merumuskan ulang respons setelah Budi meminta indikator: Boundary Notice, jam 15.00, Plan B dan batas beban 50%. Ini uji ulang tertulis yang cukup untuk mengganti BT; belum ada respons sesudah pelaksanaan protokol atau iterasi saat protokol menghadapi hambatan baru. D6=3. U007 menjelaskan episode, perubahan pendekatan dan rencana retrospective. Klaim Skill terintegrasi ke proyek riil secara instan dan generalisasi tipe prosedural melampaui bukti simulasi; batas transfer belum cukup untuk 4. Batas: Sumber yang dinilai adalah QMD repo pada commit tercatat. Transkrip merujuk PDF sebagai sumber, tetapi kesesuaian PDF asli belum diaudit. Retest dan hasil proyek nyata dibedakan: tulisan menunjukkan respons simulasi, bukan bukti realisasi timeline 90%, pelaksanaan tiga jam atau batas beban 50%. UTS2a/2b/3a/3b tidak dinilai ulang pada permintaan ini. CPMK4 semester sebelumnya berasal dari UAS karena CPMK4 UTS masih BT. Blob: e507cfbcde844e8fa957b4810ea7f3400a49de6f",
+            "sha256": "0cf9b95048cc3352915e42e89965d55cb85e8da5f8e7d4eb7e84a704ab2ab69e",
+            "locators": [
+              "U001",
+              "U002",
+              "U003",
+              "U004",
+              "U005",
+              "U006",
+              "U007",
+              "U008"
+            ],
+            "sheet_detail_row": 343,
+            "decision_basis": "UTS1 independen diadopsi dosen 2026-12-14"
           },
           {
             "sesi": "uts-2a",
@@ -15760,14 +15785,14 @@
       },
       "cpmk": [
         4,
-        "BT",
+        3.1666666666666665,
         4,
         3.5125
       ],
-      "count_cpmk": 3,
-      "average": 3.8375,
-      "final100": "BT",
-      "letter": "BT",
+      "count_cpmk": 4,
+      "average": 3.669791666666667,
+      "final100": 91.74479166666667,
+      "letter": "A",
       "coverage4": "1/2 instrumen; UTS 0/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "P-P01: penulis/revisi dan review S-V02",

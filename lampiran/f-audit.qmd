@@ -48,7 +48,6 @@ Pemeriksaan 11 Desember 2026 menghasilkan 16 CPMK2 numerik baru dan 12 tetap BT.
 | 18222041 | Kezia Caren Cahyadi | CPMK1, CPMK2, CPMK3, CPMK4 | A02–A04 belum memiliki skor numerik. Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. Template hasil_1.qmd tidak berubah; alternatif UAS intrapersonal juga placeholder. Seluruh sesi profesional UTS dan kedua aspek UAS masih BT. |
 | 18223103 | Muhammad Dhafin Faidhulhaq | CPMK1, CPMK3 | A02–A04 belum memiliki skor numerik. Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. |
 | 18225005 | Virdhi Yastana Buma | CPMK1, CPMK3 | A02–A04 belum memiliki skor numerik. Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. |
-| 18225027 | Pelangi Putri Sanyoto | CPMK2 | Berkas parsial tidak berubah; bukti evaluasi/adaptasi belum tersedia sehingga dimensi5 tetap BT. |
 | 18225105 | Athaillah Akmalu Ramadhan | CPMK1, CPMK3 | A02–A04 belum memiliki skor numerik. Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. |
 | 18225119 | Mouristio R. A. K. L. Praing | CPMK2 | Berkas parsial tidak berubah; pesan diri dan respons aktual belum tersedia untuk dimensi4. |
 | 18225123 | Leroy Keane Muhammad Del Oro A | CPMK1, CPMK2, CPMK3, CPMK4 | A02–A04 belum memiliki skor numerik. Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. Tidak ditemukan laporan UTS-1 beridentitas mahasiswa; kartu Minggu08 masih kosong. Seluruh sesi profesional UTS dan kedua aspek UAS masih BT. |
@@ -650,7 +649,7 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
-| uts-1 | [Bukti](<https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UTS/hasil_1.qmd>) | `2260a428f4ba` |
+| uts-1 | [Bukti](<https://github.com/pelangips/kipp-students/blob/8d3e3e777dafd26da875bf5c5aa9a2df78952cd5/portfolio/UTS/hasil_1.qmd>) | `8d3e3e777daf` |
 | uts-2a | [Bukti](<https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UTS/hasil_2a.qmd>) | `2260a428f4ba` |
 | uts-2b | [Bukti](<https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UTS/hasil_2b.qmd>) | `2260a428f4ba` |
 | uts-3a | [Bukti](<https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UTS/hasil_3a.qmd>) | `2260a428f4ba` |
@@ -1183,3 +1182,23 @@ Kelima laporan UTS terbaru beridentitas Tirta menggantikan template/contoh lama.
 **uts-3b**: U003–U007 memfokuskan telepon dan menyesuaikan catatan ke kolom HP, baseline frekuensi keraguan dan uji seminggu. D4=2: mengaku melewati dua menit, menjanjikan 'nggak ada yang kelewat', 'nggak ada yang rugi' sebelum uji. D6=BT: transkrip berhenti pada U007; refleksi pada bagian D tidak disertai giliran refleksi mahasiswa. Tidak menyalin nilai AI 22/24 atau konfirmasi U017 yang tidak ada pada transkrip. [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_3b.qmd>).
 
 CPMK2 **83,33/100**; CPMK4 semester **81,32/100**; nilai akhir **82,14/100 (AB)**. Catatan atribusi artikel UAS dan alasan TAIDA tersedia pada lampiran UAS. Nilai rancangan promosi tidak mengesahkan kepengarangan artikel sumber.
+
+## Adopsi UTS-1 Pelangi — 14 Desember 2026
+
+Laporan terbaru menggantikan bukti parsial. Dialog diri U003, revisi kebutuhan pembanding U005, uji ulang U006 dan refleksi U007 mendukung enam dimensi numerik. Penilaian independen menggunakan **4,3,3,3,3,3 = 19/24 = 79,17/100**, bukan menyalin rekomendasi AI 100 dalam dokumen.
+
+D1=4. U002–U003 mengelola konflik kualitas/tenggat, beban tim dan batas kapasitas diri, dengan target dan pilihan mitigasi eksplisit.
+
+D2=3. U003 mengenali kecemasan/over-commitment; U005 mengubah dugaan Budi dari keras kepala menjadi kebutuhan prosedur setelah AI004. Namun kesimpulan psikologis relatif pasti dari satu respons, bukan validasi tuntas dengan pertanyaan lanjutan.
+
+D3=3. Self-talk, validasi, pembatasan scope dan Plan B relevan serta berurutan. Retest belum menunjukkan alternatif jika SOP tiga jam atau asumsi kapasitas anggota cadangan tidak sesuai kondisi.
+
+D4=3. U003/U004/U006 jelas, peduli terhadap burnout dan bertanggung jawab. Instruksi tidak membuka percakapan selama tiga jam berisiko melewatkan balasan/kendala yang diminta; trigger otomatis belum mengecek kapasitas penerima tugas cadangan.
+
+D5=3. U006 merumuskan ulang respons setelah Budi meminta indikator: Boundary Notice, jam 15.00, Plan B dan batas beban 50%. Ini uji ulang tertulis yang cukup untuk mengganti BT; belum ada respons sesudah pelaksanaan protokol atau iterasi saat protokol menghadapi hambatan baru.
+
+D6=3. U007 menjelaskan episode, perubahan pendekatan dan rencana retrospective. Klaim Skill terintegrasi ke proyek riil secara instan dan generalisasi tipe prosedural melampaui bukti simulasi; batas transfer belum cukup untuk 4.
+
+[Bukti versi yang dinilai](<https://github.com/pelangips/kipp-students/blob/8d3e3e777dafd26da875bf5c5aa9a2df78952cd5/portfolio/UTS/hasil_1.qmd>). Sumber yang dinilai adalah QMD repo pada commit tercatat. Transkrip merujuk PDF sebagai sumber, tetapi kesesuaian PDF asli belum diaudit. Retest dan hasil proyek nyata dibedakan: tulisan menunjukkan respons simulasi, bukan bukti realisasi timeline 90%, pelaksanaan tiga jam atau batas beban 50%. UTS2a/2b/3a/3b tidak dinilai ulang pada permintaan ini. CPMK4 semester sebelumnya berasal dari UAS karena CPMK4 UTS masih BT.
+
+CPMK2 **79,17/100** dan nilai akhir **91,74/100 (A)**. CPMK4 semester **87,81/100** tetap berasal dari UAS; CPMK4 UTS dan nilai administratif UTS tetap BT.

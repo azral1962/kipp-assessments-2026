@@ -35,6 +35,8 @@ if ERIN_UTS_PATH.exists():
 TIRTA_UTS_PATH=R/'assessment-uts/recheck-18225095-20261214/18225095.json'
 if TIRTA_UTS_PATH.exists():
  a=read(TIRTA_UTS_PATH);ADMAP[a['nim']]=a
+PELANGI_DIR=R/'assessment-uts/recheck-18225027-uts1-20261214'
+PELANGI=read(PELANGI_DIR/'usulan.json')if (PELANGI_DIR/'adoption.json').exists()else None
 snapshot_date=AD['date']if AD else'2026-12-11'
 UASPATHS=sorted((R/'assessment-taida/update-uas-20261213').glob('[0-9]*.json'))
 UASPATHS+=sorted((R/'assessment-taida/update-uas-jfa-20261213').glob('[0-9]*.json'))
@@ -87,6 +89,9 @@ for i,c in enumerate(rows):
    a=ADMAP[c['NIM']];adopted=a['sessions'][k];assert adopted['scores']==scores
    sess.update(sha256=hashlib.sha256(adopted['source_text'].encode()).hexdigest(),locators=sorted(set(re.findall(r'U\d{3}', ' '.join(adopted['ai_rows'])))),decision_basis='Usulan AI diadopsi dosen pada '+a['date'])
   expect=sum(scores)/6 if all(numeric(x)for x in scores)else'BT';assert eq(sess['score'],expect),(c['NIM'],k)
+  if PELANGI and c['NIM']==PELANGI['nim']and k==0:
+   assert scores==PELANGI['scores'] and sess['url']==PELANGI['url']
+   sess.update(sha256=hashlib.sha256(PELANGI['source_text'].encode()).hexdigest(),locators=sorted(set(re.findall(r'U\d{3}',PELANGI['source_text']))),decision_basis='UTS1 independen diadopsi dosen '+PELANGI['date'])
   rec['uts']['sessions'].append(sess)
  for k in range(2):
   rr=88+i*2+k;kind=['paper','slide'][k];a=base['taida_stages'].get(kind,{})
@@ -140,12 +145,14 @@ WEEKLY_AUDIT=max(p.parent for p in (R/'assessment-portal').glob('refresh-weekly-
 inputs.extend(p for p in [WEEKLY_AUDIT/'input.json',WEEKLY_AUDIT/'verification.json']if p.exists())
 inputs.extend(p for p in [ERIN_UTS_PATH,ERIN_UTS_PATH.parent/'source-check.json',ERIN_UTS_PATH.parent/'verification.json',R/'assessment-taida/update-uas-18225003-20261214/source-check.json',R/'assessment-taida/update-uas-18225003-20261214/verification.json']if p.exists())
 inputs.extend(p for p in [TIRTA_UTS_PATH,TIRTA_UTS_PATH.parent/'sources.json',TIRTA_UTS_PATH.parent/'adoption-verification.json']if p.exists())
+if PELANGI:inputs.extend(PELANGI_DIR/n for n in ['usulan.json','adoption.json','verification.json']if (PELANGI_DIR/n).exists())
 manifest={'snapshot_date':snapshot_date,'timezone':'Asia/Jakarta','status':'Penilaian berbantuan AI; usulan AI Keisha dan Rijal serta penilaian ulang independen Ihsan serta Olsen diadopsi dosen 12 Desember 2026; kasus lain mengikuti status moderasi sebelumnya','workbook':'rekap-nilai-akhir-kipp.xlsx','source_files':[{'path':p.relative_to(R).as_posix(),'sha256':sha(p),'bytes':p.stat().st_size}for p in inputs],'reconciliation':{'passed':True,'students':63,'rows_preserved':65,'workbook_formula_errors':0,'all_student_results_reconciled':True,'source_workbooks_modified':False},'statistics':stats}
 if UASMAP:manifest['status']='Snapshot 13 Desember 2026: tugas mingguan terbaru dan pembaruan UAS Orkhan, Faiq, Aquilla telah diterapkan. Usulan pemeriksaan ulang UTS tujuh mahasiswa tanggal 13 Desember belum diadopsi.'
 if SEVEN:manifest['status']='Snapshot 13 Desember 2026: skor mingguan terkini, pembaruan UAS tiga mahasiswa, dan penilaian ulang UTS tujuh mahasiswa telah diterapkan atas instruksi dosen. BT dipertahankan untuk bukti yang belum cukup.'
 if (R/'assessment-taida/update-uas-jfa-20261213/verification.json').exists():manifest['status']='Snapshot 13 Desember 2026: tugas mingguan terkini, adopsi UTS termasuk Jevon/Ragawa/Fayza, serta pemeriksaan ulang UAS Jevon/Fayza/Aquilla telah diterapkan atas instruksi dosen. Aquilla dikonfirmasi sebagai NIM 18225017. BT tetap bukan nol.'
 if ERIN_UTS_PATH.exists():manifest['status']='Snapshot 14 Desember 2026: pembaruan tugas mingguan pukul 06.47 WIB serta penilaian ulang independen UTS/UAS Erin (18225003) diterapkan atas instruksi dosen. Nilai mahasiswa lain hanya berubah mengikuti pembaruan skor mingguan. BT bukan nol.'
 if TIRTA_UTS_PATH.exists():manifest['status']='Snapshot 14 Desember 2026: '+read(WEEKLY_AUDIT/'input.json')['source_updated']+' Nilai UTS/UAS Erin dan Tirta yang telah diadopsi dosen dipertahankan. UTS3b Tirta tetap BT; atribusi artikel UAS dicatat. BT bukan nol.'
+if PELANGI:manifest['status']+=' UTS1 Pelangi (18225027) terbaru diadopsi 19/24; CPMK2 dan nilai akhir kini numerik. Empat sesi UTS lainnya tetap BT.'
 write(DATA/'snapshot.json',json.dumps({'manifest':manifest,'records':records,'project_sources':list(source_by.values()),'artifacts':PROJECT['artifacts']},ensure_ascii=False,indent=2))
 write(DATA/'formulas.json',json.dumps(formulas,ensure_ascii=False,indent=2));write(DATA/'manifest.json',json.dumps(manifest,ensure_ascii=False,indent=2))
 with (DATA/'rekap-mahasiswa.csv').open('w',encoding='utf-8-sig',newline='')as h:
@@ -312,6 +319,11 @@ if TIRTA_UTS_PATH.exists():
  t+=table(['Sesi','D1','D2','D3','D4','D5','D6','Nilai /100'],[[s['sesi']]+[fmt(x)for x in s['scores']]+[fmt(s['score4']*25)if numeric(s['score4'])else'BT']for s in a['sessions']])
  for s in a['sessions']:t+='\n**'+s['sesi']+'**: '+s['reason']+' '+link(s['url'],'Bukti')+'.\n\n'
  t+='CPMK2 **'+fmt(cur['cpmk'][1]*25)+'/100**; CPMK4 semester **'+fmt(cur['cpmk'][3]*25)+'/100**; nilai akhir **'+fmt(cur['final100'])+'/100 ('+cur['letter']+')**. Catatan atribusi artikel UAS dan alasan TAIDA tersedia pada lampiran UAS. Nilai rancangan promosi tidak mengesahkan kepengarangan artikel sumber.\n'
+if PELANGI:
+ cur=next(r for r in records if r['nim']==PELANGI['nim'])
+ t+='\n## Adopsi UTS-1 Pelangi — 14 Desember 2026\n\nLaporan terbaru menggantikan bukti parsial. Dialog diri U003, revisi kebutuhan pembanding U005, uji ulang U006 dan refleksi U007 mendukung enam dimensi numerik. Penilaian independen menggunakan **4,3,3,3,3,3 = 19/24 = 79,17/100**, bukan menyalin rekomendasi AI 100 dalam dokumen.\n\n'
+ t+='\n\n'.join(PELANGI['reasons'])+'\n\n'+link(PELANGI['url'],'Bukti versi yang dinilai')+'. '+PELANGI['limitations']+'\n\n'
+ t+='CPMK2 **'+fmt(cur['cpmk'][1]*25)+'/100** dan nilai akhir **'+fmt(cur['final100'])+'/100 ('+cur['letter']+')**. CPMK4 semester **'+fmt(cur['cpmk'][3]*25)+'/100** tetap berasal dari UAS; CPMK4 UTS dan nilai administratif UTS tetap BT.\n'
 write(APP/'f-audit.qmd',t)
 
 include('manifest',table(['Sumber','Awal SHA256 (16 karakter)'],[[esc(x['path']).replace('/','/ '),f"`{x['sha256'][:16]}`"]for x in manifest['source_files']]))
