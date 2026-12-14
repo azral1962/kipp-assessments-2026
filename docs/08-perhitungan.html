@@ -284,6 +284,7 @@ window.Quarto = {
   <li><a href="#konversi-huruf" id="toc-konversi-huruf" class="nav-link" data-scroll-target="#konversi-huruf"><span class="header-section-number">8.4</span> Konversi huruf</a></li>
   <li><a href="#contoh-lengkap-dan-contoh-bt" id="toc-contoh-lengkap-dan-contoh-bt" class="nav-link" data-scroll-target="#contoh-lengkap-dan-contoh-bt"><span class="header-section-number">8.5</span> Contoh lengkap dan contoh BT</a></li>
   <li><a href="#jejak-sel-workbook" id="toc-jejak-sel-workbook" class="nav-link" data-scroll-target="#jejak-sel-workbook"><span class="header-section-number">8.6</span> Jejak sel workbook</a></li>
+  <li><a href="#penetapan-nilai-sesi-oleh-dosen" id="toc-penetapan-nilai-sesi-oleh-dosen" class="nav-link" data-scroll-target="#penetapan-nilai-sesi-oleh-dosen"><span class="header-section-number">8.7</span> Penetapan nilai sesi oleh dosen</a></li>
   </ul>
 </nav>
     </div>
@@ -522,6 +523,10 @@ S = \frac{\sum_{i\in I} w_i s_i}{\sum_{i\in I}w_i},
 </table>
 <p>Detail UTS1 dimulai pada baris <strong>88 + 5i</strong>, dengan i indeks baris CSV mulai nol. Detail TAIDA dimulai pada <strong>88 + 2i</strong>. Formula yang sebenarnya disimpan pada <a href="data/formulas.json">arsip formula</a>, dan nilai yang direkonsiliasi tersedia pada <a href="data/snapshot.json">snapshot</a>. Buku tidak mengganti formula workbook dengan aturan baru.</p>
 <p>Ambang ketercapaian CPMK ≥3/4 masih berstatus usulan dalam rubrik; jangan menyamakannya dengan batas B=70 atau menyatakan telah ditetapkan hanya karena konversi huruf disetujui.</p>
+</section>
+<section id="penetapan-nilai-sesi-oleh-dosen" class="level2" data-number="8.7">
+<h2 data-number="8.7" class="anchored" data-anchor-id="penetapan-nilai-sesi-oleh-dosen"><span class="header-section-number">8.7</span> Penetapan nilai sesi oleh dosen</h2>
+<p>Keputusan eksplisit dosen dapat menggantikan nilai sesi tanpa mengubah skor dimensi sebelumnya. Untuk UTS-3b Tirta (18225095), nilai sesi diralat menjadi <strong>90/100</strong>, menggantikan penetapan sebelumnya 80/100. Skor rubrik <strong>17/24 = 70,83/100</strong> tetap dicatat sebagai jejak asesmen, sedangkan agregasi memakai nilai penetapan dosen. Pada spreadsheet, M272 menyimpan 90 dan L272 mengonversinya menjadi 3,60/4 melalui <code>=M272/25</code>. Perbedaan kedua angka dijelaskan pada lampiran audit; skor dimensi tidak direkayasa agar menjumlah menjadi 90.</p>
 
 
 </section>

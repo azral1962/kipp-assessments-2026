@@ -1,7 +1,7 @@
 {
   "passed": true,
   "html_pages": 19,
-  "local_links_checked": 1191,
+  "local_links_checked": 1192,
   "broken_local_links": 0,
   "student_appendix_coverage": {
     "a-peserta": 63,
@@ -51,9 +51,9 @@
     "UAS_aspek_terukur": 57
   },
   "pdf": {
-    "pages": 183,
+    "pages": 184,
     "all_63_NIM_present": true,
-    "bytes": 696286,
+    "bytes": 698894,
     "horizontal_page_overflows": 0
   }
 }

@@ -1,13 +1,13 @@
 {
   "snapshot_date": "2026-12-14",
   "timezone": "Asia/Jakarta",
-  "status": "Snapshot 14 Desember 2026: Diperbarui: 14-12-2026 19:43 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv. Nilai UTS/UAS Erin dan Tirta yang telah diadopsi dosen dipertahankan. UTS3b Tirta dikoreksi menjadi 17/24 berdasarkan refleksi bagian D; atribusi artikel UAS dicatat. BT bukan nol. UTS1 Pelangi (18225027) terbaru diadopsi 19/24; CPMK2 dan nilai akhir kini numerik. Empat sesi UTS lainnya tetap BT. UAS Maximillian (18225023) diperbarui sesuai keputusan dosen; nilai mingguan dan UTS lain dipertahankan.",
+  "status": "Snapshot 14 Desember 2026: Diperbarui: 14-12-2026 19:43 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv. Nilai UTS/UAS Erin dan Tirta yang telah diadopsi dosen dipertahankan. UTS3b Tirta dikoreksi menjadi 17/24 berdasarkan refleksi bagian D; atribusi artikel UAS dicatat. BT bukan nol. UTS1 Pelangi (18225027) terbaru diadopsi 19/24; CPMK2 dan nilai akhir kini numerik. Empat sesi UTS lainnya tetap BT. UAS Maximillian (18225023) diperbarui sesuai keputusan dosen; nilai mingguan dan UTS lain dipertahankan. Keputusan dosen berikutnya menetapkan nilai UTS3b Tirta 90/100, menggantikan nilai sesi 70,83; skor rubrik 17/24 tetap disimpan sebagai riwayat.",
   "workbook": "rekap-nilai-akhir-kipp.xlsx",
   "source_files": [
     {
       "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
-      "sha256": "d201a860f700e9f7625db48e40766ad524dffebaacfbd3f964fb8860e16698fd",
-      "bytes": 203192
+      "sha256": "5ff871adefb7f94c601653312587716d0fba8e4f1724c3a29c59a6f566afbd56",
+      "bytes": 203215
     },
     {
       "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
@@ -293,6 +293,16 @@
       "path": "assessment-taida/update-uas-18225023-20261214/verification.json",
       "sha256": "f9057fa41fb80787af95e512f810805dab6bd7af9ce5a4d82648adf3c6b86994",
       "bytes": 617
+    },
+    {
+      "path": "assessment-uts/override-18225095-uts3b-90-20261214/decision.json",
+      "sha256": "07ec1d8e044dbc3ca5f5c7178200573ec25efa07499c85269fdf4585be045eaf",
+      "bytes": 415
+    },
+    {
+      "path": "assessment-uts/override-18225095-uts3b-90-20261214/verification.json",
+      "sha256": "ae135e6e6217d6e24a1a053dac58a417ddcbf8c396ea6dd3dd77e39743074595",
+      "bytes": 181
     },
     {
       "path": "assessment-uts/recheck-18225027-uts1-20261214/usulan.json",

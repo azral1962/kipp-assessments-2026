@@ -39,6 +39,10 @@ TIRTA_CORRECTION_PATH=TIRTA_UTS_PATH.parent/'adopt-refleksi-3b/adoption.json'
 TIRTA_CORRECTION=read(TIRTA_CORRECTION_PATH)if TIRTA_CORRECTION_PATH.exists()else None
 if TIRTA_CORRECTION:
  a=ADMAP['18225095'];s=a['sessions'][4];s.update(scores=TIRTA_CORRECTION['scores'],score4=sum(TIRTA_CORRECTION['scores'])/6,reason=TIRTA_CORRECTION['reason'],ai_rows=[TIRTA_CORRECTION['reason']]);a['cpmk4_uts_4']=avg_score=sum(sum(s['scores'])/6 for s in a['sessions'][1:])/4
+TIRTA_OVERRIDE_PATH=R/'assessment-uts/override-18225095-uts3b-90-20261214/decision.json'
+TIRTA_OVERRIDE=read(TIRTA_OVERRIDE_PATH)if TIRTA_OVERRIDE_PATH.exists()else None
+if TIRTA_OVERRIDE:
+ a=ADMAP['18225095'];s=a['sessions'][4];s['score4']=TIRTA_OVERRIDE['score100']/25;s['reason']='Ralat eksplisit dosen: nilai UTS3b 90/100 menggantikan penetapan sebelumnya 80/100. Skor rubrik tetap 17/24 (70,83/100) sebagai jejak penilaian; angka 90 tidak direkonstruksi menjadi skor dimensi. '+s['reason'];a['cpmk4_uts_4']=TIRTA_OVERRIDE['cpmk4_uts100']/25
 PELANGI_DIR=R/'assessment-uts/recheck-18225027-uts1-20261214'
 PELANGI=read(PELANGI_DIR/'usulan.json')if (PELANGI_DIR/'adoption.json').exists()else None
 snapshot_date=AD['date']if AD else'2026-12-11'
@@ -93,7 +97,11 @@ for i,c in enumerate(rows):
   if c['NIM']in ADMAP:
    a=ADMAP[c['NIM']];adopted=a['sessions'][k];assert adopted['scores']==scores
    sess.update(sha256=hashlib.sha256(adopted['source_text'].encode()).hexdigest(),locators=sorted(set(re.findall(r'U\d{3}', ' '.join(adopted['ai_rows'])))),decision_basis='Usulan AI diadopsi dosen pada '+a['date'])
-  expect=sum(scores)/6 if all(numeric(x)for x in scores)else'BT';assert eq(sess['score'],expect),(c['NIM'],k)
+  expect=sum(scores)/6 if all(numeric(x)for x in scores)else'BT'
+  if TIRTA_OVERRIDE and c['NIM']=='18225095'and k==4:
+   assert scores==TIRTA_OVERRIDE['rubric_scores_retained'];expect=TIRTA_OVERRIDE['score100']/25
+   sess.update(rubric_score4=sum(scores)/6,override=TIRTA_OVERRIDE,decision_basis='Penetapan eksplisit dosen: 90/100; skor rubrik sebelumnya dipertahankan')
+  assert eq(sess['score'],expect),(c['NIM'],k)
   if PELANGI and c['NIM']==PELANGI['nim']and k==0:
    assert scores==PELANGI['scores'] and sess['url']==PELANGI['url']
    sess.update(sha256=hashlib.sha256(PELANGI['source_text'].encode()).hexdigest(),locators=sorted(set(re.findall(r'U\d{3}',PELANGI['source_text']))),decision_basis='UTS1 independen diadopsi dosen '+PELANGI['date'])
@@ -151,6 +159,7 @@ inputs.extend(p for p in [WEEKLY_AUDIT/'input.json',WEEKLY_AUDIT/'verification.j
 inputs.extend(p for p in [ERIN_UTS_PATH,ERIN_UTS_PATH.parent/'source-check.json',ERIN_UTS_PATH.parent/'verification.json',R/'assessment-taida/update-uas-18225003-20261214/source-check.json',R/'assessment-taida/update-uas-18225003-20261214/verification.json']if p.exists())
 inputs.extend(p for p in [TIRTA_UTS_PATH,TIRTA_UTS_PATH.parent/'sources.json',TIRTA_UTS_PATH.parent/'adoption-verification.json']if p.exists())
 inputs.extend(p for p in [TIRTA_CORRECTION_PATH,TIRTA_CORRECTION_PATH.parent/'verification.json',R/'assessment-taida/recheck-18225023-20261214/sources.json',R/'assessment-taida/update-uas-18225023-20261214/verification.json']if p.exists())
+inputs.extend(p for p in [TIRTA_OVERRIDE_PATH,TIRTA_OVERRIDE_PATH.parent/'verification.json']if p.exists())
 if PELANGI:inputs.extend(PELANGI_DIR/n for n in ['usulan.json','adoption.json','verification.json']if (PELANGI_DIR/n).exists())
 manifest={'snapshot_date':snapshot_date,'timezone':'Asia/Jakarta','status':'Penilaian berbantuan AI; usulan AI Keisha dan Rijal serta penilaian ulang independen Ihsan serta Olsen diadopsi dosen 12 Desember 2026; kasus lain mengikuti status moderasi sebelumnya','workbook':'rekap-nilai-akhir-kipp.xlsx','source_files':[{'path':p.relative_to(R).as_posix(),'sha256':sha(p),'bytes':p.stat().st_size}for p in inputs],'reconciliation':{'passed':True,'students':63,'rows_preserved':65,'workbook_formula_errors':0,'all_student_results_reconciled':True,'source_workbooks_modified':False},'statistics':stats}
 if UASMAP:manifest['status']='Snapshot 13 Desember 2026: tugas mingguan terbaru dan pembaruan UAS Orkhan, Faiq, Aquilla telah diterapkan. Usulan pemeriksaan ulang UTS tujuh mahasiswa tanggal 13 Desember belum diadopsi.'
@@ -160,6 +169,7 @@ if ERIN_UTS_PATH.exists():manifest['status']='Snapshot 14 Desember 2026: pembaru
 if TIRTA_UTS_PATH.exists():manifest['status']='Snapshot 14 Desember 2026: '+read(WEEKLY_AUDIT/'input.json')['source_updated']+' Nilai UTS/UAS Erin dan Tirta yang telah diadopsi dosen dipertahankan. UTS3b Tirta tetap BT; atribusi artikel UAS dicatat. BT bukan nol.'
 if PELANGI:manifest['status']+=' UTS1 Pelangi (18225027) terbaru diadopsi 19/24; CPMK2 dan nilai akhir kini numerik. Empat sesi UTS lainnya tetap BT.'
 if TIRTA_CORRECTION:manifest['status']=manifest['status'].replace('UTS3b Tirta tetap BT','UTS3b Tirta dikoreksi menjadi 17/24 berdasarkan refleksi bagian D')+' UAS Maximillian (18225023) diperbarui sesuai keputusan dosen; nilai mingguan dan UTS lain dipertahankan.'
+if TIRTA_OVERRIDE:manifest['status']+=' Keputusan dosen berikutnya menetapkan nilai UTS3b Tirta 90/100, menggantikan nilai sesi 70,83; skor rubrik 17/24 tetap disimpan sebagai riwayat.'
 write(DATA/'snapshot.json',json.dumps({'manifest':manifest,'records':records,'project_sources':list(source_by.values()),'artifacts':PROJECT['artifacts']},ensure_ascii=False,indent=2))
 write(DATA/'formulas.json',json.dumps(formulas,ensure_ascii=False,indent=2));write(DATA/'manifest.json',json.dumps(manifest,ensure_ascii=False,indent=2))
 with (DATA/'rekap-mahasiswa.csv').open('w',encoding='utf-8-sig',newline='')as h:
@@ -324,6 +334,7 @@ if TIRTA_UTS_PATH.exists():
  a=ADMAP['18225095'];cur=next(r for r in records if r['nim']=='18225095')
  t+='\n## Adopsi UTS/UAS Tirta — 14 Desember 2026\n\nKelima laporan UTS terbaru beridentitas Tirta menggantikan template/contoh lama. Skor AI dalam laporan tidak disalin. '+('Koreksi berikutnya menerima refleksi tertulis bagian D: tidak disyaratkan giliran dialog refleksi tersendiri. D6 UTS3b berubah dari BT ke 3, nilai sesi 17/24 (70,83/100); CPMK4-UTS kini memakai empat sesi profesional lengkap.'if TIRTA_CORRECTION else'UTS3b masih BT; CPMK4-UTS memakai tiga sesi profesional lengkap.')+' Makalah dan nilai administratif UTS tetap BT.\n\n'
  t+=table(['Sesi','D1','D2','D3','D4','D5','D6','Nilai /100'],[[s['sesi']]+[fmt(x)for x in s['scores']]+[fmt(s['score4']*25)if numeric(s['score4'])else'BT']for s in a['sessions']])
+ if TIRTA_OVERRIDE:t+='\n**Penetapan dosen setelah koreksi refleksi:** nilai UTS3b diralat menjadi **90/100**, menggantikan penetapan sebelumnya 80/100, dan inilah nilai sesi yang digunakan dalam agregasi. Enam skor dimensi tetap **3,3,3,2,3,3 = 17/24 (70,83/100)** sebagai jejak asesmen. Nilai 90 bukan hasil penjumlahan ulang dimensi. `Sheet-3!M272` menyimpan nilai keputusan 90; `L272=M272/25` menghasilkan 3,60/4. CPMK4-UTS menjadi **89,17/100**, CPMK4 semester **81,46/100**, dan nilai akhir **82,17/100 (AB)**. Makalah dan nilai administratif UTS tetap BT.\n\n'
  for s in a['sessions']:t+='\n**'+s['sesi']+'**: '+s['reason']+' '+link(s['url'],'Bukti')+'.\n\n'
  t+='CPMK2 **'+fmt(cur['cpmk'][1]*25)+'/100**; CPMK4 semester **'+fmt(cur['cpmk'][3]*25)+'/100**; nilai akhir **'+fmt(cur['final100'])+'/100 ('+cur['letter']+')**. Catatan atribusi artikel UAS dan alasan TAIDA tersedia pada lampiran UAS. Nilai rancangan promosi tidak mengesahkan kepengarangan artikel sumber.\n'
 if PELANGI:

@@ -952,7 +952,7 @@ Tabel berikut memakai nilai semester terkini setelah pembaruan mingguan dan peni
 | 18225051 | 70 | 65 | 71,88 | 69,69 | 65,57 | 71,60 | B |
 | 18225097 | 100 | 100 | 95,31 | 97,66 | 92,06 | 96,97 | A |
 | 18225003 | 95 | 85 | 75 | 82,50 | 88,65 | 94,04 | A |
-| 18225095 | 75 | 70 | 75 | 73,75 | 79,06 | 81,57 | AB |
+| 18225095 | 75 | 70 | 75 | 73,75 | 81,46 | 82,17 | AB |
 | 18225023 | 100 | 100 | 82,81 | 91,41 | 85,29 | 88,68 | AB |
 
 ### 18225017 — Muhammad Aquilla Arizqy
@@ -1186,7 +1186,10 @@ Kelima laporan UTS terbaru beridentitas Tirta menggantikan template/contoh lama.
 | uts-2a | 4 | 4 | 4 | 3 | 4 | 4 | 95,83 |
 | uts-2b | 4 | 3 | 4 | 3 | 4 | 3 | 87,50 |
 | uts-3a | 3 | 3 | 4 | 3 | 4 | 3 | 83,33 |
-| uts-3b | 3 | 3 | 3 | 2 | 3 | 3 | 70,83 |
+| uts-3b | 3 | 3 | 3 | 2 | 3 | 3 | 90 |
+
+**Penetapan dosen setelah koreksi refleksi:** nilai UTS3b diralat menjadi **90/100**, menggantikan penetapan sebelumnya 80/100, dan inilah nilai sesi yang digunakan dalam agregasi. Enam skor dimensi tetap **3,3,3,2,3,3 = 17/24 (70,83/100)** sebagai jejak asesmen. Nilai 90 bukan hasil penjumlahan ulang dimensi. `Sheet-3!M272` menyimpan nilai keputusan 90; `L272=M272/25` menghasilkan 3,60/4. CPMK4-UTS menjadi **89,17/100**, CPMK4 semester **81,46/100**, dan nilai akhir **82,17/100 (AB)**. Makalah dan nilai administratif UTS tetap BT.
+
 
 **uts-1**: U005–U008 memperlihatkan dialog diri keras, reframing dan respons diri; U009/U010 serta U016 menyusun langkah 10 menit, pemicu, batas energi dan kegagalan. D1/D3=4 untuk konflik tujuan dan alternatif; D2/D4/D5=3 karena validasi awal sebagian ringkasan dan rencana/hasil retest masih hipotetis. D6=3: evaluasi Fajar spesifik, transfer aktual terbatas. [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_1.qmd>).
 
@@ -1200,9 +1203,9 @@ Kelima laporan UTS terbaru beridentitas Tirta menggantikan template/contoh lama.
 **uts-3a**: U003–U012 menunda solusi, menyiapkan percakapan staf serta teach-back. U014–U015 menyesuaikan saat staf mengungkap pencatatan ganda dan pesanan telepon. D1/D2/D4=3: diagnosis 'satu akar' belum cukup diuji; menjanjikan tidak ada langkah tambahan sebelum kelayakan diketahui; waktu tindak lanjut 'nggak lama' belum operasional. D3/D5=4 untuk perubahan urutan dan retest kompleks; D6=3 karena generalisasi 'nahan diri alat jualan paling kuat' melampaui satu simulasi. [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_3a.qmd>).
 
 
-**uts-3b**: Bagian D secara eksplisit berjudul Refleksi dan lesson learned mahasiswa dan memuat diagnosis, stimulus/respons, batas transfer dan pelajaran berbasis AI004–AI007/U006/U007. Rubrik tidak mewajibkan refleksi berbentuk giliran dialog U tersendiri. Keputusan D6 BT sebelumnya terlalu ketat; D6=3. Skor lima dimensi lain dipertahankan. Catatan U017 yang tidak terlihat dan inkonsistensi kelengkapan tetap batas dokumentasi, bukan alasan otomatis meniadakan refleksi tertulis. [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_3b.qmd>).
+**uts-3b**: Ralat eksplisit dosen: nilai UTS3b 90/100 menggantikan penetapan sebelumnya 80/100. Skor rubrik tetap 17/24 (70,83/100) sebagai jejak penilaian; angka 90 tidak direkonstruksi menjadi skor dimensi. Bagian D secara eksplisit berjudul Refleksi dan lesson learned mahasiswa dan memuat diagnosis, stimulus/respons, batas transfer dan pelajaran berbasis AI004–AI007/U006/U007. Rubrik tidak mewajibkan refleksi berbentuk giliran dialog U tersendiri. Keputusan D6 BT sebelumnya terlalu ketat; D6=3. Skor lima dimensi lain dipertahankan. Catatan U017 yang tidak terlihat dan inkonsistensi kelengkapan tetap batas dokumentasi, bukan alasan otomatis meniadakan refleksi tertulis. [Bukti](<https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_3b.qmd>).
 
-CPMK2 **83,33/100**; CPMK4 semester **79,06/100**; nilai akhir **81,57/100 (AB)**. Catatan atribusi artikel UAS dan alasan TAIDA tersedia pada lampiran UAS. Nilai rancangan promosi tidak mengesahkan kepengarangan artikel sumber.
+CPMK2 **83,33/100**; CPMK4 semester **81,46/100**; nilai akhir **82,17/100 (AB)**. Catatan atribusi artikel UAS dan alasan TAIDA tersedia pada lampiran UAS. Nilai rancangan promosi tidak mengesahkan kepengarangan artikel sumber.
 
 ## Adopsi UTS-1 Pelangi — 14 Desember 2026
 

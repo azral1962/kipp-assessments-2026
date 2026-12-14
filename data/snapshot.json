@@ -2,13 +2,13 @@
   "manifest": {
     "snapshot_date": "2026-12-14",
     "timezone": "Asia/Jakarta",
-    "status": "Snapshot 14 Desember 2026: Diperbarui: 14-12-2026 19:43 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv. Nilai UTS/UAS Erin dan Tirta yang telah diadopsi dosen dipertahankan. UTS3b Tirta dikoreksi menjadi 17/24 berdasarkan refleksi bagian D; atribusi artikel UAS dicatat. BT bukan nol. UTS1 Pelangi (18225027) terbaru diadopsi 19/24; CPMK2 dan nilai akhir kini numerik. Empat sesi UTS lainnya tetap BT. UAS Maximillian (18225023) diperbarui sesuai keputusan dosen; nilai mingguan dan UTS lain dipertahankan.",
+    "status": "Snapshot 14 Desember 2026: Diperbarui: 14-12-2026 19:43 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv. Nilai UTS/UAS Erin dan Tirta yang telah diadopsi dosen dipertahankan. UTS3b Tirta dikoreksi menjadi 17/24 berdasarkan refleksi bagian D; atribusi artikel UAS dicatat. BT bukan nol. UTS1 Pelangi (18225027) terbaru diadopsi 19/24; CPMK2 dan nilai akhir kini numerik. Empat sesi UTS lainnya tetap BT. UAS Maximillian (18225023) diperbarui sesuai keputusan dosen; nilai mingguan dan UTS lain dipertahankan. Keputusan dosen berikutnya menetapkan nilai UTS3b Tirta 90/100, menggantikan nilai sesi 70,83; skor rubrik 17/24 tetap disimpan sebagai riwayat.",
     "workbook": "rekap-nilai-akhir-kipp.xlsx",
     "source_files": [
       {
         "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
-        "sha256": "d201a860f700e9f7625db48e40766ad524dffebaacfbd3f964fb8860e16698fd",
-        "bytes": 203192
+        "sha256": "5ff871adefb7f94c601653312587716d0fba8e4f1724c3a29c59a6f566afbd56",
+        "bytes": 203215
       },
       {
         "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
@@ -294,6 +294,16 @@
         "path": "assessment-taida/update-uas-18225023-20261214/verification.json",
         "sha256": "f9057fa41fb80787af95e512f810805dab6bd7af9ce5a4d82648adf3c6b86994",
         "bytes": 617
+      },
+      {
+        "path": "assessment-uts/override-18225095-uts3b-90-20261214/decision.json",
+        "sha256": "07ec1d8e044dbc3ca5f5c7178200573ec25efa07499c85269fdf4585be045eaf",
+        "bytes": 415
+      },
+      {
+        "path": "assessment-uts/override-18225095-uts3b-90-20261214/verification.json",
+        "sha256": "ae135e6e6217d6e24a1a053dac58a417ddcbf8c396ea6dd3dd77e39743074595",
+        "bytes": 181
       },
       {
         "path": "assessment-uts/recheck-18225027-uts1-20261214/usulan.json",
@@ -11212,7 +11222,7 @@
       },
       "uts": {
         "score2": 3.3333333333333335,
-        "score4": 3.3750000000000004,
+        "score4": 3.566666666666667,
         "count4": 4,
         "admin100": "BT",
         "makalah_url": "https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UTS/paper.qmd",
@@ -11336,11 +11346,11 @@
               3
             ],
             "sum24": 17,
-            "score": 2.8333333333333335,
-            "nilai100": 70.83333333333334,
-            "status": "Koreksi refleksi diadopsi dosen — 14 Desember 2026",
+            "score": 3.6,
+            "nilai100": 90,
+            "status": "Penetapan dosen: nilai sesi 90 — 14 Desember 2026",
             "url": "https://github.com/1py1h9fg8/kipp-students/blob/298301289e356154f2101e33237fc851b3e7e971/portfolio/UTS/hasil_3b.qmd",
-            "note": "Bagian D secara eksplisit berjudul Refleksi dan lesson learned mahasiswa dan memuat diagnosis, stimulus/respons, batas transfer dan pelajaran berbasis AI004–AI007/U006/U007. Rubrik tidak mewajibkan refleksi berbentuk giliran dialog U tersendiri. Keputusan D6 BT sebelumnya terlalu ketat; D6=3. Skor lima dimensi lain dipertahankan. Catatan U017 yang tidak terlihat dan inkonsistensi kelengkapan tetap batas dokumentasi, bukan alasan otomatis meniadakan refleksi tertulis. Blob: 6f781d27f277ed7f506f7cbd9de22e8e0473c78a",
+            "note": "Keputusan eksplisit dosen: UTS3b NIM 18225095 ditetapkan 90/100. Nilai M272 adalah input keputusan dosen; L272 mengonversinya ke /4. Skor rubrik E272:J272 tetap [3,3,3,2,3,3] (17/24 = 70,83/100) sebagai jejak asesmen sebelumnya, bukan dasar angka penetapan baru. Ini penggantian nilai sesi, bukan rekonstruksi skor dimensi.",
             "sha256": "8e3694d347f95cc5e2e9bd182e99a74a8c278990d3b150b4f2448b46d3ab60c9",
             "locators": [
               "U006",
@@ -11348,7 +11358,29 @@
               "U017"
             ],
             "sheet_detail_row": 272,
-            "decision_basis": "Usulan AI diadopsi dosen pada 2026-12-14"
+            "decision_basis": "Penetapan eksplisit dosen: 90/100; skor rubrik sebelumnya dipertahankan",
+            "rubric_score4": 2.8333333333333335,
+            "override": {
+              "nim": "18225095",
+              "sesi": "uts-3b",
+              "date": "2026-12-14",
+              "decision_type": "Penetapan nilai eksplisit dosen",
+              "score100": 90,
+              "source_cell": "Sheet-3!M272",
+              "conversion_cell": "Sheet-3!L272",
+              "rubric_scores_retained": [
+                3,
+                3,
+                3,
+                2,
+                3,
+                3
+              ],
+              "cpmk4_uts100": 89.16666666666667,
+              "cpmk4_semester100": 81.45833333333334,
+              "final100": 82.17013888888889,
+              "letter": "AB"
+            }
           }
         ]
       },
@@ -11412,11 +11444,11 @@
         3,
         3.3333333333333335,
         3.5555555555555554,
-        3.1625000000000005
+        3.2583333333333337
       ],
       "count_cpmk": 4,
-      "average": 3.2628472222222227,
-      "final100": 81.57118055555557,
+      "average": 3.2868055555555555,
+      "final100": 82.17013888888889,
       "letter": "AB",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
