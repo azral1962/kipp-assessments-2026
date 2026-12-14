@@ -1,13 +1,13 @@
 {
-  "snapshot_date": "2026-12-13",
+  "snapshot_date": "2026-12-14",
   "timezone": "Asia/Jakarta",
-  "status": "Snapshot 13 Desember 2026: tugas mingguan terkini, adopsi UTS termasuk Jevon/Ragawa/Fayza, serta pemeriksaan ulang UAS Jevon/Fayza/Aquilla telah diterapkan atas instruksi dosen. Aquilla dikonfirmasi sebagai NIM 18225017. BT tetap bukan nol. Pembaruan mingguan 13 Desember 2026 pukul 19.36 WIB: 182 skor pada 40 peserta direvisi; CPMK1, CPMK3 dan nilai akhir dihitung ulang. UTS/UAS dipertahankan.",
+  "status": "Snapshot 14 Desember 2026: pembaruan tugas mingguan pukul 06.47 WIB serta penilaian ulang independen UTS/UAS Erin (18225003) diterapkan atas instruksi dosen. Nilai mahasiswa lain hanya berubah mengikuti pembaruan skor mingguan. BT bukan nol.",
   "workbook": "rekap-nilai-akhir-kipp.xlsx",
   "source_files": [
     {
       "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
-      "sha256": "937a2a683693dfd7302fceac2fb04d19aafa229b741b15f80d57cf9c38894c8f",
-      "bytes": 198853
+      "sha256": "baa8b5a469075202831e50a2c31f37ac169a15f0247a3d13d0d675dd6de3c0db",
+      "bytes": 200221
     },
     {
       "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
@@ -31,8 +31,8 @@
     },
     {
       "path": "assessments/bahan/nilai-sementara.md",
-      "sha256": "566f5fa91e30b3794b7cbe8f850181d088c7b54f70612b4c3c37817688550393",
-      "bytes": 7857
+      "sha256": "196fa4d7838cebe5553f29e80b7d814a86466055f105c0777821db72a84f7700",
+      "bytes": 7849
     },
     {
       "path": "assessment-uts/recheck-cpmk2/decisions.json",
@@ -165,6 +165,11 @@
       "bytes": 63100
     },
     {
+      "path": "assessment-taida/update-uas-18225003-20261214/18225003.json",
+      "sha256": "716abc26ac5dbe43c57666e5ecd0d68d72da44ff25d27b6187ffdbce729ceb67",
+      "bytes": 108132
+    },
+    {
       "path": "assessment-taida/update-uas-jfa-20261213/source-check.json",
       "sha256": "51e8acb2dea2cb9115a096a5e9084db1762095df96515c8dc68158f79c2605eb",
       "bytes": 235289
@@ -210,14 +215,39 @@
       "bytes": 188077
     },
     {
-      "path": "assessment-portal/refresh-weekly-20261213-1936/input.json",
-      "sha256": "43d8bbca90554c9f8d8f8828b2888231bdd7551fd761ccc74f555837e5850322",
-      "bytes": 47043
+      "path": "assessment-portal/refresh-weekly-20261214-0647/input.json",
+      "sha256": "580f0507287743f813e922ab04f249243b612133f22ceac61981ad712abecd69",
+      "bytes": 23274
     },
     {
-      "path": "assessment-portal/refresh-weekly-20261213-1936/verification.json",
-      "sha256": "a6920e443d21ae20252a41089e459cb59126633725c861a13737bfa694118d87",
-      "bytes": 5636
+      "path": "assessment-portal/refresh-weekly-20261214-0647/verification.json",
+      "sha256": "1a21230f2bc4a5fc5259d2dce18031e4251e7d5c8e1e2201b6861a49b7e0f5dc",
+      "bytes": 661
+    },
+    {
+      "path": "assessment-uts/recheck-18225003-20261214/18225003.json",
+      "sha256": "b824f7e304ab0f3ec0450c3748de1836a4d6f64bc6a0507ee06c7adff1487302",
+      "bytes": 277426
+    },
+    {
+      "path": "assessment-uts/recheck-18225003-20261214/source-check.json",
+      "sha256": "1b46e68b61410063a7c0974feffc60ded7dea38591d53e4fd0ecaf3f153b2be0",
+      "bytes": 315574
+    },
+    {
+      "path": "assessment-uts/recheck-18225003-20261214/verification.json",
+      "sha256": "c1ade79f56b96f4d7186924c8f0a74e83c599f401de341471068ee1bf57d4087",
+      "bytes": 725
+    },
+    {
+      "path": "assessment-taida/update-uas-18225003-20261214/source-check.json",
+      "sha256": "ef7e702b15f5330597ca965cbc31cf5760c417b57dedf8e8eaad69897a18358f",
+      "bytes": 185982
+    },
+    {
+      "path": "assessment-taida/update-uas-18225003-20261214/verification.json",
+      "sha256": "0d90266608851f10f1fecc91a68870445b642d75422806bdea34e7c175295b22",
+      "bytes": 887
     }
   ],
   "reconciliation": {
@@ -235,10 +265,10 @@
     "nilai_akhir_lengkap": 50,
     "BT_nilai_akhir": 13,
     "huruf": {
-      "AB": 22,
-      "A": 24,
+      "AB": 20,
+      "A": 25,
       "BT": 13,
-      "BC": 1,
+      "BC": 2,
       "B": 3
     },
     "CPMK_numerik": [
