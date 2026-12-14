@@ -1,6 +1,6 @@
 | Sumber | Awal SHA256 (16 karakter) |
 |---|---|
-| outputs/ rekap-nilai-kipp-20261211/ rekap-nilai-akhir-kipp.xlsx | `5ff871adefb7f94c` |
+| outputs/ rekap-nilai-kipp-20261211/ rekap-nilai-akhir-kipp.xlsx | `009bd5025d973ae2` |
 | outputs/ penilaian-portal-cpmk4-20261211/ penilaian-kontribusi-cpmk4.xlsx | `6ed4da5f4411843d` |
 | rubrik.md | `d007e49107474587` |
 | peserta.csv | `17cf7e81826b9ec9` |
@@ -26,6 +26,7 @@
 | assessment-uts/ adopt-ai-18225079/ adoption.json | `06f8bd660bf30a47` |
 | assessment-uts/ adopt-ai-18225081/ adoption.json | `f3295811849a75e3` |
 | assessment-uts/ adopt-ai-18225097/ adoption.json | `95447575bbabae68` |
+| assessment-uts/ adopt-ai-18225107/ adoption.json | `acfe746ada4961e3` |
 | assessment-taida/ update-uas-20261213/ 18225017.json | `8c82d94a58197a26` |
 | assessment-taida/ update-uas-20261213/ 18225033.json | `0d86ecfa726e5e17` |
 | assessment-taida/ update-uas-20261213/ 18225091.json | `1516022e9cb0c959` |
@@ -35,6 +36,7 @@
 | assessment-taida/ update-uas-18225003-20261214/ 18225003.json | `716abc26ac5dbe43` |
 | assessment-taida/ update-uas-18225095-20261214/ 18225095.json | `1773eb156bd8f99e` |
 | assessment-taida/ update-uas-18225023-20261214/ 18225023.json | `caa981357f12b9fb` |
+| assessment-taida/ update-uas-18225107-20261214/ 18225107.json | `12f8c236635ed8dc` |
 | assessment-taida/ update-uas-jfa-20261213/ source-check.json | `51e8acb2dea2cb91` |
 | assessment-taida/ update-uas-jfa-20261213/ verification.json | `a691d924b853ca10` |
 | assessment-uts/ adopt-seven-20261213/ 18225003.json | `eb4526be5c981d4a` |
@@ -60,6 +62,10 @@
 | assessment-taida/ update-uas-18225023-20261214/ verification.json | `f9057fa41fb80787` |
 | assessment-uts/ override-18225095-uts3b-90-20261214/ decision.json | `07ec1d8e044dbc3c` |
 | assessment-uts/ override-18225095-uts3b-90-20261214/ verification.json | `ae135e6e6217d6e2` |
+| assessment-taida/ adopt-18225107-20261214/ decision.json | `984401363ff01951` |
+| assessment-taida/ adopt-18225107-20261214/ verification.json | `8736c18022157c0f` |
+| assessment-taida/ recheck-18225107-20261214/ proposal.json | `1023a6bb89414055` |
+| assessment-taida/ recheck-18225107-20261214/ evidence-manifest.json | `10816e9944050576` |
 | assessment-uts/ recheck-18225027-uts1-20261214/ usulan.json | `528d21e1dff0a7ab` |
 | assessment-uts/ recheck-18225027-uts1-20261214/ adoption.json | `f590085b5c107801` |
 | assessment-uts/ recheck-18225027-uts1-20261214/ verification.json | `6e28cfd955ad220a` |

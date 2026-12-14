@@ -1,13 +1,13 @@
 {
   "snapshot_date": "2026-12-14",
   "timezone": "Asia/Jakarta",
-  "status": "Snapshot 14 Desember 2026: Diperbarui: 14-12-2026 19:43 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv. Nilai UTS/UAS Erin dan Tirta yang telah diadopsi dosen dipertahankan. UTS3b Tirta dikoreksi menjadi 17/24 berdasarkan refleksi bagian D; atribusi artikel UAS dicatat. BT bukan nol. UTS1 Pelangi (18225027) terbaru diadopsi 19/24; CPMK2 dan nilai akhir kini numerik. Empat sesi UTS lainnya tetap BT. UAS Maximillian (18225023) diperbarui sesuai keputusan dosen; nilai mingguan dan UTS lain dipertahankan. Keputusan dosen berikutnya menetapkan nilai UTS3b Tirta 90/100, menggantikan nilai sesi 70,83; skor rubrik 17/24 tetap disimpan sebagai riwayat.",
+  "status": "Snapshot 14 Desember 2026: Diperbarui: 14-12-2026 19:43 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv. Nilai UTS/UAS Erin dan Tirta yang telah diadopsi dosen dipertahankan. UTS3b Tirta dikoreksi menjadi 17/24 berdasarkan refleksi bagian D; atribusi artikel UAS dicatat. BT bukan nol. UTS1 Pelangi (18225027) terbaru diadopsi 19/24; CPMK2 dan nilai akhir kini numerik. Empat sesi UTS lainnya tetap BT. UAS Maximillian (18225023) diperbarui sesuai keputusan dosen; nilai mingguan dan UTS lain dipertahankan. Keputusan dosen berikutnya menetapkan nilai UTS3b Tirta 90/100, menggantikan nilai sesi 70,83; skor rubrik 17/24 tetap disimpan sebagai riwayat. Penilaian ulang UTS dan UAS Kafka (18225107) diadopsi dosen: CPMK2 91,67; CPMK4 semester 93,88; nilai akhir 92,22 (A).",
   "workbook": "rekap-nilai-akhir-kipp.xlsx",
   "source_files": [
     {
       "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
-      "sha256": "5ff871adefb7f94c601653312587716d0fba8e4f1724c3a29c59a6f566afbd56",
-      "bytes": 203215
+      "sha256": "009bd5025d973ae2bc78169e90e29d5fd91e6f1e66fa7f419c76c0641144e422",
+      "bytes": 206089
     },
     {
       "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
@@ -135,6 +135,11 @@
       "bytes": 298180
     },
     {
+      "path": "assessment-uts/adopt-ai-18225107/adoption.json",
+      "sha256": "acfe746ada4961e3a9809fa48b998ee90ac224a223da3d8c55e32c3548908e4d",
+      "bytes": 118202
+    },
+    {
       "path": "assessment-taida/update-uas-20261213/18225017.json",
       "sha256": "8c82d94a58197a260d5a10f0f762714c1edc3ed913ce4955cc87ad57c2021d0f",
       "bytes": 73538
@@ -178,6 +183,11 @@
       "path": "assessment-taida/update-uas-18225023-20261214/18225023.json",
       "sha256": "caa981357f12b9fb0495c33f1a52c2db4afa1d067b9ddea6ab3ea9e4277194a3",
       "bytes": 46638
+    },
+    {
+      "path": "assessment-taida/update-uas-18225107-20261214/18225107.json",
+      "sha256": "12f8c236635ed8dc0be0c4b6f367d984a7477a23d2f422e6b909d0b9e52a2994",
+      "bytes": 14319
     },
     {
       "path": "assessment-taida/update-uas-jfa-20261213/source-check.json",
@@ -305,6 +315,26 @@
       "bytes": 181
     },
     {
+      "path": "assessment-taida/adopt-18225107-20261214/decision.json",
+      "sha256": "984401363ff01951dda9b563c5ae08631d1af5d425130192ac8af123f26566d2",
+      "bytes": 568
+    },
+    {
+      "path": "assessment-taida/adopt-18225107-20261214/verification.json",
+      "sha256": "8736c18022157c0fe325c027ac964c95757c16e94fcdb69d0950be6f90332436",
+      "bytes": 19227
+    },
+    {
+      "path": "assessment-taida/recheck-18225107-20261214/proposal.json",
+      "sha256": "1023a6bb8941405550adebc7a694c9dd1cc12c53c27d0ffca02d666211235503",
+      "bytes": 15652
+    },
+    {
+      "path": "assessment-taida/recheck-18225107-20261214/evidence-manifest.json",
+      "sha256": "10816e994405057684867fd08da67cbe366c2fee1218311de425d06a2b4f2fac",
+      "bytes": 56065
+    },
+    {
       "path": "assessment-uts/recheck-18225027-uts1-20261214/usulan.json",
       "sha256": "528d21e1dff0a7abb1182c619ea8eaa97c1b847bb2dd64a28708374f9228d246",
       "bytes": 52086
@@ -335,8 +365,8 @@
     "nilai_akhir_lengkap": 52,
     "BT_nilai_akhir": 11,
     "huruf": {
-      "AB": 21,
-      "A": 27,
+      "AB": 20,
+      "A": 28,
       "BT": 11,
       "B": 4
     },

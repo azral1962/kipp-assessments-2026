@@ -51,6 +51,7 @@ UASPATHS+=sorted((R/'assessment-taida/update-uas-jfa-20261213').glob('[0-9]*.jso
 UASPATHS+=sorted((R/'assessment-taida/update-uas-18225003-20261214').glob('[0-9]*.json'))
 UASPATHS+=sorted((R/'assessment-taida/update-uas-18225095-20261214').glob('[0-9]*.json'))
 UASPATHS+=sorted((R/'assessment-taida/update-uas-18225023-20261214').glob('[0-9]*.json'))
+UASPATHS+=sorted((R/'assessment-taida/update-uas-18225107-20261214').glob('[0-9]*.json'))
 UASMAP={a['nim']:a for a in map(read,UASPATHS)}
 if UASMAP:snapshot_date='2026-12-13'
 snapshot_date=max([snapshot_date]+[a['date']for a in ADMAP.values()]+[a['date']for a in UASMAP.values()])
@@ -160,6 +161,7 @@ inputs.extend(p for p in [ERIN_UTS_PATH,ERIN_UTS_PATH.parent/'source-check.json'
 inputs.extend(p for p in [TIRTA_UTS_PATH,TIRTA_UTS_PATH.parent/'sources.json',TIRTA_UTS_PATH.parent/'adoption-verification.json']if p.exists())
 inputs.extend(p for p in [TIRTA_CORRECTION_PATH,TIRTA_CORRECTION_PATH.parent/'verification.json',R/'assessment-taida/recheck-18225023-20261214/sources.json',R/'assessment-taida/update-uas-18225023-20261214/verification.json']if p.exists())
 inputs.extend(p for p in [TIRTA_OVERRIDE_PATH,TIRTA_OVERRIDE_PATH.parent/'verification.json']if p.exists())
+inputs.extend(p for p in [R/'assessment-taida/adopt-18225107-20261214/decision.json',R/'assessment-taida/adopt-18225107-20261214/verification.json',R/'assessment-taida/recheck-18225107-20261214/proposal.json',R/'assessment-taida/recheck-18225107-20261214/evidence-manifest.json']if p.exists())
 if PELANGI:inputs.extend(PELANGI_DIR/n for n in ['usulan.json','adoption.json','verification.json']if (PELANGI_DIR/n).exists())
 manifest={'snapshot_date':snapshot_date,'timezone':'Asia/Jakarta','status':'Penilaian berbantuan AI; usulan AI Keisha dan Rijal serta penilaian ulang independen Ihsan serta Olsen diadopsi dosen 12 Desember 2026; kasus lain mengikuti status moderasi sebelumnya','workbook':'rekap-nilai-akhir-kipp.xlsx','source_files':[{'path':p.relative_to(R).as_posix(),'sha256':sha(p),'bytes':p.stat().st_size}for p in inputs],'reconciliation':{'passed':True,'students':63,'rows_preserved':65,'workbook_formula_errors':0,'all_student_results_reconciled':True,'source_workbooks_modified':False},'statistics':stats}
 if UASMAP:manifest['status']='Snapshot 13 Desember 2026: tugas mingguan terbaru dan pembaruan UAS Orkhan, Faiq, Aquilla telah diterapkan. Usulan pemeriksaan ulang UTS tujuh mahasiswa tanggal 13 Desember belum diadopsi.'
@@ -170,6 +172,7 @@ if TIRTA_UTS_PATH.exists():manifest['status']='Snapshot 14 Desember 2026: '+read
 if PELANGI:manifest['status']+=' UTS1 Pelangi (18225027) terbaru diadopsi 19/24; CPMK2 dan nilai akhir kini numerik. Empat sesi UTS lainnya tetap BT.'
 if TIRTA_CORRECTION:manifest['status']=manifest['status'].replace('UTS3b Tirta tetap BT','UTS3b Tirta dikoreksi menjadi 17/24 berdasarkan refleksi bagian D')+' UAS Maximillian (18225023) diperbarui sesuai keputusan dosen; nilai mingguan dan UTS lain dipertahankan.'
 if TIRTA_OVERRIDE:manifest['status']+=' Keputusan dosen berikutnya menetapkan nilai UTS3b Tirta 90/100, menggantikan nilai sesi 70,83; skor rubrik 17/24 tetap disimpan sebagai riwayat.'
+if '18225107' in UASMAP:manifest['status']+=' Penilaian ulang UTS dan UAS Kafka (18225107) diadopsi dosen: CPMK2 91,67; CPMK4 semester 93,88; nilai akhir 92,22 (A).'
 write(DATA/'snapshot.json',json.dumps({'manifest':manifest,'records':records,'project_sources':list(source_by.values()),'artifacts':PROJECT['artifacts']},ensure_ascii=False,indent=2))
 write(DATA/'formulas.json',json.dumps(formulas,ensure_ascii=False,indent=2));write(DATA/'manifest.json',json.dumps(manifest,ensure_ascii=False,indent=2))
 with (DATA/'rekap-mahasiswa.csv').open('w',encoding='utf-8-sig',newline='')as h:
@@ -342,6 +345,15 @@ if PELANGI:
  t+='\n## Adopsi UTS-1 Pelangi — 14 Desember 2026\n\nLaporan terbaru menggantikan bukti parsial. Dialog diri U003, revisi kebutuhan pembanding U005, uji ulang U006 dan refleksi U007 mendukung enam dimensi numerik. Penilaian independen menggunakan **4,3,3,3,3,3 = 19/24 = 79,17/100**, bukan menyalin rekomendasi AI 100 dalam dokumen.\n\n'
  t+='\n\n'.join(PELANGI['reasons'])+'\n\n'+link(PELANGI['url'],'Bukti versi yang dinilai')+'. '+PELANGI['limitations']+'\n\n'
  t+='CPMK2 **'+fmt(cur['cpmk'][1]*25)+'/100** dan nilai akhir **'+fmt(cur['final100'])+'/100 ('+cur['letter']+')**. CPMK4 semester **'+fmt(cur['cpmk'][3]*25)+'/100** tetap berasal dari UAS; CPMK4 UTS dan nilai administratif UTS tetap BT.\n'
+if '18225107' in ADMAP and '18225107' in UASMAP:
+ a=ADMAP['18225107'];cur=next(r for r in records if r['nim']==a['nim'])
+ kafka_text='## Adopsi UTS dan UAS Kafka — 14 Desember 2026\n\nAtas instruksi dosen, penilaian ulang independen Muhammad Kafka Ghaisan Yusuf (18225107) diadopsi. Bukti memakai commit `8eaf25999d480a464d10c3e11a03a36280ec9028` pada repo Mkafkaa/repo. Retest dan refleksi terbaru menggantikan dasar penilaian sebelumnya; skor AI 100 dalam laporan mahasiswa tidak disalin otomatis.\n\n'
+ kafka_text+=table(['Sesi','D1','D2','D3','D4','D5','D6','Nilai /100'],[[s['sesi']]+[fmt(x)for x in s['scores']]+[fmt(s['score4']*25)]for s in a['sessions']])
+ for s in a['sessions']:kafka_text+='\n**'+s['sesi']+'**: '+s['reason']+' '+link(s['url'],'Bukti versi yang dinilai')+'.\n\n'
+ kafka_text+='Paper dan slide masing-masing **100/100** untuk fungsi TAIDA tertulis. Proyek tertulis memakai **4,4,4,3,3** dengan bobot 18,75%/25%/25%/18,75%/12,5%, menghasilkan **92,1875/100**. UAS = 50% TAIDA + 50% proyek = **96,09375/100**. Rincian alasan dan sumber tersedia pada lampiran UAS dan riwayat pembaruan UAS. Validasi rinci pembaca, identitas model retest dan pelaksanaan tanya jawab showcase belum lengkap. Tidak diberikan skor tambahan penulisan learning path individual tanpa atribusi.\n\n'
+ kafka_text+='CPMK2 **'+fmt(cur['cpmk'][1]*25)+'/100**, CPMK4 UTS **'+fmt(cur['uts']['score4']*25)+'/100**, CPMK4 semester **'+fmt(cur['cpmk'][3]*25)+'/100**, dan nilai akhir **'+fmt(cur['final100'])+'/100 ('+cur['letter']+')**. CPMK1 dan CPMK3 tetap mengikuti skor mingguan. Makalah dan nilai administratif UTS tetap BT. Bukti berupa simulasi teks dan artefak tertulis; performa lisan/nonverbal dan pelaksanaan di luar simulasi tidak disimpulkan.\n'
+ include('adopsi-kafka-20261214',kafka_text)
+ t+='\n'+kafka_text
 write(APP/'f-audit.qmd',t)
 
 include('manifest',table(['Sumber','Awal SHA256 (16 karakter)'],[[esc(x['path']).replace('/','/ '),f"`{x['sha256'][:16]}`"]for x in manifest['source_files']]))

@@ -1,7 +1,7 @@
 | Huruf | Jumlah mahasiswa |
 |---|---|
-| A | 27 |
-| AB | 21 |
+| A | 28 |
+| AB | 20 |
 | B | 4 |
 | BC | 0 |
 | C | 0 |
