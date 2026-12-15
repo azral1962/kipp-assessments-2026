@@ -1,7 +1,7 @@
 {
   "passed": true,
   "html_pages": 19,
-  "local_links_checked": 1192,
+  "local_links_checked": 1201,
   "broken_local_links": 0,
   "student_appendix_coverage": {
     "a-peserta": 63,
@@ -20,8 +20,8 @@
     "nilai_akhir_lengkap": 52,
     "BT_nilai_akhir": 11,
     "huruf": {
-      "AB": 21,
-      "A": 27,
+      "AB": 19,
+      "A": 29,
       "BT": 11,
       "B": 4
     },
@@ -41,7 +41,7 @@
     "UTS_admin_terukur": 0,
     "UTS_sesi_terukur": [
       55,
-      49,
+      50,
       47,
       47,
       45
@@ -51,9 +51,9 @@
     "UAS_aspek_terukur": 57
   },
   "pdf": {
-    "pages": 184,
+    "pages": 200,
     "all_63_NIM_present": true,
-    "bytes": 698894,
+    "bytes": 788338,
     "horizontal_page_overflows": 0
   }
 }

@@ -1,4 +1,4 @@
-Data dibekukan pada **14 Desember 2026 (Asia/Jakarta)**. Dari **63 mahasiswa**, **52** memiliki nilai akhir lengkap dan **11** masih BT pada sedikitnya satu CPMK. Daftar CSV berisi 65 baris, termasuk 2 baris nonmahasiswa yang dikecualikan dari statistik nilai.
+Data dibekukan pada **15 Desember 2026 (Asia/Jakarta)**. Dari **63 mahasiswa**, **52** memiliki nilai akhir lengkap dan **11** masih BT pada sedikitnya satu CPMK. Daftar CSV berisi 65 baris, termasuk 2 baris nonmahasiswa yang dikecualikan dari statistik nilai.
 
 | CPMK | Terukur | BT | Cakupan angka |
 |---|---|---|---|

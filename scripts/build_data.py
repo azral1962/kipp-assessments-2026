@@ -28,7 +28,8 @@ for adoption_path in sorted((R/'assessment-uts').glob('adopt-ai-*/adoption.json'
  a=read(adoption_path); ADMAP[a['nim']]=a
 SEVENPATHS=sorted((R/'assessment-uts/adopt-seven-20261213').glob('[0-9]*.json'))
 SEVEN={a['nim']:a for a in map(read,SEVENPATHS)}
-ADMAP.update(SEVEN)
+for nim,a in SEVEN.items():
+ if nim not in ADMAP or a['date']>=ADMAP[nim]['date']:ADMAP[nim]=a
 ERIN_UTS_PATH=R/'assessment-uts/recheck-18225003-20261214/18225003.json'
 if ERIN_UTS_PATH.exists():
  a=read(ERIN_UTS_PATH);ADMAP[a['nim']]=a
@@ -162,6 +163,8 @@ inputs.extend(p for p in [TIRTA_UTS_PATH,TIRTA_UTS_PATH.parent/'sources.json',TI
 inputs.extend(p for p in [TIRTA_CORRECTION_PATH,TIRTA_CORRECTION_PATH.parent/'verification.json',R/'assessment-taida/recheck-18225023-20261214/sources.json',R/'assessment-taida/update-uas-18225023-20261214/verification.json']if p.exists())
 inputs.extend(p for p in [TIRTA_OVERRIDE_PATH,TIRTA_OVERRIDE_PATH.parent/'verification.json']if p.exists())
 inputs.extend(p for p in [R/'assessment-taida/adopt-18225107-20261214/decision.json',R/'assessment-taida/adopt-18225107-20261214/verification.json',R/'assessment-taida/recheck-18225107-20261214/proposal.json',R/'assessment-taida/recheck-18225107-20261214/evidence-manifest.json']if p.exists())
+for nim in ['18225055','18225077']:
+ inputs.extend(p for p in [R/f'assessment-uts/adopt-ai-{nim}/verification.json',R/f'assessment-uts/recheck-{nim}-20261215/proposal.json',R/f'assessment-uts/recheck-{nim}-20261215/sources.json']if p.exists())
 if PELANGI:inputs.extend(PELANGI_DIR/n for n in ['usulan.json','adoption.json','verification.json']if (PELANGI_DIR/n).exists())
 manifest={'snapshot_date':snapshot_date,'timezone':'Asia/Jakarta','status':'Penilaian berbantuan AI; usulan AI Keisha dan Rijal serta penilaian ulang independen Ihsan serta Olsen diadopsi dosen 12 Desember 2026; kasus lain mengikuti status moderasi sebelumnya','workbook':'rekap-nilai-akhir-kipp.xlsx','source_files':[{'path':p.relative_to(R).as_posix(),'sha256':sha(p),'bytes':p.stat().st_size}for p in inputs],'reconciliation':{'passed':True,'students':63,'rows_preserved':65,'workbook_formula_errors':0,'all_student_results_reconciled':True,'source_workbooks_modified':False},'statistics':stats}
 if UASMAP:manifest['status']='Snapshot 13 Desember 2026: tugas mingguan terbaru dan pembaruan UAS Orkhan, Faiq, Aquilla telah diterapkan. Usulan pemeriksaan ulang UTS tujuh mahasiswa tanggal 13 Desember belum diadopsi.'
@@ -173,6 +176,8 @@ if PELANGI:manifest['status']+=' UTS1 Pelangi (18225027) terbaru diadopsi 19/24;
 if TIRTA_CORRECTION:manifest['status']=manifest['status'].replace('UTS3b Tirta tetap BT','UTS3b Tirta dikoreksi menjadi 17/24 berdasarkan refleksi bagian D')+' UAS Maximillian (18225023) diperbarui sesuai keputusan dosen; nilai mingguan dan UTS lain dipertahankan.'
 if TIRTA_OVERRIDE:manifest['status']+=' Keputusan dosen berikutnya menetapkan nilai UTS3b Tirta 90/100, menggantikan nilai sesi 70,83; skor rubrik 17/24 tetap disimpan sebagai riwayat.'
 if '18225107' in UASMAP:manifest['status']+=' Penilaian ulang UTS dan UAS Kafka (18225107) diadopsi dosen: CPMK2 91,67; CPMK4 semester 93,88; nilai akhir 92,22 (A).'
+if all(n in ADMAP and ADMAP[n]['date']=='2026-12-15' for n in ['18225055','18225077']):
+ manifest['status']='Snapshot 15 Desember 2026: '+read(WEEKLY_AUDIT/'input.json')['source_updated']+' Penilaian ulang UTS Dimas (18225055) dan Aqila (18225077) yang telah diadopsi dosen memakai bukti versi terbaru. UTS2a Aqila kini numerik; nilai semester memakai skor mingguan terkini. Seluruh keputusan UTS/UAS sebelumnya, termasuk Kafka dan nilai UTS3b Tirta 90/100, dipertahankan. BT bukan nol.'
 write(DATA/'snapshot.json',json.dumps({'manifest':manifest,'records':records,'project_sources':list(source_by.values()),'artifacts':PROJECT['artifacts']},ensure_ascii=False,indent=2))
 write(DATA/'formulas.json',json.dumps(formulas,ensure_ascii=False,indent=2));write(DATA/'manifest.json',json.dumps(manifest,ensure_ascii=False,indent=2))
 with (DATA/'rekap-mahasiswa.csv').open('w',encoding='utf-8-sig',newline='')as h:
@@ -315,9 +320,9 @@ if UASMAP:
  include('pembaruan-uas-20261213',update_text)
  t+='\n'+update_text
 if SEVEN:
- seven_text='## Adopsi pemeriksaan ulang UTS tujuh mahasiswa — 13 Desember 2026\n\nAtas instruksi dosen, penilaian ulang independen pada bukti versi terbaru diterapkan. Pemeriksaan ulang commit dan blob menunjukkan bukti belum berubah sejak penilaian 13 Desember. Nilai semester pada tabel berikut memakai nilai mingguan terbaru dan UAS terkini, sedangkan skor sesi UTS tetap. Ada 34 sesi numerik dan satu sesi BT: UTS2a Aqila berupa rekonstruksi ilustratif, bukan bukti performa aktual. Makalah dan nilai administratif UTS tetap BT.\n\n'
+ seven_text='## Riwayat adopsi UTS tujuh mahasiswa — mulai 13 Desember 2026\n\nAdopsi awal 13 Desember memuat 34 sesi numerik dan satu sesi BT, yaitu UTS2a Aqila yang saat itu dinyatakan sebagai rekonstruksi ilustratif. Tabel berikut memakai keputusan sesi terbaru yang telah diadopsi, nilai mingguan terbaru dan UAS terkini. Makalah dan nilai administratif UTS tetap BT.\n\n'
  seven_display=[ADMAP[n]for n in SEVEN]
- seven_text+='Untuk anggota yang diperiksa ulang sesudah adopsi awal, tabel sesi dan alasan berikut memakai keputusan terbaru; khusus Erin, pemeriksaan 14 Desember menggantikan UTS1 lama.\n\n'
+ seven_text+='Pemeriksaan Erin pada 14 Desember menggantikan UTS1 lama. Pada 15 Desember, UTS1, UTS2a dan UTS3b Aqila diperbarui atas keputusan dosen; UTS2a versi terbaru dinyatakan sebagai transkrip aktual dan kini dinilai numerik. Rekaman asal tidak diverifikasi independen. Saat ini '+str(sum(numeric(s['score4'])for a in seven_display for s in a['sessions']))+' dari '+str(sum(len(a['sessions'])for a in seven_display))+' sesi dalam kelompok ini numerik.\n\n'
  seven_text+=table(['NIM','UTS1 /100','UTS2a','UTS2b','UTS3a','UTS3b'],[[a['nim']]+[fmt(s['score4']*25)if numeric(s['score4'])else'BT'for s in a['sessions']]for a in seven_display])
  seven_current={r['nim']:r for r in records}
  seven_text+='\n'+table(['NIM','CPMK2 /100','CPMK4 UTS /100','CPMK4 semester /100','Akhir /100','Huruf'],[[a['nim'],fmt(a['cpmk2_4']*25),fmt(a['cpmk4_uts_4']*25),fmt(seven_current[a['nim']]['cpmk'][3]*25),fmt(seven_current[a['nim']]['final100']),seven_current[a['nim']]['letter']]for a in seven_display])
@@ -332,6 +337,7 @@ if (WEEKLY_AUDIT/'verification.json').exists():
  assert wi['source_sha256']==sha(B/'bahan/nilai-sementara.md')
  weekly_text='## Pembaruan nilai mingguan terbaru\n\n'+wi['source_updated']+'\n\nSumber: `assessments/bahan/nilai-sementara.md`. Sebanyak '+str(wa['changed_scores'])+' skor pada '+str(wa['students_changed'])+' peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. Tabel berikut mengisolasi dampak pembaruan mingguan dengan UTS/UAS yang telah diadopsi tetap; hasil akhir terkini seluruh mahasiswa ada pada lampiran rekap. Penurunan skor sumber diterapkan sebagaimana kenaikan; nilai tidak ditahan pada angka lama.\n\n'
  weekly_text+=table(['NIM','Nama','Akhir sebelumnya','Akhir terkini','Huruf terkini'],[[x['nim'],esc(x['name']),fmt(x['before']),fmt(x['after']),x['grade']]for x in wa['final_changes']])
+ include('ringkasan-mingguan',wi['source_updated']+' Sebanyak **'+str(wa['changed_scores'])+' skor pada '+str(wa['students_changed'])+' mahasiswa** diperbarui. CPMK1, CPMK3 dan nilai akhir dihitung ulang, sedangkan UTS/UAS yang sudah diadopsi tetap. Skor baru yang menggantikan BT dapat menurunkan rata-rata; BT tidak dihitung nol. Rincian perubahan tersedia pada lampiran audit.')
  include('pembaruan-mingguan-20261213-1936',weekly_text);t+='\n'+weekly_text
 if TIRTA_UTS_PATH.exists():
  a=ADMAP['18225095'];cur=next(r for r in records if r['nim']=='18225095')
@@ -354,6 +360,20 @@ if '18225107' in ADMAP and '18225107' in UASMAP:
  kafka_text+='CPMK2 **'+fmt(cur['cpmk'][1]*25)+'/100**, CPMK4 UTS **'+fmt(cur['uts']['score4']*25)+'/100**, CPMK4 semester **'+fmt(cur['cpmk'][3]*25)+'/100**, dan nilai akhir **'+fmt(cur['final100'])+'/100 ('+cur['letter']+')**. CPMK1 dan CPMK3 tetap mengikuti skor mingguan. Makalah dan nilai administratif UTS tetap BT. Bukti berupa simulasi teks dan artefak tertulis; performa lisan/nonverbal dan pelaksanaan di luar simulasi tidak disimpulkan.\n'
  include('adopsi-kafka-20261214',kafka_text)
  t+='\n'+kafka_text
+latest_uts=[ADMAP[n]for n in ['18225055','18225077']if n in ADMAP and ADMAP[n]['date']=='2026-12-15']
+if latest_uts:
+ latest_text='## Adopsi UTS Dimas dan Aqila — 15 Desember 2026\n\nPenilaian ulang independen pada bukti versi terbaru diadopsi dosen dalam spreadsheet. Tabel sesi dan alasan berikut memakai keputusan tersebut; nilai semester memakai skor mingguan terbaru 15 Desember pukul 22.08 WIB. Nilai administratif UTS tetap BT karena nilai makalah resmi belum ditetapkan.\n\n'
+ current={r['nim']:r for r in records}
+ latest_text+=table(['NIM','UTS1','UTS2a','UTS2b','UTS3a','UTS3b'],[[a['nim']]+[fmt(s['score4']*25)for s in a['sessions']]for a in latest_uts])
+ latest_text+='\n'+table(['NIM','CPMK2 /100','CPMK4 UTS /100','CPMK4 semester /100','Akhir /100','Huruf'],[[a['nim'],fmt(current[a['nim']]['cpmk'][1]*25),fmt(current[a['nim']]['uts']['score4']*25),fmt(current[a['nim']]['cpmk'][3]*25),fmt(current[a['nim']]['final100']),current[a['nim']]['letter']]for a in latest_uts])
+ latest_text+='\n**Dimas:** sesudah adopsi UTS, nilai akhir sempat **91,17 (A)**. Pembaruan mingguan memasukkan A04=3 dan nilai lain yang sebelumnya BT, sehingga CPMK1 dan CPMK3 turun dari 100 menjadi **91,67/100**. Nilai akhir terkini menjadi **87,01 (AB)**; skor UTS dan UAS tetap. Penurunan ini berasal dari penambahan bukti bernilai di bawah rata-rata lama, bukan pengisian BT dengan nol.\n\n'
+ latest_text+='**Aqila:** UTS2a lama berstatus BT karena deklarasi rekonstruksi ilustratif. Versi baru menyatakan dialog sebagai transkrip aktual dan memuat giliran kontribusi mahasiswa; dosen mengadopsi skor **20/24 = 83,33/100** berdasarkan pemeriksaan tertulis. Rekaman suara/chat asal tidak diverifikasi independen. Cakupan CPMK4 UTS kini **4/4 sesi**, CPMK2 **95,83**, CPMK4 semester **90,26**, dan nilai akhir **96,52 (A)**. UTS2b identik dengan versi yang sudah diadopsi sehingga tetap **91,67**.\n\n'
+ for a in latest_uts:
+  latest_text+='### '+a['nim']+' — '+a['nama']+'\n\n'
+  for s in a['sessions']:latest_text+='**'+s['sesi']+'**: '+s['reason']+' '+link(s['url'],'Bukti versi yang dinilai')+'.\n\n'
+ latest_text+='Bukti berupa transkrip tertulis/simulasi. Rencana pelaksanaan, respons tokoh AI dan hasil yang dilaporkan tidak otomatis membuktikan dampak nyata atau kemampuan lisan/nonverbal.\n'
+ include('adopsi-uts-20261215',latest_text)
+ t+='\n'+latest_text
 write(APP/'f-audit.qmd',t)
 
 include('manifest',table(['Sumber','Awal SHA256 (16 karakter)'],[[esc(x['path']).replace('/','/ '),f"`{x['sha256'][:16]}`"]for x in manifest['source_files']]))

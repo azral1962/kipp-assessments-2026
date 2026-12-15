@@ -44,6 +44,8 @@ Jejak per mahasiswa terdapat pada @sec-audit; enam skor, URL versi bukti dan ala
 
 {{< include generated/adopsi-tujuh-20261213.qmd >}}
 
+{{< include generated/adopsi-uts-20261215.qmd >}}
+
 ## Nilai administratif UTS
 
 ### Pemeriksaan ulang Tio (18225057), 12 Desember 2026

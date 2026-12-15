@@ -1,19 +1,12 @@
 ## Pembaruan nilai mingguan terbaru
 
-Diperbarui: 14-12-2026 19:43 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
+Diperbarui: 15-12-2026 22:08 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
 
-Sumber: `assessments/bahan/nilai-sementara.md`. Sebanyak 30 skor pada 13 peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. Tabel berikut mengisolasi dampak pembaruan mingguan dengan UTS/UAS yang telah diadopsi tetap; hasil akhir terkini seluruh mahasiswa ada pada lampiran rekap. Penurunan skor sumber diterapkan sebagaimana kenaikan; nilai tidak ditahan pada angka lama.
+Sumber: `assessments/bahan/nilai-sementara.md`. Sebanyak 21 skor pada 4 peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. Tabel berikut mengisolasi dampak pembaruan mingguan dengan UTS/UAS yang telah diadopsi tetap; hasil akhir terkini seluruh mahasiswa ada pada lampiran rekap. Penurunan skor sumber diterapkan sebagaimana kenaikan; nilai tidak ditahan pada angka lama.
 
 | NIM | Nama | Akhir sebelumnya | Akhir terkini | Huruf terkini |
 |---|---|---|---|---|
-| 18225029 | Fakhri Athallah Dwi Andeo | 89,49 | 92,27 | A |
-| 18225041 | Azka Fathiyya Haryadi | 69,17 | 71,25 | B |
-| 18225049 | Cecilia Maura Ciptami P | 71,44 | 74,21 | B |
-| 18225051 | Jevon Cleverivello Aritonang | 70,56 | 71,60 | B |
-| 18225057 | Tio Christian Doly Silitonga | 91,19 | 91,89 | A |
-| 18225065 | Sarah Christine R. Tambunan | 85,00 | 86,39 | AB |
-| 18225069 | Winda Naila Nur Aisyah | 88,22 | 88,91 | AB |
-| 18225091 | Muhammad Orkhan | 80,99 | 81,68 | AB |
-| 18225107 | Muhammad Kafka Ghaisan Yusuf | 83,58 | 84,27 | AB |
-| 18225019 | Fathir Mulya Gibran | 92,95 | 93,64 | A |
-| 18225089 | Ariya Nanda Harimawan | 85,17 | 87,26 | AB |
+| 18225049 | Cecilia Maura Ciptami P | 74,21 | 78,38 | B |
+| 18225055 | Dimas Nurizki Falah | 91,17 | 87,01 | AB |
+| 18225091 | Muhammad Orkhan | 81,68 | 85,16 | AB |
+| 18225101 | Natasha Aurellia | 85,59 | 83,93 | AB |

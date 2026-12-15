@@ -38,7 +38,12 @@ for row in t.xpath('//main//table')[0].xpath('.//tbody/tr'):
  cells=[' '.join(c.text_content().split())for c in row.xpath('./td')]
  grade_rows.append(cells)
 assert len(grade_rows)==63
-for r,c in zip(rs,grade_rows):assert c[0]==r['nim']and c[-1]==r['letter'],(r['nim'],c)
+def display(x):
+ if isinstance(x,(int,float)):return str(int(x))if x==int(x)else f'{x:.2f}'.replace('.',',')
+ return str(x or'BT')
+for r,c in zip(rs,grade_rows):
+ expected=[r['nim']]+[display(x)for x in r['cpmk']]+[display(r['average']),str(r['count_cpmk'])+'/4',display(r['final100']),r['letter']]
+ assert c==expected,(r['nim'],c,expected)
 pdf=OUT/'asesmen-cpmk-kipp-2026.pdf';pdf_report=None
 if pdf.exists():
  reader=PdfReader(pdf);alltext='\n'.join(p.extract_text()or''for p in reader.pages)

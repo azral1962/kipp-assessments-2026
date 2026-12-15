@@ -1,6 +1,6 @@
 # Daftar Nilai Sementara Hasil Asesmen
 
-Diperbarui: 14-12-2026 19:43 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
+Diperbarui: 15-12-2026 22:08 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
 
 Nilai asesmen mingguan menggunakan skala 1–4. Tanda — berarti belum ada nilai tercatat, bukan nol. Total merupakan jumlah nilai mingguan yang tercatat, tidak termasuk A08. UTS W08 menggunakan penilaian terpisah pada skala 0–100 dan tidak ditampilkan dalam tabel mingguan ini. Kolom mingguan yang seluruhnya kosong tidak ditampilkan.
 
@@ -34,10 +34,10 @@ Jumlah peserta: 65; sudah memiliki nilai mingguan: 59; belum memiliki nilai ming
 | 24 | 18225043 | Muhammad Daffa Aprilianto | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 25 | 18225045 | Tristan Anthony Wijaya | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 26 | 18225047 | Rijal Kholis Al-Ausath | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
-| 27 | 18225049 | Cecilia Maura Ciptami P | 4 | 3 | 4 | 4 | 4 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 46 |
+| 27 | 18225049 | Cecilia Maura Ciptami P | 4 | 4 | 4 | 4 | 4 | 3 | 4 | 3 | 4 | 3 | 3 | 4 | 4 | 4 | 52 |
 | 28 | 18225051 | Jevon Cleverivello Aritonang | 4 | 4 | 3 | 3 | 3 | — | — | — | 3 | 3 | 3 | 3 | 3 | — | 32 |
 | 29 | 18225053 | Muhammad Razka Adhitya | 3 | 3 | 3 | 3 | — | — | — | — | — | — | — | — | — | — | 12 |
-| 30 | 18225055 | Dimas Nurizki Falah | 4 | 4 | 4 | — | — | 4 | 4 | 4 | 4 | — | — | — | — | — | 28 |
+| 30 | 18225055 | Dimas Nurizki Falah | 4 | 4 | 4 | 3 | 3 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 4 | 4 | 53 |
 | 31 | 18225057 | Tio Christian Doly Silitonga | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 4 | 4 | 4 | 4 | 3 | 4 | — | 49 |
 | 32 | 18225059 | Keisha Nazla Ananta Putri | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 33 | 18225061 | Olsen Danilson Sitohang | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
@@ -55,12 +55,12 @@ Jumlah peserta: 65; sudah memiliki nilai mingguan: 59; belum memiliki nilai ming
 | 45 | 18225085 | Muhammad Faisal Ramadhan | 3 | 3 | 4 | 4 | 3 | 3 | 3 | 3 | 4 | 3 | 4 | 3 | 4 | — | 44 |
 | 46 | 18225087 | Muhammad Nabil Aizar Ramadhan | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 47 | 18225089 | Ariya Nanda Harimawan | 4 | 4 | 4 | 3 | 4 | 4 | 4 | 3 | 3 | 3 | 3 | 2 | 3 | — | 44 |
-| 48 | 18225091 | Muhammad Orkhan | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 4 | 3 | 4 | 44 |
+| 48 | 18225091 | Muhammad Orkhan | 3 | 3 | 3 | 4 | 3 | 3 | 3 | 4 | 3 | 3 | 3 | 4 | 3 | 4 | 46 |
 | 49 | 18225093 | Agastya Tristan Dhaniswara | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 4 | 4 | 55 |
 | 50 | 18225095 | Tirta Wening Putri Harsono | 3 | 3 | 3 | 3 | 4 | 3 | 4 | 4 | 3 | 3 | 4 | 4 | 4 | 4 | 49 |
 | 51 | 18225097 | Fayza Kamilia | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 52 | 18225099 | Lana Dzakira Cahyadi | 3 | 2 | — | — | — | — | — | — | — | — | — | — | — | — | 5 |
-| 53 | 18225101 | Natasha Aurellia | 3 | 3 | 3 | 3 | 3 | 4 | 4 | 4 | — | — | — | — | — | — | 27 |
+| 53 | 18225101 | Natasha Aurellia | 3 | 3 | 3 | 3 | 3 | 4 | 4 | 4 | 3 | 3 | 3 | 3 | 3 | 3 | 45 |
 | 54 | 18225103 | Muhammad Rizqi Azhar | 3 | 3 | 3 | 3 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 51 |
 | 55 | 18225105 | Athaillah Akmalu Ramadhan | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
 | 56 | 18225107 | Muhammad Kafka Ghaisan Yusuf | 4 | 3 | 4 | 4 | 4 | 4 | 3 | 4 | 4 | 4 | 3 | 3 | 3 | 3 | 50 |
