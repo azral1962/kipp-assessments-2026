@@ -29,7 +29,7 @@ Semua skor CPMK dan rata-rata berskala /4; nilai akhir berskala /100. Rata-rata 
 | 18225055 | 3,67 | 3,33 | 3,67 | 3,25 | 3,48 | 4/4 | 87,01 | AB |
 | 18225057 | 4 | 4 | 3,67 | 3,04 | 3,68 | 4/4 | 91,89 | A |
 | 18225059 | 4 | 3,17 | 4 | 3,43 | 3,65 | 4/4 | 91,22 | A |
-| 18225061 | 4 | 2,83 | 4 | 3,12 | 3,49 | 4/4 | 87,23 | AB |
+| 18225061 | 4 | 3 | 4 | 3,29 | 3,57 | 4/4 | 89,31 | AB |
 | 18225063 | 4 | 3,50 | 3,89 | 3,34 | 3,68 | 4/4 | 92,05 | A |
 | 18225065 | 4 | 3 | 3,56 | 3,27 | 3,46 | 4/4 | 86,39 | AB |
 | 18225067 | 3 | 3,17 | 3,22 | 3,17 | 3,14 | 4/4 | 78,49 | B |
@@ -58,14 +58,14 @@ Semua skor CPMK dan rata-rata berskala /4; nilai akhir berskala /100. Rata-rata 
 | 18225027 | 4 | 3,17 | 4 | 3,51 | 3,67 | 4/4 | 91,74 | A |
 | 18225037 | 4 | 4 | 4 | 3,78 | 3,95 | 4/4 | 98,63 | A |
 | 18225045 | 4 | 4 | 4 | 3,67 | 3,92 | 4/4 | 97,93 | A |
-| 18225073 | 4 | 2 | 3,78 | 3,68 | 3,36 | 4/4 | 84,12 | AB |
+| 18225073 | 4 | 2,83 | 3,78 | 3,47 | 3,52 | 4/4 | 87,98 | AB |
 | 18225079 | 4 | 3 | 4 | 3,59 | 3,65 | 4/4 | 91,19 | A |
 | 18225083 | 4 | 3,33 | 4 | 3,69 | 3,76 | 4/4 | 93,88 | A |
 | 18225089 | 3,67 | 3,67 | 3,22 | 3,41 | 3,49 | 4/4 | 87,26 | AB |
 | 18225105 | BT | 2,17 | BT | 2,54 | 2,35 | 2/4 | BT | BT |
 | 18225109 | 4 | 3,33 | 3,89 | 3,61 | 3,71 | 4/4 | 92,72 | A |
 | 18225115 | 4 | 3,50 | 4 | 3,54 | 3,76 | 4/4 | 94,02 | A |
-| 18225119 | 3 | BT | 3,56 | 2,78 | 3,11 | 3/4 | BT | BT |
+| 18225119 | 3 | 3,33 | 3,56 | 3,37 | 3,31 | 4/4 | 82,85 | AB |
 | 18225123 | BT | BT | BT | BT | BT | 0/4 | BT | BT |
 | 18225121 | 2,67 | BT | 3,25 | 3 | 2,97 | 3/4 | BT | BT |
 | 18225111 | 3,33 | 3,17 | 3,56 | 2,94 | 3,25 | 4/4 | 81,25 | AB |
@@ -126,7 +126,7 @@ Semua skor CPMK dan rata-rata berskala /4; nilai akhir berskala /100. Rata-rata 
 | 18225027 | Pelangi Putri Sanyoto | 1/2 instrumen; UTS 0/4 sesi; UAS 2/2 aspek |
 | 18225037 | Ragawa Bhramastya Aquila S | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225045 | Tristan Anthony Wijaya | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
-| 18225073 | Sabrina Aurelyn Sibarani | 1/2 instrumen; UTS 0/4 sesi; UAS 2/2 aspek |
+| 18225073 | Sabrina Aurelyn Sibarani | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225079 | Grasella | 2/2 instrumen; UTS 2/4 sesi; UAS 2/2 aspek |
 | 18225083 | Rosianna Maria Aviv Silalahi | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225089 | Ariya Nanda Harimawan | 2/2 instrumen; UTS 3/4 sesi; UAS 2/2 aspek |

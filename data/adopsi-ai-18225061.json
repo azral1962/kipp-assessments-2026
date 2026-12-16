@@ -1,12 +1,97 @@
 {
+  "status": "Usulan AI; belum diadopsi",
+  "date": "2026-12-16",
   "nim": "18225061",
   "nama": "Olsen Danilson Sitohang",
-  "date": "2026-12-12",
-  "decision_type": "Penilaian ulang independen AI diadopsi dosen",
-  "policy": "Dosen mengadopsi usulan penilaian ulang independen pada 12 Desember 2026. Skor tidak disalin dari tabel usulan dalam laporan. Rumus dan pemetaan CPMK dipertahankan.",
-  "limitations": "Bukti berupa simulasi tertulis. Penerimaan tokoh AI tidak memvalidasi klaim teknis. Makalah tetap BT. UTS1 tetap 17/24; empat sesi profesional yang belum tertaut kini dinilai.",
+  "row": 31,
+  "repo": "CPU-61/kipp-students",
+  "commit": "58de8af57c5fbe955705669b4931acff62c69927",
+  "commit_date": "2026-12-16T00:42:00Z",
+  "workbook": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
+  "workbook_sha256": "39b071bc9077d91f84d5e4abf7f91979c3afecedf764fa0ebda5ef9b2ba61a55",
+  "transcript_comparison": [
+    {
+      "session": "uts-1",
+      "oldCount": 24,
+      "newCount": 24,
+      "identicalNormalized": true,
+      "changed": []
+    },
+    {
+      "session": "uts-2a",
+      "oldCount": 10,
+      "newCount": 10,
+      "identicalNormalized": true,
+      "changed": []
+    },
+    {
+      "session": "uts-2b",
+      "oldCount": 12,
+      "newCount": 12,
+      "identicalNormalized": true,
+      "changed": []
+    },
+    {
+      "session": "uts-3a",
+      "oldCount": 12,
+      "newCount": 12,
+      "identicalNormalized": true,
+      "changed": []
+    },
+    {
+      "session": "uts-3b",
+      "oldCount": 12,
+      "newCount": 12,
+      "identicalNormalized": true,
+      "changed": []
+    }
+  ],
+  "old": {
+    "cpmk": [
+      4,
+      2.8333333333333335,
+      4,
+      3.122916666666667
+    ],
+    "final100": 87.2265625,
+    "letter": "AB",
+    "uas4": 3.5375,
+    "cpmk4_uts_4": 2.708333333333333
+  },
+  "proposed": {
+    "cpmk1_100": 100,
+    "cpmk2_4": 3,
+    "cpmk2_100": 75,
+    "cpmk3_100": 100,
+    "cpmk4_uts_4": 3.041666666666667,
+    "cpmk4_uts_100": 76.04166666666667,
+    "cpmk4_semester_4": 3.2895833333333337,
+    "cpmk4_semester_100": 82.23958333333334,
+    "uas4": 3.5375,
+    "uas100": 88.4375,
+    "final100": 89.30989583333333,
+    "letter": "AB",
+    "coverage_uts4": "4/4"
+  },
+  "limitations": "Semua ujaran mahasiswa sama setelah normalisasi spasi/format; perubahan skor hanya D6 atas refleksi tertulis baru. Tabel nilai mandiri di laporan tidak otomatis diadopsi. Bagian D adalah bukti refleksi yang sah; perbaikan analisis tidak dianggap tindakan koreksi yang sudah disampaikan ulang kepada lawan bicara. Simulasi tertulis tidak membuktikan kode, file, dashboard, pengiriman atau implementasi bisnis nyata. Tindakan teknis dinilai sejauh relevan terhadap akurasi/akuntabilitas pesan; bukan ujian rekayasa sistem. Skor D6=4 didasarkan pada analisis transfer bersyarat lintas situasi dan batasnya; bukan klaim transfer nyata sudah berhasil. Makalah pra-UTS tersedia, tetapi skor makalah belum ditetapkan pada pemeriksaan demonstrasi ini. Nilai administratif UTS tetap BT hingga makalah dinilai. CPMK1/3 dan UAS diambil dari workbook tersimpan untuk menghitung dampak, tidak dinilai ulang. Spreadsheet dan buku belum diubah.",
+  "cpmk1_100": 100,
+  "cpmk2_4": 3,
+  "cpmk2_100": 75,
+  "cpmk3_100": 100,
+  "cpmk4_uts_4": 3.041666666666667,
+  "cpmk4_uts_100": 76.04166666666667,
+  "cpmk4_semester_4": 3.2895833333333337,
+  "cpmk4_semester_100": 82.23958333333334,
+  "uas4": 3.5375,
+  "uas100": 88.4375,
+  "final100": 89.30989583333333,
+  "letter": "AB",
+  "coverage_uts4": "4/4",
+  "decision": "Penilaian ulang diadopsi dosen; spreadsheet diperbarui, buku belum diperbarui",
+  "summary_note": "2026-12-16: penilaian ulang UTS diadopsi dosen. Cakupan CPMK4 UTS 4/4. UAS tetap setelah diperiksa. Makalah pra-UTS tetap BT. Lihat rincian sesi dan audit adopsi.",
   "sessions": [
     {
+      "session": "uts-1",
       "sesi": "uts-1",
       "scores": [
         3,
@@ -14,20 +99,58 @@
         3,
         3,
         3,
-        3
+        4
       ],
+      "score4": 3,
+      "percent": 75,
+      "old_percent": 70.83333333333334,
+      "path": "portfolio/UTS/hasil_1_18225061.qmd",
+      "url": "https://github.com/CPU-61/kipp-students/blob/58de8af57c5fbe955705669b4931acff62c69927/portfolio/UTS/hasil_1_18225061.qmd",
+      "blob_sha": "5eea8e539f545d09a37cdf6c666adf19a923fbd1",
+      "dimensions": [
+        {
+          "dimension": "Tujuan dan konteks",
+          "score": 3,
+          "reason": "U005–U009 menetapkan satu modul, dokumentasi API, tenggat 2/14 hari dan lima penguji; indikator kualitas ditambah dalam laporan, belum dinegosiasikan rinci dalam dialog."
+        },
+        {
+          "dimension": "Persepsi dan validasi",
+          "score": 2,
+          "reason": "U012 mengidentifikasi godaan jalan pintas, tetapi U013 belum memeriksa pengaruh pesan keras/dugaan kehancuran sistem melalui respons diri. Audit D.2 mengoreksi asumsi secara retrospektif; bukan validasi ulang pada sesi."
+        },
+        {
+          "dimension": "Pemilihan dan urutan repertoar",
+          "score": 3,
+          "reason": "U014–U015 memilih apresiasi, refactoring bertahap dan checkpoint; U019–U020 mengalihkan strategi ke batas bantuan dan backlog. Sesuai kebutuhan, belum memperagakan koreksi jaminan pada Budi."
+        },
+        {
+          "dimension": "Eksekusi jelas, peduli dan konsisten",
+          "score": 3,
+          "reason": "U019 menyampaikan batas bantuan dengan sopan dan U020 mengarahkan fokus. U013 bernada keras serta U015 menjamin jadwal tanpa dasar; konsistensi pada kompleksitas lebih tinggi belum ditunjukkan."
+        },
+        {
+          "dimension": "Evaluasi dan adaptasi",
+          "score": 3,
+          "reason": "U019–U021 merespons dua gangguan secara konkret dan menetapkan milestone; respons lanjutan penerima serta pengaruh dialog diri belum diuji ulang."
+        },
+        {
+          "dimension": "Refleksi dan lesson learned",
+          "score": 4,
+          "reason": "Bagian D.2/D.6 mengaudit premis fokus saja dan janji mutlak U013/U015, membedakan perubahan rencana dari eksekusi, serta membandingkan penerapan pada kekurangan kemampuan teknis, fitur wajib dan rekan critical path. Transfer dan batas dinilai dari refleksi tertulis; belum keberhasilan lapangan."
+        }
+      ],
+      "reason": "Tujuan dan konteks=3: U005–U009 menetapkan satu modul, dokumentasi API, tenggat 2/14 hari dan lima penguji; indikator kualitas ditambah dalam laporan, belum dinegosiasikan rinci dalam dialog. Persepsi dan validasi=2: U012 mengidentifikasi godaan jalan pintas, tetapi U013 belum memeriksa pengaruh pesan keras/dugaan kehancuran sistem melalui respons diri. Audit D.2 mengoreksi asumsi secara retrospektif; bukan validasi ulang pada sesi. Pemilihan dan urutan repertoar=3: U014–U015 memilih apresiasi, refactoring bertahap dan checkpoint; U019–U020 mengalihkan strategi ke batas bantuan dan backlog. Sesuai kebutuhan, belum memperagakan koreksi jaminan pada Budi. Eksekusi jelas, peduli dan konsisten=3: U019 menyampaikan batas bantuan dengan sopan dan U020 mengarahkan fokus. U013 bernada keras serta U015 menjamin jadwal tanpa dasar; konsistensi pada kompleksitas lebih tinggi belum ditunjukkan. Evaluasi dan adaptasi=3: U019–U021 merespons dua gangguan secara konkret dan menetapkan milestone; respons lanjutan penerima serta pengaruh dialog diri belum diuji ulang. Refleksi dan lesson learned=4: Bagian D.2/D.6 mengaudit premis fokus saja dan janji mutlak U013/U015, membedakan perubahan rencana dari eksekusi, serta membandingkan penerapan pada kekurangan kemampuan teknis, fitur wajib dan rekan critical path. Transfer dan batas dinilai dari refleksi tertulis; belum keberhasilan lapangan.",
       "ai_rows": [
-        "| Tujuan dan konteks | 3 | U005–U009 | Sasaran modul, tenggat dan uji lima orang spesifik; indikator mutu belum rinci. |",
-        "| Persepsi dan validasi | 2 | U012–U013 | Jalan pintas dikenali tetapi keyakinan kehancuran sistem belum diperiksa atau direvisi. |",
-        "| Pemilihan dan urutan repertoar | 3 | U019–U020 | Prioritas, bantuan terbatas dan backlog sesuai kebutuhan. |",
-        "| Eksekusi jelas, peduli dan konsisten | 3 | U013, U019–U020 | Pesan diri dan batas bantuan jelas, tetapi pesan awal keras dan belum dievaluasi dampaknya. |",
-        "| Evaluasi dan adaptasi | 3 | U019–U021 | Ada dua respons retest dan indikator milestone; pemeriksaan hasil serta revisi pesan diri terbatas. |",
-        "| Refleksi dan lesson learned | 3 | U022 | Pelajaran prioritas dan prosedur tersedia; transfer beserta batasnya belum mendalam. |"
-      ],
-      "url": "https://github.com/CPU-61/kipp-students/blob/9bff580d57d76b66858276c82ace2fb9f552a0bc/portfolio/UTS/hasil_1_18225061.qmd",
-      "blob_sha": "abcdd8975cfc198451a0e7ab256c76be259bcdf2"
+        "U005–U009 menetapkan satu modul, dokumentasi API, tenggat 2/14 hari dan lima penguji; indikator kualitas ditambah dalam laporan, belum dinegosiasikan rinci dalam dialog.",
+        "U012 mengidentifikasi godaan jalan pintas, tetapi U013 belum memeriksa pengaruh pesan keras/dugaan kehancuran sistem melalui respons diri. Audit D.2 mengoreksi asumsi secara retrospektif; bukan validasi ulang pada sesi.",
+        "U014–U015 memilih apresiasi, refactoring bertahap dan checkpoint; U019–U020 mengalihkan strategi ke batas bantuan dan backlog. Sesuai kebutuhan, belum memperagakan koreksi jaminan pada Budi.",
+        "U019 menyampaikan batas bantuan dengan sopan dan U020 mengarahkan fokus. U013 bernada keras serta U015 menjamin jadwal tanpa dasar; konsistensi pada kompleksitas lebih tinggi belum ditunjukkan.",
+        "U019–U021 merespons dua gangguan secara konkret dan menetapkan milestone; respons lanjutan penerima serta pengaruh dialog diri belum diuji ulang.",
+        "Bagian D.2/D.6 mengaudit premis fokus saja dan janji mutlak U013/U015, membedakan perubahan rencana dari eksekusi, serta membandingkan penerapan pada kekurangan kemampuan teknis, fitur wajib dan rekan critical path. Transfer dan batas dinilai dari refleksi tertulis; belum keberhasilan lapangan."
+      ]
     },
     {
+      "session": "uts-2a",
       "sesi": "uts-2a",
       "scores": [
         3,
@@ -35,20 +158,58 @@
         3,
         2,
         2,
-        2
+        4
       ],
+      "score4": 2.8333333333333335,
+      "percent": 70.83333333333334,
+      "old_percent": 62.5,
+      "path": "portfolio/UTS/hasil_2a_18225061.qmd",
+      "url": "https://github.com/CPU-61/kipp-students/blob/58de8af57c5fbe955705669b4931acff62c69927/portfolio/UTS/hasil_2a_18225061.qmd",
+      "blob_sha": "e68aaf84057244581191943d25e2bed5e44a7f1c",
+      "dimensions": [
+        {
+          "dimension": "Tujuan dan konteks",
+          "score": 3,
+          "reason": "U002–U005 menjelaskan sasaran relasi, dua keluaran dan tenggat; pembagian beban adil belum diaudit sehingga belum pengelolaan kepentingan bertentangan setingkat 4."
+        },
+        {
+          "dimension": "Persepsi dan validasi",
+          "score": 3,
+          "reason": "U003 menggali keluhan dan AI003 menjelaskan kriteria kabur/praktikum. Validasi perilaku ada, tetapi U007 menyimpulkan tipe dan pemerataan beban belum diperiksa."
+        },
+        {
+          "dimension": "Pemilihan dan urutan repertoar",
+          "score": 3,
+          "reason": "U003–U005 runtut dari pertanyaan ke dua tugas dan bantuan payload; masih mengambil alih sisa kerja. Alternatif mock pada U008 belum cukup tepat/terperinci untuk skor sangat kompeten."
+        },
+        {
+          "dimension": "Eksekusi jelas, peduli dan konsisten",
+          "score": 2,
+          "reason": "U006 menjanjikan dukungan kapan pun/dalam lima menit; U008 menjamin mock aktif 100%. Kepedulian kuat tetapi ketepatan dan batas komitmen belum konsisten. Koreksi D.2 tidak mengubah ujaran."
+        },
+        {
+          "dimension": "Evaluasi dan adaptasi",
+          "score": 2,
+          "reason": "U008 menawarkan jalan baru dan AI009 melaporkan berhasil, tetapi status 200 pada mock belum memeriksa fungsi API asli dan kelayakan akses mock tidak diperiksa. Solusi masih melewatkan unsur penting."
+        },
+        {
+          "dimension": "Refleksi dan lesson learned",
+          "score": 4,
+          "reason": "D.2/D.6 mengoreksi U004/U006/U008 dan klaim tercapai 100%, mengenali pola over-accommodation, serta membandingkan mock pada uji awal dengan integrasi produksi, penolakan tanggung jawab dan akuntabilitas tim. Refleksi berbukti dan batas transfer jelas."
+        }
+      ],
+      "reason": "Tujuan dan konteks=3: U002–U005 menjelaskan sasaran relasi, dua keluaran dan tenggat; pembagian beban adil belum diaudit sehingga belum pengelolaan kepentingan bertentangan setingkat 4. Persepsi dan validasi=3: U003 menggali keluhan dan AI003 menjelaskan kriteria kabur/praktikum. Validasi perilaku ada, tetapi U007 menyimpulkan tipe dan pemerataan beban belum diperiksa. Pemilihan dan urutan repertoar=3: U003–U005 runtut dari pertanyaan ke dua tugas dan bantuan payload; masih mengambil alih sisa kerja. Alternatif mock pada U008 belum cukup tepat/terperinci untuk skor sangat kompeten. Eksekusi jelas, peduli dan konsisten=2: U006 menjanjikan dukungan kapan pun/dalam lima menit; U008 menjamin mock aktif 100%. Kepedulian kuat tetapi ketepatan dan batas komitmen belum konsisten. Koreksi D.2 tidak mengubah ujaran. Evaluasi dan adaptasi=2: U008 menawarkan jalan baru dan AI009 melaporkan berhasil, tetapi status 200 pada mock belum memeriksa fungsi API asli dan kelayakan akses mock tidak diperiksa. Solusi masih melewatkan unsur penting. Refleksi dan lesson learned=4: D.2/D.6 mengoreksi U004/U006/U008 dan klaim tercapai 100%, mengenali pola over-accommodation, serta membandingkan mock pada uji awal dengan integrasi produksi, penolakan tanggung jawab dan akuntabilitas tim. Refleksi berbukti dan batas transfer jelas.",
       "ai_rows": [
-        "| Tujuan dan konteks | 3 | U002–U005 | Tujuan relasional, tugas dan tenggat jelas. |",
-        "| Persepsi dan validasi | 3 | U003–U005 | Pertanyaan terbuka memeriksa keluhan dan kebutuhan, tetapi tidak membuktikan label MBTI. |",
-        "| Pemilihan dan urutan repertoar | 3 | U004–U006 | Penyederhanaan tugas dan dukungan sesuai kebutuhan. |",
-        "| Eksekusi jelas, peduli dan konsisten | 2 | U006, U008 | Janji standby kapan saja dan mock aktif 100% belum disertai batas atau dasar yang dijelaskan. |",
-        "| Evaluasi dan adaptasi | 2 | U008–AI009 | Mengganti tes API dengan mock tanpa menjelaskan batas kesimpulan pengujiannya. |",
-        "| Refleksi dan lesson learned | 2 | U007, U010 | Klaim tujuan 100% tercapai belum mengakui keterbatasan pengujian dan respons simulator. |"
-      ],
-      "url": "https://github.com/CPU-61/kipp-students/blob/9bff580d57d76b66858276c82ace2fb9f552a0bc/portfolio/UTS/hasil_2a_18225061.qmd",
-      "blob_sha": "798ea2c3f10064359ab64545650f65aa2c1689eb"
+        "U002–U005 menjelaskan sasaran relasi, dua keluaran dan tenggat; pembagian beban adil belum diaudit sehingga belum pengelolaan kepentingan bertentangan setingkat 4.",
+        "U003 menggali keluhan dan AI003 menjelaskan kriteria kabur/praktikum. Validasi perilaku ada, tetapi U007 menyimpulkan tipe dan pemerataan beban belum diperiksa.",
+        "U003–U005 runtut dari pertanyaan ke dua tugas dan bantuan payload; masih mengambil alih sisa kerja. Alternatif mock pada U008 belum cukup tepat/terperinci untuk skor sangat kompeten.",
+        "U006 menjanjikan dukungan kapan pun/dalam lima menit; U008 menjamin mock aktif 100%. Kepedulian kuat tetapi ketepatan dan batas komitmen belum konsisten. Koreksi D.2 tidak mengubah ujaran.",
+        "U008 menawarkan jalan baru dan AI009 melaporkan berhasil, tetapi status 200 pada mock belum memeriksa fungsi API asli dan kelayakan akses mock tidak diperiksa. Solusi masih melewatkan unsur penting.",
+        "D.2/D.6 mengoreksi U004/U006/U008 dan klaim tercapai 100%, mengenali pola over-accommodation, serta membandingkan mock pada uji awal dengan integrasi produksi, penolakan tanggung jawab dan akuntabilitas tim. Refleksi berbukti dan batas transfer jelas."
+      ]
     },
     {
+      "session": "uts-2b",
       "sesi": "uts-2b",
       "scores": [
         3,
@@ -56,20 +217,58 @@
         4,
         3,
         3,
-        2
+        4
       ],
+      "score4": 3.3333333333333335,
+      "percent": 83.33333333333334,
+      "old_percent": 75,
+      "path": "portfolio/UTS/hasil_2b_18225061.qmd",
+      "url": "https://github.com/CPU-61/kipp-students/blob/58de8af57c5fbe955705669b4931acff62c69927/portfolio/UTS/hasil_2b_18225061.qmd",
+      "blob_sha": "170ee51295cefccf2f11cfad08f3dd7f743b7c5c",
+      "dimensions": [
+        {
+          "dimension": "Tujuan dan konteks",
+          "score": 3,
+          "reason": "U002/U004–U005 memperjelas tugas tabel dan komitmen20.30; beban Rian baru klaim sehingga belum menyeimbangkan seluruh kepentingan dengan bukti."
+        },
+        {
+          "dimension": "Persepsi dan validasi",
+          "score": 3,
+          "reason": "U003 menggali beban tersembunyi dan AI003–AI004 mengonfirmasi kecemasan; persetujuan Rian U005 belum diperlihatkan dan label U007 tidak membuktikan profil."
+        },
+        {
+          "dimension": "Pemilihan dan urutan repertoar",
+          "score": 4,
+          "reason": "U004–U005 memilih redistribusi/templat; U008 awalnya mengambil alih, lalu U009 menerima alternatif 50–50 dari Elsa, menunjukkan keluwesan saat hambatan berubah."
+        },
+        {
+          "dimension": "Eksekusi jelas, peduli dan konsisten",
+          "score": 3,
+          "reason": "Nada U003–U010 peduli dan mengapresiasi otonomi Elsa. Klaim persetujuan Rian, siaga tanpa batas dan estimasi singkat membatasi konsistensi pada tingkat4."
+        },
+        {
+          "dimension": "Evaluasi dan adaptasi",
+          "score": 3,
+          "reason": "U008–U010 menyesuaikan pembagian dari alih penuh menjadi50–50; AI010–AI011 melaporkan hasil dan respons. Penyelesaian bagian komunikator dan instruksi rinci belum diperiksa."
+        },
+        {
+          "dimension": "Refleksi dan lesson learned",
+          "score": 4,
+          "reason": "D.2/D.6 mengoreksi klaim Rian, label dan overcommitment, menghubungkan koreksi ke AI009/usul50–50, lalu membedakan rekan bertanggung jawab dari social loafing, redistribusi tanpa persetujuan dan kompleksitas tinggi. Refleksi transfer tertulis eksplisit."
+        }
+      ],
+      "reason": "Tujuan dan konteks=3: U002/U004–U005 memperjelas tugas tabel dan komitmen20.30; beban Rian baru klaim sehingga belum menyeimbangkan seluruh kepentingan dengan bukti. Persepsi dan validasi=3: U003 menggali beban tersembunyi dan AI003–AI004 mengonfirmasi kecemasan; persetujuan Rian U005 belum diperlihatkan dan label U007 tidak membuktikan profil. Pemilihan dan urutan repertoar=4: U004–U005 memilih redistribusi/templat; U008 awalnya mengambil alih, lalu U009 menerima alternatif 50–50 dari Elsa, menunjukkan keluwesan saat hambatan berubah. Eksekusi jelas, peduli dan konsisten=3: Nada U003–U010 peduli dan mengapresiasi otonomi Elsa. Klaim persetujuan Rian, siaga tanpa batas dan estimasi singkat membatasi konsistensi pada tingkat4. Evaluasi dan adaptasi=3: U008–U010 menyesuaikan pembagian dari alih penuh menjadi50–50; AI010–AI011 melaporkan hasil dan respons. Penyelesaian bagian komunikator dan instruksi rinci belum diperiksa. Refleksi dan lesson learned=4: D.2/D.6 mengoreksi klaim Rian, label dan overcommitment, menghubungkan koreksi ke AI009/usul50–50, lalu membedakan rekan bertanggung jawab dari social loafing, redistribusi tanpa persetujuan dan kompleksitas tinggi. Refleksi transfer tertulis eksplisit.",
       "ai_rows": [
-        "| Tujuan dan konteks | 3 | U002–U005 | Tujuan redistribusi dan batas tugas cukup jelas. |",
-        "| Persepsi dan validasi | 3 | U003–U005 | Keluhan dan kekhawatiran atas beban orang lain diperiksa; label ISFJ tidak dihitung sebagai bukti. |",
-        "| Pemilihan dan urutan repertoar | 4 | U008–U009 | Luwes mengubah pengambilalihan menjadi pembagian bersama setelah usulan Elsa. |",
-        "| Eksekusi jelas, peduli dan konsisten | 3 | U004–U006, U009 | Peduli, jelas dan menghormati usulan; klaim persetujuan pihak ketiga tidak ditampilkan. |",
-        "| Evaluasi dan adaptasi | 3 | U008–U010 | Menyesuaikan pembagian saat outlier; penyelesaian bagian sendiri belum diperiksa. |",
-        "| Refleksi dan lesson learned | 2 | U007, U011 | Refleksi masih menggeneralisasi MBTI dan menyatakan keberhasilan penuh tanpa batas transfer. |"
-      ],
-      "url": "https://github.com/CPU-61/kipp-students/blob/9bff580d57d76b66858276c82ace2fb9f552a0bc/portfolio/UTS/hasil_2b_18225061.qmd",
-      "blob_sha": "09af4a8964aedab142b4ae42a99ffd9fc631354b"
+        "U002/U004–U005 memperjelas tugas tabel dan komitmen20.30; beban Rian baru klaim sehingga belum menyeimbangkan seluruh kepentingan dengan bukti.",
+        "U003 menggali beban tersembunyi dan AI003–AI004 mengonfirmasi kecemasan; persetujuan Rian U005 belum diperlihatkan dan label U007 tidak membuktikan profil.",
+        "U004–U005 memilih redistribusi/templat; U008 awalnya mengambil alih, lalu U009 menerima alternatif 50–50 dari Elsa, menunjukkan keluwesan saat hambatan berubah.",
+        "Nada U003–U010 peduli dan mengapresiasi otonomi Elsa. Klaim persetujuan Rian, siaga tanpa batas dan estimasi singkat membatasi konsistensi pada tingkat4.",
+        "U008–U010 menyesuaikan pembagian dari alih penuh menjadi50–50; AI010–AI011 melaporkan hasil dan respons. Penyelesaian bagian komunikator dan instruksi rinci belum diperiksa.",
+        "D.2/D.6 mengoreksi klaim Rian, label dan overcommitment, menghubungkan koreksi ke AI009/usul50–50, lalu membedakan rekan bertanggung jawab dari social loafing, redistribusi tanpa persetujuan dan kompleksitas tinggi. Refleksi transfer tertulis eksplisit."
+      ]
     },
     {
+      "session": "uts-3a",
       "sesi": "uts-3a",
       "scores": [
         3,
@@ -77,20 +276,58 @@
         3,
         2,
         3,
-        2
+        4
       ],
+      "score4": 3,
+      "percent": 75,
+      "old_percent": 66.66666666666666,
+      "path": "portfolio/UTS/hasil_3a_18225061.qmd",
+      "url": "https://github.com/CPU-61/kipp-students/blob/58de8af57c5fbe955705669b4931acff62c69927/portfolio/UTS/hasil_3a_18225061.qmd",
+      "blob_sha": "54fee958bd5cdbb78fbdcab01962f9f429bbb7d8",
+      "dimensions": [
+        {
+          "dimension": "Tujuan dan konteks",
+          "score": 3,
+          "reason": "U003–U006 menggali kebutuhan, menetapkan pilot, jadwal,10FAQ/45menit; KPI kelulusan belum disepakati dan pencatatan pesanan belum ditangani langsung."
+        },
+        {
+          "dimension": "Persepsi dan validasi",
+          "score": 3,
+          "reason": "U003 bertanya alur terberat dan AI003–AI004 menjelaskan stok/resi/biaya/kontrol; kebutuhan diterima tetapi belum menguji kesiapan infrastruktur atau alternatif nonAI."
+        },
+        {
+          "dimension": "Pemilihan dan urutan repertoar",
+          "score": 3,
+          "reason": "U004–U006 memberi alur draf di bawah staf, biaya/pilot dan tindak lanjut; U008–U009 menambah pemilahan. Pilihan relevan, tetapi belum keluwesan yang mengatasi batas klaim teknis."
+        },
+        {
+          "dimension": "Eksekusi jelas, peduli dan konsisten",
+          "score": 2,
+          "reason": "U005 menjamin fail-safe100%, peralihan seketika dan data tidak hilang tanpa dasar; U008 mencampur15% pesanan menjadi85% FAQ. Janji memengaruhi keputusan customer; koreksi tertulis belum disampaikan ulang."
+        },
+        {
+          "dimension": "Evaluasi dan adaptasi",
+          "score": 3,
+          "reason": "U008–U010 menyesuaikan alur pesanan khusus, checklist dan respons staf dalam simulasi. Kelayakan deteksi serta indikator sukses pilot belum diuji; skor3 sesuai adaptasi yang cukup."
+        },
+        {
+          "dimension": "Refleksi dan lesson learned",
+          "score": 4,
+          "reason": "D.2/D.6 membedah jaminan palsu, kerancuan satuan dan masalah pesanan yang belum dijawab, lalu membandingkan solusiFAQ dengan kasus perluPOS/ERP, data belum rapi dan transaksi berisiko tinggi. Batas transfer dan konsekuensi komunikasi dijelaskan."
+        }
+      ],
+      "reason": "Tujuan dan konteks=3: U003–U006 menggali kebutuhan, menetapkan pilot, jadwal,10FAQ/45menit; KPI kelulusan belum disepakati dan pencatatan pesanan belum ditangani langsung. Persepsi dan validasi=3: U003 bertanya alur terberat dan AI003–AI004 menjelaskan stok/resi/biaya/kontrol; kebutuhan diterima tetapi belum menguji kesiapan infrastruktur atau alternatif nonAI. Pemilihan dan urutan repertoar=3: U004–U006 memberi alur draf di bawah staf, biaya/pilot dan tindak lanjut; U008–U009 menambah pemilahan. Pilihan relevan, tetapi belum keluwesan yang mengatasi batas klaim teknis. Eksekusi jelas, peduli dan konsisten=2: U005 menjamin fail-safe100%, peralihan seketika dan data tidak hilang tanpa dasar; U008 mencampur15% pesanan menjadi85% FAQ. Janji memengaruhi keputusan customer; koreksi tertulis belum disampaikan ulang. Evaluasi dan adaptasi=3: U008–U010 menyesuaikan alur pesanan khusus, checklist dan respons staf dalam simulasi. Kelayakan deteksi serta indikator sukses pilot belum diuji; skor3 sesuai adaptasi yang cukup. Refleksi dan lesson learned=4: D.2/D.6 membedah jaminan palsu, kerancuan satuan dan masalah pesanan yang belum dijawab, lalu membandingkan solusiFAQ dengan kasus perluPOS/ERP, data belum rapi dan transaksi berisiko tinggi. Batas transfer dan konsekuensi komunikasi dijelaskan.",
       "ai_rows": [
-        "| Tujuan dan konteks | 3 | U002–U006 | Tujuan pilot, alur dan jadwal jelas; kriteria keputusan akhir belum rinci. |",
-        "| Persepsi dan validasi | 3 | U003–AI004 | Menggali kebutuhan prosedur dan biaya melalui pertanyaan serta respons. |",
-        "| Pemilihan dan urutan repertoar | 3 | U003–U006 | Urutan penghargaan, klarifikasi, perbandingan dan fallback sesuai kebutuhan. |",
-        "| Eksekusi jelas, peduli dan konsisten | 2 | U004–U005 | Jaminan fail-safe 100%, peralihan seketika dan data tidak hilang tidak dijelaskan dasar maupun batasnya. |",
-        "| Evaluasi dan adaptasi | 3 | U008–U009 | Menyesuaikan cakupan pesanan khusus serta checklist setelah keberatan baru. |",
-        "| Refleksi dan lesson learned | 2 | U007, U011 | Refleksi menganggap jaminan mutlak sebagai stimulus efektif tanpa mengoreksi batas klaim. |"
-      ],
-      "url": "https://github.com/CPU-61/kipp-students/blob/9bff580d57d76b66858276c82ace2fb9f552a0bc/portfolio/UTS/hasil_3a_18225061.qmd",
-      "blob_sha": "b29ca43b3d5984321e3805c1b39fe619f9897920"
+        "U003–U006 menggali kebutuhan, menetapkan pilot, jadwal,10FAQ/45menit; KPI kelulusan belum disepakati dan pencatatan pesanan belum ditangani langsung.",
+        "U003 bertanya alur terberat dan AI003–AI004 menjelaskan stok/resi/biaya/kontrol; kebutuhan diterima tetapi belum menguji kesiapan infrastruktur atau alternatif nonAI.",
+        "U004–U006 memberi alur draf di bawah staf, biaya/pilot dan tindak lanjut; U008–U009 menambah pemilahan. Pilihan relevan, tetapi belum keluwesan yang mengatasi batas klaim teknis.",
+        "U005 menjamin fail-safe100%, peralihan seketika dan data tidak hilang tanpa dasar; U008 mencampur15% pesanan menjadi85% FAQ. Janji memengaruhi keputusan customer; koreksi tertulis belum disampaikan ulang.",
+        "U008–U010 menyesuaikan alur pesanan khusus, checklist dan respons staf dalam simulasi. Kelayakan deteksi serta indikator sukses pilot belum diuji; skor3 sesuai adaptasi yang cukup.",
+        "D.2/D.6 membedah jaminan palsu, kerancuan satuan dan masalah pesanan yang belum dijawab, lalu membandingkan solusiFAQ dengan kasus perluPOS/ERP, data belum rapi dan transaksi berisiko tinggi. Batas transfer dan konsekuensi komunikasi dijelaskan."
+      ]
     },
     {
+      "session": "uts-3b",
       "sesi": "uts-3b",
       "scores": [
         3,
@@ -98,18 +335,55 @@
         3,
         2,
         3,
-        2
+        4
       ],
+      "score4": 3,
+      "percent": 75,
+      "old_percent": 66.66666666666666,
+      "path": "portfolio/UTS/hasil_3b_18225061.qmd",
+      "url": "https://github.com/CPU-61/kipp-students/blob/58de8af57c5fbe955705669b4931acff62c69927/portfolio/UTS/hasil_3b_18225061.qmd",
+      "blob_sha": "b9131c181815270d7d645b67cfd82577812e2b75",
+      "dimensions": [
+        {
+          "dimension": "Tujuan dan konteks",
+          "score": 3,
+          "reason": "U005–U006 memuat tiga KPI, hak berhenti, jadwal dan dokumen dua halaman; baseline masih diasumsikan sehingga belum pengelolaan tujuan/risiko yang utuh untuk4."
+        },
+        {
+          "dimension": "Persepsi dan validasi",
+          "score": 3,
+          "reason": "U003 menggali volume/toleransi dan AI003–AI004 menegaskan kontrol/beban review. Masih menyodorkan angka benchmark sebelum baseline customer, label U007 tidak menguji kebutuhan."
+        },
+        {
+          "dimension": "Pemilihan dan urutan repertoar",
+          "score": 3,
+          "reason": "U004–U005 mengubah keraguan menjadi kendali staf/pilot mandiri; U008–U009 menambah threshold dan slider. Relevan namun belum menimbang kalibrasi dan biaya review dalam dialog."
+        },
+        {
+          "dimension": "Eksekusi jelas, peduli dan konsisten",
+          "score": 2,
+          "reason": "U003 menyebut data uji92%/waktu tanpa sumber dalam dialog dan U010 mengklaim dashboard sudah diperbarui. Parameter kemudian dilabel ilustrasi dalam analisis; keterbukaan pada saat penawaran belum konsisten."
+        },
+        {
+          "dimension": "Evaluasi dan adaptasi",
+          "score": 3,
+          "reason": "U008–U010 merespons ambiguitas serta permintaan kontrol parameter dan memeriksa penerimaan; belum uji kelayakan threshold/hasil ukur. Respons adaptif cukup, bukan hasil pilot nyata."
+        },
+        {
+          "dimension": "Refleksi dan lesson learned",
+          "score": 4,
+          "reason": "D.2/D.6 mengoreksi benchmark sebelum baseline, klaim kesiapan dan kalibrasi confidence, membedakan konsep dengan sistem teruji, serta membandingkan penerapan pada staf terbatas, dialek dominan dan kebutuhan respons otomatis24/7. Refleksi transfer dan keterbatasan kuat."
+        }
+      ],
+      "reason": "Tujuan dan konteks=3: U005–U006 memuat tiga KPI, hak berhenti, jadwal dan dokumen dua halaman; baseline masih diasumsikan sehingga belum pengelolaan tujuan/risiko yang utuh untuk4. Persepsi dan validasi=3: U003 menggali volume/toleransi dan AI003–AI004 menegaskan kontrol/beban review. Masih menyodorkan angka benchmark sebelum baseline customer, label U007 tidak menguji kebutuhan. Pemilihan dan urutan repertoar=3: U004–U005 mengubah keraguan menjadi kendali staf/pilot mandiri; U008–U009 menambah threshold dan slider. Relevan namun belum menimbang kalibrasi dan biaya review dalam dialog. Eksekusi jelas, peduli dan konsisten=2: U003 menyebut data uji92%/waktu tanpa sumber dalam dialog dan U010 mengklaim dashboard sudah diperbarui. Parameter kemudian dilabel ilustrasi dalam analisis; keterbukaan pada saat penawaran belum konsisten. Evaluasi dan adaptasi=3: U008–U010 merespons ambiguitas serta permintaan kontrol parameter dan memeriksa penerimaan; belum uji kelayakan threshold/hasil ukur. Respons adaptif cukup, bukan hasil pilot nyata. Refleksi dan lesson learned=4: D.2/D.6 mengoreksi benchmark sebelum baseline, klaim kesiapan dan kalibrasi confidence, membedakan konsep dengan sistem teruji, serta membandingkan penerapan pada staf terbatas, dialek dominan dan kebutuhan respons otomatis24/7. Refleksi transfer dan keterbatasan kuat.",
       "ai_rows": [
-        "| Tujuan dan konteks | 3 | U002, U005–U006 | Tujuan dan tiga metrik pilot jelas. |",
-        "| Persepsi dan validasi | 3 | U003–AI004 | Memeriksa volume, toleransi dan kebutuhan kontrol dari respons; label INTJ bukan bukti validasi. |",
-        "| Pemilihan dan urutan repertoar | 3 | U003–U005, U008–U009 | Urutan metrik, kontrol manusia dan parameter sesuai kebutuhan. |",
-        "| Eksekusi jelas, peduli dan konsisten | 2 | U003–U004, U008–U010 | Angka kinerja 92%, waktu dan fitur kontrol dinyatakan sebagai fakta tanpa dasar pengujian yang ditampilkan. |",
-        "| Evaluasi dan adaptasi | 3 | U008–U010 | Merespons ambiguitas dengan ambang dan kontrol parameter; pengujian serta kalibrasi belum dijelaskan. |",
-        "| Refleksi dan lesson learned | 2 | U007, U011 | Refleksi menyebut data jujur dan tujuan 100% tanpa memeriksa dasar klaim maupun batas transfer. |"
-      ],
-      "url": "https://github.com/CPU-61/kipp-students/blob/9bff580d57d76b66858276c82ace2fb9f552a0bc/portfolio/UTS/hasil_3b_18225061.qmd",
-      "blob_sha": "84b4e48f030b502fa12690fd13273684eff30f20"
+        "U005–U006 memuat tiga KPI, hak berhenti, jadwal dan dokumen dua halaman; baseline masih diasumsikan sehingga belum pengelolaan tujuan/risiko yang utuh untuk4.",
+        "U003 menggali volume/toleransi dan AI003–AI004 menegaskan kontrol/beban review. Masih menyodorkan angka benchmark sebelum baseline customer, label U007 tidak menguji kebutuhan.",
+        "U004–U005 mengubah keraguan menjadi kendali staf/pilot mandiri; U008–U009 menambah threshold dan slider. Relevan namun belum menimbang kalibrasi dan biaya review dalam dialog.",
+        "U003 menyebut data uji92%/waktu tanpa sumber dalam dialog dan U010 mengklaim dashboard sudah diperbarui. Parameter kemudian dilabel ilustrasi dalam analisis; keterbukaan pada saat penawaran belum konsisten.",
+        "U008–U010 merespons ambiguitas serta permintaan kontrol parameter dan memeriksa penerimaan; belum uji kelayakan threshold/hasil ukur. Respons adaptif cukup, bukan hasil pilot nyata.",
+        "D.2/D.6 mengoreksi benchmark sebelum baseline, klaim kesiapan dan kalibrasi confidence, membedakan konsep dengan sistem teruji, serta membandingkan penerapan pada staf terbatas, dialek dominan dan kebutuhan respons otomatis24/7. Refleksi transfer dan keterbatasan kuat."
+      ]
     }
   ]
 }

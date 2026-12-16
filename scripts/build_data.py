@@ -98,7 +98,8 @@ for i,c in enumerate(rows):
   sess={'sesi':val('Sheet-3',rr,4),'scores':scores,'sum24':val('Sheet-3',rr,11),'score':val('Sheet-3',rr,12),'nilai100':val('Sheet-3',rr,13),'status':val('Sheet-3',rr,14),'url':url('Sheet-3',rr,15),'note':val('Sheet-3',rr,16),'sha256':D[c['NIM']]['sha256']if k==0 and c['NIM']in D else old.get('sha256'),'locators':[x['locator']for x in old.get('petikan',[])]if not(k==0 and c['NIM']in D)else[], 'sheet_detail_row':rr}
   if c['NIM']in ADMAP:
    a=ADMAP[c['NIM']];adopted=a['sessions'][k];assert adopted['scores']==scores
-   sess.update(sha256=hashlib.sha256(adopted['source_text'].encode()).hexdigest(),locators=sorted(set(re.findall(r'U\d{3}', ' '.join(adopted['ai_rows'])))),decision_basis='Usulan AI diadopsi dosen pada '+a['date'])
+   evidence_notes=adopted.get('ai_rows') or [x['reason'] for x in adopted.get('dimensions',[])] or [adopted.get('reason','')]
+   sess.update(sha256=hashlib.sha256(adopted['source_text'].encode()).hexdigest(),locators=sorted(set(re.findall(r'U\d{3}', ' '.join(evidence_notes)))),decision_basis='Usulan AI diadopsi dosen pada '+a['date'])
   expect=sum(scores)/6 if all(numeric(x)for x in scores)else'BT'
   if TIRTA_OVERRIDE and c['NIM']=='18225095'and k==4:
    assert scores==TIRTA_OVERRIDE['rubric_scores_retained'];expect=TIRTA_OVERRIDE['score100']/25
@@ -178,6 +179,7 @@ if TIRTA_OVERRIDE:manifest['status']+=' Keputusan dosen berikutnya menetapkan ni
 if '18225107' in UASMAP:manifest['status']+=' Penilaian ulang UTS dan UAS Kafka (18225107) diadopsi dosen: CPMK2 91,67; CPMK4 semester 93,88; nilai akhir 92,22 (A).'
 if all(n in ADMAP and ADMAP[n]['date']=='2026-12-15' for n in ['18225055','18225077']):
  manifest['status']='Snapshot 15 Desember 2026: '+read(WEEKLY_AUDIT/'input.json')['source_updated']+' Penilaian ulang UTS Dimas (18225055) dan Aqila (18225077) yang telah diadopsi dosen memakai bukti versi terbaru. UTS2a Aqila kini numerik; nilai semester memakai skor mingguan terkini. Seluruh keputusan UTS/UAS sebelumnya, termasuk Kafka dan nilai UTS3b Tirta 90/100, dipertahankan. BT bukan nol.'
+if snapshot_date=='2026-12-16':manifest['status']='Snapshot 16 Desember 2026: adopsi UTS Mouristio (18225119), Sabrina (18225073), dan Olsen (18225061) diterapkan. Skor mingguan serta UAS tersimpan dipertahankan. Refleksi tertulis dibedakan dari pelaksanaan dialog; BT tetap bukan nol.'
 write(DATA/'snapshot.json',json.dumps({'manifest':manifest,'records':records,'project_sources':list(source_by.values()),'artifacts':PROJECT['artifacts']},ensure_ascii=False,indent=2))
 write(DATA/'formulas.json',json.dumps(formulas,ensure_ascii=False,indent=2));write(DATA/'manifest.json',json.dumps(manifest,ensure_ascii=False,indent=2))
 with (DATA/'rekap-mahasiswa.csv').open('w',encoding='utf-8-sig',newline='')as h:
@@ -298,11 +300,11 @@ if OD:
  ar=next(r for r in students if r['nim']==OD['nim'])
  public={k:v for k,v in OD.items()if k!='sessions'};public['sessions']=[{k:v for k,v in s.items()if k!='source_text'}for s in OD['sessions']]
  write(DATA/'adopsi-ai-18225061.json',json.dumps(public,ensure_ascii=False,indent=2))
- adoption='''## Adopsi penilaian ulang UTS Olsen — 12 Desember 2026 {#sec-adopsi-olsen}
+ adoption=f'''## Adopsi penilaian ulang UTS Olsen — {OD['date']} {{#sec-adopsi-olsen}}
 
-Atas instruksi dosen, usulan penilaian ulang independen UTS Olsen Danilson Sitohang (18225061) diadopsi sebagai nilai. Sesi1 tetap 17/24. Empat sesi profesional yang sebelumnya BT karena kolom tautan CSV kosong kini dinilai dari laporan bernomor NIM pada repo CPU-61/kipp-students. Skor berasal dari pemeriksaan transkrip, bukan menyalin angka usulan AI dalam laporan.
+Atas instruksi dosen, penilaian ulang independen UTS Olsen Danilson Sitohang (18225061) diadopsi. Keputusan terbaru 16 Desember menggantikan skor 12 Desember. Ujaran mahasiswa tetap sama setelah normalisasi format. Refleksi bagian D kini mengoreksi premis dialog diri, janji dukungan, klaim teknis mutlak, dan batas penerapan pada konteks berbeda. Skor dimensi refleksi naik menjadi 4 pada setiap sesi; dimensi 1–5 dipertahankan.
 
-Sesi2b paling kuat dalam perubahan pendekatan setelah usulan Elsa. Pada sesi2a, penggantian tes API dengan mock belum disertai penjelasan batas kesimpulan. Pada sesi3a, jaminan fail-safe 100% dan data tidak hilang belum dijelaskan dasar serta batasnya. Pada sesi3b, angka kinerja dan fitur kontrol disampaikan sebagai fakta tanpa dasar pengujian yang ditampilkan. Refleksi belum cukup mengoreksi klaim keberhasilan penuh atau menunjukkan batas transfer. Kesepakatan tokoh AI tidak membuktikan ketepatan teknis. Laporan juga mengandung kesalahan hitung: 22/24 × 100 seharusnya 91,67, bukan 100.
+Kelemahan pelaksanaan masih dicatat: penggantian uji API dengan mock belum membuktikan fungsi asli, persetujuan Rian hanya dinyatakan sepihak, jaminan fail-safe 100% belum berbukti, dan angka kinerja pada penawaran Dimas belum memiliki sumber pengujian. Koreksi tertulis tidak dianggap percakapan ulang. Tabel berikut memakai keputusan terbaru; bukan angka penilaian mandiri mahasiswa.
 
 '''+table(['Sesi','D1','D2','D3','D4','D5','D6','Nilai /100'],[[s['sesi']]+[fmt(x)for x in s['scores']]+[fmt(sum(s['scores'])/24*100)]for s in OD['sessions']])+f"\nCPMK2 **{fmt(ar['cpmk'][1]*25)}/100**; CPMK4 dari UTS **{fmt(ar['uts']['score4']*25)}/100**. CPMK4 semester = 50% UTS + 50% UAS = **{fmt(ar['cpmk'][3]*25)}/100**. Dengan CPMK1 dan CPMK3 masing-masing 100, nilai akhir **{fmt(ar['final100'])}/100 ({ar['letter']})**. Makalah serta nilai administratif UTS tetap BT. Bukti berupa simulasi tertulis. [Keputusan dan alasan per dimensi](../data/adopsi-ai-18225061.json).\n"
  include('adopsi-olsen',adoption.replace('{#sec-adopsi-olsen}','{#sec-adopsi-olsen-bab}').replace('(../data/','(data/'))
@@ -374,6 +376,19 @@ if latest_uts:
  latest_text+='Bukti berupa transkrip tertulis/simulasi. Rencana pelaksanaan, respons tokoh AI dan hasil yang dilaporkan tidak otomatis membuktikan dampak nyata atau kemampuan lisan/nonverbal.\n'
  include('adopsi-uts-20261215',latest_text)
  t+='\n'+latest_text
+latest_16=[a for a in ADMAP.values() if a['date']=='2026-12-16']
+if latest_16:
+ current={r['nim']:r for r in records}
+ text16='## Adopsi UTS terbaru — 16 Desember 2026\n\nDosen mengadopsi penilaian ulang UTS Mouristio (18225119), Sabrina (18225073), dan Olsen (18225061). Angka semester dihitung ulang dari skor mingguan dan UAS yang tersimpan. Nilai administratif UTS tetap BT sampai nilai makalah ditetapkan.\n\n'
+ text16+=table(['NIM','UTS1','UTS2a','UTS2b','UTS3a','UTS3b'],[[a['nim']]+[fmt(s['score4']*25) if numeric(s['score4']) else 'BT' for s in a['sessions']]for a in latest_16])
+ text16+='\n'+table(['NIM','CPMK2 /100','CPMK4 UTS /100','CPMK4 semester /100','Akhir /100','Huruf'],[[a['nim'],fmt(current[a['nim']]['cpmk'][1]*25),fmt(current[a['nim']]['uts']['score4']*25),fmt(current[a['nim']]['cpmk'][3]*25),fmt(current[a['nim']]['final100']),current[a['nim']]['letter']]for a in latest_16])
+ text16+='\n**Olsen:** ujaran mahasiswa pada kelima transkrip tetap sama sesudah normalisasi format. Audit kritis dan refleksi bagian D kini mengoreksi klaim berlebihan, membandingkan penerapan pada situasi berbeda, dan menjelaskan batasnya. Dimensi refleksi menjadi 4 pada setiap sesi; dimensi pelaksanaan 1–5 dipertahankan. Koreksi pasca-sesi tidak dianggap telah disampaikan ulang kepada lawan bicara. Nilai akhir naik dari 87,23 menjadi 89,31 (AB).\n\n**Mouristio:** UTS1, UTS2a dan UTS2b terbaru memperlihatkan bukti yang lebih lengkap. UTS3a tetap BT pada dimensi evaluasi/adaptasi karena retest hanya ringkasan; cakupan CPMK4 UTS 3/4 sesi. Nilai akhir kini 82,85 (AB).\n\n**Sabrina:** lima laporan UTS direvisi; draf yang belum diujicobakan dibedakan dari dialog aktual. Nilai akhir menjadi 87,98 (AB). CPMK4 semester kini menggabungkan UTS dan UAS, sebelumnya hanya UAS karena UTS profesional BT.\n\n'
+ for a in latest_16:
+  text16+='### '+a['nim']+' — '+a['nama']+'\n\n'
+  for s in a['sessions']:text16+='**'+s['sesi']+'**: '+s['reason']+' '+link(s['url'],'Bukti versi yang dinilai')+'.\n\n'
+ text16+='Bukti simulasi tertulis tidak membuktikan pelaksanaan teknis di luar sesi atau kemampuan lisan/nonverbal. Nilai UAS dan tugas mingguan dipertahankan.\n'
+ include('adopsi-uts-20261216',text16)
+ t+='\n'+text16
 write(APP/'f-audit.qmd',t)
 
 include('manifest',table(['Sumber','Awal SHA256 (16 karakter)'],[[esc(x['path']).replace('/','/ '),f"`{x['sha256'][:16]}`"]for x in manifest['source_files']]))

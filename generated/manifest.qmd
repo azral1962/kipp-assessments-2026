@@ -1,6 +1,6 @@
 | Sumber | Awal SHA256 (16 karakter) |
 |---|---|
-| outputs/ rekap-nilai-kipp-20261211/ rekap-nilai-akhir-kipp.xlsx | `c1888df1f857e355` |
+| outputs/ rekap-nilai-kipp-20261211/ rekap-nilai-akhir-kipp.xlsx | `af681dbb8baacab4` |
 | outputs/ penilaian-portal-cpmk4-20261211/ penilaian-kontribusi-cpmk4.xlsx | `6ed4da5f4411843d` |
 | rubrik.md | `d007e49107474587` |
 | peserta.csv | `17cf7e81826b9ec9` |
@@ -14,7 +14,7 @@
 | assessment-uts/ adopt-ai-18225059/ adoption.json | `16a20bd28c8ee038` |
 | assessment-uts/ adopt-ai-18225047/ adoption.json | `b22b3b93420f5e49` |
 | assessment-uts/ adopt-ai-18225021/ adoption.json | `71a60a2dc3331f83` |
-| assessment-uts/ adopt-ai-18225061/ adoption.json | `577ba8e7ec91bb26` |
+| assessment-uts/ adopt-ai-18225061/ adoption.json | `103ba3aeae39cedd` |
 | assessment-uts/ adopt-ai-18225013/ adoption.json | `dc35097a02223bc6` |
 | assessment-uts/ adopt-ai-18225023/ adoption.json | `4b549d8216c2b4a0` |
 | assessment-uts/ adopt-ai-18225033/ adoption.json | `1e0fac589f7ce7e6` |
@@ -24,11 +24,13 @@
 | assessment-uts/ adopt-ai-18225055/ adoption.json | `9bfba56a1f51471b` |
 | assessment-uts/ adopt-ai-18225057/ adoption.json | `cd66de78c7aa205d` |
 | assessment-uts/ adopt-ai-18225065/ adoption.json | `ae2e06fc7ffaf1e9` |
+| assessment-uts/ adopt-ai-18225073/ adoption.json | `014bbbf96d3a5924` |
 | assessment-uts/ adopt-ai-18225077/ adoption.json | `4be5a6f4c905ce9a` |
 | assessment-uts/ adopt-ai-18225079/ adoption.json | `06f8bd660bf30a47` |
 | assessment-uts/ adopt-ai-18225081/ adoption.json | `f3295811849a75e3` |
 | assessment-uts/ adopt-ai-18225097/ adoption.json | `95447575bbabae68` |
 | assessment-uts/ adopt-ai-18225107/ adoption.json | `acfe746ada4961e3` |
+| assessment-uts/ adopt-ai-18225119/ adoption.json | `0277a620d48fc5d5` |
 | assessment-taida/ update-uas-20261213/ 18225017.json | `8c82d94a58197a26` |
 | assessment-taida/ update-uas-20261213/ 18225033.json | `0d86ecfa726e5e17` |
 | assessment-taida/ update-uas-20261213/ 18225091.json | `1516022e9cb0c959` |

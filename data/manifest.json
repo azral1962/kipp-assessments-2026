@@ -1,13 +1,13 @@
 {
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-16",
   "timezone": "Asia/Jakarta",
-  "status": "Snapshot 15 Desember 2026: Diperbarui: 15-12-2026 22:08 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv. Penilaian ulang UTS Dimas (18225055) dan Aqila (18225077) yang telah diadopsi dosen memakai bukti versi terbaru. UTS2a Aqila kini numerik; nilai semester memakai skor mingguan terkini. Seluruh keputusan UTS/UAS sebelumnya, termasuk Kafka dan nilai UTS3b Tirta 90/100, dipertahankan. BT bukan nol.",
+  "status": "Snapshot 16 Desember 2026: adopsi UTS Mouristio (18225119), Sabrina (18225073), dan Olsen (18225061) diterapkan. Skor mingguan serta UAS tersimpan dipertahankan. Refleksi tertulis dibedakan dari pelaksanaan dialog; BT tetap bukan nol.",
   "workbook": "rekap-nilai-akhir-kipp.xlsx",
   "source_files": [
     {
       "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
-      "sha256": "c1888df1f857e355bb512c16bb8a82ffd031fb21cdf9df44660629bb856b5ba6",
-      "bytes": 211016
+      "sha256": "af681dbb8baacab4d422a477a2be9543142b9a2b49eac68ce14ad58739b955a6",
+      "bytes": 218604
     },
     {
       "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
@@ -76,8 +76,8 @@
     },
     {
       "path": "assessment-uts/adopt-ai-18225061/adoption.json",
-      "sha256": "577ba8e7ec91bb26cf210ba4b273a2d26bd50dd248ec8462d3d6e27c8b82d247",
-      "bytes": 184030
+      "sha256": "103ba3aeae39ceddf74877a5123314b1f918023b6ec0c1a0d8d74c9c9965e0af",
+      "bytes": 204604
     },
     {
       "path": "assessment-uts/adopt-ai-18225013/adoption.json",
@@ -125,6 +125,11 @@
       "bytes": 110647
     },
     {
+      "path": "assessment-uts/adopt-ai-18225073/adoption.json",
+      "sha256": "014bbbf96d3a5924d0dfb638fbffd54dbe77531ff9e5d57ae79a0ad9d372be2c",
+      "bytes": 175571
+    },
+    {
       "path": "assessment-uts/adopt-ai-18225077/adoption.json",
       "sha256": "4be5a6f4c905ce9a931785423aa73fdc6c437377247bfb5244f8cebd6e16314e",
       "bytes": 184331
@@ -148,6 +153,11 @@
       "path": "assessment-uts/adopt-ai-18225107/adoption.json",
       "sha256": "acfe746ada4961e3a9809fa48b998ee90ac224a223da3d8c55e32c3548908e4d",
       "bytes": 118202
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225119/adoption.json",
+      "sha256": "0277a620d48fc5d56079f1f113877a91efbfedf1f07db094ebeab341738c37f0",
+      "bytes": 262639
     },
     {
       "path": "assessment-taida/update-uas-20261213/18225017.json",
@@ -402,34 +412,34 @@
     "peserta_csv": 65,
     "mahasiswa": 63,
     "nonmahasiswa": 2,
-    "nilai_akhir_lengkap": 52,
-    "BT_nilai_akhir": 11,
+    "nilai_akhir_lengkap": 53,
+    "BT_nilai_akhir": 10,
     "huruf": {
-      "AB": 19,
+      "AB": 20,
       "A": 29,
-      "BT": 11,
+      "BT": 10,
       "B": 4
     },
     "CPMK_numerik": [
       58,
-      55,
+      56,
       57,
       60
     ],
     "CPMK_BT": [
       5,
-      8,
+      7,
       6,
       3
     ],
     "pages_tercantum": 60,
     "UTS_admin_terukur": 0,
     "UTS_sesi_terukur": [
-      55,
-      50,
-      47,
-      47,
-      45
+      56,
+      51,
+      48,
+      48,
+      46
     ],
     "UAS_TAIDA_terukur": 52,
     "UAS_proyek_terukur": 55,
