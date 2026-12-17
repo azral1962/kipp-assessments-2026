@@ -14,4 +14,4 @@ Status umum laporan adalah **penilaian berbantuan AI untuk moderasi dan penetapa
 
 Rincian skor diterbitkan sebagai hasil render lokal proyek ini. Pembuatan buku tidak dengan sendirinya mengunggah hasil ke GitHub atau layanan publik.
 
-Snapshot 17 Desember 2026 memuat pembaruan nilai mingguan, adopsi pemeriksaan BT pada UTS/UAS, penetapan makalah UTS 100, dan revisi dua kriteria awal UTS-1 Winda. Rincian keputusan, skor dan dampaknya disajikan pada bab UTS/UAS serta lampiran audit.
+Snapshot 17 Desember 2026 memuat rekap mingguan pukul 17.20 WIB, adopsi pemeriksaan BT pada UTS/UAS, penetapan makalah UTS 100, serta keputusan lanjutan untuk Winda, Cecilia, Sabrina, Agastya, Orkhan dan Mouristio. Proyek UAS Orkhan serta UTS-3b Mouristio diperbarui; hasil pemeriksaan ulang Cecilia dipertahankan. Rincian keputusan, skor dan dampaknya disajikan pada bab UTS/UAS serta lampiran audit.

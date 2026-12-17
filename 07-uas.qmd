@@ -26,6 +26,8 @@ Lima kriteria tertulis menggunakan bobot 18,75%, 25%, 25%, 18,75%, 12,5%. Kriter
 
 {{< include generated/pembaruan-uas-bt-20261217.qmd >}}
 
+Keputusan lanjutan 17 Desember memperbarui proyek tertulis Orkhan menjadi **3, 4, 4, 3, 4** (90,625/100), sehingga aspek UAS menjadi **95,3125/100**. Paper dan slide tetap 100 masing-masing. UAS Cecilia tetap **89,6875**, sedangkan UAS Mouristio tetap **85**. Rincian bukti, alasan per kriteria dan dampak semester terdapat pada bagian keputusan lanjutan bab UTS dan @sec-audit.
+
 ## Cakupan bukti tertulis
 
 Rumusan resmi CPMK4 menuntut demonstrasi kemampuan berbicara di depan publik. Paper, slide dan interaksi tertulis memberi bukti tentang penyusunan pesan, penjelasan, penanganan keberatan dan akuntabilitas profesional. Bukti tersebut **belum mengukur suara, tempo, ekspresi, nonverbal atau tanya jawab lisan langsung**.

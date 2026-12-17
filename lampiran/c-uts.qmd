@@ -1,74 +1,74 @@
 # Nilai UTS {#sec-uts-lampiran}
 
-Skor sesi dan kontribusi CPMK berskala /4. M adalah nilai makalah pra-UTS /100, belum tersedia sebagai skor resmi pada snapshot. Nilai administratif UTS /100 tetap BT bila M atau sesi wajib belum terukur.
+Skor sesi dan kontribusi CPMK berskala /4. M adalah nilai makalah pra-UTS /100, ditetapkan 100 oleh dosen untuk seluruh mahasiswa pada 17 Desember 2026. Nilai administratif UTS /100 tetap BT bila sesi wajib belum terukur.
 
 ## Rekap sesi
 
 | NIM | S1 | S2a | S2b | S3a | S3b | M /100 | UTS /100 |
 |---|---|---|---|---|---|---|---|
-| 18222009 | 3,50 | 3,67 | BT | 3,67 | 3,50 | BT | BT |
-| 18225001 | 3,33 | 3,50 | 3,67 | 3,83 | 3,67 | BT | 91 |
-| 18225003 | 3,50 | 3,67 | 3,83 | 3,83 | 3,83 | BT | 94 |
-| 18225007 | 3,17 | 3,33 | 2,83 | 2,67 | 2,50 | BT | 75,25 |
-| 18225011 | 3,33 | 3,33 | 3,33 | 3,33 | 3,33 | BT | 85 |
-| 18225013 | 3,50 | 2,67 | 2,67 | 3,17 | 2,67 | BT | 76,00 |
-| 18225015 | 4 | 2,50 | 2,50 | 2,67 | 2,83 | BT | 75,25 |
-| 18225017 | 3 | 3,33 | 3 | 2,67 | 2,67 | BT | 76,00 |
-| 18225021 | 3,83 | 4 | 4 | 4 | 3,83 | BT | 98,50 |
-| 18225025 | 3,33 | 3 | BT | 2,67 | BT | BT | BT |
-| 18225029 | 3,33 | 3,67 | 3,67 | 3,33 | 3,17 | BT | 87,25 |
-| 18225033 | 4 | 3,50 | 3,50 | 3,33 | 3,33 | BT | 89,50 |
-| 18225035 | 3,33 | 3,67 | 3,67 | 3,33 | 3,33 | BT | 88,00 |
-| 18225039 | 3,50 | 2,83 | 3,50 | 3,33 | 3,50 | BT | 85 |
-| 18225041 | 3 | 3,50 | 3,83 | 3,83 | 3,83 | BT | 91 |
-| 18225043 | 3,50 | 2,67 | 2,83 | 3 | 2,83 | BT | 76,75 |
-| 18225047 | 3,17 | 4 | 4 | 4 | 4 | BT | 96,25 |
-| 18225049 | 2,17 | 2,67 | 2,67 | 2,67 | 2,50 | BT | 67 |
-| 18225051 | 2,50 | 2,17 | 2,67 | 2,50 | 2,50 | BT | 65,50 |
-| 18225053 | 3,50 | 3,83 | 3,83 | 3,83 | 4 | BT | 95,50 |
-| 18225055 | 3,33 | 3,33 | 3,17 | 3,17 | 3,17 | BT | 82,75 |
-| 18225057 | 4 | 3,33 | 3 | 3,17 | 2,83 | BT | 83,50 |
-| 18225059 | 3,17 | 3,83 | 3,83 | 3,50 | 3,17 | BT | 88,75 |
-| 18225061 | 3 | 2,83 | 3,33 | 3 | 3 | BT | 78,25 |
-| 18225063 | 3,50 | 3,33 | 3,50 | 3,17 | 3,33 | BT | 85,75 |
-| 18225065 | 3 | 3,33 | 3,33 | 3,33 | 3,33 | BT | 83,50 |
-| 18225067 | 3,17 | 3 | 3,50 | 2,50 | 2,50 | BT | 76,00 |
-| 18225069 | 3,50 | 3,50 | 3,50 | 2,67 | 2,50 | BT | 80,50 |
-| 18225071 | 3,33 | 3 | 3,67 | 3 | BT | BT | BT |
-| 18225075 | 3,83 | 3,67 | 3,50 | 3,33 | 3,50 | BT | 90,25 |
-| 18225077 | 3,83 | 3,33 | 3,67 | 3,50 | 3,33 | BT | 89,50 |
-| 18225081 | 3,83 | 3,67 | 3,33 | 3,33 | 3,33 | BT | 88,75 |
-| 18225085 | 3,33 | 3,50 | 3,50 | 3 | 3,33 | BT | 85 |
-| 18225087 | 3,67 | 3,83 | 4 | 3,83 | 3,83 | BT | 96,25 |
-| 18225091 | 3,33 | 3,83 | 3,50 | 3,67 | 4 | BT | 92,50 |
-| 18225093 | 2,50 | 2,67 | 2,33 | 2,33 | 2,50 | BT | 65,50 |
-| 18225095 | 3,33 | 3,83 | 3,50 | 3,33 | 3,60 | BT | 89,20 |
-| 18225097 | 3,83 | 3,17 | 3,33 | 3,67 | 3,67 | BT | 89,50 |
-| 18225099 | BT | BT | BT | BT | BT | BT | BT |
-| 18225101 | 3,50 | 3,33 | 3,50 | 3,33 | 3,67 | BT | 88 |
-| 18225103 | 3,33 | 3,33 | 2,67 | 3,33 | 2,83 | BT | 79,75 |
-| 18225107 | 3,67 | 3,67 | 3,50 | 3,83 | 3,67 | BT | 92,50 |
-| 18225113 | BT | BT | BT | BT | BT | BT | BT |
-| 18225117 | 3,17 | 3,67 | 3,83 | 3,33 | 3,67 | BT | 89,50 |
-| 18222041 | BT | BT | BT | BT | BT | BT | BT |
-| 18223103 | 2,17 | 2,67 | 2,50 | BT | BT | BT | BT |
-| 18225005 | 2,50 | 3,33 | 3 | 2,50 | 2,50 | BT | 72,25 |
-| 18225019 | 3,50 | 3,83 | 3,50 | 3,50 | 3,67 | BT | 91 |
-| 18225023 | 3 | 3 | 3,17 | 3 | 3,50 | BT | 80,50 |
-| 18225027 | 3,17 | 3,50 | 3,50 | 3,17 | 3,33 | BT | 85,00 |
-| 18225037 | 4 | 4 | 4 | 4 | 4 | BT | 100,00 |
-| 18225045 | 4 | 4 | 4 | 4 | 4 | BT | 100,00 |
-| 18225073 | 2,83 | 2,83 | 3 | 3,50 | 3,67 | BT | 81,25 |
-| 18225079 | 3 | 3,33 | 3,67 | BT | BT | BT | BT |
-| 18225083 | 3,33 | 3,50 | 3,50 | 3,50 | 3,50 | BT | 88 |
-| 18225089 | 3,67 | 3,67 | BT | 3,67 | 3,50 | BT | BT |
-| 18225105 | 2,17 | 2,83 | 2,83 | 2 | 2,50 | BT | 65,50 |
-| 18225109 | 3,33 | BT | BT | BT | BT | BT | BT |
-| 18225115 | 3,50 | 3,50 | 3,33 | 3,50 | 3,67 | BT | 88,75 |
-| 18225119 | 3,33 | 3,83 | 3,83 | 3,67 | 2,33 | BT | 86,50 |
-| 18225123 | BT | BT | BT | BT | BT | BT | BT |
-| 18225121 | BT | 2,83 | 3 | 2,83 | 3 | BT | BT |
-| 18225111 | 3,17 | 3,33 | 3 | 2,50 | BT | BT | BT |
+| 18222009 | 3,50 | 3,67 | BT | 3,67 | 3,50 | 100 | BT |
+| 18225001 | 3,33 | 3,50 | 3,67 | 3,83 | 3,67 | 100 | 91 |
+| 18225003 | 3,50 | 3,67 | 3,83 | 3,83 | 3,83 | 100 | 94 |
+| 18225007 | 3,17 | 3,33 | 2,83 | 2,67 | 2,50 | 100 | 75,25 |
+| 18225011 | 3,33 | 3,33 | 3,33 | 3,33 | 3,33 | 100 | 85 |
+| 18225013 | 3,50 | 2,67 | 2,67 | 3,17 | 2,67 | 100 | 76,00 |
+| 18225015 | 4 | 2,50 | 2,50 | 2,67 | 2,83 | 100 | 75,25 |
+| 18225017 | 3 | 3,33 | 3 | 2,67 | 2,67 | 100 | 76,00 |
+| 18225021 | 3,83 | 4 | 4 | 4 | 3,83 | 100 | 98,50 |
+| 18225025 | 3,33 | 3 | BT | 2,67 | BT | 100 | BT |
+| 18225029 | 3,33 | 3,67 | 3,67 | 3,33 | 3,17 | 100 | 87,25 |
+| 18225033 | 4 | 3,50 | 3,50 | 3,33 | 3,33 | 100 | 89,50 |
+| 18225035 | 3,33 | 3,67 | 3,67 | 3,33 | 3,33 | 100 | 88,00 |
+| 18225039 | 3,50 | 2,83 | 3,50 | 3,33 | 3,50 | 100 | 85 |
+| 18225041 | 3 | 3,50 | 3,83 | 3,83 | 3,83 | 100 | 91 |
+| 18225043 | 3,50 | 2,67 | 2,83 | 3 | 2,83 | 100 | 76,75 |
+| 18225047 | 3,17 | 4 | 4 | 4 | 4 | 100 | 96,25 |
+| 18225049 | 2,17 | 2,67 | 3 | 2,83 | 2,83 | 100 | 70,75 |
+| 18225051 | 2,50 | 2,17 | 2,67 | 2,50 | 2,50 | 100 | 65,50 |
+| 18225053 | 3,50 | 3,83 | 3,83 | 3,83 | 4 | 100 | 95,50 |
+| 18225055 | 3,33 | 3,33 | 3,17 | 3,17 | 3,17 | 100 | 82,75 |
+| 18225057 | 4 | 3,33 | 3 | 3,17 | 2,83 | 100 | 83,50 |
+| 18225059 | 3,17 | 3,83 | 3,83 | 3,50 | 3,17 | 100 | 88,75 |
+| 18225061 | 3 | 2,83 | 3,33 | 3 | 3 | 100 | 78,25 |
+| 18225063 | 3,50 | 3,33 | 3,50 | 3,17 | 3,33 | 100 | 85,75 |
+| 18225065 | 3 | 3,33 | 3,33 | 3,33 | 3,33 | 100 | 83,50 |
+| 18225067 | 3,17 | 3 | 3,50 | 2,50 | 2,50 | 100 | 76,00 |
+| 18225069 | 3,50 | 3,50 | 3,50 | 2,67 | 2,50 | 100 | 80,50 |
+| 18225071 | 3,33 | 3 | 3,67 | 3 | BT | 100 | BT |
+| 18225075 | 3,83 | 3,67 | 3,50 | 3,33 | 3,50 | 100 | 90,25 |
+| 18225077 | 3,83 | 3,33 | 3,67 | 3,50 | 3,33 | 100 | 89,50 |
+| 18225081 | 3,83 | 3,67 | 3,33 | 3,33 | 3,33 | 100 | 88,75 |
+| 18225085 | 3,33 | 3,50 | 3,50 | 3 | 3,33 | 100 | 85 |
+| 18225087 | 3,67 | 3,83 | 4 | 3,83 | 3,83 | 100 | 96,25 |
+| 18225091 | 3,33 | 3,83 | 3,50 | 3,67 | 4 | 100 | 92,50 |
+| 18225093 | 3,83 | 2,67 | 2,33 | 2,33 | 2,50 | 100 | 71,50 |
+| 18225095 | 3,33 | 3,83 | 3,50 | 3,33 | 3,60 | 100 | 89,20 |
+| 18225097 | 3,83 | 3,17 | 3,33 | 3,67 | 3,67 | 100 | 89,50 |
+| 18225099 | BT | BT | BT | BT | BT | 100 | BT |
+| 18225101 | 3,50 | 3,33 | 3,50 | 3,33 | 3,67 | 100 | 88 |
+| 18225103 | 3,33 | 3,33 | 2,67 | 3,33 | 2,83 | 100 | 79,75 |
+| 18225107 | 3,67 | 3,67 | 3,50 | 3,83 | 3,67 | 100 | 92,50 |
+| 18225113 | BT | BT | BT | BT | BT | 100 | BT |
+| 18225117 | 3,17 | 3,67 | 3,83 | 3,33 | 3,67 | 100 | 89,50 |
+| 18222041 | BT | BT | BT | BT | BT | 100 | BT |
+| 18223103 | 2,17 | 2,67 | 2,50 | BT | BT | 100 | BT |
+| 18225005 | 2,50 | 3,33 | 3 | 2,50 | 2,50 | 100 | 72,25 |
+| 18225019 | 3,50 | 3,83 | 3,50 | 3,50 | 3,67 | 100 | 91 |
+| 18225023 | 3 | 3 | 3,17 | 3 | 3,50 | 100 | 80,50 |
+| 18225027 | 3,17 | 3,50 | 3,50 | 3,17 | 3,33 | 100 | 85,00 |
+| 18225037 | 4 | 4 | 4 | 4 | 4 | 100 | 100,00 |
+| 18225045 | 4 | 4 | 4 | 4 | 4 | 100 | 100,00 |
+| 18225073 | 3,50 | 2,83 | 3 | 3,50 | 3,67 | 100 | 84,25 |
+| 18225079 | 3 | 3,33 | 3,67 | BT | BT | 100 | BT |
+| 18225083 | 3,33 | 3,50 | 3,50 | 3,50 | 3,50 | 100 | 88 |
+| 18225089 | 3,67 | 3,67 | BT | 3,67 | 3,50 | 100 | BT |
+| 18225105 | 2,17 | 2,83 | 2,83 | 2 | 2,50 | 100 | 65,50 |
+| 18225109 | 3,33 | BT | BT | BT | BT | 100 | BT |
+| 18225115 | 3,50 | 3,50 | 3,33 | 3,50 | 3,67 | 100 | 88,75 |
+| 18225119 | 3,33 | 3,83 | 3,83 | 3,67 | 3,67 | 100 | 92,50 |
+| 18225123 | BT | BT | BT | BT | BT | 100 | BT |
+| 18225121 | BT | 2,83 | 3 | 2,83 | 3 | 100 | BT |
+| 18225111 | 3,17 | 3,33 | 3 | 2,50 | BT | 100 | BT |
 
 ## Kontribusi CPMK
 
@@ -91,7 +91,7 @@ Skor sesi dan kontribusi CPMK berskala /4. M adalah nilai makalah pra-UTS /100, 
 | 18225041 | Azka Fathiyya Haryadi | 3 | 3,75 | 4/4 |
 | 18225043 | Muhammad Daffa Aprilianto | 3,50 | 2,83 | 4/4 |
 | 18225047 | Rijal Kholis Al-Ausath | 3,17 | 4 | 4/4 |
-| 18225049 | Cecilia Maura Ciptami P | 2,17 | 2,62 | 4/4 |
+| 18225049 | Cecilia Maura Ciptami P | 2,17 | 2,83 | 4/4 |
 | 18225051 | Jevon Cleverivello Aritonang | 2,50 | 2,46 | 4/4 |
 | 18225053 | Muhammad Razka Adhitya | 3,50 | 3,88 | 4/4 |
 | 18225055 | Dimas Nurizki Falah | 3,33 | 3,21 | 4/4 |
@@ -109,7 +109,7 @@ Skor sesi dan kontribusi CPMK berskala /4. M adalah nilai makalah pra-UTS /100, 
 | 18225085 | Muhammad Faisal Ramadhan | 3,33 | 3,33 | 4/4 |
 | 18225087 | Muhammad Nabil Aizar Ramadhan | 3,67 | 3,88 | 4/4 |
 | 18225091 | Muhammad Orkhan | 3,33 | 3,75 | 4/4 |
-| 18225093 | Agastya Tristan Dhaniswara | 2,50 | 2,46 | 4/4 |
+| 18225093 | Agastya Tristan Dhaniswara | 3,83 | 2,46 | 4/4 |
 | 18225095 | Tirta Wening Putri Harsono | 3,33 | 3,57 | 4/4 |
 | 18225097 | Fayza Kamilia | 3,83 | 3,46 | 4/4 |
 | 18225099 | Lana Dzakira Cahyadi | BT | BT | 0/4 |
@@ -126,14 +126,14 @@ Skor sesi dan kontribusi CPMK berskala /4. M adalah nilai makalah pra-UTS /100, 
 | 18225027 | Pelangi Putri Sanyoto | 3,17 | 3,38 | 4/4 |
 | 18225037 | Ragawa Bhramastya Aquila S | 4 | 4 | 4/4 |
 | 18225045 | Tristan Anthony Wijaya | 4 | 4 | 4/4 |
-| 18225073 | Sabrina Aurelyn Sibarani | 2,83 | 3,25 | 4/4 |
+| 18225073 | Sabrina Aurelyn Sibarani | 3,50 | 3,25 | 4/4 |
 | 18225079 | Grasella | 3 | 3,50 | 2/4 |
 | 18225083 | Rosianna Maria Aviv Silalahi | 3,33 | 3,50 | 4/4 |
 | 18225089 | Ariya Nanda Harimawan | 3,67 | 3,61 | 3/4 |
 | 18225105 | Athaillah Akmalu Ramadhan | 2,17 | 2,54 | 4/4 |
 | 18225109 | Banu Agil Triyanto | 3,33 | BT | 0/4 |
 | 18225115 | Muhammad Rafi Fadillah | 3,50 | 3,50 | 4/4 |
-| 18225119 | Mouristio R. A. K. L. Praing | 3,33 | 3,42 | 4/4 |
+| 18225119 | Mouristio R. A. K. L. Praing | 3,33 | 3,75 | 4/4 |
 | 18225123 | Leroy Keane Muhammad Del Oro A | BT | BT | 0/4 |
 | 18225121 | Farrel Garuda Haryono | BT | 2,92 | 4/4 |
 | 18225111 | Putu Nasya Adfarizka Winarta | 3,17 | 2,94 | 3/4 |
@@ -522,21 +522,21 @@ Makalah pra-UTS: [Sumber makalah](<https://github.com/ouksigen/kipp-students/blo
 |---|---|---|---|---|---|---|---|
 | uts-1 | 2 | 2 | 2 | 3 | 2 | 2 | 2,17 |
 | uts-2a | 3 | 3 | 3 | 3 | 2 | 2 | 2,67 |
-| uts-2b | 3 | 3 | 3 | 3 | 2 | 2 | 2,67 |
-| uts-3a | 3 | 3 | 3 | 2 | 3 | 2 | 2,67 |
-| uts-3b | 3 | 2 | 3 | 2 | 3 | 2 | 2,50 |
+| uts-2b | 3 | 4 | 3 | 3 | 2 | 3 | 3 |
+| uts-3a | 3 | 3 | 3 | 2 | 3 | 3 | 2,83 |
+| uts-3b | 3 | 4 | 3 | 2 | 2 | 3 | 2,83 |
 
 Makalah pra-UTS: [Sumber makalah](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UTS/paper.qmd>); nilai resmi: 100.
 
-**uts-1 — 54,17/100.** [Bukti](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UTS/hasil_1.qmd>). Dapat dinilai. U002 niat mendengar dan U003 menenangkan diri, tetapi tanpa respons diri/ukuran operasional. U004 pelajaran umum; belum menunjukkan koreksi self-talk pada hambatan spesifik.
+**uts-1 — 54,17/100.** [Bukti](<https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UTS/hasil_1.qmd>). Diadopsi dosen — 17 Desember 2026. Adopsi pemeriksaan ulang Cecilia. U001–U004: tujuan, validasi dan strategi masih umum; ujaran peduli. Replay terukur secara eksplisit belum dilaksanakan. Skor dipertahankan. Bukti tambahan replay bukan demonstrasi baru.
 
-**uts-2a — 66,67/100.** [Bukti](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UTS/hasil_2a.qmd>). Dapat dinilai. U002 menghargai kontribusi Elsa dan usul redistribusi; U004 bantuan format masih tanpa PIC/tenggat rinci; U005 menyatakan tujuan maksimal melebihi bukti kesepakatan.
+**uts-2a — 66,67/100.** [Bukti](<https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UTS/hasil_2a.qmd>). Diadopsi dosen — 17 Desember 2026. Adopsi pemeriksaan ulang Cecilia. U002/U004: apresiasi, redistribusi dan bantuan format sesuai; belum pemeriksaan hasil langkah teknis. U005 refleksi umum. Skor dipertahankan. Bukti tambahan replay bukan demonstrasi baru.
 
-**uts-2b — 66,67/100.** [Bukti](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UTS/hasil_2b.qmd>). Dapat dinilai. U002 memetakan bobot kerja; U004 uji ulang hanya tawaran bertanya/bantuan umum tanpa prosedur baru; U005 menyatakan maksimal tanpa bukti penyelesaian.
+**uts-2b — 75/100.** [Bukti](<https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UTS/hasil_2b.qmd>). Diadopsi dosen — 17 Desember 2026. Adopsi pemeriksaan ulang Cecilia. U001/AI001/U003: koreksi dugaan kendala pribadi menjadi kebutuhan struktur (D2=4). U003/U005 episode, koreksi dan pendampingan H-24 (D6=3). U004 belum prosedur teknis atau pemeriksaan hasil (D5=2). Bukti tambahan replay bukan demonstrasi baru.
 
-**uts-3a — 66,67/100.** [Bukti](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UTS/hasil_3a.qmd>). Dapat dinilai. U001 bertanya alur; U004 membatasi FAQ dan eskalasi manusia tetapi belum menyepakati ukuran pilot secara rinci; U005 menyebut sempurna walau belum terlaksana.
+**uts-3a — 70,83/100.** [Bukti](<https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UTS/hasil_3a.qmd>). Diadopsi dosen — 17 Desember 2026. Adopsi pemeriksaan ulang Cecilia. U004: notifikasi, alih tangan dan pelatihan menanggapi kecemasan (D5=3). U005 menghubungkan episode, kekurangan penjelasan umum dan kurikulum pelatihan (D6=3). Klaim familiar/sempurna tetap membatasi D4=2. Bukti tambahan replay bukan demonstrasi baru.
 
-**uts-3b — 62,50/100.** [Bukti](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UTS/hasil_3b.qmd>). Dapat dinilai. Hanya bagian Cecilia sebelum konflik merge digunakan. U002 klaim 80% waktu dan eliminasi risiko tanpa baseline; U004 menjamin aman tanpa data ganda. Transkrip Ali Baba setelah konflik tidak dinilai sebagai Cecilia.
+**uts-3b — 70,83/100.** [Bukti](<https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UTS/hasil_3b.qmd>). Diadopsi dosen — 17 Desember 2026. Adopsi pemeriksaan ulang Cecilia. U001/U003 merevisi dugaan tidak mampu teknologi menjadi kebutuhan proteksi operasi (D2=4). U005 episode dan demo dua bagian mendukung D6=3. U002 klaim 80% tanpa baseline, U004 jaminan tanpa data ganda belum didukung. Fallback saat server down/rekonsiliasi belum memadai (D4=2,D5=2). Replay koreksi belum dilaksanakan. Bukti tambahan replay bukan demonstrasi baru.
 
 ### 18225051 — Jevon Cleverivello Aritonang {#uts-18225051}
 
@@ -916,7 +916,7 @@ Makalah pra-UTS: [Sumber makalah](<https://github.com/vescentongit/kipp-students
 
 | Sesi | D1 | D2 | D3 | D4 | D5 | D6 | Skor /4 |
 |---|---|---|---|---|---|---|---|
-| uts-1 | 3 | 2 | 3 | 3 | 2 | 2 | 2,50 |
+| uts-1 | 4 | 4 | 4 | 3 | 4 | 4 | 3,83 |
 | uts-2a | 3 | 2 | 3 | 3 | 3 | 2 | 2,67 |
 | uts-2b | 2 | 2 | 3 | 3 | 2 | 2 | 2,33 |
 | uts-3a | 3 | 2 | 3 | 2 | 2 | 2 | 2,33 |
@@ -924,7 +924,7 @@ Makalah pra-UTS: [Sumber makalah](<https://github.com/vescentongit/kipp-students
 
 Makalah pra-UTS: [Sumber makalah](<https://github.com/AgastyaTristan/kipp-students/blob/942f29f182f7920b6416c2fbedef5e84335a3f00/portfolio/UTS/paper.qmd>); nilai resmi: 100.
 
-**uts-1 — 62,50/100.** [Bukti](<https://github.com/AgastyaTristan/kipp-students/blob/942f29f182f7920b6416c2fbedef5e84335a3f00/portfolio/UTS/hasil_1.qmd>). Dapat dinilai. U005 belajar/praktik harian dan U006 self-talk memberi semangat; U013–15 durasi berubah tanpa pemeriksaan respons yang rinci. Log Kaggle U012 adalah hasil teknis, bukan bukti langsung efektivitas dialog diri; U016 klaim skill luas.
+**uts-1 — 95,83/100.** [Bukti](<https://github.com/AgastyaTristan/kipp-students/blob/3455532a7736857e7df4043c2763d4482cf7f8ce/portfolio/UTS/hasil_1.qmd>). Penilaian ulang diadopsi dosen — 17 Desember 2026. Adopsi dosen 17 Desember 2026 atas pemeriksaan ulang UTS Agastya. Sesi tambahan C2 tanggal13 Desember (UT01–UT08) diterima sebagai peragaan simulasi: tujuan dan batas tidur, koreksi asumsi dari episode SQL, revisi pesan saat lelah, uji ulang logic bug15menit dan refleksi transfer/batas. Skor D1–D6=4,4,4,3,4,4; total23/24=95,8333333333/100. D4 tetap3 karena eksekusi awal masih normatif/berklaim luas. Tidak menganggap simulasi sebagai hasil belajar dunia nyata. Catatan penilaian sebelumnya (historis): U005 belajar/praktik harian dan U006 self-talk memberi semangat; U013–15 durasi berubah tanpa pemeriksaan respons yang rinci. Log Kaggle U012 adalah hasil teknis, bukan bukti langsung efektivitas dialog diri; U016 klaim skill luas.
 
 **uts-2a — 66,67/100.** [Bukti](<https://github.com/AgastyaTristan/kipp-students/blob/942f29f182f7920b6416c2fbedef5e84335a3f00/portfolio/UTS/hasil_2a.qmd>). Dapat dinilai. U002 menganggap pembagian sudah tepat sebelum menggali; U003–05 mengambil laporan dan rekan query dengan satu hari; U007–08 memeriksa error sambil meminta detail. Refleksi belum membahas koreksi dugaan secara kuat.
 
@@ -1290,7 +1290,7 @@ Makalah pra-UTS: [Sumber makalah](<https://github.com/tristanaw1/kipp-students/b
 
 | Sesi | D1 | D2 | D3 | D4 | D5 | D6 | Skor /4 |
 |---|---|---|---|---|---|---|---|
-| uts-1 | 3 | 3 | 2 | 2 | 3 | 4 | 2,83 |
+| uts-1 | 4 | 4 | 3 | 3 | 3 | 4 | 3,50 |
 | uts-2a | 3 | 3 | 3 | 3 | 2 | 3 | 2,83 |
 | uts-2b | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
 | uts-3a | 4 | 3 | 4 | 3 | 4 | 3 | 3,50 |
@@ -1298,7 +1298,7 @@ Makalah pra-UTS: [Sumber makalah](<https://github.com/tristanaw1/kipp-students/b
 
 Makalah pra-UTS: [Sumber makalah](<https://github.com/sabsibb/kipp-students/blob/3fa57c5314f11116517160a688ccbce7bd56772c/portfolio/UTS/paper.qmd>); nilai resmi: 100.
 
-**uts-1 — 70,83/100.** [Bukti](<https://github.com/sabsibb/kipp-students/blob/a94ed3c1281c5623c04d531f53944b5b8843b880/portfolio/UTS/hasil_1_18225073.qmd>). Penilaian ulang AI diadopsi dosen — 2026-12-16. Tujuan dan konteks=3: Bagian B dan refleksi menghubungkan kesulitan menerima perubahan dengan tugas kelompok dan perubahan peran MC H-1; kebutuhan, kendala dan indikator evaluasi dinyatakan layak. Belum bukti pengelolaan konflik tujuan yang terukur dalam dialog. Persepsi dan validasi=3: U001 mengidentifikasi emosi dan kebiasaan; klarifikasi retrospektif MC membedakan panik dari keputusan menerima/berlatih dan memuat umpan balik panitia yang dilaporkan. Tidak menjadikan ESFJ sebagai bukti kemampuan. Pemilihan dan urutan repertoar=2: U002–U003 masih berupa tenang, memahami alasan dan menyusun prioritas secara umum. Pendalaman Dimas dan urutan self-talk yang lebih rinci secara eksplisit berlabel draf setelah sesi; tidak dihitung sebagai repertoar yang telah diperagakan. Eksekusi jelas, peduli dan konsisten=2: Pesan diri aktual pada U002–U003 tetap singkat dan umum; tidak ada respons internal lanjutan atau langkah komunikasi spesifik ketika emosi berubah. Draf self-talk baru bukan kutipan pengalaman MC, sehingga D4 tetap 2. Evaluasi dan adaptasi=3: Uji ulang asli belum menunjukkan pemeriksaan hasil. Namun klarifikasi pengalaman MC melaporkan perubahan dari panik/ingin menolak menjadi menerima dan latihan, hasil acara serta umpan balik panitia. Ini laporan retrospektif yang cukup untuk 3, bukan observasi independen. Refleksi dan lesson learned=4: Refleksi membandingkan respons perubahan rencana dengan pengalaman MC, menyebut tindakan yang dapat dipastikan, membedakan draf/kejadian asli, dan membatasi generalisasi satu peristiwa. Skor 4 diberikan pada kualitas refleksi transfer dan batas, bukan jumlah 700 tamu atau kemampuan lisan. Batas: Penilaian memakai transkrip dan artefak tertulis; intonasi/nonverbal tidak dinilai. Respons tokoh AI dan hasil skenario tidak dianggap sebagai tindakan nyata di luar sesi. Skor AI dalam laporan bukan skor yang otomatis diadopsi. Refleksi tertulis bagian D dinilai, dengan draf latihan dibedakan dari performa percakapan. Kelima berkas UTS berubah. UTS1 memisahkan pendalaman Dimas/draf self-talk dari transkrip asli; keduanya tidak dihitung sebagai percakapan aktual. Pengalaman MC dan umpan balik panitia adalah laporan diri retrospektif, bukan observasi penilai. Paper, slide dan empat halaman portfolio UAS tidak berubah dibanding commit CSV; sumber diperiksa kembali. Artefak proyek yang dinilai ditelusuri pada PR #8 untuk K-P01 atau PR #31/#75 untuk S-P01. Hasil UAS gabungan tetap pada aspek tertulis: 50% TAIDA paper/slide dan 50% proyek, tanpa menambah skor learning path individual karena keanggotaan tim. Makalah pra-UTS dan nilai administratif UTS tidak ditetapkan pada pemeriksaan demonstrasi ini. Nilai CPMK1/3 memakai spreadsheet terkini, bukan penilaian ulang tugas mingguan. Kompensasi hanya dalam CPMK yang sama. Nilai tinggi pada sebagian konteks tidak menunjukkan penguasaan keluarga/komunitas/khalayak umum yang belum diukur. Blob: a051c50c559de172bd8ec0dc66b73d8b5850e198
+**uts-1 — 87,50/100.** [Bukti](<https://github.com/sabsibb/kipp-students/blob/ecf7550e6c06d66b5e3507cc0a64206d7c12350b/portfolio/UTS/hasil_1_18225073.qmd>). Penetapan dosen — 17 Desember 2026. Penetapan dosen 17 Desember 2026: skor enam kriteria UTS-1 Sabrina sesuai urutan D1–D6 adalah 4,4,3,3,3,4; total21/24=87,50/100. Menggantikan penilaian AI sebelumnya 3,3,2,2,3,4 (17/24). Ini keputusan penilai atas kriteria, bukan klaim pelaksanaan baru atau perubahan rumus. Catatan penilaian AI sebelumnya (historis): Tujuan dan konteks=3: Bagian B dan refleksi menghubungkan kesulitan menerima perubahan dengan tugas kelompok dan perubahan peran MC H-1; kebutuhan, kendala dan indikator evaluasi dinyatakan layak. Belum bukti pengelolaan konflik tujuan yang terukur dalam dialog. Persepsi dan validasi=3: U001 mengidentifikasi emosi dan kebiasaan; klarifikasi retrospektif MC membedakan panik dari keputusan menerima/berlatih dan memuat umpan balik panitia yang dilaporkan. Tidak menjadikan ESFJ sebagai bukti kemampuan. Pemilihan dan urutan repertoar=2: U002–U003 masih berupa tenang, memahami alasan dan menyusun prioritas secara umum. Pendalaman Dimas dan urutan self-talk yang lebih rinci secara eksplisit berlabel draf setelah sesi; tidak dihitung sebagai repertoar yang telah diperagakan. Eksekusi jelas, peduli dan konsisten=2: Pesan diri aktual pada U002–U003 tetap singkat dan umum; tidak ada respons internal lanjutan atau langkah komunikasi spesifik ketika emosi berubah. Draf self-talk baru bukan kutipan pengalaman MC, sehingga D4 tetap 2. Evaluasi dan adaptasi=3: Uji ulang asli belum menunjukkan pemeriksaan hasil. Namun klarifikasi pengalaman MC melaporkan perubahan dari panik/ingin menolak menjadi menerima dan latihan, hasil acara serta umpan balik panitia. Ini laporan retrospektif yang cukup untuk 3, bukan observasi independen. Refleksi dan lesson learned=4: Refleksi membandingkan respons perubahan rencana dengan pengalaman MC, menyebut tindakan yang dapat dipastikan, membedakan draf/kejadian asli, dan membatasi generalisasi satu peristiwa. Skor 4 diberikan pada kualitas refleksi transfer dan batas, bukan jumlah 700 tamu atau kemampuan lisan. Batas: Penilaian memakai transkrip dan artefak tertulis; intonasi/nonverbal tidak dinilai. Respons tokoh AI dan hasil skenario tidak dianggap sebagai tindakan nyata di luar sesi. Skor AI dalam laporan bukan skor yang otomatis diadopsi. Refleksi tertulis bagian D dinilai, dengan draf latihan dibedakan dari performa percakapan. Kelima berkas UTS berubah. UTS1 memisahkan pendalaman Dimas/draf self-talk dari transkrip asli; keduanya tidak dihitung sebagai percakapan aktual. Pengalaman MC dan umpan balik panitia adalah laporan diri retrospektif, bukan observasi penilai. Paper, slide dan empat halaman portfolio UAS tidak berubah dibanding commit CSV; sumber diperiksa kembali. Artefak proyek yang dinilai ditelusuri pada PR #8 untuk K-P01 atau PR #31/#75 untuk S-P01. Hasil UAS gabungan tetap pada aspek tertulis: 50% TAIDA paper/slide dan 50% proyek, tanpa menambah skor learning path individual karena keanggotaan tim. Makalah pra-UTS dan nilai administratif UTS tidak ditetapkan pada pemeriksaan demonstrasi ini. Nilai CPMK1/3 memakai spreadsheet terkini, bukan penilaian ulang tugas mingguan. Kompensasi hanya dalam CPMK yang sama. Nilai tinggi pada sebagian konteks tidak menunjukkan penguasaan keluarga/komunitas/khalayak umum yang belum diukur. Blob: a051c50c559de172bd8ec0dc66b73d8b5850e198
 
 **uts-2a — 70,83/100.** [Bukti](<https://github.com/sabsibb/kipp-students/blob/a94ed3c1281c5623c04d531f53944b5b8843b880/portfolio/UTS/hasil_2a_18225073.qmd>). Penilaian ulang AI diadopsi dosen — 2026-12-16. Tujuan dan konteks=3: U001–U004 menjaga relasi dan kebutuhan tugas mendekati tenggat; pembagian bantuan persiapan data dan waktu siang cukup jelas. Rincian review dan tenggat banyak datang dari Dimas; 3. Persepsi dan validasi=3: U002 bertanya tentang ketidakadilan dan U003 mengakui pembagian berat setelah memeriksa. U004 menerima kebutuhan kerja mandiri/pembersihan data dari respons Dimas, tanpa menilai label kepribadian; 3. Pemilihan dan urutan repertoar=3: U003 mengusulkan bantuan banyak anggota, lalu U004 menyesuaikan ke persiapan data ketika Dimas menolak analisis bersama. Urutan relevan, tetapi bentuk solusi utama diprakarsai Dimas dan belum dirinci lebih lanjut; 3. Eksekusi jelas, peduli dan konsisten=3: Bahasa hangat, meminta penjelasan, mengakui peran kelompok dan menyatakan kapasitas membantu. Ejaan informal tidak dipenalti karena pesannya dapat dipahami; 3. Evaluasi dan adaptasi=2: AI005 mengonfirmasi sebagian data sudah rapi lalu meminta koreksi format dan sel kosong. U005 hanya berkomitmen segera mengerjakan; tidak menjelaskan penanganan sel kosong/hasil koreksi atau memeriksa ulang kesiapan, sehingga 2. Refleksi dan lesson learned=3: Bagian D merangkum episode, koreksi dugaan dan batas bantuan tanpa mengambil alih analisis. Refleksi tertulis tetap dinilai meskipun dinyatakan sintesis, bukan kutipan giliran refleksi akhir; belum transfer teruji pada situasi lain. Batas: Penilaian memakai transkrip dan artefak tertulis; intonasi/nonverbal tidak dinilai. Respons tokoh AI dan hasil skenario tidak dianggap sebagai tindakan nyata di luar sesi. Skor AI dalam laporan bukan skor yang otomatis diadopsi. Refleksi tertulis bagian D dinilai, dengan draf latihan dibedakan dari performa percakapan. Kelima berkas UTS berubah. UTS1 memisahkan pendalaman Dimas/draf self-talk dari transkrip asli; keduanya tidak dihitung sebagai percakapan aktual. Pengalaman MC dan umpan balik panitia adalah laporan diri retrospektif, bukan observasi penilai. Paper, slide dan empat halaman portfolio UAS tidak berubah dibanding commit CSV; sumber diperiksa kembali. Artefak proyek yang dinilai ditelusuri pada PR #8 untuk K-P01 atau PR #31/#75 untuk S-P01. Hasil UAS gabungan tetap pada aspek tertulis: 50% TAIDA paper/slide dan 50% proyek, tanpa menambah skor learning path individual karena keanggotaan tim. Makalah pra-UTS dan nilai administratif UTS tidak ditetapkan pada pemeriksaan demonstrasi ini. Nilai CPMK1/3 memakai spreadsheet terkini, bukan penilaian ulang tugas mingguan. Kompensasi hanya dalam CPMK yang sama. Nilai tinggi pada sebagian konteks tidak menunjukkan penguasaan keluarga/komunitas/khalayak umum yang belum diukur. Blob: d1ab7cbfafc73eec067023b8ae150b29a1011992
 
@@ -1448,7 +1448,7 @@ Makalah pra-UTS: [Sumber makalah](<https://github.com/Muhrafifad/kipp-students/b
 | uts-2a | 4 | 4 | 4 | 4 | 4 | 3 | 3,83 |
 | uts-2b | 4 | 4 | 4 | 4 | 4 | 3 | 3,83 |
 | uts-3a | 4 | 4 | 4 | 3 | 4 | 3 | 3,67 |
-| uts-3b | 3 | 2 | 3 | 2 | 2 | 2 | 2,33 |
+| uts-3b | 4 | 4 | 4 | 4 | 3 | 3 | 3,67 |
 
 Makalah pra-UTS: [Sumber makalah](<https://github.com/csd-hub/kipp-students/blob/f426e11e65d449bf1f09c29d67645951e1f13868/portfolio/UTS/paper.qmd>); nilai resmi: 100.
 
@@ -1460,7 +1460,7 @@ Makalah pra-UTS: [Sumber makalah](<https://github.com/csd-hub/kipp-students/blob
 
 **uts-3a — 91,67/100.** [Bukti](<https://github.com/csd-hub/kipp-students/blob/762ebfcea9eaca026908700bd81a3734cbc7b865/portfolio/UTS/hasil_3a.qmd>). Diadopsi dosen — 17 Desember 2026. Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Revisi mengganti narasi retest dengan ujaran U017–U019. Menangani formulir macet, duplikasi dan penanda terlewat, lalu memeriksa kejelasan prosedur. Kekaburan awal beban/pelatihan dan batas solusi membatasi konsistensi; refleksi spesifik belum lintas konteks.
 
-**uts-3b — 58,33/100.** [Bukti](<https://github.com/csd-hub/kipp-students/blob/933e8dd94b9730eb21e9140158f90a9a48c29bee/portfolio/UTS/hasil_3b.qmd>). Penilaian ulang AI diadopsi dosen — 2026-12-16. Tujuan dan konteks=3: U002 memberi tujuan discovery dan pilot; lingkup satu saluran serta satu minggu ada, tetapi ukuran keberhasilan/biaya belum operasional. Nilai lama 3 dipertahankan. Persepsi dan validasi=2: U003–U004 belum menggali alur, volume atau kesiapan staf sebelum solusi, sehingga dugaan penting tidak diperiksa. Nilai lama 2 dipertahankan. Pemilihan dan urutan repertoar=3: U005–U006 menawarkan balasan FAQ, rekap dan pilot WhatsApp tanpa dashboard baru; sebagian sesuai kesiapan, belum pilihan alternatif yang diperiksa mendalam. Nilai lama 3. Eksekusi jelas, peduli dan konsisten=2: U005 menyebut otomatis 70–80% dan tidak ada pesanan terlewat; U006 menyebut tanpa risiko. Klaim hasil tidak didukung pengukuran atau batas; 2. Evaluasi dan adaptasi=2: U008 merespons staf berkurang dengan menambah otomatisasi konfirmasi tanpa menilai kapasitas, kesalahan atau kebutuhan menghentikan pilot. Persetujuan Elsa tidak membuktikan mitigasi tepat; 2. Refleksi dan lesson learned=2: U010 hanya memberi refleksi singkat umum tentang lebih tenang dan komunikasi. Ringkasan bagian D tidak cukup mengoreksi klaim teknis yang berlebihan; 2. Batas: Penilaian memakai transkrip dan artefak tertulis; intonasi/nonverbal tidak dinilai. Respons tokoh AI dan hasil skenario tidak dianggap sebagai tindakan nyata di luar sesi. Skor AI dalam laporan bukan skor yang otomatis diadopsi. Refleksi tertulis bagian D dinilai, dengan draf latihan dibedakan dari performa percakapan. UTS1/2a/2b berubah; UTS3a dan 3b tidak berubah pada perbandingan commit. UTS3a tetap BT karena bukti adaptasi langsung yang dibutuhkan belum tersedia sebagai kutipan mahasiswa. Tahun 2025 di transkrip UTS1 dicatat sebagai salah ketik menurut penjelasan dokumen, tidak disunting diam-diam. Paper, slide dan empat halaman portfolio UAS tidak berubah dibanding commit CSV; sumber diperiksa kembali. Artefak proyek yang dinilai ditelusuri pada PR #8 untuk K-P01 atau PR #31/#75 untuk S-P01. Hasil UAS gabungan tetap pada aspek tertulis: 50% TAIDA paper/slide dan 50% proyek, tanpa menambah skor learning path individual karena keanggotaan tim. Makalah pra-UTS dan nilai administratif UTS tidak ditetapkan pada pemeriksaan demonstrasi ini. Nilai CPMK1/3 memakai spreadsheet terkini, bukan penilaian ulang tugas mingguan. Kompensasi hanya dalam CPMK yang sama. Nilai tinggi pada sebagian konteks tidak menunjukkan penguasaan keluarga/komunitas/khalayak umum yang belum diukur. Blob: 3c47ae9236431f97c1c5e6622f3fbfac9b0f847e
+**uts-3b — 91,67/100.** [Bukti](<https://github.com/csd-hub/kipp-students/blob/1f4b91fc8ce68b2a4b3e965823abf0bfa6d918d6/portfolio/UTS/hasil_3b.qmd>). DIADOPSI DOSEN 17 Desember 2026 — pemeriksaan ulang. D1=4 U005–U013 mengelola hubungan, beban, percobaan dan hak berhenti. D2=4 U003–U006/U014 memvalidasi lalu merevisi dugaan. D3=4 U008–U018 memilih alternatif menurut kendala baru. D4=4 U008–U018 konsisten peduli, menjaga wewenang dan tidak memaksa. D5=3 U018 belum menetapkan batas waktu aktual saat Elsa tidak tersedia, meski ditanya AI017. D6=3 U019 refleksi spesifik tanpa transfer lintas konteks yang dibuktikan. Simulasi U001–U020 dinilai analitik 22/24, bukan menyalin skor AI.
 
 ### 18225123 — Leroy Keane Muhammad Del Oro A {#uts-18225123}
 

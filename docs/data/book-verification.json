@@ -1,7 +1,7 @@
 {
   "passed": true,
   "html_pages": 19,
-  "local_links_checked": 1228,
+  "local_links_checked": 1231,
   "broken_local_links": 0,
   "student_appendix_coverage": {
     "a-peserta": 63,
@@ -20,11 +20,10 @@
     "nilai_akhir_lengkap": 56,
     "BT_nilai_akhir": 7,
     "huruf": {
-      "AB": 19,
-      "A": 32,
+      "AB": 17,
+      "A": 35,
       "B": 4,
-      "BT": 7,
-      "C": 1
+      "BT": 7
     },
     "CPMK_numerik": [
       59,
@@ -52,9 +51,9 @@
     "UAS_aspek_terukur": 57
   },
   "pdf": {
-    "pages": 227,
+    "pages": 231,
     "all_63_NIM_present": true,
-    "bytes": 931701,
+    "bytes": 951179,
     "horizontal_page_overflows": 0
   }
 }

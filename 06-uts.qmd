@@ -52,6 +52,8 @@ Jejak per mahasiswa terdapat pada @sec-audit; enam skor, URL versi bukti dan ala
 
 {{< include generated/penetapan-winda-uts1.qmd >}}
 
+{{< include generated/keputusan-lanjutan-20261217.qmd >}}
+
 ## Nilai administratif UTS
 
 ### Pemeriksaan ulang Tio (18225057), 12 Desember 2026

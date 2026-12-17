@@ -2,13 +2,13 @@
   "manifest": {
     "snapshot_date": "2026-12-17",
     "timezone": "Asia/Jakarta",
-    "status": "Snapshot 17 Desember 2026: nilai mingguan terkini serta hasil pemeriksaan BT UTS/UAS telah diadopsi dosen. Sebanyak 28 sesi UTS dan 6 komponen UAS kini numerik; dua sesi memperoleh skor parsial dan tetap BT. Penetapan makalah UTS 100 dan UTS3b Tirta 90 dipertahankan. Winda (18225069): D1 dan D2 UTS1 ditetapkan 4 oleh dosen; UTS1/CPMK2 87,50 dan nilai akhir 92,01 (A).",
+    "status": "Snapshot 17 Desember 2026: nilai mingguan terkini serta hasil pemeriksaan BT UTS/UAS telah diadopsi dosen. Sebanyak 28 sesi UTS dan 6 komponen UAS kini numerik; dua sesi memperoleh skor parsial dan tetap BT. Penetapan makalah UTS 100 dan UTS3b Tirta 90 dipertahankan. Winda (18225069): D1 dan D2 UTS1 ditetapkan 4 oleh dosen; UTS1/CPMK2 87,50 dan nilai akhir 92,01 (A). Keputusan 17 Desember untuk Cecilia, Sabrina, Agastya, proyek UAS Orkhan dan UTS3b Mouristio sudah diterapkan. Rekap mingguan terbaru digunakan; usulan UTS/UAS Virdhi yang belum diadopsi tidak diterapkan.",
     "workbook": "rekap-nilai-akhir-kipp.xlsx",
     "source_files": [
       {
         "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
-        "sha256": "ff5eeca2680733b618ce44c55eabe8643d186a27c495976a03bc4bc582ba5d61",
-        "bytes": 214711
+        "sha256": "db69d93c52ed7d1e27d6f95f8c080cf60ca3bd5abc75701449276565366a808b",
+        "bytes": 215499
       },
       {
         "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
@@ -32,8 +32,8 @@
       },
       {
         "path": "assessments/bahan/nilai-sementara.md",
-        "sha256": "4695f7304f22ca4ffc1083755424cdba43f9189ddca18225d72050d24f89e412",
-        "bytes": 7804
+        "sha256": "1174dd9a0c49016d6d4064c861007a08126c56824970c2dd06d5d525f07d888a",
+        "bytes": 7790
       },
       {
         "path": "assessment-uts/recheck-cpmk2/decisions.json",
@@ -226,6 +226,26 @@
         "bytes": 227713
       },
       {
+        "path": "assessment-uts/recheck-18225049-20261217/decision.json",
+        "sha256": "c4dbf6ad57df763b5e4cf92b5f2d28d7e665cb01907493b45bff74cea5933de3",
+        "bytes": 3683
+      },
+      {
+        "path": "assessment-uts/override-sabrina-uts1-20261217/decision.json",
+        "sha256": "05d95259c03de5f2cb7bb116d5aac9ce1a528e6e5e7ebb1ac502790aa3fc47b4",
+        "bytes": 1270
+      },
+      {
+        "path": "assessment-uts/adopt-18225093-20261217/decision.json",
+        "sha256": "363f6b94f142fb1cb99dc8f55bdfe280fc58be8734a6bc5d87f5c59481eed735",
+        "bytes": 1728
+      },
+      {
+        "path": "assessment-uts/adopt-three-20261217/decision.json",
+        "sha256": "9e0ed8be56c257e9f9a713c0624b76be69a86b5ac1581e05f1d9340a92e4e25d",
+        "bytes": 4971
+      },
+      {
         "path": "assessment-uts/override-winda-uts1-20261217/decision.json",
         "sha256": "96bfcdf61154eb3d74f2f82ce1c8c162030e148303e26cf0aad2af951c6d56d7",
         "bytes": 1003
@@ -276,14 +296,14 @@
         "bytes": 188077
       },
       {
-        "path": "assessment-portal/refresh-weekly-20261217-0634/input.json",
-        "sha256": "6634bce27d174e4d4013eb21fed7f0287a2281cb041b60ff7021ab2eabf85460",
-        "bytes": 21421
+        "path": "assessment-portal/refresh-weekly-20261217-1728/input.json",
+        "sha256": "d252401afaa09dbe8ab34077209f72c60a696e703ff6b064abe55ddec3107767",
+        "bytes": 23349
       },
       {
-        "path": "assessment-portal/refresh-weekly-20261217-0634/verification.json",
-        "sha256": "318ff5b8d6ecd7139163f2260928dd17911f05bc9bb9c690cfb2b10943cdabe5",
-        "bytes": 488
+        "path": "assessment-portal/refresh-weekly-20261217-1728/verification.json",
+        "sha256": "4e822de64e38c11aa85950860075626d493eba3962dccc21322b9d453318bc31",
+        "bytes": 639
       },
       {
         "path": "assessment-uts/recheck-18225003-20261214/18225003.json",
@@ -441,11 +461,10 @@
       "nilai_akhir_lengkap": 56,
       "BT_nilai_akhir": 7,
       "huruf": {
-        "AB": 19,
-        "A": 32,
+        "AB": 17,
+        "A": 35,
         "B": 4,
-        "BT": 7,
-        "C": 1
+        "BT": 7
       },
       "CPMK_numerik": [
         59,
@@ -512,6 +531,24 @@
           3
         ],
         "reason": "Penetapan dosen 17 Desember 2026: D1 tujuan/konteks dan D2 persepsi/validasi masing-masing 4 sesuai penilaian dosen; D3–D6 dipertahankan. Menggantikan skor UTS-1 sebelumnya 19/24 menjadi 21/24 (87,50/100). Penetapan ini adalah keputusan penilai, bukan klaim adanya bukti baru."
+      }
+    ],
+    "recent_adoptions": [
+      {
+        "path": "assessment-uts\\recheck-18225049-20261217\\decision.json",
+        "sha256": "c4dbf6ad57df763b5e4cf92b5f2d28d7e665cb01907493b45bff74cea5933de3"
+      },
+      {
+        "path": "assessment-uts\\override-sabrina-uts1-20261217\\decision.json",
+        "sha256": "05d95259c03de5f2cb7bb116d5aac9ce1a528e6e5e7ebb1ac502790aa3fc47b4"
+      },
+      {
+        "path": "assessment-uts\\adopt-18225093-20261217\\decision.json",
+        "sha256": "363f6b94f142fb1cb99dc8f55bdfe280fc58be8734a6bc5d87f5c59481eed735"
+      },
+      {
+        "path": "assessment-uts\\adopt-three-20261217\\decision.json",
+        "sha256": "9e0ed8be56c257e9f9a713c0624b76be69a86b5ac1581e05f1d9340a92e4e25d"
       }
     ]
   },
@@ -5770,9 +5807,9 @@
       },
       "uts": {
         "score2": 2.1666666666666665,
-        "score4": 2.625,
+        "score4": 2.8333333333333335,
         "count4": 4,
-        "admin100": 67,
+        "admin100": 70.75,
         "makalah_url": "https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UTS/paper.qmd",
         "makalah100": 100,
         "sessions": [
@@ -5789,16 +5826,15 @@
             "sum24": 13,
             "score": 2.1666666666666665,
             "nilai100": 54.166666666666664,
-            "status": "Dapat dinilai",
-            "url": "https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UTS/hasil_1.qmd",
-            "note": "U002 niat mendengar dan U003 menenangkan diri, tetapi tanpa respons diri/ukuran operasional. U004 pelajaran umum; belum menunjukkan koreksi self-talk pada hambatan spesifik.",
-            "sha256": "d0ca470f43f6265ce016ccfb7ecbd7b0981a8ecff17bdcc6736049e7dec8833b",
-            "locators": [
-              "U002",
-              "U003",
-              "U004"
-            ],
-            "sheet_detail_row": 173
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UTS/hasil_1.qmd",
+            "note": "Adopsi pemeriksaan ulang Cecilia. U001–U004: tujuan, validasi dan strategi masih umum; ujaran peduli. Replay terukur secara eksplisit belum dilaksanakan. Skor dipertahankan. Bukti tambahan replay bukan demonstrasi baru.",
+            "sha256": null,
+            "locators": [],
+            "sheet_detail_row": 173,
+            "blob_sha": null,
+            "decision_basis": "Instruksi pengguna: update spreadsheet setelah usulan UTS/UAS Cecilia",
+            "decision_path": "assessment-uts\\recheck-18225049-20261217\\decision.json"
           },
           {
             "sesi": "uts-2a",
@@ -5813,40 +5849,38 @@
             "sum24": 16,
             "score": 2.6666666666666665,
             "nilai100": 66.66666666666666,
-            "status": "Dapat dinilai",
-            "url": "https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UTS/hasil_2a.qmd",
-            "note": "U002 menghargai kontribusi Elsa dan usul redistribusi; U004 bantuan format masih tanpa PIC/tenggat rinci; U005 menyatakan tujuan maksimal melebihi bukti kesepakatan.",
-            "sha256": "b2d1d35d7944d70b3ec7f848bacbf8c662d83c578e00d3df983c5e9b40723337",
-            "locators": [
-              "U002",
-              "U004",
-              "U005"
-            ],
-            "sheet_detail_row": 174
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UTS/hasil_2a.qmd",
+            "note": "Adopsi pemeriksaan ulang Cecilia. U002/U004: apresiasi, redistribusi dan bantuan format sesuai; belum pemeriksaan hasil langkah teknis. U005 refleksi umum. Skor dipertahankan. Bukti tambahan replay bukan demonstrasi baru.",
+            "sha256": null,
+            "locators": [],
+            "sheet_detail_row": 174,
+            "blob_sha": null,
+            "decision_basis": "Instruksi pengguna: update spreadsheet setelah usulan UTS/UAS Cecilia",
+            "decision_path": "assessment-uts\\recheck-18225049-20261217\\decision.json"
           },
           {
             "sesi": "uts-2b",
             "scores": [
               3,
-              3,
+              4,
               3,
               3,
               2,
-              2
+              3
             ],
-            "sum24": 16,
-            "score": 2.6666666666666665,
-            "nilai100": 66.66666666666666,
-            "status": "Dapat dinilai",
-            "url": "https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UTS/hasil_2b.qmd",
-            "note": "U002 memetakan bobot kerja; U004 uji ulang hanya tawaran bertanya/bantuan umum tanpa prosedur baru; U005 menyatakan maksimal tanpa bukti penyelesaian.",
-            "sha256": "8d3ed2fab3c8ee2a4c54e00e8950d410989bc7f4ff177a21828a44d11c2dccf2",
-            "locators": [
-              "U002",
-              "U004",
-              "U005"
-            ],
-            "sheet_detail_row": 175
+            "sum24": 18,
+            "score": 3,
+            "nilai100": 75,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UTS/hasil_2b.qmd",
+            "note": "Adopsi pemeriksaan ulang Cecilia. U001/AI001/U003: koreksi dugaan kendala pribadi menjadi kebutuhan struktur (D2=4). U003/U005 episode, koreksi dan pendampingan H-24 (D6=3). U004 belum prosedur teknis atau pemeriksaan hasil (D5=2). Bukti tambahan replay bukan demonstrasi baru.",
+            "sha256": null,
+            "locators": [],
+            "sheet_detail_row": 175,
+            "blob_sha": null,
+            "decision_basis": "Instruksi pengguna: update spreadsheet setelah usulan UTS/UAS Cecilia",
+            "decision_path": "assessment-uts\\recheck-18225049-20261217\\decision.json"
           },
           {
             "sesi": "uts-3a",
@@ -5856,108 +5890,112 @@
               3,
               2,
               3,
-              2
+              3
             ],
-            "sum24": 16,
-            "score": 2.6666666666666665,
-            "nilai100": 66.66666666666666,
-            "status": "Dapat dinilai",
-            "url": "https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UTS/hasil_3a.qmd",
-            "note": "U001 bertanya alur; U004 membatasi FAQ dan eskalasi manusia tetapi belum menyepakati ukuran pilot secara rinci; U005 menyebut sempurna walau belum terlaksana.",
-            "sha256": "ecb7a5d24dd4bba24b1d829fafee6d2e293f67942b675856e59d95d871feaa0d",
-            "locators": [
-              "U001",
-              "U004",
-              "U005"
-            ],
-            "sheet_detail_row": 176
+            "sum24": 17,
+            "score": 2.8333333333333335,
+            "nilai100": 70.83333333333334,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UTS/hasil_3a.qmd",
+            "note": "Adopsi pemeriksaan ulang Cecilia. U004: notifikasi, alih tangan dan pelatihan menanggapi kecemasan (D5=3). U005 menghubungkan episode, kekurangan penjelasan umum dan kurikulum pelatihan (D6=3). Klaim familiar/sempurna tetap membatasi D4=2. Bukti tambahan replay bukan demonstrasi baru.",
+            "sha256": null,
+            "locators": [],
+            "sheet_detail_row": 176,
+            "blob_sha": null,
+            "decision_basis": "Instruksi pengguna: update spreadsheet setelah usulan UTS/UAS Cecilia",
+            "decision_path": "assessment-uts\\recheck-18225049-20261217\\decision.json"
           },
           {
             "sesi": "uts-3b",
             "scores": [
               3,
-              2,
+              4,
               3,
               2,
-              3,
-              2
+              2,
+              3
             ],
-            "sum24": 15,
-            "score": 2.5,
-            "nilai100": 62.5,
-            "status": "Dapat dinilai",
-            "url": "https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UTS/hasil_3b.qmd",
-            "note": "Hanya bagian Cecilia sebelum konflik merge digunakan. U002 klaim 80% waktu dan eliminasi risiko tanpa baseline; U004 menjamin aman tanpa data ganda. Transkrip Ali Baba setelah konflik tidak dinilai sebagai Cecilia.",
-            "sha256": "3a4815ab8888a96f302348e9d5267ac76da0f04dba7cc31cb737f9c7462d2511",
-            "locators": [
-              "U002",
-              "U004"
-            ],
-            "sheet_detail_row": 177
+            "sum24": 17,
+            "score": 2.8333333333333335,
+            "nilai100": 70.83333333333334,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UTS/hasil_3b.qmd",
+            "note": "Adopsi pemeriksaan ulang Cecilia. U001/U003 merevisi dugaan tidak mampu teknologi menjadi kebutuhan proteksi operasi (D2=4). U005 episode dan demo dua bagian mendukung D6=3. U002 klaim 80% tanpa baseline, U004 jaminan tanpa data ganda belum didukung. Fallback saat server down/rekonsiliasi belum memadai (D4=2,D5=2). Replay koreksi belum dilaksanakan. Bukti tambahan replay bukan demonstrasi baru.",
+            "sha256": null,
+            "locators": [],
+            "sheet_detail_row": 177,
+            "blob_sha": null,
+            "decision_basis": "Instruksi pengguna: update spreadsheet setelah usulan UTS/UAS Cecilia",
+            "decision_path": "assessment-uts\\recheck-18225049-20261217\\decision.json"
           }
         ]
       },
       "uas": {
-        "paper": 3.6,
-        "slide": 3.2,
+        "paper": 3.8,
+        "slide": 3.8,
         "count_taida": 2,
-        "taida": 3.4000000000000004,
+        "taida": 3.8,
         "project_scores": [
           3,
-          2,
+          4,
           3,
           3,
-          2
+          4
         ],
-        "project": 2.625,
+        "project": 3.375,
         "count_aspects": 2,
-        "score": 3.0125,
-        "nilai100": 75.3125,
+        "score": 3.5875,
+        "nilai100": 89.6875,
         "details": [
           {
             "jenis": "paper",
             "scores": [
-              3,
+              4,
               4,
               4,
               3,
               4
             ],
-            "score": 3.6,
-            "nilai100": 90,
-            "url": "https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/Paper.qmd",
-            "note": "Paradoks Bayes90%→15,4%, siklus paralel dan batas belum empiris; pretest/posttest jeda2hari serta umpan balik.",
-            "sha256": "ea6b8bc3738064d736f2cbe4bb888326894563db90fc7cbde6399096f879a141",
-            "sheet_detail_row": 122
+            "score": 3.8,
+            "nilai100": 95,
+            "url": "https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UAS/Paper.qmd",
+            "note": "Adopsi dosen 17 Desember 2026: Target operasional dengan prasyarat/keluaran; Attention Bayes90% vs15,4%; Interest alur tiga artefak; Desire masih mekanisme ilustratif tanpa bukti efektivitas; Action pre-test, alasan/keyakinan, post-test dua hari dan PR.",
+            "sha256": null,
+            "sheet_detail_row": 122,
+            "decision_basis": "Instruksi pengguna: update spreadsheet setelah usulan UTS/UAS Cecilia",
+            "decision_path": "assessment-uts\\recheck-18225049-20261217\\decision.json"
           },
           {
             "jenis": "slide",
             "scores": [
-              3,
+              4,
+              4,
               4,
               3,
-              3,
-              3
+              4
             ],
-            "score": 3.2,
-            "nilai100": 80,
-            "url": "https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/Slide.qmd",
-            "note": "Hook Bayes dan siklus formatif; CTA akses/praktik/evaluasi kurang rinci dibanding paper.",
-            "sha256": "1cbb99974d0143f16fc7b4b32a6bd10796babf560907457f5755eec723626c8b",
-            "sheet_detail_row": 123
+            "score": 3.8,
+            "nilai100": 95,
+            "url": "https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UAS/Slide.qmd",
+            "note": "Adopsi dosen 17 Desember 2026: Target prasyarat dan keluaran; Attention penyebut585; Interest contoh90% ke cek penyebut dan phishing; Desire belum diuji; Action hari1/hari3, skor/6, pola kesalahan dan masukan PR. Catatan pembicara adalah pesan tertulis, bukan bukti lisan.",
+            "sha256": null,
+            "sheet_detail_row": 123,
+            "decision_basis": "Instruksi pengguna: update spreadsheet setelah usulan UTS/UAS Cecilia",
+            "decision_path": "assessment-uts\\recheck-18225049-20261217\\decision.json"
           }
-        ]
+        ],
+        "project_update_note": "PR52 menyebut penulis Maura/@MOorrRRrr. S-L02 menimbang probabilitas terbalik/penyebut dan memperbaiki kunci AI18% menjadi15,4% dengan dua cara verifikasi (P2=4,P5=4). PR46/63 mendukung review tertulis dan tindak lanjut (P3/P4=3). Laporan dua pembaca luar tim belum diverifikasi independen."
       },
       "cpmk": [
         4,
         2.1666666666666665,
         3.5555555555555554,
-        2.81875
+        3.2104166666666667
       ],
       "count_cpmk": 4,
-      "average": 3.1352430555555553,
-      "final100": 78.38107638888889,
-      "letter": "B",
+      "average": 3.233159722222222,
+      "final100": 80.82899305555556,
+      "letter": "AB",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "S-L02: penulis disebut PR52; review S-L01",
@@ -5976,52 +6014,46 @@
           "KOM-46-6",
           "KOM-46-7",
           "KOM-63-1",
-          "KOM-63-3"
+          "KOM-63-3",
+          "ADOPT-18225049-1"
         ],
         "head": "8db444ffd43c7170ebb49c39e58e42c94226f1c0"
       },
       "project_rationales": [
         {
-          "kriteria": "K1 Kesesuaian audiens dan tujuan",
+          "kriteria": "P1",
           "score": 3,
-          "alasan": "Latihan Bayes menargetkan diagnosis miskonsepsi bukan hafalan",
-          "source_ids": "PR-52, PR-46, PR-63, KOM-46-1, KOM-46-3, KOM-46-6, KOM-46-7, KOM-63-1, KOM-63-3",
-          "document_ids": "DOC-18-01, DOC-18-02, DOC-18-03, DOC-18-04, DOC-18-05"
+          "alasan": "PR52 menyebut penulis Maura/@MOorrRRrr. S-L02 menimbang probabilitas terbalik/penyebut dan memperbaiki kunci AI18% menjadi15,4% dengan dua cara verifikasi (P2=4,P5=4). PR46/63 mendukung review tertulis dan tindak lanjut (P3/P4=3). Laporan dua pembaca luar tim belum diverifikasi independen.",
+          "source_ids": "ADOPT-18225049",
+          "document_ids": ""
         },
         {
-          "kriteria": "K2 Makna, struktur dan bukti",
-          "score": 2,
-          "alasan": "Prosedur ada tetapi status uji/validasi masih belum tersedia",
-          "source_ids": "PR-52, PR-46, PR-63, KOM-46-1, KOM-46-3, KOM-46-6, KOM-46-7, KOM-63-1, KOM-63-3",
-          "document_ids": "DOC-18-01, DOC-18-02, DOC-18-03, DOC-18-04, DOC-18-05"
+          "kriteria": "P2",
+          "score": 4,
+          "alasan": "PR52 menyebut penulis Maura/@MOorrRRrr. S-L02 menimbang probabilitas terbalik/penyebut dan memperbaiki kunci AI18% menjadi15,4% dengan dua cara verifikasi (P2=4,P5=4). PR46/63 mendukung review tertulis dan tindak lanjut (P3/P4=3). Laporan dua pembaca luar tim belum diverifikasi independen.",
+          "source_ids": "ADOPT-18225049",
+          "document_ids": ""
         },
         {
-          "kriteria": "K3 Penyampaian lisan/nonverbal",
-          "score": "BT",
-          "alasan": "K3 dikecualikan dari penilaian tertulis sesuai ketetapan dosen. Bobot0%; tidak menjadi syarat kelengkapan dan tidak memengaruhi nilai CPMK4. Skor BT lama dipertahankan sebagai catatan bukti yang diperiksa.",
-          "source_ids": "PR-52, PR-46, PR-63, KOM-46-1, KOM-46-3, KOM-46-6, KOM-46-7, KOM-63-1, KOM-63-3",
-          "document_ids": "DOC-18-01, DOC-18-02, DOC-18-03, DOC-18-04, DOC-18-05"
-        },
-        {
-          "kriteria": "K4 Mendengarkan, dialog dan adaptasi",
+          "kriteria": "P3",
           "score": 3,
-          "alasan": "Masukan troubleshooting di #46 ditindaklanjuti penulis",
-          "source_ids": "PR-52, PR-46, PR-63, KOM-46-1, KOM-46-3, KOM-46-6, KOM-46-7, KOM-63-1, KOM-63-3",
-          "document_ids": "DOC-18-01, DOC-18-02, DOC-18-03, DOC-18-04, DOC-18-05"
+          "alasan": "PR52 menyebut penulis Maura/@MOorrRRrr. S-L02 menimbang probabilitas terbalik/penyebut dan memperbaiki kunci AI18% menjadi15,4% dengan dua cara verifikasi (P2=4,P5=4). PR46/63 mendukung review tertulis dan tindak lanjut (P3/P4=3). Laporan dua pembaca luar tim belum diverifikasi independen.",
+          "source_ids": "ADOPT-18225049",
+          "document_ids": ""
         },
         {
-          "kriteria": "K5 Partisipasi dan tindak lanjut",
+          "kriteria": "P4",
           "score": 3,
-          "alasan": "Meminta sumber LP01 dan isu tutor yang dapat ditindaklanjuti",
-          "source_ids": "PR-52, PR-46, PR-63, KOM-46-1, KOM-46-3, KOM-46-6, KOM-46-7, KOM-63-1, KOM-63-3",
-          "document_ids": "DOC-18-01, DOC-18-02, DOC-18-03, DOC-18-04, DOC-18-05"
+          "alasan": "PR52 menyebut penulis Maura/@MOorrRRrr. S-L02 menimbang probabilitas terbalik/penyebut dan memperbaiki kunci AI18% menjadi15,4% dengan dua cara verifikasi (P2=4,P5=4). PR46/63 mendukung review tertulis dan tindak lanjut (P3/P4=3). Laporan dua pembaca luar tim belum diverifikasi independen.",
+          "source_ids": "ADOPT-18225049",
+          "document_ids": ""
         },
         {
-          "kriteria": "K6 Akuntabilitas komunikasi",
-          "score": 2,
-          "alasan": "Sumber dan verifikasi sebagian, belum ada bukti uji mandiri S-L02",
-          "source_ids": "PR-52, PR-46, PR-63, KOM-46-1, KOM-46-3, KOM-46-6, KOM-46-7, KOM-63-1, KOM-63-3",
-          "document_ids": "DOC-18-01, DOC-18-02, DOC-18-03, DOC-18-04, DOC-18-05"
+          "kriteria": "P5",
+          "score": 4,
+          "alasan": "PR52 menyebut penulis Maura/@MOorrRRrr. S-L02 menimbang probabilitas terbalik/penyebut dan memperbaiki kunci AI18% menjadi15,4% dengan dua cara verifikasi (P2=4,P5=4). PR46/63 mendukung review tertulis dan tindak lanjut (P3/P4=3). Laporan dua pembaca luar tim belum diverifikasi independen.",
+          "source_ids": "ADOPT-18225049",
+          "document_ids": ""
         }
       ]
     },
@@ -10952,12 +10984,12 @@
           "A02": 4,
           "A03": 3,
           "A04": 4,
-          "A05": 3,
+          "A05": 4,
           "A06": 3,
-          "A07": 3,
+          "A07": 4,
           "A09": 4,
           "A10": 3,
-          "A11": 3,
+          "A11": 4,
           "A12": 3,
           "A13": 4,
           "A14": 3,
@@ -11111,15 +11143,15 @@
         "taida": 4,
         "project_scores": [
           3,
+          4,
+          4,
           3,
-          3,
-          3,
-          3
+          4
         ],
-        "project": 3,
+        "project": 3.625,
         "count_aspects": 2,
-        "score": 3.5,
-        "nilai100": 87.5,
+        "score": 3.8125,
+        "nilai100": 95.3125,
         "details": [
           {
             "jenis": "paper",
@@ -11158,18 +11190,18 @@
             "decision_basis": "Pembaruan UAS dosen 2026-12-13"
           }
         ],
-        "project_update_note": "Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim."
+        "project_update_note": "Proyek tertulis terbaru diverifikasi silang dengan dua putaran review PR23; draf learning path belum diuji/diterima."
       },
       "cpmk": [
         3.6666666666666665,
         3.3333333333333335,
-        3.3333333333333335,
-        3.625
+        3.6666666666666665,
+        3.78125
       ],
       "count_cpmk": 4,
-      "average": 3.4895833333333335,
-      "final100": 87.23958333333334,
-      "letter": "AB",
+      "average": 3.6119791666666665,
+      "final100": 90.29947916666666,
+      "letter": "A",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "K-L02: penulis di PR53 dan review K-L01",
@@ -11187,52 +11219,51 @@
           "KOM-23-5",
           "KOM-23-6",
           "KOM-23-7",
-          "KOM-23-8"
+          "KOM-23-8",
+          "ADOPT-18225091-1",
+          "ADOPT-18225091-2",
+          "ADOPT-18225091-3",
+          "ADOPT-18225091-4",
+          "ADOPT-18225091-5",
+          "ADOPT-18225091-6"
         ],
         "head": "22a0c3d5152ca666bc36187a9caf1e6448dc1595"
       },
       "project_rationales": [
         {
-          "kriteria": "K1 Kesesuaian audiens dan tujuan",
+          "kriteria": "P1",
           "score": 3,
-          "alasan": "Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim.",
-          "source_ids": "PR-53, PR-23, KOM-23-1, KOM-23-2, KOM-23-5, KOM-23-6, KOM-23-7, KOM-23-8",
-          "document_ids": "DOC-35-01, DOC-35-02, DOC-35-03, DOC-35-04, DOC-35-05"
+          "alasan": "Kebutuhan pemula dan pembedaan miskonsepsi jelas. Remediasi berbeda pada draf LP belum ditopang respons pengguna tiap jalur; tidak dianggap adaptasi khalayak tingkat4 hanya dari contoh sintetis.",
+          "source_ids": "ADOPT-18225091",
+          "document_ids": ""
         },
         {
-          "kriteria": "K2 Makna, struktur dan bukti",
-          "score": 3,
-          "alasan": "Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim.",
-          "source_ids": "PR-53, PR-23, KOM-23-1, KOM-23-2, KOM-23-5, KOM-23-6, KOM-23-7, KOM-23-8",
-          "document_ids": "DOC-35-01, DOC-35-02, DOC-35-03, DOC-35-04, DOC-35-05"
+          "kriteria": "P2",
+          "score": 4,
+          "alasan": "Membedakan8/10,8/100,8/8 dan pola remediasinya; menghitung ulang empat peserta dan memisahkan efek bentuk/urutanFormA/B, S4, S5 dan skor agregat. Lampiran menunjukkan skor5/6 tidak selalu berarti transfer penuh. Ini penimbangan interpretasi, bukan bonus banyak angka atau hasil skrip.",
+          "source_ids": "ADOPT-18225091",
+          "document_ids": ""
         },
         {
-          "kriteria": "K3 Penyampaian lisan/nonverbal",
-          "score": "BT",
-          "alasan": "K3 dikecualikan dari penilaian tertulis sesuai ketetapan dosen. Bobot0%; tidak menjadi syarat kelengkapan dan tidak memengaruhi nilai CPMK4. Skor BT lama dipertahankan sebagai catatan bukti yang diperiksa.",
-          "source_ids": "PR-53, PR-23, KOM-23-1, KOM-23-2, KOM-23-5, KOM-23-6, KOM-23-7, KOM-23-8",
-          "document_ids": "DOC-35-01, DOC-35-02, DOC-35-03, DOC-35-04, DOC-35-05"
+          "kriteria": "P3",
+          "score": 4,
+          "alasan": "Dua putaran review akun vescentongit pada PR23: meminta kunci lipat/jawaban awal, memeriksa perubahan, lalu menemukan tautan masih menuju template dan meminta bukti/atribusi. Farrel merespons putaran pertama; Rosianna menjelaskan PR23 sudah merged dan meneruskan perubahan ke PR71. Orkhan menelusuri hasil akhirnya. Dialog mengelola hambatan versi dan ketertelusuran, bukan hanya satu komentar.",
+          "source_ids": "ADOPT-18225091",
+          "document_ids": ""
         },
         {
-          "kriteria": "K4 Mendengarkan, dialog dan adaptasi",
+          "kriteria": "P4",
           "score": 3,
-          "alasan": "Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim.",
-          "source_ids": "PR-53, PR-23, KOM-23-1, KOM-23-2, KOM-23-5, KOM-23-6, KOM-23-7, KOM-23-8",
-          "document_ids": "DOC-35-01, DOC-35-02, DOC-35-03, DOC-35-04, DOC-35-05"
+          "alasan": "Review dan usulanLP dapat ditindaklanjuti, tetapi PR77 ditutup tanpa merge dan pengembangan LP lokal belum diuji/diterima pengguna. Belum cukup bukti pengelolaan kepentingan lintas pihak tingkat4 pada alurbaru.",
+          "source_ids": "ADOPT-18225091",
+          "document_ids": ""
         },
         {
-          "kriteria": "K5 Partisipasi dan tindak lanjut",
-          "score": 3,
-          "alasan": "Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim.",
-          "source_ids": "PR-53, PR-23, KOM-23-1, KOM-23-2, KOM-23-5, KOM-23-6, KOM-23-7, KOM-23-8",
-          "document_ids": "DOC-35-01, DOC-35-02, DOC-35-03, DOC-35-04, DOC-35-05"
-        },
-        {
-          "kriteria": "K6 Akuntabilitas komunikasi",
-          "score": 3,
-          "alasan": "Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim.",
-          "source_ids": "PR-53, PR-23, KOM-23-1, KOM-23-2, KOM-23-5, KOM-23-6, KOM-23-7, KOM-23-8",
-          "document_ids": "DOC-35-01, DOC-35-02, DOC-35-03, DOC-35-04, DOC-35-05"
+          "kriteria": "P5",
+          "score": 4,
+          "alasan": "Masalah awal teridentifikasi secara spesifik (kunci terbuka, akses bukti menuju template, atribusi belum lengkap), perbaikan ditelusuri ke versi final dan konsekuensinya bagi pembaca dijelaskan. Refleksi membedakan usul sendiri dari perubahan Farrel/Rosianna, pemeriksaan sintetis dari uji pengguna, serta klaim validasi otomatis dari persoalan yang masih tersisa. Bukan nilai4 dari deklarasiAI atau kerja tim saja.",
+          "source_ids": "ADOPT-18225091",
+          "document_ids": ""
         }
       ]
     },
@@ -11280,37 +11311,35 @@
         "line": 59
       },
       "uts": {
-        "score2": 2.5,
+        "score2": 3.8333333333333335,
         "score4": 2.4583333333333335,
         "count4": 4,
-        "admin100": 65.5,
+        "admin100": 71.5,
         "makalah_url": "https://github.com/AgastyaTristan/kipp-students/blob/942f29f182f7920b6416c2fbedef5e84335a3f00/portfolio/UTS/paper.qmd",
         "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
             "scores": [
+              4,
+              4,
+              4,
               3,
-              2,
-              3,
-              3,
-              2,
-              2
+              4,
+              4
             ],
-            "sum24": 15,
-            "score": 2.5,
-            "nilai100": 62.5,
-            "status": "Dapat dinilai",
-            "url": "https://github.com/AgastyaTristan/kipp-students/blob/942f29f182f7920b6416c2fbedef5e84335a3f00/portfolio/UTS/hasil_1.qmd",
-            "note": "U005 belajar/praktik harian dan U006 self-talk memberi semangat; U013–15 durasi berubah tanpa pemeriksaan respons yang rinci. Log Kaggle U012 adalah hasil teknis, bukan bukti langsung efektivitas dialog diri; U016 klaim skill luas.",
-            "sha256": "7227e0e939c9af10c25b576e8195a816ea81d81d592afa90046acea66fa7248c",
-            "locators": [
-              "U005",
-              "U006",
-              "U013",
-              "U015"
-            ],
-            "sheet_detail_row": 263
+            "sum24": 23,
+            "score": 3.8333333333333335,
+            "nilai100": 95.83333333333334,
+            "status": "Penilaian ulang diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/AgastyaTristan/kipp-students/blob/3455532a7736857e7df4043c2763d4482cf7f8ce/portfolio/UTS/hasil_1.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan ulang UTS Agastya. Sesi tambahan C2 tanggal13 Desember (UT01–UT08) diterima sebagai peragaan simulasi: tujuan dan batas tidur, koreksi asumsi dari episode SQL, revisi pesan saat lelah, uji ulang logic bug15menit dan refleksi transfer/batas. Skor D1–D6=4,4,4,3,4,4; total23/24=95,8333333333/100. D4 tetap3 karena eksekusi awal masih normatif/berklaim luas. Tidak menganggap simulasi sebagai hasil belajar dunia nyata. Catatan penilaian sebelumnya (historis): U005 belajar/praktik harian dan U006 self-talk memberi semangat; U013–15 durasi berubah tanpa pemeriksaan respons yang rinci. Log Kaggle U012 adalah hasil teknis, bukan bukti langsung efektivitas dialog diri; U016 klaim skill luas.",
+            "sha256": null,
+            "locators": [],
+            "sheet_detail_row": 263,
+            "blob_sha": null,
+            "decision_basis": "Adopsi dosen 17 Desember 2026 atas pemeriksaan ulang UTS Agastya. Sesi tambahan C2 tanggal13 Desember (UT01–UT08) diterima sebagai peragaan simulasi: tujuan dan batas tidur, koreksi asumsi dari episode SQL, revisi pesan saat lelah, uji ulang logic bug15menit dan refleksi transfer/batas. Skor D1–D6=4,4,4,3,4,4; total23/24=95,8333333333/100. D4 tetap3 karena eksekusi awal masih normatif/berklaim luas. Tidak menganggap simulasi sebagai hasil belajar dunia nyata.",
+            "decision_path": "assessment-uts\\adopt-18225093-20261217\\decision.json"
           },
           {
             "sesi": "uts-2a",
@@ -11465,14 +11494,14 @@
       },
       "cpmk": [
         4,
-        2.5,
+        3.8333333333333335,
         3.888888888888889,
         2.997916666666667
       ],
       "count_cpmk": 4,
-      "average": 3.346701388888889,
-      "final100": 83.66753472222223,
-      "letter": "AB",
+      "average": 3.6800347222222225,
+      "final100": 92.00086805555556,
+      "letter": "A",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "S-L01: penulis dan revisi; review K-P02/S-P02",
@@ -15107,23 +15136,23 @@
       "repo_resolved": "kyevins/kipp-students",
       "weekly": {
         "scores": {
-          "A01": "BT",
-          "A02": 2,
-          "A03": 2,
-          "A04": 2,
-          "A05": 2,
-          "A06": 2,
-          "A07": 2,
-          "A09": "BT",
-          "A10": "BT",
-          "A11": "BT",
-          "A12": "BT",
-          "A13": "BT",
-          "A14": "BT",
+          "A01": 3,
+          "A02": 4,
+          "A03": 3,
+          "A04": 3,
+          "A05": 3,
+          "A06": 3,
+          "A07": 3,
+          "A09": 3,
+          "A10": 3,
+          "A11": 3,
+          "A12": 3,
+          "A13": 3,
+          "A14": 4,
           "A15": "BT"
         },
         "count1": 3,
-        "count3": 4,
+        "count3": 9,
         "line": 17
       },
       "uts": {
@@ -15320,15 +15349,15 @@
         ]
       },
       "cpmk": [
-        2,
+        3.3333333333333335,
         2.5,
-        2,
+        3,
         3.0479166666666666
       ],
       "count_cpmk": 4,
-      "average": 2.3869791666666664,
-      "final100": 59.67447916666666,
-      "letter": "C",
+      "average": 2.9703125000000004,
+      "final100": 74.25781250000001,
+      "letter": "B",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "C-L01: TAIDA/dampak diharapkan dan review K-V02",
@@ -16975,37 +17004,35 @@
         "line": 49
       },
       "uts": {
-        "score2": 2.8333333333333335,
+        "score2": 3.5,
         "score4": 3.25,
         "count4": 4,
-        "admin100": 81.25,
+        "admin100": 84.25,
         "makalah_url": "https://github.com/sabsibb/kipp-students/blob/3fa57c5314f11116517160a688ccbce7bd56772c/portfolio/UTS/paper.qmd",
         "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
             "scores": [
+              4,
+              4,
               3,
               3,
-              2,
-              2,
               3,
               4
             ],
-            "sum24": 17,
-            "score": 2.8333333333333335,
-            "nilai100": 70.83333333333334,
-            "status": "Penilaian ulang AI diadopsi dosen — 2026-12-16",
-            "url": "https://github.com/sabsibb/kipp-students/blob/a94ed3c1281c5623c04d531f53944b5b8843b880/portfolio/UTS/hasil_1_18225073.qmd",
-            "note": "Tujuan dan konteks=3: Bagian B dan refleksi menghubungkan kesulitan menerima perubahan dengan tugas kelompok dan perubahan peran MC H-1; kebutuhan, kendala dan indikator evaluasi dinyatakan layak. Belum bukti pengelolaan konflik tujuan yang terukur dalam dialog. Persepsi dan validasi=3: U001 mengidentifikasi emosi dan kebiasaan; klarifikasi retrospektif MC membedakan panik dari keputusan menerima/berlatih dan memuat umpan balik panitia yang dilaporkan. Tidak menjadikan ESFJ sebagai bukti kemampuan. Pemilihan dan urutan repertoar=2: U002–U003 masih berupa tenang, memahami alasan dan menyusun prioritas secara umum. Pendalaman Dimas dan urutan self-talk yang lebih rinci secara eksplisit berlabel draf setelah sesi; tidak dihitung sebagai repertoar yang telah diperagakan. Eksekusi jelas, peduli dan konsisten=2: Pesan diri aktual pada U002–U003 tetap singkat dan umum; tidak ada respons internal lanjutan atau langkah komunikasi spesifik ketika emosi berubah. Draf self-talk baru bukan kutipan pengalaman MC, sehingga D4 tetap 2. Evaluasi dan adaptasi=3: Uji ulang asli belum menunjukkan pemeriksaan hasil. Namun klarifikasi pengalaman MC melaporkan perubahan dari panik/ingin menolak menjadi menerima dan latihan, hasil acara serta umpan balik panitia. Ini laporan retrospektif yang cukup untuk 3, bukan observasi independen. Refleksi dan lesson learned=4: Refleksi membandingkan respons perubahan rencana dengan pengalaman MC, menyebut tindakan yang dapat dipastikan, membedakan draf/kejadian asli, dan membatasi generalisasi satu peristiwa. Skor 4 diberikan pada kualitas refleksi transfer dan batas, bukan jumlah 700 tamu atau kemampuan lisan. Batas: Penilaian memakai transkrip dan artefak tertulis; intonasi/nonverbal tidak dinilai. Respons tokoh AI dan hasil skenario tidak dianggap sebagai tindakan nyata di luar sesi. Skor AI dalam laporan bukan skor yang otomatis diadopsi. Refleksi tertulis bagian D dinilai, dengan draf latihan dibedakan dari performa percakapan. Kelima berkas UTS berubah. UTS1 memisahkan pendalaman Dimas/draf self-talk dari transkrip asli; keduanya tidak dihitung sebagai percakapan aktual. Pengalaman MC dan umpan balik panitia adalah laporan diri retrospektif, bukan observasi penilai. Paper, slide dan empat halaman portfolio UAS tidak berubah dibanding commit CSV; sumber diperiksa kembali. Artefak proyek yang dinilai ditelusuri pada PR #8 untuk K-P01 atau PR #31/#75 untuk S-P01. Hasil UAS gabungan tetap pada aspek tertulis: 50% TAIDA paper/slide dan 50% proyek, tanpa menambah skor learning path individual karena keanggotaan tim. Makalah pra-UTS dan nilai administratif UTS tidak ditetapkan pada pemeriksaan demonstrasi ini. Nilai CPMK1/3 memakai spreadsheet terkini, bukan penilaian ulang tugas mingguan. Kompensasi hanya dalam CPMK yang sama. Nilai tinggi pada sebagian konteks tidak menunjukkan penguasaan keluarga/komunitas/khalayak umum yang belum diukur. Blob: a051c50c559de172bd8ec0dc66b73d8b5850e198",
-            "sha256": "13480562eed06f9910aef8167926364ce8ce573f6b8953af98c3224d46a0365b",
-            "locators": [
-              "U001",
-              "U002",
-              "U003"
-            ],
+            "sum24": 21,
+            "score": 3.5,
+            "nilai100": 87.5,
+            "status": "Penetapan dosen — 17 Desember 2026",
+            "url": "https://github.com/sabsibb/kipp-students/blob/ecf7550e6c06d66b5e3507cc0a64206d7c12350b/portfolio/UTS/hasil_1_18225073.qmd",
+            "note": "Penetapan dosen 17 Desember 2026: skor enam kriteria UTS-1 Sabrina sesuai urutan D1–D6 adalah 4,4,3,3,3,4; total21/24=87,50/100. Menggantikan penilaian AI sebelumnya 3,3,2,2,3,4 (17/24). Ini keputusan penilai atas kriteria, bukan klaim pelaksanaan baru atau perubahan rumus. Catatan penilaian AI sebelumnya (historis): Tujuan dan konteks=3: Bagian B dan refleksi menghubungkan kesulitan menerima perubahan dengan tugas kelompok dan perubahan peran MC H-1; kebutuhan, kendala dan indikator evaluasi dinyatakan layak. Belum bukti pengelolaan konflik tujuan yang terukur dalam dialog. Persepsi dan validasi=3: U001 mengidentifikasi emosi dan kebiasaan; klarifikasi retrospektif MC membedakan panik dari keputusan menerima/berlatih dan memuat umpan balik panitia yang dilaporkan. Tidak menjadikan ESFJ sebagai bukti kemampuan. Pemilihan dan urutan repertoar=2: U002–U003 masih berupa tenang, memahami alasan dan menyusun prioritas secara umum. Pendalaman Dimas dan urutan self-talk yang lebih rinci secara eksplisit berlabel draf setelah sesi; tidak dihitung sebagai repertoar yang telah diperagakan. Eksekusi jelas, peduli dan konsisten=2: Pesan diri aktual pada U002–U003 tetap singkat dan umum; tidak ada respons internal lanjutan atau langkah komunikasi spesifik ketika emosi berubah. Draf self-talk baru bukan kutipan pengalaman MC, sehingga D4 tetap 2. Evaluasi dan adaptasi=3: Uji ulang asli belum menunjukkan pemeriksaan hasil. Namun klarifikasi pengalaman MC melaporkan perubahan dari panik/ingin menolak menjadi menerima dan latihan, hasil acara serta umpan balik panitia. Ini laporan retrospektif yang cukup untuk 3, bukan observasi independen. Refleksi dan lesson learned=4: Refleksi membandingkan respons perubahan rencana dengan pengalaman MC, menyebut tindakan yang dapat dipastikan, membedakan draf/kejadian asli, dan membatasi generalisasi satu peristiwa. Skor 4 diberikan pada kualitas refleksi transfer dan batas, bukan jumlah 700 tamu atau kemampuan lisan. Batas: Penilaian memakai transkrip dan artefak tertulis; intonasi/nonverbal tidak dinilai. Respons tokoh AI dan hasil skenario tidak dianggap sebagai tindakan nyata di luar sesi. Skor AI dalam laporan bukan skor yang otomatis diadopsi. Refleksi tertulis bagian D dinilai, dengan draf latihan dibedakan dari performa percakapan. Kelima berkas UTS berubah. UTS1 memisahkan pendalaman Dimas/draf self-talk dari transkrip asli; keduanya tidak dihitung sebagai percakapan aktual. Pengalaman MC dan umpan balik panitia adalah laporan diri retrospektif, bukan observasi penilai. Paper, slide dan empat halaman portfolio UAS tidak berubah dibanding commit CSV; sumber diperiksa kembali. Artefak proyek yang dinilai ditelusuri pada PR #8 untuk K-P01 atau PR #31/#75 untuk S-P01. Hasil UAS gabungan tetap pada aspek tertulis: 50% TAIDA paper/slide dan 50% proyek, tanpa menambah skor learning path individual karena keanggotaan tim. Makalah pra-UTS dan nilai administratif UTS tidak ditetapkan pada pemeriksaan demonstrasi ini. Nilai CPMK1/3 memakai spreadsheet terkini, bukan penilaian ulang tugas mingguan. Kompensasi hanya dalam CPMK yang sama. Nilai tinggi pada sebagian konteks tidak menunjukkan penguasaan keluarga/komunitas/khalayak umum yang belum diukur. Blob: a051c50c559de172bd8ec0dc66b73d8b5850e198",
+            "sha256": null,
+            "locators": [],
             "sheet_detail_row": 358,
-            "decision_basis": "Usulan AI diadopsi dosen pada 2026-12-16"
+            "blob_sha": null,
+            "decision_basis": "Penetapan dosen 17 Desember 2026: skor enam kriteria UTS-1 Sabrina sesuai urutan D1–D6 adalah 4,4,3,3,3,4; total21/24=87,50/100. Menggantikan penilaian AI sebelumnya 3,3,2,2,3,4 (17/24). Ini keputusan penilai atas kriteria, bukan klaim pelaksanaan baru atau perubahan rumus.",
+            "decision_path": "assessment-uts\\override-sabrina-uts1-20261217\\decision.json"
           },
           {
             "sesi": "uts-2a",
@@ -17167,14 +17194,14 @@
       },
       "cpmk": [
         4,
-        2.8333333333333335,
+        3.5,
         3.7777777777777777,
         3.465625
       ],
       "count_cpmk": 4,
-      "average": 3.5191840277777775,
-      "final100": 87.97960069444444,
-      "letter": "AB",
+      "average": 3.6858506944444445,
+      "final100": 92.14626736111111,
+      "letter": "A",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "S-P01: penulis, revisi dua uji pengguna dan templat",
@@ -19080,9 +19107,9 @@
       },
       "uts": {
         "score2": 3.3333333333333335,
-        "score4": 3.416666666666667,
+        "score4": 3.75,
         "count4": 4,
-        "admin100": 86.5,
+        "admin100": 92.5,
         "makalah_url": "https://github.com/csd-hub/kipp-students/blob/f426e11e65d449bf1f09c29d67645951e1f13868/portfolio/UTS/paper.qmd",
         "makalah100": 100,
         "sessions": [
@@ -19217,31 +19244,25 @@
           {
             "sesi": "uts-3b",
             "scores": [
+              4,
+              4,
+              4,
+              4,
               3,
-              2,
-              3,
-              2,
-              2,
-              2
+              3
             ],
-            "sum24": 14,
-            "score": 2.3333333333333335,
-            "nilai100": 58.333333333333336,
-            "status": "Penilaian ulang AI diadopsi dosen — 2026-12-16",
-            "url": "https://github.com/csd-hub/kipp-students/blob/933e8dd94b9730eb21e9140158f90a9a48c29bee/portfolio/UTS/hasil_3b.qmd",
-            "note": "Tujuan dan konteks=3: U002 memberi tujuan discovery dan pilot; lingkup satu saluran serta satu minggu ada, tetapi ukuran keberhasilan/biaya belum operasional. Nilai lama 3 dipertahankan. Persepsi dan validasi=2: U003–U004 belum menggali alur, volume atau kesiapan staf sebelum solusi, sehingga dugaan penting tidak diperiksa. Nilai lama 2 dipertahankan. Pemilihan dan urutan repertoar=3: U005–U006 menawarkan balasan FAQ, rekap dan pilot WhatsApp tanpa dashboard baru; sebagian sesuai kesiapan, belum pilihan alternatif yang diperiksa mendalam. Nilai lama 3. Eksekusi jelas, peduli dan konsisten=2: U005 menyebut otomatis 70–80% dan tidak ada pesanan terlewat; U006 menyebut tanpa risiko. Klaim hasil tidak didukung pengukuran atau batas; 2. Evaluasi dan adaptasi=2: U008 merespons staf berkurang dengan menambah otomatisasi konfirmasi tanpa menilai kapasitas, kesalahan atau kebutuhan menghentikan pilot. Persetujuan Elsa tidak membuktikan mitigasi tepat; 2. Refleksi dan lesson learned=2: U010 hanya memberi refleksi singkat umum tentang lebih tenang dan komunikasi. Ringkasan bagian D tidak cukup mengoreksi klaim teknis yang berlebihan; 2. Batas: Penilaian memakai transkrip dan artefak tertulis; intonasi/nonverbal tidak dinilai. Respons tokoh AI dan hasil skenario tidak dianggap sebagai tindakan nyata di luar sesi. Skor AI dalam laporan bukan skor yang otomatis diadopsi. Refleksi tertulis bagian D dinilai, dengan draf latihan dibedakan dari performa percakapan. UTS1/2a/2b berubah; UTS3a dan 3b tidak berubah pada perbandingan commit. UTS3a tetap BT karena bukti adaptasi langsung yang dibutuhkan belum tersedia sebagai kutipan mahasiswa. Tahun 2025 di transkrip UTS1 dicatat sebagai salah ketik menurut penjelasan dokumen, tidak disunting diam-diam. Paper, slide dan empat halaman portfolio UAS tidak berubah dibanding commit CSV; sumber diperiksa kembali. Artefak proyek yang dinilai ditelusuri pada PR #8 untuk K-P01 atau PR #31/#75 untuk S-P01. Hasil UAS gabungan tetap pada aspek tertulis: 50% TAIDA paper/slide dan 50% proyek, tanpa menambah skor learning path individual karena keanggotaan tim. Makalah pra-UTS dan nilai administratif UTS tidak ditetapkan pada pemeriksaan demonstrasi ini. Nilai CPMK1/3 memakai spreadsheet terkini, bukan penilaian ulang tugas mingguan. Kompensasi hanya dalam CPMK yang sama. Nilai tinggi pada sebagian konteks tidak menunjukkan penguasaan keluarga/komunitas/khalayak umum yang belum diukur. Blob: 3c47ae9236431f97c1c5e6622f3fbfac9b0f847e",
-            "sha256": "2d56eb9349309b56cc6e7a9f6af11a13bba6f82e048ccfb25f0f5ea947659a1d",
-            "locators": [
-              "U002",
-              "U003",
-              "U004",
-              "U005",
-              "U006",
-              "U008",
-              "U010"
-            ],
+            "sum24": 22,
+            "score": 3.6666666666666665,
+            "nilai100": 91.66666666666666,
+            "status": "DIADOPSI DOSEN 17 Desember 2026 — pemeriksaan ulang",
+            "url": "https://github.com/csd-hub/kipp-students/blob/1f4b91fc8ce68b2a4b3e965823abf0bfa6d918d6/portfolio/UTS/hasil_3b.qmd",
+            "note": "D1=4 U005–U013 mengelola hubungan, beban, percobaan dan hak berhenti. D2=4 U003–U006/U014 memvalidasi lalu merevisi dugaan. D3=4 U008–U018 memilih alternatif menurut kendala baru. D4=4 U008–U018 konsisten peduli, menjaga wewenang dan tidak memaksa. D5=3 U018 belum menetapkan batas waktu aktual saat Elsa tidak tersedia, meski ditanya AI017. D6=3 U019 refleksi spesifik tanpa transfer lintas konteks yang dibuktikan. Simulasi U001–U020 dinilai analitik 22/24, bukan menyalin skor AI.",
+            "sha256": null,
+            "locators": [],
             "sheet_detail_row": 397,
-            "decision_basis": "Usulan AI diadopsi dosen pada 2026-12-16"
+            "blob_sha": "bff8913a12d2beea33a6eed6fc5cbcbc47c95f8a",
+            "decision_basis": "D1=4 U005–U013 mengelola hubungan, beban, percobaan dan hak berhenti. D2=4 U003–U006/U014 memvalidasi lalu merevisi dugaan. D3=4 U008–U018 memilih alternatif menurut kendala baru. D4=4 U008–U018 konsisten peduli, menjaga wewenang dan tidak memaksa. D5=3 U018 belum menetapkan batas waktu aktual saat Elsa tidak tersedia, meski ditanya AI017. D6=3 U019 refleksi spesifik tanpa transfer lintas konteks yang dibuktikan. Simulasi U001–U020 dinilai analitik 22/24, bukan menyalin skor AI.",
+            "decision_path": "assessment-uts\\adopt-three-20261217\\decision.json"
           }
         ]
       },
@@ -19300,11 +19321,11 @@
         3,
         3.3333333333333335,
         3.5555555555555554,
-        3.408333333333333
+        3.575
       ],
       "count_cpmk": 4,
-      "average": 3.3243055555555556,
-      "final100": 83.10763888888889,
+      "average": 3.365972222222222,
+      "final100": 84.14930555555556,
       "letter": "AB",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
@@ -24189,6 +24210,69 @@
       "url": "https://github.com/azral1962/kipp-triune-academic-commons/pull/17#issuecomment-7641449682",
       "sha": null,
       "catatan": "Komentar baru satepadanh 12 Desember menanggapi review Ariya tentang caption, aksesibilitas dan reproduksibilitas. P3=2: respons relevan tetapi hanya “akan saya jadikan bahan evaluasi”; belum menyatakan revisi selesai atau pemeriksaan pemahaman. Empat kriteria lain dipertahankan, bukan dinilai ulang tanpa perubahan."
+    },
+    {
+      "id": "ADOPT-18225049-1",
+      "nim": "18225049",
+      "jenis": "project",
+      "lokasi": "Pemeriksaan ulang 17 Desember 2026",
+      "url": "https://github.com/azral1962/kipp-triune-academic-commons/pull/52",
+      "sha": null,
+      "catatan": "PR52 menyebut penulis Maura/@MOorrRRrr. S-L02 menimbang probabilitas terbalik/penyebut dan memperbaiki kunci AI18% menjadi15,4% dengan dua cara verifikasi (P2=4,P5=4). PR46/63 mendukung review tertulis dan tindak lanjut (P3/P4=3). Laporan dua pembaca luar tim belum diverifikasi independen."
+    },
+    {
+      "id": "ADOPT-18225091-1",
+      "nim": "18225091",
+      "jenis": "project",
+      "lokasi": "Pemeriksaan ulang 17 Desember 2026",
+      "url": "https://github.com/vescentongit/kipp-students/blob/09022a07781918fc4f9637913a3ba0cc97884837/portfolio/triune/02-review-dan-uji.qmd",
+      "sha": null,
+      "catatan": "Proyek tertulis terbaru diverifikasi silang dengan dua putaran review PR23; draf learning path belum diuji/diterima."
+    },
+    {
+      "id": "ADOPT-18225091-2",
+      "nim": "18225091",
+      "jenis": "project",
+      "lokasi": "Pemeriksaan ulang 17 Desember 2026",
+      "url": "https://github.com/azral1962/kipp-triune-academic-commons/pull/23#pullrequestreview-6211025180",
+      "sha": null,
+      "catatan": "Proyek tertulis terbaru diverifikasi silang dengan dua putaran review PR23; draf learning path belum diuji/diterima."
+    },
+    {
+      "id": "ADOPT-18225091-3",
+      "nim": "18225091",
+      "jenis": "project",
+      "lokasi": "Pemeriksaan ulang 17 Desember 2026",
+      "url": "https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4817378533",
+      "sha": null,
+      "catatan": "Proyek tertulis terbaru diverifikasi silang dengan dua putaran review PR23; draf learning path belum diuji/diterima."
+    },
+    {
+      "id": "ADOPT-18225091-4",
+      "nim": "18225091",
+      "jenis": "project",
+      "lokasi": "Pemeriksaan ulang 17 Desember 2026",
+      "url": "https://github.com/azral1962/kipp-triune-academic-commons/pull/23#pullrequestreview-6214436378",
+      "sha": null,
+      "catatan": "Proyek tertulis terbaru diverifikasi silang dengan dua putaran review PR23; draf learning path belum diuji/diterima."
+    },
+    {
+      "id": "ADOPT-18225091-5",
+      "nim": "18225091",
+      "jenis": "project",
+      "lokasi": "Pemeriksaan ulang 17 Desember 2026",
+      "url": "https://github.com/azral1962/kipp-triune-academic-commons/pull/23#issuecomment-7473675881",
+      "sha": null,
+      "catatan": "Proyek tertulis terbaru diverifikasi silang dengan dua putaran review PR23; draf learning path belum diuji/diterima."
+    },
+    {
+      "id": "ADOPT-18225091-6",
+      "nim": "18225091",
+      "jenis": "project",
+      "lokasi": "Pemeriksaan ulang 17 Desember 2026",
+      "url": "https://github.com/azral1962/kipp-triune-academic-commons/blob/a6d3593faf610b5c28be421b1950dd2dcebbac81/topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd",
+      "sha": null,
+      "catatan": "Proyek tertulis terbaru diverifikasi silang dengan dua putaran review PR23; draf learning path belum diuji/diterima."
     }
   ],
   "artifacts": [

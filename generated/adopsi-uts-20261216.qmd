@@ -14,9 +14,9 @@
 |---|---|---|---|---|---|
 | 18225061 | 75 | 76,04 | 82,24 | 89,31 | AB |
 | 18225033 | 100 | 85,42 | 84,74 | 96,18 | A |
-| 18225073 | 70,83 | 81,25 | 86,64 | 87,98 | AB |
+| 18225073 | 87,50 | 81,25 | 86,64 | 92,15 | A |
 | 18225075 | 95,83 | 87,50 | 86,09 | 85,76 | AB |
-| 18225119 | 83,33 | 85,42 | 85,21 | 83,11 | AB |
+| 18225119 | 83,33 | 93,75 | 89,38 | 84,15 | AB |
 
 **Olsen:** ujaran mahasiswa pada kelima transkrip tetap sama sesudah normalisasi format. Audit kritis dan refleksi bagian D kini mengoreksi klaim berlebihan, membandingkan penerapan pada situasi berbeda, dan menjelaskan batasnya. Dimensi refleksi menjadi 4 pada setiap sesi; dimensi pelaksanaan 1–5 dipertahankan. Koreksi pasca-sesi tidak dianggap telah disampaikan ulang kepada lawan bicara. Nilai akhir naik dari 87,23 menjadi 89,31 (AB).
 

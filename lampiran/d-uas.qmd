@@ -23,7 +23,7 @@ Angka di sini adalah aspek UAS yang berkontribusi pada CPMK4. Skor rancangan pes
 | 18225041 | 2,40 | 2,40 | 2,40 | 2,56 | 2,48 | 62,03 |
 | 18225043 | 4 | 3,80 | 3,90 | 3,81 | 3,86 | 96,41 |
 | 18225047 | 4 | 4 | 4 | 3 | 3,50 | 87,50 |
-| 18225049 | 3,60 | 3,20 | 3,40 | 2,62 | 3,01 | 75,31 |
+| 18225049 | 3,80 | 3,80 | 3,80 | 3,38 | 3,59 | 89,69 |
 | 18225051 | 2,80 | 2,60 | 2,70 | 2,88 | 2,79 | 69,69 |
 | 18225053 | BT | BT | BT | 3 | 3 | 75 |
 | 18225055 | 3,60 | 3,60 | 3,60 | 3 | 3,30 | 82,50 |
@@ -40,7 +40,7 @@ Angka di sini adalah aspek UAS yang berkontribusi pada CPMK4. Skor rancangan pes
 | 18225081 | 4 | 3,80 | 3,90 | 3,38 | 3,64 | 90,94 |
 | 18225085 | BT | BT | BT | 3,25 | 3,25 | 81,25 |
 | 18225087 | 3,80 | 3,80 | 3,80 | 3 | 3,40 | 85 |
-| 18225091 | 4 | 4 | 4 | 3 | 3,50 | 87,50 |
+| 18225091 | 4 | 4 | 4 | 3,62 | 3,81 | 95,31 |
 | 18225093 | 3,80 | 3,60 | 3,70 | 3,38 | 3,54 | 88,44 |
 | 18225095 | 3 | 2,80 | 2,90 | 3 | 2,95 | 73,75 |
 | 18225097 | 4 | 4 | 4 | 3,81 | 3,91 | 97,66 |
@@ -562,25 +562,25 @@ P1 audiens; P2 makna/bukti; P3 dialog tertulis; P4 tindak lanjut; P5 akuntabilit
 
 | Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
 |---|---|---|---|---|---|---|
-| paper | 3 | 4 | 4 | 3 | 4 | 3,60 |
-| slide | 3 | 4 | 3 | 3 | 3 | 3,20 |
-| Proyek | 3 | 2 | 3 | 3 | 2 | 2,62 |
+| paper | 4 | 4 | 4 | 3 | 4 | 3,80 |
+| slide | 4 | 4 | 4 | 3 | 4 | 3,80 |
+| Proyek | 3 | 4 | 3 | 3 | 4 | 3,38 |
 
-**paper:** [Bukti](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/Paper.qmd>). Paradoks Bayes90%→15,4%, siklus paralel dan batas belum empiris; pretest/posttest jeda2hari serta umpan balik.
+**paper:** [Bukti](<https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UAS/Paper.qmd>). Adopsi dosen 17 Desember 2026: Target operasional dengan prasyarat/keluaran; Attention Bayes90% vs15,4%; Interest alur tiga artefak; Desire masih mekanisme ilustratif tanpa bukti efektivitas; Action pre-test, alasan/keyakinan, post-test dua hari dan PR.
 
-**slide:** [Bukti](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/Slide.qmd>). Hook Bayes dan siklus formatif; CTA akses/praktik/evaluasi kurang rinci dibanding paper.
+**slide:** [Bukti](<https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UAS/Slide.qmd>). Adopsi dosen 17 Desember 2026: Target prasyarat dan keluaran; Attention penyebut585; Interest contoh90% ke cek penyebut dan phishing; Desire belum diuji; Action hari1/hari3, skor/6, pola kesalahan dan masukan PR. Catatan pembicara adalah pesan tertulis, bukan bukti lisan.
 
-**K1 Kesesuaian audiens dan tujuan:** Latihan Bayes menargetkan diagnosis miskonsepsi bukan hafalan
+**P1:** PR52 menyebut penulis Maura/\@MOorrRRrr. S-L02 menimbang probabilitas terbalik/penyebut dan memperbaiki kunci AI18% menjadi15,4% dengan dua cara verifikasi (P2=4,P5=4). PR46/63 mendukung review tertulis dan tindak lanjut (P3/P4=3). Laporan dua pembaca luar tim belum diverifikasi independen.
 
-**K2 Makna, struktur dan bukti:** Prosedur ada tetapi status uji/validasi masih belum tersedia
+**P2:** PR52 menyebut penulis Maura/\@MOorrRRrr. S-L02 menimbang probabilitas terbalik/penyebut dan memperbaiki kunci AI18% menjadi15,4% dengan dua cara verifikasi (P2=4,P5=4). PR46/63 mendukung review tertulis dan tindak lanjut (P3/P4=3). Laporan dua pembaca luar tim belum diverifikasi independen.
 
-**K4 Mendengarkan, dialog dan adaptasi:** Masukan troubleshooting di #46 ditindaklanjuti penulis
+**P3:** PR52 menyebut penulis Maura/\@MOorrRRrr. S-L02 menimbang probabilitas terbalik/penyebut dan memperbaiki kunci AI18% menjadi15,4% dengan dua cara verifikasi (P2=4,P5=4). PR46/63 mendukung review tertulis dan tindak lanjut (P3/P4=3). Laporan dua pembaca luar tim belum diverifikasi independen.
 
-**K5 Partisipasi dan tindak lanjut:** Meminta sumber LP01 dan isu tutor yang dapat ditindaklanjuti
+**P4:** PR52 menyebut penulis Maura/\@MOorrRRrr. S-L02 menimbang probabilitas terbalik/penyebut dan memperbaiki kunci AI18% menjadi15,4% dengan dua cara verifikasi (P2=4,P5=4). PR46/63 mendukung review tertulis dan tindak lanjut (P3/P4=3). Laporan dua pembaca luar tim belum diverifikasi independen.
 
-**K6 Akuntabilitas komunikasi:** Sumber dan verifikasi sebagian, belum ada bukti uji mandiri S-L02
+**P5:** PR52 menyebut penulis Maura/\@MOorrRRrr. S-L02 menimbang probabilitas terbalik/penyebut dan memperbaiki kunci AI18% menjadi15,4% dengan dua cara verifikasi (P2=4,P5=4). PR46/63 mendukung review tertulis dan tindak lanjut (P3/P4=3). Laporan dua pembaca luar tim belum diverifikasi independen.
 
-**Bukti kontribusi:** [DOC-18-01](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-18-02](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-18-03](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/03-showcase.qmd>); [DOC-18-04](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-18-05](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/index.qmd>); [PR-52](<https://github.com/azral1962/kipp-triune-academic-commons/pull/52/files>); [PR-46](<https://github.com/azral1962/kipp-triune-academic-commons/pull/46/files>); [PR-63](<https://github.com/azral1962/kipp-triune-academic-commons/pull/63/files>); [KOM-46-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/46#discussion_r4817164266>); [KOM-46-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/46#discussion_r4817170526>); [KOM-46-6](<https://github.com/azral1962/kipp-triune-academic-commons/pull/46#discussion_r4817174784>); [KOM-46-7](<https://github.com/azral1962/kipp-triune-academic-commons/pull/46#pullrequestreview-6211185464>); [KOM-63-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/63#discussion_r4819825286>); [KOM-63-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/63#pullrequestreview-6214405645>).
+**Bukti kontribusi:** [DOC-18-01](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-18-02](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-18-03](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/03-showcase.qmd>); [DOC-18-04](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-18-05](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/index.qmd>); [PR-52](<https://github.com/azral1962/kipp-triune-academic-commons/pull/52/files>); [PR-46](<https://github.com/azral1962/kipp-triune-academic-commons/pull/46/files>); [PR-63](<https://github.com/azral1962/kipp-triune-academic-commons/pull/63/files>); [KOM-46-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/46#discussion_r4817164266>); [KOM-46-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/46#discussion_r4817170526>); [KOM-46-6](<https://github.com/azral1962/kipp-triune-academic-commons/pull/46#discussion_r4817174784>); [KOM-46-7](<https://github.com/azral1962/kipp-triune-academic-commons/pull/46#pullrequestreview-6211185464>); [KOM-63-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/63#discussion_r4819825286>); [KOM-63-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/63#pullrequestreview-6214405645>); [ADOPT-18225049-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/52>).
 
 ### 18225051 — Jevon Cleverivello Aritonang {#uas-18225051}
 
@@ -1042,23 +1042,23 @@ P1 audiens; P2 makna/bukti; P3 dialog tertulis; P4 tindak lanjut; P5 akuntabilit
 |---|---|---|---|---|---|---|
 | paper | 4 | 4 | 4 | 4 | 4 | 4 |
 | slide | 4 | 4 | 4 | 4 | 4 | 4 |
-| Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
+| Proyek | 3 | 4 | 4 | 3 | 4 | 3,62 |
 
 **paper:** [Bukti](<https://github.com/vescentongit/kipp-students/blob/24b302c7420d784f5801ffe63f6817676d5d0e19/portfolio/UAS/paper.qmd>). Pembaruan UAS dosen, 13 Desember 2026. Target: keluaran menjelaskan arah kondisi/penyebut tanpa AI operasional. Attention: kontras sensitivitas 90% dan peluang setelah tes positif. Interest: hubungan keyakinan, alasan dan hasil serta contoh Bayes. Desire: contoh 8/26 dan hasil bersama 3 ke 7,5/10 dengan batas efek modul belum terpisah. Action: protokol 15 menit, keluaran tabel/koreksi dan jalur diskusi. Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim. Blob 03f17dbb75933748ab577e65515de2cc06605aef
 
 **slide:** [Bukti](<https://github.com/vescentongit/kipp-students/blob/24b302c7420d784f5801ffe63f6817676d5d0e19/portfolio/UAS/slides.qmd>). Pembaruan UAS dosen, 13 Desember 2026. Target: pemula, tujuan lima menit dan keluaran alasan/penyebut. Attention: 80% vs 30,77% dan tabel 2×2 konkret. Interest: alternatif penyebut 8/10,8/100,8/26 terhubung dengan miskonsepsi. Desire: dua dari empat pengguna, kegagalan kritik chatbot dan batas atribusi dampak. Action: latihan 15 menit mengubah prevalensi serta memeriksa koreksi 50%. Blob 3ca10b32b595aa9184e50a71f7588f2711cf190d
 
-**K1 Kesesuaian audiens dan tujuan:** Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim.
+**P1:** Kebutuhan pemula dan pembedaan miskonsepsi jelas. Remediasi berbeda pada draf LP belum ditopang respons pengguna tiap jalur; tidak dianggap adaptasi khalayak tingkat4 hanya dari contoh sintetis.
 
-**K2 Makna, struktur dan bukti:** Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim.
+**P2:** Membedakan8/10,8/100,8/8 dan pola remediasinya; menghitung ulang empat peserta dan memisahkan efek bentuk/urutanFormA/B, S4, S5 dan skor agregat. Lampiran menunjukkan skor5/6 tidak selalu berarti transfer penuh. Ini penimbangan interpretasi, bukan bonus banyak angka atau hasil skrip.
 
-**K4 Mendengarkan, dialog dan adaptasi:** Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim.
+**P3:** Dua putaran review akun vescentongit pada PR23: meminta kunci lipat/jawaban awal, memeriksa perubahan, lalu menemukan tautan masih menuju template dan meminta bukti/atribusi. Farrel merespons putaran pertama; Rosianna menjelaskan PR23 sudah merged dan meneruskan perubahan ke PR71. Orkhan menelusuri hasil akhirnya. Dialog mengelola hambatan versi dan ketertelusuran, bukan hanya satu komentar.
 
-**K5 Partisipasi dan tindak lanjut:** Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim.
+**P4:** Review dan usulanLP dapat ditindaklanjuti, tetapi PR77 ditutup tanpa merge dan pengembangan LP lokal belum diuji/diterima pengguna. Belum cukup bukti pengelolaan kepentingan lintas pihak tingkat4 pada alurbaru.
 
-**K6 Akuntabilitas komunikasi:** Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim.
+**P5:** Masalah awal teridentifikasi secara spesifik (kunci terbuka, akses bukti menuju template, atribusi belum lengkap), perbaikan ditelusuri ke versi final dan konsekuensinya bagi pembaca dijelaskan. Refleksi membedakan usul sendiri dari perubahan Farrel/Rosianna, pemeriksaan sintetis dari uji pengguna, serta klaim validasi otomatis dari persoalan yang masih tersisa. Bukan nilai4 dari deklarasiAI atau kerja tim saja.
 
-**Bukti kontribusi:** [DOC-35-01](<https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-35-02](<https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-35-03](<https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UAS/03-showcase.qmd>); [DOC-35-04](<https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-35-05](<https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UAS/index.qmd>); [PR-53](<https://github.com/azral1962/kipp-triune-academic-commons/pull/53/files>); [PR-23](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23/files>); [KOM-23-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4817041339>); [KOM-23-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#pullrequestreview-6211025180>); [KOM-23-5](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#pullrequestreview-6214436378>); [KOM-23-6](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4819898990>); [KOM-23-7](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4819898994>); [KOM-23-8](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4819898996>).
+**Bukti kontribusi:** [DOC-35-01](<https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-35-02](<https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-35-03](<https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UAS/03-showcase.qmd>); [DOC-35-04](<https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-35-05](<https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UAS/index.qmd>); [PR-53](<https://github.com/azral1962/kipp-triune-academic-commons/pull/53/files>); [PR-23](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23/files>); [KOM-23-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4817041339>); [KOM-23-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#pullrequestreview-6211025180>); [KOM-23-5](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#pullrequestreview-6214436378>); [KOM-23-6](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4819898990>); [KOM-23-7](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4819898994>); [KOM-23-8](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4819898996>); [ADOPT-18225091-1](<https://github.com/vescentongit/kipp-students/blob/09022a07781918fc4f9637913a3ba0cc97884837/portfolio/triune/02-review-dan-uji.qmd>); [ADOPT-18225091-2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#pullrequestreview-6211025180>); [ADOPT-18225091-3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#discussion_r4817378533>); [ADOPT-18225091-4](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#pullrequestreview-6214436378>); [ADOPT-18225091-5](<https://github.com/azral1962/kipp-triune-academic-commons/pull/23#issuecomment-7473675881>); [ADOPT-18225091-6](<https://github.com/azral1962/kipp-triune-academic-commons/blob/a6d3593faf610b5c28be421b1950dd2dcebbac81/topics/01-ai-learning/01-knowledge/01-01-01-k-l01.qmd>).
 
 ### 18225093 — Agastya Tristan Dhaniswara {#uas-18225093}
 

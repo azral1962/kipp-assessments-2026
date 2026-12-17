@@ -261,13 +261,13 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
-| uts-1 | [Bukti](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UTS/hasil_1.qmd>) | `8db444ffd43c` |
-| uts-2a | [Bukti](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UTS/hasil_2a.qmd>) | `8db444ffd43c` |
-| uts-2b | [Bukti](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UTS/hasil_2b.qmd>) | `8db444ffd43c` |
-| uts-3a | [Bukti](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UTS/hasil_3a.qmd>) | `8db444ffd43c` |
-| uts-3b | [Bukti](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UTS/hasil_3b.qmd>) | `8db444ffd43c` |
-| paper | [Bukti](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/Paper.qmd>) | `8db444ffd43c` |
-| slide | [Bukti](<https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UAS/Slide.qmd>) | `8db444ffd43c` |
+| uts-1 | [Bukti](<https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UTS/hasil_1.qmd>) | `3c8b4c93ddd8` |
+| uts-2a | [Bukti](<https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UTS/hasil_2a.qmd>) | `3c8b4c93ddd8` |
+| uts-2b | [Bukti](<https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UTS/hasil_2b.qmd>) | `3c8b4c93ddd8` |
+| uts-3a | [Bukti](<https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UTS/hasil_3a.qmd>) | `3c8b4c93ddd8` |
+| uts-3b | [Bukti](<https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UTS/hasil_3b.qmd>) | `3c8b4c93ddd8` |
+| paper | [Bukti](<https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UAS/Paper.qmd>) | `3c8b4c93ddd8` |
+| slide | [Bukti](<https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UAS/Slide.qmd>) | `3c8b4c93ddd8` |
 
 ### 18225051 — Jevon Cleverivello Aritonang
 
@@ -477,7 +477,7 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
-| uts-1 | [Bukti](<https://github.com/AgastyaTristan/kipp-students/blob/942f29f182f7920b6416c2fbedef5e84335a3f00/portfolio/UTS/hasil_1.qmd>) | `942f29f182f7` |
+| uts-1 | [Bukti](<https://github.com/AgastyaTristan/kipp-students/blob/3455532a7736857e7df4043c2763d4482cf7f8ce/portfolio/UTS/hasil_1.qmd>) | `3455532a7736` |
 | uts-2a | [Bukti](<https://github.com/AgastyaTristan/kipp-students/blob/942f29f182f7920b6416c2fbedef5e84335a3f00/portfolio/UTS/hasil_2a.qmd>) | `942f29f182f7` |
 | uts-2b | [Bukti](<https://github.com/AgastyaTristan/kipp-students/blob/942f29f182f7920b6416c2fbedef5e84335a3f00/portfolio/UTS/hasil_2b.qmd>) | `942f29f182f7` |
 | uts-3a | [Bukti](<https://github.com/AgastyaTristan/kipp-students/blob/942f29f182f7920b6416c2fbedef5e84335a3f00/portfolio/UTS/hasil_3a.qmd>) | `942f29f182f7` |
@@ -681,7 +681,7 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
-| uts-1 | [Bukti](<https://github.com/sabsibb/kipp-students/blob/a94ed3c1281c5623c04d531f53944b5b8843b880/portfolio/UTS/hasil_1_18225073.qmd>) | `a94ed3c1281c` |
+| uts-1 | [Bukti](<https://github.com/sabsibb/kipp-students/blob/ecf7550e6c06d66b5e3507cc0a64206d7c12350b/portfolio/UTS/hasil_1_18225073.qmd>) | `ecf7550e6c06` |
 | uts-2a | [Bukti](<https://github.com/sabsibb/kipp-students/blob/a94ed3c1281c5623c04d531f53944b5b8843b880/portfolio/UTS/hasil_2a_18225073.qmd>) | `a94ed3c1281c` |
 | uts-2b | [Bukti](<https://github.com/sabsibb/kipp-students/blob/a94ed3c1281c5623c04d531f53944b5b8843b880/portfolio/UTS/hasil_2b_18225073.qmd>) | `a94ed3c1281c` |
 | uts-3a | [Bukti](<https://github.com/sabsibb/kipp-students/blob/a94ed3c1281c5623c04d531f53944b5b8843b880/portfolio/UTS/hasil_3a_18225073.qmd>) | `a94ed3c1281c` |
@@ -769,7 +769,7 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 | uts-2a | [Bukti](<https://github.com/csd-hub/kipp-students/blob/933e8dd94b9730eb21e9140158f90a9a48c29bee/portfolio/UTS/hasil_2a.qmd>) | `933e8dd94b97` |
 | uts-2b | [Bukti](<https://github.com/csd-hub/kipp-students/blob/933e8dd94b9730eb21e9140158f90a9a48c29bee/portfolio/UTS/hasil_2b.qmd>) | `933e8dd94b97` |
 | uts-3a | [Bukti](<https://github.com/csd-hub/kipp-students/blob/762ebfcea9eaca026908700bd81a3734cbc7b865/portfolio/UTS/hasil_3a.qmd>) | `762ebfcea9ea` |
-| uts-3b | [Bukti](<https://github.com/csd-hub/kipp-students/blob/933e8dd94b9730eb21e9140158f90a9a48c29bee/portfolio/UTS/hasil_3b.qmd>) | `933e8dd94b97` |
+| uts-3b | [Bukti](<https://github.com/csd-hub/kipp-students/blob/1f4b91fc8ce68b2a4b3e965823abf0bfa6d918d6/portfolio/UTS/hasil_3b.qmd>) | `1f4b91fc8ce6` |
 | paper | [Bukti](<https://github.com/csd-hub/kipp-students/blob/f426e11e65d449bf1f09c29d67645951e1f13868/portfolio/UAS/paper-k-p01.qmd>) | `f426e11e65d4` |
 | slide | [Bukti](<https://github.com/csd-hub/kipp-students/blob/main/portfolio/UAS/showcase-k-p01.qmd>) | BT |
 
@@ -944,7 +944,7 @@ Tabel berikut memakai nilai semester terkini setelah pembaruan mingguan dan peni
 |---|---|---|---|---|---|---|---|
 | 18225017 | 95 | 90 | 84,38 | 88,44 | 80,68 | 83,36 | AB |
 | 18225033 | 85 | 95 | 78,12 | 84,06 | 84,74 | 96,18 | A |
-| 18225091 | 100 | 100 | 75 | 87,50 | 90,62 | 87,24 | AB |
+| 18225091 | 100 | 100 | 75 | 87,50 | 94,53 | 90,30 | A |
 | 18225051 | 70 | 65 | 71,88 | 69,69 | 65,57 | 70,91 | B |
 | 18225097 | 100 | 100 | 95,31 | 97,66 | 92,06 | 96,97 | A |
 | 18225003 | 95 | 85 | 75 | 82,50 | 88,65 | 94,04 | A |
@@ -1079,7 +1079,7 @@ Pemeriksaan Erin pada 14 Desember menggantikan UTS1 lama. Pada 15 Desember, UTS1
 | 18225057 | 100 | 77,08 | 75,89 | 91,89 | A |
 | 18225063 | 87,50 | 83,33 | 83,46 | 92,05 | A |
 | 18225077 | 95,83 | 86,46 | 90,26 | 96,52 | A |
-| 18225091 | 83,33 | 93,75 | 90,62 | 87,24 | AB |
+| 18225091 | 83,33 | 93,75 | 94,53 | 90,30 | A |
 
 ### 18225003 — Erin Cherryl Angela
 
@@ -1176,13 +1176,14 @@ Khusus Tio, UTS1 versi lengkap menggantikan keputusan historis 12 Desember yang 
 
 ## Pembaruan nilai mingguan terbaru
 
-Diperbarui: 17-12-2026 06:04 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
+Diperbarui: 17-12-2026 17:20 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
 
-Sumber: `assessments/bahan/nilai-sementara.md`. Sebanyak 2 skor pada 1 peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. Tabel berikut mengisolasi dampak pembaruan mingguan dengan UTS/UAS yang telah diadopsi tetap; hasil akhir terkini seluruh mahasiswa ada pada lampiran rekap. Penurunan skor sumber diterapkan sebagaimana kenaikan; nilai tidak ditahan pada angka lama.
+Sumber: `assessments/bahan/nilai-sementara.md`. Sebanyak 16 skor pada 2 peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. Tabel berikut mengisolasi dampak pembaruan mingguan dengan UTS/UAS yang telah diadopsi tetap; hasil akhir terkini seluruh mahasiswa ada pada lampiran rekap. Penurunan skor sumber diterapkan sebagaimana kenaikan; nilai tidak ditahan pada angka lama.
 
 | NIM | Nama | Akhir sebelumnya | Akhir terkini | Huruf terkini |
 |---|---|---|---|---|
-| 18225069 | Winda Naila Nur Aisyah | 89,23 | 89,92 | AB |
+| 18225091 | Muhammad Orkhan | 87,24 | 89,32 | AB |
+| 18225005 | Virdhi Yastana Buma | 59,67 | 74,26 | B |
 
 ## Adopsi UTS/UAS Tirta — 14 Desember 2026
 
@@ -1325,9 +1326,9 @@ Bukti berupa transkrip tertulis/simulasi. Rencana pelaksanaan, respons tokoh AI 
 |---|---|---|---|---|---|
 | 18225061 | 75 | 76,04 | 82,24 | 89,31 | AB |
 | 18225033 | 100 | 85,42 | 84,74 | 96,18 | A |
-| 18225073 | 70,83 | 81,25 | 86,64 | 87,98 | AB |
+| 18225073 | 87,50 | 81,25 | 86,64 | 92,15 | A |
 | 18225075 | 95,83 | 87,50 | 86,09 | 85,76 | AB |
-| 18225119 | 83,33 | 85,42 | 85,21 | 83,11 | AB |
+| 18225119 | 83,33 | 93,75 | 89,38 | 84,15 | AB |
 
 **Olsen:** ujaran mahasiswa pada kelima transkrip tetap sama sesudah normalisasi format. Audit kritis dan refleksi bagian D kini mengoreksi klaim berlebihan, membandingkan penerapan pada situasi berbeda, dan menjelaskan batasnya. Dimensi refleksi menjadi 4 pada setiap sesi; dimensi pelaksanaan 1–5 dipertahankan. Koreksi pasca-sesi tidak dianggap telah disampaikan ulang kepada lawan bicara. Nilai akhir naik dari 87,23 menjadi 89,31 (AB).
 
@@ -1399,7 +1400,7 @@ Bukti simulasi tertulis tidak membuktikan pelaksanaan teknis di luar sesi atau k
 
 ## Adopsi hasil pemeriksaan BT — 17 Desember 2026
 
-Dosen mengadopsi hasil pemeriksaan sumber: **28 sesi UTS pada 8 mahasiswa menjadi numerik**. Dua sesi Rulyansyah (2b dan 3b) memperoleh skor parsial dan tetap BT karena eksekusi/adaptasi belum cukup dibuktikan. Bukti yang ditemukan mencakup revisi dan berkas lama yang belum tertaut. Nilai rendah yang sah tetap dihitung; BT tidak diganti nol.
+Dosen mengadopsi hasil pemeriksaan sumber: **28 sesi UTS pada 8 mahasiswa menjadi numerik**. Dua sesi Rulyansyah (2b dan 3b) memperoleh skor parsial dan tetap BT karena eksekusi/adaptasi belum cukup dibuktikan. Bukti yang ditemukan mencakup revisi dan berkas lama yang belum tertaut. Nilai rendah yang sah tetap dihitung; BT tidak diganti nol. Tabel berikut membaca snapshot terkini, termasuk keputusan lanjutan yang dijelaskan sesudahnya.
 
 | NIM | Nama | UTS1 | UTS2a | UTS2b | UTS3a | UTS3b |
 |---|---|---|---|---|---|---|
@@ -1409,21 +1410,21 @@ Dosen mengadopsi hasil pemeriksaan sumber: **28 sesi UTS pada 8 mahasiswa menjad
 | 18225027 | Pelangi Putri Sanyoto | 79,17 | 87,50 | 87,50 | 79,17 | 83,33 |
 | 18225041 | Azka Fathiyya Haryadi | 75 | 87,50 | 95,83 | 95,83 | 95,83 |
 | 18225085 | Muhammad Faisal Ramadhan | 83,33 | 87,50 | 87,50 | 75 | 83,33 |
-| 18225119 | Mouristio R. A. K. L. Praing | 83,33 | 95,83 | 95,83 | 91,67 | 58,33 |
+| 18225119 | Mouristio R. A. K. L. Praing | 83,33 | 95,83 | 95,83 | 91,67 | 91,67 |
 | 18225121 | Farrel Garuda Haryono | BT | 70,83 | 75 | 70,83 | 75 |
 
 | NIM | CPMK2 /100 | CPMK4 semester /100 | Nilai akhir /100 | Huruf |
 |---|---|---|---|---|
 | 18225001 | 83,33 | 86,61 | 92,49 | A |
-| 18225005 | 62,50 | 76,20 | 59,67 | C |
+| 18225005 | 62,50 | 76,20 | 74,26 | B |
 | 18225025 | 83,33 | 81,51 | 91,21 | A |
 | 18225027 | 79,17 | 86,09 | 91,32 | A |
 | 18225041 | 75 | 77,89 | 75,72 | B |
 | 18225085 | 83,33 | 82,29 | 85,16 | AB |
-| 18225119 | 83,33 | 85,21 | 83,11 | AB |
+| 18225119 | 83,33 | 89,38 | 84,15 | AB |
 | 18225121 | BT | 78,33 | BT | BT |
 
-Rulyansyah kini memiliki nilai akhir karena UTS1/CPMK2 terukur meskipun dua sesi profesional masih BT. Farrel tetap BT pada nilai akhir karena UTS1/CPMK2 belum terukur. Penambahan nilai UTS Virdhi yang lebih rendah daripada UAS menurunkan rata-rata semester menjadi 59,67 (C); ini bukan pengisian BT dengan nol. Rincian dimensi, URL versi bukti dan alasan ada pada lampiran UTS.
+Rulyansyah kini memiliki nilai akhir karena UTS1/CPMK2 terukur meskipun dua sesi profesional masih BT. Farrel tetap BT pada nilai akhir karena UTS1/CPMK2 belum terukur. Pada saat adopsi BT, penambahan nilai UTS Virdhi yang lebih rendah daripada UAS menurunkan rata-rata semester menjadi 59,67 (C); ini bukan pengisian BT dengan nol. Rekap mingguan pukul 17.20 WIB kemudian menaikkan nilai akhirnya menjadi 74,26 (B), tanpa perubahan skor UTS/UAS. Rincian dimensi, URL versi bukti dan alasan ada pada lampiran UTS.
 
 ## Adopsi UAS dari pemeriksaan BT — 17 Desember 2026
 
@@ -1449,3 +1450,51 @@ Dosen menilai tujuan/konteks dan persepsi/validasi layak mendapat skor 4. Empat 
 | 18225069 | Winda Naila Nur Aisyah | 21 | 87,50 | 87,50 | 92,01 | A |
 
 Nilai akhir sebelum pembulatan **92,0052083333**, sehingga menjadi A. Nilai mingguan terbaru, UAS, empat sesi UTS lainnya, makalah UTS 100, dan penetapan UTS3b Tirta 90 dipertahankan. [Versi UTS1 yang dinilai](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UTS/hasil_1.qmd>).
+
+## Keputusan lanjutan 17 Desember 2026
+
+Keputusan berikut telah diadopsi dosen. Angka semester pada tabel memakai rekap mingguan terbaru; uraian bertanggal pada bagian sebelumnya merupakan riwayat. Cecilia diperiksa kembali dan nilainya dipertahankan. BT tetap bukan nol.
+
+| NIM | Nama | UTS /100 | UAS /100 | CPMK2 /100 | CPMK4 /100 | Akhir /100 | Huruf |
+|---|---|---|---|---|---|---|---|
+| 18225049 | Cecilia Maura Ciptami P | 70,75 | 89,69 | 54,17 | 80,26 | 80,83 | AB |
+| 18225073 | Sabrina Aurelyn Sibarani | 84,25 | 92,03 | 87,50 | 86,64 | 92,15 | A |
+| 18225091 | Muhammad Orkhan | 92,50 | 95,31 | 83,33 | 94,53 | 90,30 | A |
+| 18225093 | Agastya Tristan Dhaniswara | 71,50 | 88,44 | 95,83 | 74,95 | 92,00 | A |
+| 18225119 | Mouristio R. A. K. L. Praing | 92,50 | 85 | 83,33 | 89,38 | 84,15 | AB |
+
+**18225049 — UTS 1**: 2, 2, 2, 3, 2, 2. Instruksi pengguna: update spreadsheet setelah usulan UTS/UAS Cecilia [Bukti versi yang dinilai](<https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UTS/hasil_1.qmd>).
+
+**18225049 — UTS 2a**: 3, 3, 3, 3, 2, 2. Instruksi pengguna: update spreadsheet setelah usulan UTS/UAS Cecilia [Bukti versi yang dinilai](<https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UTS/hasil_2a.qmd>).
+
+**18225049 — UTS 2b**: 3, 4, 3, 3, 2, 3. Instruksi pengguna: update spreadsheet setelah usulan UTS/UAS Cecilia [Bukti versi yang dinilai](<https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UTS/hasil_2b.qmd>).
+
+**18225049 — UTS 3a**: 3, 3, 3, 2, 3, 3. Instruksi pengguna: update spreadsheet setelah usulan UTS/UAS Cecilia [Bukti versi yang dinilai](<https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UTS/hasil_3a.qmd>).
+
+**18225049 — UTS 3b**: 3, 4, 3, 2, 2, 3. Instruksi pengguna: update spreadsheet setelah usulan UTS/UAS Cecilia [Bukti versi yang dinilai](<https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UTS/hasil_3b.qmd>).
+
+**18225049 — UAS paper**: 4, 4, 4, 3, 4. Instruksi pengguna: update spreadsheet setelah usulan UTS/UAS Cecilia [Bukti versi yang dinilai](<https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UAS/Paper.qmd>).
+
+**18225049 — UAS slide**: 4, 4, 4, 3, 4. Instruksi pengguna: update spreadsheet setelah usulan UTS/UAS Cecilia [Bukti versi yang dinilai](<https://github.com/MOorrRRrr/repo/blob/3c8b4c93ddd8b0353fc945c59b006bb89a46913d/portfolio/UAS/Slide.qmd>).
+
+**18225049 — UAS project**: 3, 4, 3, 3, 4. PR52 menyebut penulis Maura/\@MOorrRRrr. S-L02 menimbang probabilitas terbalik/penyebut dan memperbaiki kunci AI18% menjadi15,4% dengan dua cara verifikasi (P2=4,P5=4). PR46/63 mendukung review tertulis dan tindak lanjut (P3/P4=3). Laporan dua pembaca luar tim belum diverifikasi independen. [Bukti versi yang dinilai](<https://github.com/azral1962/kipp-triune-academic-commons/pull/52>).
+
+**18225073 — UTS 1**: 4, 4, 3, 3, 3, 4. Penetapan dosen 17 Desember 2026: skor enam kriteria UTS-1 Sabrina sesuai urutan D1–D6 adalah 4,4,3,3,3,4; total21/24=87,50/100. Menggantikan penilaian AI sebelumnya 3,3,2,2,3,4 (17/24). Ini keputusan penilai atas kriteria, bukan klaim pelaksanaan baru atau perubahan rumus. [Bukti versi yang dinilai](<https://github.com/sabsibb/kipp-students/blob/ecf7550e6c06d66b5e3507cc0a64206d7c12350b/portfolio/UTS/hasil_1_18225073.qmd>).
+
+**18225093 — UTS 1**: 4, 4, 4, 3, 4, 4. Adopsi dosen 17 Desember 2026 atas pemeriksaan ulang UTS Agastya. Sesi tambahan C2 tanggal13 Desember (UT01–UT08) diterima sebagai peragaan simulasi: tujuan dan batas tidur, koreksi asumsi dari episode SQL, revisi pesan saat lelah, uji ulang logic bug15menit dan refleksi transfer/batas. Skor D1–D6=4,4,4,3,4,4; total23/24=95,8333333333/100. D4 tetap3 karena eksekusi awal masih normatif/berklaim luas. Tidak menganggap simulasi sebagai hasil belajar dunia nyata. [Bukti versi yang dinilai](<https://github.com/AgastyaTristan/kipp-students/blob/3455532a7736857e7df4043c2763d4482cf7f8ce/portfolio/UTS/hasil_1.qmd>).
+
+**18225091 — UAS project**: 3, 4, 4, 3, 4. Proyek tertulis terbaru diverifikasi silang dengan dua putaran review PR23; draf learning path belum diuji/diterima. [Bukti versi yang dinilai](<https://github.com/vescentongit/kipp-students/blob/09022a07781918fc4f9637913a3ba0cc97884837/portfolio/triune/02-review-dan-uji.qmd>).
+
+P1: Kebutuhan pemula dan pembedaan miskonsepsi jelas. Remediasi berbeda pada draf LP belum ditopang respons pengguna tiap jalur; tidak dianggap adaptasi khalayak tingkat4 hanya dari contoh sintetis.
+
+P2: Membedakan8/10,8/100,8/8 dan pola remediasinya; menghitung ulang empat peserta dan memisahkan efek bentuk/urutanFormA/B, S4, S5 dan skor agregat. Lampiran menunjukkan skor5/6 tidak selalu berarti transfer penuh. Ini penimbangan interpretasi, bukan bonus banyak angka atau hasil skrip.
+
+P3: Dua putaran review akun vescentongit pada PR23: meminta kunci lipat/jawaban awal, memeriksa perubahan, lalu menemukan tautan masih menuju template dan meminta bukti/atribusi. Farrel merespons putaran pertama; Rosianna menjelaskan PR23 sudah merged dan meneruskan perubahan ke PR71. Orkhan menelusuri hasil akhirnya. Dialog mengelola hambatan versi dan ketertelusuran, bukan hanya satu komentar.
+
+P4: Review dan usulanLP dapat ditindaklanjuti, tetapi PR77 ditutup tanpa merge dan pengembangan LP lokal belum diuji/diterima pengguna. Belum cukup bukti pengelolaan kepentingan lintas pihak tingkat4 pada alurbaru.
+
+P5: Masalah awal teridentifikasi secara spesifik (kunci terbuka, akses bukti menuju template, atribusi belum lengkap), perbaikan ditelusuri ke versi final dan konsekuensinya bagi pembaca dijelaskan. Refleksi membedakan usul sendiri dari perubahan Farrel/Rosianna, pemeriksaan sintetis dari uji pengguna, serta klaim validasi otomatis dari persoalan yang masih tersisa. Bukan nilai4 dari deklarasiAI atau kerja tim saja.
+
+**18225119 — UTS 3b**: 4, 4, 4, 4, 3, 3. D1=4 U005–U013 mengelola hubungan, beban, percobaan dan hak berhenti. D2=4 U003–U006/U014 memvalidasi lalu merevisi dugaan. D3=4 U008–U018 memilih alternatif menurut kendala baru. D4=4 U008–U018 konsisten peduli, menjaga wewenang dan tidak memaksa. D5=3 U018 belum menetapkan batas waktu aktual saat Elsa tidak tersedia, meski ditanya AI017. D6=3 U019 refleksi spesifik tanpa transfer lintas konteks yang dibuktikan. Simulasi U001–U020 dinilai analitik 22/24, bukan menyalin skor AI. [Bukti versi yang dinilai](<https://github.com/csd-hub/kipp-students/blob/1f4b91fc8ce68b2a4b3e965823abf0bfa6d918d6/portfolio/UTS/hasil_3b.qmd>).
+
+Orkhan: proyek tertulis menjadi 90,625; UAS 95,3125; CPMK4 semester 94,53125; nilai akhir 90,2994791667 (A). Bukti dialog review PR23 dibedakan dari draf learning path yang belum diuji. Mouristio: UTS3b menjadi 22/24; UTS administratif 92,50; CPMK4 semester 89,375; nilai akhir 84,1493055556 (AB).

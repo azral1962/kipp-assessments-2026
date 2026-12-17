@@ -1,13 +1,13 @@
 {
   "snapshot_date": "2026-12-17",
   "timezone": "Asia/Jakarta",
-  "status": "Snapshot 17 Desember 2026: nilai mingguan terkini serta hasil pemeriksaan BT UTS/UAS telah diadopsi dosen. Sebanyak 28 sesi UTS dan 6 komponen UAS kini numerik; dua sesi memperoleh skor parsial dan tetap BT. Penetapan makalah UTS 100 dan UTS3b Tirta 90 dipertahankan. Winda (18225069): D1 dan D2 UTS1 ditetapkan 4 oleh dosen; UTS1/CPMK2 87,50 dan nilai akhir 92,01 (A).",
+  "status": "Snapshot 17 Desember 2026: nilai mingguan terkini serta hasil pemeriksaan BT UTS/UAS telah diadopsi dosen. Sebanyak 28 sesi UTS dan 6 komponen UAS kini numerik; dua sesi memperoleh skor parsial dan tetap BT. Penetapan makalah UTS 100 dan UTS3b Tirta 90 dipertahankan. Winda (18225069): D1 dan D2 UTS1 ditetapkan 4 oleh dosen; UTS1/CPMK2 87,50 dan nilai akhir 92,01 (A). Keputusan 17 Desember untuk Cecilia, Sabrina, Agastya, proyek UAS Orkhan dan UTS3b Mouristio sudah diterapkan. Rekap mingguan terbaru digunakan; usulan UTS/UAS Virdhi yang belum diadopsi tidak diterapkan.",
   "workbook": "rekap-nilai-akhir-kipp.xlsx",
   "source_files": [
     {
       "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
-      "sha256": "ff5eeca2680733b618ce44c55eabe8643d186a27c495976a03bc4bc582ba5d61",
-      "bytes": 214711
+      "sha256": "db69d93c52ed7d1e27d6f95f8c080cf60ca3bd5abc75701449276565366a808b",
+      "bytes": 215499
     },
     {
       "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
@@ -31,8 +31,8 @@
     },
     {
       "path": "assessments/bahan/nilai-sementara.md",
-      "sha256": "4695f7304f22ca4ffc1083755424cdba43f9189ddca18225d72050d24f89e412",
-      "bytes": 7804
+      "sha256": "1174dd9a0c49016d6d4064c861007a08126c56824970c2dd06d5d525f07d888a",
+      "bytes": 7790
     },
     {
       "path": "assessment-uts/recheck-cpmk2/decisions.json",
@@ -225,6 +225,26 @@
       "bytes": 227713
     },
     {
+      "path": "assessment-uts/recheck-18225049-20261217/decision.json",
+      "sha256": "c4dbf6ad57df763b5e4cf92b5f2d28d7e665cb01907493b45bff74cea5933de3",
+      "bytes": 3683
+    },
+    {
+      "path": "assessment-uts/override-sabrina-uts1-20261217/decision.json",
+      "sha256": "05d95259c03de5f2cb7bb116d5aac9ce1a528e6e5e7ebb1ac502790aa3fc47b4",
+      "bytes": 1270
+    },
+    {
+      "path": "assessment-uts/adopt-18225093-20261217/decision.json",
+      "sha256": "363f6b94f142fb1cb99dc8f55bdfe280fc58be8734a6bc5d87f5c59481eed735",
+      "bytes": 1728
+    },
+    {
+      "path": "assessment-uts/adopt-three-20261217/decision.json",
+      "sha256": "9e0ed8be56c257e9f9a713c0624b76be69a86b5ac1581e05f1d9340a92e4e25d",
+      "bytes": 4971
+    },
+    {
       "path": "assessment-uts/override-winda-uts1-20261217/decision.json",
       "sha256": "96bfcdf61154eb3d74f2f82ce1c8c162030e148303e26cf0aad2af951c6d56d7",
       "bytes": 1003
@@ -275,14 +295,14 @@
       "bytes": 188077
     },
     {
-      "path": "assessment-portal/refresh-weekly-20261217-0634/input.json",
-      "sha256": "6634bce27d174e4d4013eb21fed7f0287a2281cb041b60ff7021ab2eabf85460",
-      "bytes": 21421
+      "path": "assessment-portal/refresh-weekly-20261217-1728/input.json",
+      "sha256": "d252401afaa09dbe8ab34077209f72c60a696e703ff6b064abe55ddec3107767",
+      "bytes": 23349
     },
     {
-      "path": "assessment-portal/refresh-weekly-20261217-0634/verification.json",
-      "sha256": "318ff5b8d6ecd7139163f2260928dd17911f05bc9bb9c690cfb2b10943cdabe5",
-      "bytes": 488
+      "path": "assessment-portal/refresh-weekly-20261217-1728/verification.json",
+      "sha256": "4e822de64e38c11aa85950860075626d493eba3962dccc21322b9d453318bc31",
+      "bytes": 639
     },
     {
       "path": "assessment-uts/recheck-18225003-20261214/18225003.json",
@@ -440,11 +460,10 @@
     "nilai_akhir_lengkap": 56,
     "BT_nilai_akhir": 7,
     "huruf": {
-      "AB": 19,
-      "A": 32,
+      "AB": 17,
+      "A": 35,
       "B": 4,
-      "BT": 7,
-      "C": 1
+      "BT": 7
     },
     "CPMK_numerik": [
       59,
@@ -511,6 +530,24 @@
         3
       ],
       "reason": "Penetapan dosen 17 Desember 2026: D1 tujuan/konteks dan D2 persepsi/validasi masing-masing 4 sesuai penilaian dosen; D3–D6 dipertahankan. Menggantikan skor UTS-1 sebelumnya 19/24 menjadi 21/24 (87,50/100). Penetapan ini adalah keputusan penilai, bukan klaim adanya bukti baru."
+    }
+  ],
+  "recent_adoptions": [
+    {
+      "path": "assessment-uts\\recheck-18225049-20261217\\decision.json",
+      "sha256": "c4dbf6ad57df763b5e4cf92b5f2d28d7e665cb01907493b45bff74cea5933de3"
+    },
+    {
+      "path": "assessment-uts\\override-sabrina-uts1-20261217\\decision.json",
+      "sha256": "05d95259c03de5f2cb7bb116d5aac9ce1a528e6e5e7ebb1ac502790aa3fc47b4"
+    },
+    {
+      "path": "assessment-uts\\adopt-18225093-20261217\\decision.json",
+      "sha256": "363f6b94f142fb1cb99dc8f55bdfe280fc58be8734a6bc5d87f5c59481eed735"
+    },
+    {
+      "path": "assessment-uts\\adopt-three-20261217\\decision.json",
+      "sha256": "9e0ed8be56c257e9f9a713c0624b76be69a86b5ac1581e05f1d9340a92e4e25d"
     }
   ]
 }
