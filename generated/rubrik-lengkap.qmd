@@ -210,6 +210,8 @@ Catatan per bukti: mahasiswa; tugas/sesi; sub-CPMK; lokasi/ID giliran; perilaku 
 
 ## 9. Pemeriksaan mutu dan keterbatasan
 
+Penguatan operasional untuk kalibrasi penilai LLM pada 16 Desember 2026 tersedia dalam [rubrik kalibrasi versi 4](../bahan/assessment-local-llm/20261216-v4/rubrik-kalibrasi.md), dengan [riwayat versi 3](../bahan/assessment-local-llm/20261216-v3/rubrik-kalibrasi.md) dan [versi 2](../bahan/assessment-local-llm/20261216-v2/rubrik-kalibrasi.md). Dokumen itu memperjelas kecukupan bukti, simulasi, batas skor 3/4, refleksi dan bukti manfaat TAIDA; tidak mengubah CPMK, bobot atau nilai resmi tersimpan. Hasil pengujiannya harus dibaca terpisah dari status rancangan rubrik ini.
+
 Tanpa menambah tugas mahasiswa, dosen dapat memeriksa sampel hasil yang sudah ada untuk: menelaah keselarasan soal dan rubrik; menyusun contoh jangkar skor; melakukan penilaian ganda secara independen; membahas perbedaan; dan memperjelas deskriptor. Periksa kesetaraan kesempatan pada sasaran simulasi AI serta bedakan kontribusi mahasiswa dari bantuan AI.
 
 Jangan menyatakan instrumen telah tervalidasi hanya karena rubrik tersedia. Kebijakan kompensasi adalah keputusan agregasi, bukan bukti transfer kompetensi ke konteks yang belum diamati.
@@ -226,3 +228,20 @@ Jangan menyatakan instrumen telah tervalidasi hanya karena rubrik tersedia. Kebi
 - `docs/student-workflow.md`, `assessments/showcase-guide.md` dan `assessments/rubric.md`: proses proyek Triune.
 
 Keterbatasan sumber: portal mahasiswa merujuk `docs/uas.qmd` dan `docs/individual-capstone.qmd`, tetapi keduanya tidak tersedia dalam salinan lokal Academic Commons saat pemeriksaan. Rancangan UAS ini dibatasi pada instruksi yang dapat diperiksa. Rubrik proyek UAS yang ditemukan masih berstatus usulan.
+
+## 11. Penajaman operasional untuk penilaian pendamping LLM
+
+Penajaman berikut digunakan dalam kalibrasi penilai pendamping, tanpa mengubah bobot atau nilai resmi yang sudah ditetapkan. Rincian, contoh jangkar dan hasil pengujian tersedia pada dokumen versi 4 yang ditautkan di atas.
+
+1. **Kecukupan bukti mendahului skor.** Bedakan ujaran/perilaku mahasiswa dalam simulasi, refleksi individual, artefak tertulis, ringkasan pihak ketiga, dan rencana yang belum diperagakan. Label giliran atau judul refleksi tidak cukup untuk membuktikan jenis buktinya.
+2. **Skor 4 dapat dibuktikan dalam simulasi.** Tidak disyaratkan keberhasilan di luar sesi, implementasi produksi, banyak lawan bicara, atau tekanan nyata. Kompleksitas berupa konflik tujuan, perubahan batas dan hambatan dalam role-play dapat cukup sesuai kriteria.
+3. **Pencapaian dan konsistensi dibedakan.** D1/D2/D3 menilai tingkat tertinggi yang benar-benar ditunjukkan selama sesi, termasuk uji ulang; kesalahan awal yang sudah diperbaiki tidak otomatis mengunci skor rendah. D4 tetap memperhitungkan konsistensi eksekusi sepanjang proses.
+4. **D5 memerlukan bukti adaptasi yang dapat diperiksa.** Ringkasan bahwa mahasiswa bertanya atau menyesuaikan usulan tanpa ujaran adaptasinya belum cukup untuk nilai numerik D5. Respons puas lawan bicara tidak menutup kekurangan solusi yang penting. Jalan keluar yang tidak memeriksa hal yang diperlukan dapat tetap 2; langkah kritis yang didikte atau bergantung pada persetujuan yang belum diperiksa membatasi bukti tingkat 4.
+5. **Refleksi spesifik dapat membuktikan transfer.** D6=4 memerlukan episode, pelajaran, perbedaan konteks/orang dan batas penerapan yang jelas; tidak harus melakukan eksperimen baru di konteks kedua. Rangkuman pelajaran umum bukan otomatis refleksi tingkat 3.
+6. **Bukti Desire harus sesuai manfaat, artefak dan sasaran.** Audit teknis atau uji komponen berbeda tidak otomatis membuktikan manfaat artefak akhir. Pilot kecil dapat cukup jika langsung mendukung klaim yang dibatasi secara proporsional; jumlah sampel kecil sendiri bukan alasan otomatis menurunkan skor.
+7. **Tingkat 4 proyek adalah pencapaian individual.** Kualitas artefak kelompok, daftar audiens, angka yang benar atau rencana revisi saja tidak membuktikan penyesuaian terhadap respons, penimbangan kompleksitas, atau koreksi kekeliruan individual yang telah dilakukan.
+8. **Jejak bukti diperiksa terpisah dari kesamaan nilai.** Model menunjuk lokasi pendukung dan pembatas; program menyalin teks sumber. Jika lokasi/jenis bukti bermasalah, lakukan pemeriksaan ulang tanpa memberi skor target. Kalibrasi pada kasus yang sudah dipakai untuk menyusun aturan dipisahkan dari pengujian pada unit baru. Skor rujukan tidak dimasukkan dalam permintaan kasus yang sedang dinilai.
+
+### 11.1 Bank contoh untuk menyamakan interpretasi
+
+[Bank contoh terkalibrasi](../bahan/assessment-local-llm/20261216-v4/bank-jangkar.md) berisi sepuluh keputusan rujukan dengan skor dan alasan, digunakan sebagai contoh pengoperasian rubrik. Skor contoh memang terlihat oleh model; skor kasus baru yang diuji tetap disembunyikan. Kasus yang sudah masuk bank contoh tidak digunakan untuk mengklaim validasi independen pada versi prompt yang memuatnya. Model tidak boleh menyalin skor berdasarkan identitas, topik atau kemiripan istilah; setiap kriteria tetap memerlukan bukti pada karya yang sedang dinilai.

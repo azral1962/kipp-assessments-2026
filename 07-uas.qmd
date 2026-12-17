@@ -24,6 +24,8 @@ Lima kriteria tertulis menggunakan bobot 18,75%, 25%, 25%, 18,75%, 12,5%. Kriter
 
 {{< include generated/pembaruan-uas-20261213.qmd >}}
 
+{{< include generated/pembaruan-uas-bt-20261217.qmd >}}
+
 ## Cakupan bukti tertulis
 
 Rumusan resmi CPMK4 menuntut demonstrasi kemampuan berbicara di depan publik. Paper, slide dan interaksi tertulis memberi bukti tentang penyusunan pesan, penjelasan, penanganan keberatan dan akuntabilitas profesional. Bukti tersebut **belum mengukur suara, tempo, ekspresi, nonverbal atau tanya jawab lisan langsung**.

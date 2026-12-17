@@ -1,12 +1,9 @@
 ## Pembaruan nilai mingguan terbaru
 
-Diperbarui: 15-12-2026 22:08 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
+Diperbarui: 17-12-2026 06:04 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
 
-Sumber: `assessments/bahan/nilai-sementara.md`. Sebanyak 21 skor pada 4 peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. Tabel berikut mengisolasi dampak pembaruan mingguan dengan UTS/UAS yang telah diadopsi tetap; hasil akhir terkini seluruh mahasiswa ada pada lampiran rekap. Penurunan skor sumber diterapkan sebagaimana kenaikan; nilai tidak ditahan pada angka lama.
+Sumber: `assessments/bahan/nilai-sementara.md`. Sebanyak 2 skor pada 1 peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. Tabel berikut mengisolasi dampak pembaruan mingguan dengan UTS/UAS yang telah diadopsi tetap; hasil akhir terkini seluruh mahasiswa ada pada lampiran rekap. Penurunan skor sumber diterapkan sebagaimana kenaikan; nilai tidak ditahan pada angka lama.
 
 | NIM | Nama | Akhir sebelumnya | Akhir terkini | Huruf terkini |
 |---|---|---|---|---|
-| 18225049 | Cecilia Maura Ciptami P | 74,21 | 78,38 | B |
-| 18225055 | Dimas Nurizki Falah | 91,17 | 87,01 | AB |
-| 18225091 | Muhammad Orkhan | 81,68 | 85,16 | AB |
-| 18225101 | Natasha Aurellia | 85,59 | 83,93 | AB |
+| 18225069 | Winda Naila Nur Aisyah | 89,23 | 89,92 | AB |

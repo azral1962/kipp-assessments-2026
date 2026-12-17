@@ -1,0 +1,9 @@
+## Penetapan dua kriteria UTS1 Winda — 17 Desember 2026
+
+Dosen menilai tujuan/konteks dan persepsi/validasi layak mendapat skor 4. Empat kriteria lain tetap. Vektor skor berubah dari **3, 3, 4, 3, 3, 3** menjadi **4, 4, 4, 3, 3, 3**. Ini keputusan penilai terhadap kriteria, bukan klaim penemuan bukti baru atau perubahan rumus.
+
+| NIM | Nama | Jumlah /24 | UTS1 /100 | CPMK2 /100 | Nilai akhir /100 | Huruf |
+|---|---|---|---|---|---|---|
+| 18225069 | Winda Naila Nur Aisyah | 21 | 87,50 | 87,50 | 92,01 | A |
+
+Nilai akhir sebelum pembulatan **92,0052083333**, sehingga menjadi A. Nilai mingguan terbaru, UAS, empat sesi UTS lainnya, makalah UTS 100, dan penetapan UTS3b Tirta 90 dipertahankan. [Versi UTS1 yang dinilai](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UTS/hasil_1.qmd>).

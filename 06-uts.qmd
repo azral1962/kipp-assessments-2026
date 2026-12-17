@@ -48,6 +48,10 @@ Jejak per mahasiswa terdapat pada @sec-audit; enam skor, URL versi bukti dan ala
 
 {{< include generated/adopsi-uts-20261216.qmd >}}
 
+{{< include generated/adopsi-bt-20261217.qmd >}}
+
+{{< include generated/penetapan-winda-uts1.qmd >}}
+
 ## Nilai administratif UTS
 
 ### Pemeriksaan ulang Tio (18225057), 12 Desember 2026
@@ -58,6 +62,6 @@ Tautan UTS-1 yang diberikan dosen diperiksa ulang. Blob `8f121bbce503` masih sam
 
 ### Kelengkapan komponen wajib
 
-Nilai administratif menggunakan **10% makalah + 18% untuk masing-masing lima sesi**, semua dalam /100. Nilai ini memerlukan semua komponen wajib. Snapshot belum memuat nilai resmi makalah, sehingga nilai administratif tetap BT, termasuk ketika beberapa kontribusi CPMK sudah dapat dihitung. Tautan makalah disertakan tanpa mengarang nilainya.
+Nilai administratif menggunakan **10% makalah + 18% untuk masing-masing lima sesi**, semua dalam /100. Pada 17 Desember 2026, dosen menetapkan **nilai makalah UTS 100 untuk seluruh 63 mahasiswa**. Nilai administratif kini dapat dihitung ketika kelima sesi demonstrasi juga numerik; jika masih ada sesi BT, nilai administratif tetap BT. Penetapan makalah ini merupakan keputusan dosen dan tidak dianggap sebagai bukti baru keterampilan demonstrasi.
 
 Nilai administratif tersebut tidak dihitung ulang sebagai komponen tambahan nilai akhir semester yang sudah berbasis empat CPMK. Dua jalur ini dipisahkan agar bukti yang sama tidak mendapat bobot ganda.

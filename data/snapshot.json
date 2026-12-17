@@ -1,14 +1,14 @@
 {
   "manifest": {
-    "snapshot_date": "2026-12-16",
+    "snapshot_date": "2026-12-17",
     "timezone": "Asia/Jakarta",
-    "status": "Snapshot 16 Desember 2026: adopsi UTS Mouristio (18225119), Sabrina (18225073), dan Olsen (18225061) diterapkan. Skor mingguan serta UAS tersimpan dipertahankan. Refleksi tertulis dibedakan dari pelaksanaan dialog; BT tetap bukan nol.",
+    "status": "Snapshot 17 Desember 2026: nilai mingguan terkini serta hasil pemeriksaan BT UTS/UAS telah diadopsi dosen. Sebanyak 28 sesi UTS dan 6 komponen UAS kini numerik; dua sesi memperoleh skor parsial dan tetap BT. Penetapan makalah UTS 100 dan UTS3b Tirta 90 dipertahankan. Winda (18225069): D1 dan D2 UTS1 ditetapkan 4 oleh dosen; UTS1/CPMK2 87,50 dan nilai akhir 92,01 (A).",
     "workbook": "rekap-nilai-akhir-kipp.xlsx",
     "source_files": [
       {
         "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
-        "sha256": "af681dbb8baacab4d422a477a2be9543142b9a2b49eac68ce14ad58739b955a6",
-        "bytes": 218604
+        "sha256": "ff5eeca2680733b618ce44c55eabe8643d186a27c495976a03bc4bc582ba5d61",
+        "bytes": 214711
       },
       {
         "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
@@ -17,8 +17,8 @@
       },
       {
         "path": "rubrik.md",
-        "sha256": "d007e4910747458751daaca20bf75bb04d5818b3b98e0a30e4072b57aec63325",
-        "bytes": 22052
+        "sha256": "79348aabee6aae40ac469bafef0da31633a27a9812edb10c3dc3e473443aaaec",
+        "bytes": 25971
       },
       {
         "path": "peserta.csv",
@@ -32,8 +32,8 @@
       },
       {
         "path": "assessments/bahan/nilai-sementara.md",
-        "sha256": "7e0ba26e486c525cfa8e6845ebe928c6bdbdd547fc7a7a501386584cd4dfe97f",
-        "bytes": 7823
+        "sha256": "4695f7304f22ca4ffc1083755424cdba43f9189ddca18225d72050d24f89e412",
+        "bytes": 7804
       },
       {
         "path": "assessment-uts/recheck-cpmk2/decisions.json",
@@ -92,8 +92,8 @@
       },
       {
         "path": "assessment-uts/adopt-ai-18225033/adoption.json",
-        "sha256": "1e0fac589f7ce7e68af6567f99d6108e1eb25019e76e25646086c8520c4b4661",
-        "bytes": 70483
+        "sha256": "36348baf91cc79b10008800b7ee71e805e906c8513791648541ff8f22ad8e1c1",
+        "bytes": 122345
       },
       {
         "path": "assessment-uts/adopt-ai-18225037/adoption.json",
@@ -129,6 +129,11 @@
         "path": "assessment-uts/adopt-ai-18225073/adoption.json",
         "sha256": "014bbbf96d3a5924d0dfb638fbffd54dbe77531ff9e5d57ae79a0ad9d372be2c",
         "bytes": 175571
+      },
+      {
+        "path": "assessment-uts/adopt-ai-18225075/adoption.json",
+        "sha256": "bc9217bf108819819a457ba15eb9fb9caa8eb88b86fba4678bd0b9567634802b",
+        "bytes": 227005
       },
       {
         "path": "assessment-uts/adopt-ai-18225077/adoption.json",
@@ -211,6 +216,21 @@
         "bytes": 14319
       },
       {
+        "path": "assessment-taida/update-uas-18225069-20261216/18225069.json",
+        "sha256": "7a3d5f4dd2670aca1984b61cdffc73233d6810fc51cb1ed2c8f6019c2f86bd3b",
+        "bytes": 29706
+      },
+      {
+        "path": "assessment-uts/adopt-bt-20261217/decision.json",
+        "sha256": "b3160479e7212ec4b8a941d072a83ab1b51fa8f1936979826f88639734a4faf7",
+        "bytes": 227713
+      },
+      {
+        "path": "assessment-uts/override-winda-uts1-20261217/decision.json",
+        "sha256": "96bfcdf61154eb3d74f2f82ce1c8c162030e148303e26cf0aad2af951c6d56d7",
+        "bytes": 1003
+      },
+      {
         "path": "assessment-taida/update-uas-jfa-20261213/source-check.json",
         "sha256": "51e8acb2dea2cb9115a096a5e9084db1762095df96515c8dc68158f79c2605eb",
         "bytes": 235289
@@ -256,14 +276,14 @@
         "bytes": 188077
       },
       {
-        "path": "assessment-portal/refresh-weekly-20261215-2208/input.json",
-        "sha256": "d934f84635e2d26e41bec8824e825f5ad50bc19e47c42c50b886c09e9b6acfc4",
-        "bytes": 24122
+        "path": "assessment-portal/refresh-weekly-20261217-0634/input.json",
+        "sha256": "6634bce27d174e4d4013eb21fed7f0287a2281cb041b60ff7021ab2eabf85460",
+        "bytes": 21421
       },
       {
-        "path": "assessment-portal/refresh-weekly-20261215-2208/verification.json",
-        "sha256": "3f4f20ec1c287b6533deea081244a776d6548d6c29259bef50679808f07a0d13",
-        "bytes": 967
+        "path": "assessment-portal/refresh-weekly-20261217-0634/verification.json",
+        "sha256": "318ff5b8d6ecd7139163f2260928dd17911f05bc9bb9c690cfb2b10943cdabe5",
+        "bytes": 488
       },
       {
         "path": "assessment-uts/recheck-18225003-20261214/18225003.json",
@@ -399,6 +419,11 @@
         "path": "assessment-uts/recheck-18225027-uts1-20261214/verification.json",
         "sha256": "6e28cfd955ad220aa43d15f95ede67dc68b71c6855b365a8d4d683555413707b",
         "bytes": 347
+      },
+      {
+        "path": "assessment-uts/paper-override-20261217/decision.json",
+        "sha256": "a194559c97455166ccd4f43410288cb20ce1f35b32b050c8db269b6e67df8df5",
+        "bytes": 8352
       }
     ],
     "reconciliation": {
@@ -413,39 +438,82 @@
       "peserta_csv": 65,
       "mahasiswa": 63,
       "nonmahasiswa": 2,
-      "nilai_akhir_lengkap": 53,
-      "BT_nilai_akhir": 10,
+      "nilai_akhir_lengkap": 56,
+      "BT_nilai_akhir": 7,
       "huruf": {
-        "AB": 20,
-        "A": 29,
-        "BT": 10,
-        "B": 4
+        "AB": 19,
+        "A": 32,
+        "B": 4,
+        "BT": 7,
+        "C": 1
       },
       "CPMK_numerik": [
+        59,
         58,
-        56,
-        57,
+        58,
         60
       ],
       "CPMK_BT": [
+        4,
         5,
-        7,
-        6,
+        5,
         3
       ],
       "pages_tercantum": 60,
-      "UTS_admin_terukur": 0,
+      "UTS_admin_terukur": 50,
       "UTS_sesi_terukur": [
+        58,
+        58,
+        55,
         56,
-        51,
-        48,
-        48,
-        46
+        53
       ],
-      "UAS_TAIDA_terukur": 52,
-      "UAS_proyek_terukur": 55,
+      "UAS_TAIDA_terukur": 54,
+      "UAS_proyek_terukur": 56,
       "UAS_aspek_terukur": 57
-    }
+    },
+    "local_llm_approved_decisions": [],
+    "local_weekly_synchronizations": [],
+    "paper_score_decisions": [
+      {
+        "date": "2026-12-17",
+        "basis": "Penetapan eksplisit dosen: tetapkan semua skor makalah UTS 100",
+        "paper100": 100,
+        "student_count": 63
+      }
+    ],
+    "bt_sweep_adoptions": [
+      {
+        "date": "2026-12-17",
+        "basis": "Instruksi pengguna: adopsi uts dan uas hasil pemeriksaan BT",
+        "students": 9,
+        "UTS_numeric": 28,
+        "UAS_numeric": 6
+      }
+    ],
+    "lecturer_criterion_decisions": [
+      {
+        "nim": "18225069",
+        "date": "2026-12-17",
+        "previous_scores": [
+          3,
+          3,
+          4,
+          3,
+          3,
+          3
+        ],
+        "scores": [
+          4,
+          4,
+          4,
+          3,
+          3,
+          3
+        ],
+        "reason": "Penetapan dosen 17 Desember 2026: D1 tujuan/konteks dan D2 persepsi/validasi masing-masing 4 sesuai penilaian dosen; D3–D6 dipertahankan. Menggantikan skor UTS-1 sebelumnya 19/24 menjadi 21/24 (87,50/100). Penetapan ini adalah keputusan penilai, bukan klaim adanya bukti baru."
+      }
+    ]
   },
   "records": [
     {
@@ -497,7 +565,7 @@
         "count4": 3,
         "admin100": "BT",
         "makalah_url": "https://github.com/shadydaeler/kipp-students/blob/0d502409e1a645b9c84559da060c61187acee6b7/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -796,11 +864,11 @@
       },
       "uts": {
         "score2": 3.3333333333333335,
-        "score4": "BT",
-        "count4": 0,
-        "admin100": "BT",
+        "score4": 3.6666666666666665,
+        "count4": 4,
+        "admin100": 91,
         "makalah_url": "https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -825,85 +893,114 @@
           {
             "sesi": "uts-2a",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              4,
+              4,
+              3,
+              3,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak ada tautan",
-            "url": null,
-            "note": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
-            "sha256": null,
-            "locators": [],
-            "sheet_detail_row": 94
+            "sum24": 21,
+            "score": 3.5,
+            "nilai100": 87.5,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UTS/hasil_2a_18225001.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Menyepakati ukuran beban dan versi dokumen; retest memperjelas masa berlaku keputusan sementara. Penetapan pukul 20.00 secara sepihak serta janji tanggapan yang bertabrakan membatasi konsistensi dan adaptasi.",
+            "sha256": "960b388255feb161b05a1a030c873cbe917283464ded7851fe8f048615d7ad09",
+            "locators": [
+              "U003",
+              "U013",
+              "U010",
+              "U015",
+              "U017",
+              "U018"
+            ],
+            "sheet_detail_row": 94,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-2b",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              4,
+              4,
+              3,
+              4,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak ada tautan",
-            "url": null,
-            "note": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
-            "sha256": null,
-            "locators": [],
-            "sheet_detail_row": 95
+            "sum24": 22,
+            "score": 3.6666666666666665,
+            "nilai100": 91.66666666666666,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UTS/hasil_2b_18225001.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Mengoreksi dugaan beban, menjaga otonomi Dimas, dan menyesuaikan pengiriman tabel inti setelah data terlambat. Pembahasan keadilan terlambat dan usulan rapat sebelum mengecek peserta membatasi D4; refleksi masih konteks tugas kelompok.",
+            "sha256": "ad3856304cf8bb99d198e74fdd30c74f97a6c0993cdf503b11c047cc896cb171",
+            "locators": [
+              "U009",
+              "U012",
+              "U014",
+              "U010",
+              "U015",
+              "U016"
+            ],
+            "sheet_detail_row": 95,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-3a",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              4,
+              4,
+              4,
+              4,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak ada tautan",
-            "url": null,
-            "note": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
-            "sha256": null,
-            "locators": [],
-            "sheet_detail_row": 96
+            "sum24": 23,
+            "score": 3.8333333333333335,
+            "nilai100": 95.83333333333334,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UTS/hasil_3a_18225001.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Menimbang layanan, keterlibatan staf, dan jadwal pemasok; menyiapkan kartu tanpa aplikasi, jadwal cadangan, serta aturan garis per kejadian. Tidak mengklaim implementasi nyata; refleksi belum membandingkan transfer ke konteks berbeda.",
+            "sha256": "793c6d848b7cfbb4ff9afdbeef131bc60a70ee7344166bc7420e85296d1adaf0",
+            "locators": [
+              "U017",
+              "U014",
+              "U016",
+              "U008",
+              "U020",
+              "U021"
+            ],
+            "sheet_detail_row": 96,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-3b",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              4,
+              4,
+              3,
+              4,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak memadai/atribusi belum sah",
-            "url": "https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UTS/hasil_3b.qmd",
-            "note": "Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.",
-            "sha256": "c604480d948e65d587c6dfd7e0cf91929f7a116934b6bfa4a7d5a2ee8fe84769",
+            "sum24": 22,
+            "score": 3.6666666666666665,
+            "nilai100": 91.66666666666666,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UTS/hasil_3b_18225001.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Mengalihkan solusi dari FAQ ke pesanan tercecer; menyesuaikan pemeriksaan dan mengganti tanda tangan setelah keberatan Rina. Kriteria awal tanpa satu pun pesanan terlewat kemudian diperbaiki; fokus masalah sempat kurang tepat.",
+            "sha256": "d09750cf33e2c5f9c1aa5d8cf527d2891c7804700c78e1823a1bf0b40ca8f56b",
             "locators": [
-              "U001",
-              "U001"
+              "U010",
+              "U014",
+              "U015",
+              "U009",
+              "U018",
+              "U020"
             ],
-            "sheet_detail_row": 97
+            "sheet_detail_row": 97,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           }
         ]
       },
@@ -962,13 +1059,13 @@
         4,
         3.3333333333333335,
         4,
-        3.2625
+        3.4645833333333336
       ],
       "count_cpmk": 4,
-      "average": 3.6489583333333337,
-      "final100": 91.22395833333334,
+      "average": 3.699479166666667,
+      "final100": 92.48697916666667,
       "letter": "A",
-      "coverage4": "1/2 instrumen; UTS 0/4 sesi; UAS 2/2 aspek",
+      "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "Draf awal K-R01/S-R01/P-R01/C-R01; jangan atribusikan seluruh revisi anggota lain",
         "learning_path": "LP02: rancangan awal melalui PR66",
@@ -1078,9 +1175,9 @@
         "score2": 3.5,
         "score4": 3.791666666666667,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 94,
         "makalah_url": "https://github.com/SilinderPejal/kipp-students/blob/13beedb4032b95911df47d7cd472468f9643783c/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -1389,9 +1486,9 @@
         "score2": 3.1666666666666665,
         "score4": 2.8333333333333335,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 75.25,
         "makalah_url": "https://github.com/arzhaload/KIPP-arzha/blob/9651810748c261da63865bb6c7a84c9e5e354d31/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -1682,9 +1779,9 @@
         "score2": 3.3333333333333335,
         "score4": 3.3333333333333335,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 85,
         "makalah_url": "https://github.com/athus1104/repo/blob/2ac19f4e4a4d8f569e1d82ff0db624ce4e4c865e/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -1980,9 +2077,9 @@
         "score2": 3.5,
         "score4": 2.7916666666666665,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 75.99999999999999,
         "makalah_url": "https://github.com/Rawrwrwr/Hikumikum/blob/cd4200c32d44f90fdc83c79f56fdcd4f2f8363ad/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -2274,9 +2371,9 @@
         "score2": 4,
         "score4": 2.625,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 75.25,
         "makalah_url": "https://github.com/nathanaellouis/kipp-students/blob/98426b1dbc03f376b6796d709f54817a1924d465/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -2573,9 +2670,9 @@
         "score2": 3,
         "score4": 2.9166666666666665,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 75.99999999999999,
         "makalah_url": "https://github.com/matematikal/kipp-studentt/blob/ff558dc10b51546121891dc3328641df91b95bf4/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -2866,9 +2963,9 @@
         "score2": 3.8333333333333335,
         "score4": 3.9583333333333335,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 98.5,
         "makalah_url": "https://github.com/frnkensteinn/kipp-students/blob/739657a28229b86cfe9b7bb7c7705d0f2d18b555/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -3213,133 +3310,160 @@
         "line": 26
       },
       "uts": {
-        "score2": "BT",
-        "score4": "BT",
-        "count4": 0,
+        "score2": 3.3333333333333335,
+        "score4": 2.833333333333333,
+        "count4": 2,
         "admin100": "BT",
         "makalah_url": "https://github.com/Rulyansyahfr/kipp-students/blob/fce05f33f9fff74dc02a5c45ae53b1f32f39e62b/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              3,
+              4,
+              3,
+              3,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "BT — belum ada bukti pengganti",
-            "url": "https://github.com/Rulyansyahfr/kipp-students/blob/fce05f33f9fff74dc02a5c45ae53b1f32f39e62b/portfolio/UTS/hasil_1.qmd",
-            "note": "Periksa ulang 11 Des 2026. Template hasil_1.qmd tidak berubah; identitas dan transkrip belum terisi.. Penilaian CPMK2 hanya konteks2.1; bukan bukti keluarga/sahabat atau performa lisan. Skor usulan AI dalam laporan tidak disalin.",
-            "sha256": "2d6a37f3c776dbbdcd733c332d2b5fa1d8ff9d36a26b8bd210ad40fc8350503a",
-            "locators": [],
-            "sheet_detail_row": 133
+            "sum24": 20,
+            "score": 3.3333333333333335,
+            "nilai100": 83.33333333333334,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/Rulyansyahfr/kipp-students/blob/5f17a917df92d7bf727f901beae45409e2995840/portfolio/UTS/hasil_1.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Dialog diri U009 nyata; benturan kuliah dan bisnis menghasilkan batas prioritas dan revisi proporsi. Batas evaluasi baru saat tidak lulus masih terlambat; sebagian klaim motivasional dan indikator proses terlalu optimistis. Retest Fajar tidak menggantikan bukti diri.",
+            "sha256": "97345de5b0f932231744ddac4c7934d36069fa50aa5dec675ca7e57f30a8cd60",
+            "locators": [
+              "U007",
+              "U012",
+              "U020",
+              "U009",
+              "U012",
+              "U028"
+            ],
+            "sheet_detail_row": 133,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-2a",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              3,
+              4,
+              2,
+              2,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak memadai/atribusi belum sah",
-            "url": "https://github.com/Rulyansyahfr/kipp-students/blob/fce05f33f9fff74dc02a5c45ae53b1f32f39e62b/portfolio/UTS/hasil_2a.qmd",
-            "note": "Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.",
-            "sha256": "b6d59219c178f3a6b8a0d3b9f6dea867d78894e338095d14c1fbe3b7c415e7d9",
+            "sum24": 18,
+            "score": 3,
+            "nilai100": 75,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/Rulyansyahfr/kipp-students/blob/5f17a917df92d7bf727f901beae45409e2995840/portfolio/UTS/hasil_2a.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Ada dialog dan retest aktual mengenai beban data cleaning. Jaminan anggota lain pasti memahami serta batas sampel 70–80% sebagai minimum statistik tanpa dasar membatasi akurasi; kelemahan cut-off tersebut belum diperbaiki pada respons terakhir.",
+            "sha256": "df1b86d45e4afb85348fbd6bc4f40e27eb40b756b54488e822d48b23470a2d85",
             "locators": [
-              "U001",
-              "U001"
+              "U008",
+              "U003",
+              "U013",
+              "U009",
+              "U015",
+              "U010"
             ],
-            "sheet_detail_row": 134
+            "sheet_detail_row": 134,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-2b",
             "scores": [
+              3,
+              3,
+              3,
               "BT",
               "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              2
             ],
             "sum24": "BT",
             "score": "BT",
             "nilai100": "BT",
-            "status": "Tidak memadai/atribusi belum sah",
-            "url": "https://github.com/Rulyansyahfr/kipp-students/blob/fce05f33f9fff74dc02a5c45ae53b1f32f39e62b/portfolio/UTS/hasil_2b.qmd",
-            "note": "Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.",
-            "sha256": "5f914d02e579b82c368d6559541d93fb16e1495cee7b1138b53473d640157eb1",
+            "status": "Diadopsi dosen — 17 Desember 2026 — tetap BT parsial",
+            "url": "https://github.com/Rulyansyahfr/kipp-students/blob/5f17a917df92d7bf727f901beae45409e2995840/portfolio/UTS/hasil_2b.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Bagian C secara eksplisit ringkasan terstruktur, bukan verbatim lengkap. Adaptasi coaching dan validasi sampel dilaporkan pihak ketiga; tidak dijadikan ujaran langsung.",
+            "sha256": "768abb8497dd2d82a5a5635bb0af860fbbe6e6127d2c5b1c86c9e3ff611a7686",
             "locators": [
-              "U001",
-              "U001"
+              "Bagian C/D",
+              "Bagian C/D",
+              "Bagian C/D",
+              "Bagian C/D",
+              "Bagian C/D",
+              "Bagian C/D"
             ],
-            "sheet_detail_row": 135
+            "sheet_detail_row": 135,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-3a",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              3,
+              3,
+              3,
+              2,
+              3,
+              2
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak memadai/atribusi belum sah",
-            "url": "https://github.com/Rulyansyahfr/kipp-students/blob/fce05f33f9fff74dc02a5c45ae53b1f32f39e62b/portfolio/UTS/hasil_3a.qmd",
-            "note": "Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.",
-            "sha256": "2f6195435112e0711a5e54a498afc28cfb3b405ae4d0b8ce38f5a655918cc68e",
+            "sum24": 16,
+            "score": 2.6666666666666665,
+            "nilai100": 66.66666666666666,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/Rulyansyahfr/kipp-students/blob/5f17a917df92d7bf727f901beae45409e2995840/portfolio/UTS/hasil_3a.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Kutipan U001–U004 menunjukkan respons terhadap risiko dan admin cadangan. Klaim risiko nol dibantah Ali dan dibatasi setelahnya, sehingga D4 tetap 2. Refleksi U005–U006 sebagian berupa ringkasan tindakan, bukan uraian reflektif individual lengkap.",
+            "sha256": "df475813e1f5e5bee05d334dfadaf2933a4c6ca3ca7e71e3681155443e54a33c",
             "locators": [
+              "U003",
+              "U002",
+              "U003",
               "U001",
-              "U001"
+              "U002",
+              "U006"
             ],
-            "sheet_detail_row": 136
+            "sheet_detail_row": 136,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-3b",
             "scores": [
+              3,
+              3,
+              3,
               "BT",
               "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              2
             ],
             "sum24": "BT",
             "score": "BT",
             "nilai100": "BT",
-            "status": "Tidak memadai/atribusi belum sah",
-            "url": "https://github.com/Rulyansyahfr/kipp-students/blob/fce05f33f9fff74dc02a5c45ae53b1f32f39e62b/portfolio/UTS/hasil_3b.qmd",
-            "note": "Berkas cocok dengan contoh lokal yang mengatasnamakan Ali Baba/07381119; tidak dapat diatribusikan kepada mahasiswa pada baris CSV ini.",
-            "sha256": "3d40c40b93c86742cfe5f9b95b6d28fd7455b5e2f8adc4501db26bd98cd0b522",
+            "status": "Diadopsi dosen — 17 Desember 2026 — tetap BT parsial",
+            "url": "https://github.com/Rulyansyahfr/kipp-students/blob/5f17a917df92d7bf727f901beae45409e2995840/portfolio/UTS/hasil_3b.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Catatan integritas menyebut sebagian giliran hanya catatan isi. Kalimat “Saya menjelaskan/mengusulkan” merangkum tindakan; keberatan terakhir AI015 belum dijawab. D4 dan D5 tetap BT.",
+            "sha256": "c036d1bdd2d032c4709d684acee372155fe747c0452611a60e73ff100eb2a347",
             "locators": [
-              "U001",
-              "U002",
-              "U013"
+              "Bagian C/D",
+              "Bagian C/D",
+              "Bagian C/D",
+              "Bagian C/D",
+              "Bagian C/D",
+              "Bagian C/D"
             ],
-            "sheet_detail_row": 137
+            "sheet_detail_row": 137,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           }
         ]
       },
       "uas": {
-        "paper": "BT",
-        "slide": "BT",
-        "count_taida": 0,
-        "taida": "BT",
+        "paper": 4,
+        "slide": 4,
+        "count_taida": 2,
+        "taida": 4,
         "project_scores": [
           3,
           4,
@@ -3348,55 +3472,59 @@
           4
         ],
         "project": 3.375,
-        "count_aspects": 1,
-        "score": 3.375,
-        "nilai100": 84.375,
+        "count_aspects": 2,
+        "score": 3.6875,
+        "nilai100": 92.1875,
         "details": [
           {
             "jenis": "paper",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              4,
+              4,
+              4,
+              4
             ],
-            "score": "BT",
-            "nilai100": "BT",
-            "url": null,
-            "note": "Belum cukup bukti artefak yang dapat dinilai.",
-            "sha256": null,
-            "sheet_detail_row": 106
+            "score": 4,
+            "nilai100": 100,
+            "url": "https://github.com/Rulyansyahfr/kipp-students/blob/5f17a917df92d7bf727f901beae45409e2995840/docs/portfolio/UAS/bukti/paper-taida-ruly.html",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Target operasional 35–45 menit, kontras referensi fiktif, mekanisme enam artefak, manfaat terbatas yang didukung uji C-R01 UR4 pada PR74, trade-off serta jalur audit 30 menit dan Issue. Klaim uji berasal dari dokumentasi penyusun, bukan replikasi penilai.",
+            "sha256": "a616286ec1533a7d7fbeb41462714825030154d8da0c7120ffb4c32a5bddacdf",
+            "sheet_detail_row": 106,
+            "blob_sha": "6d524000941b824744ec200567eab6e41e7fe21f",
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "jenis": "slide",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              4,
+              4,
+              4,
+              4
             ],
-            "score": "BT",
-            "nilai100": "BT",
-            "url": null,
-            "note": "Belum cukup bukti artefak yang dapat dinilai.",
-            "sha256": null,
-            "sheet_detail_row": 107
+            "score": 4,
+            "nilai100": 100,
+            "url": "https://github.com/Rulyansyahfr/kipp-students/blob/5f17a917df92d7bf727f901beae45409e2995840/docs/portfolio/UAS/bukti/slide-taida-ruly.html",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Kelima fungsi TAIDA ditampilkan mandiri: sasaran dan keluaran, masalah konkret, alur artefak, hasil UR4 beserta keterbatasan, langkah berwaktu dan umpan balik Issue.",
+            "sha256": "d7c77e560447a47f42bd1be4ab221fc69623301249da9105815e8910c4d858a0",
+            "sheet_detail_row": 107,
+            "blob_sha": "68f172816013b1b36de9d4e6e9ae80978d9d747c",
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           }
         ]
       },
       "cpmk": [
         4,
-        "BT",
+        3.3333333333333335,
         4,
-        3.375
+        3.2604166666666665
       ],
-      "count_cpmk": 3,
-      "average": 3.7916666666666665,
-      "final100": "BT",
-      "letter": "BT",
-      "coverage4": "1/2 instrumen; UTS 0/4 sesi; UAS 1/2 aspek",
+      "count_cpmk": 4,
+      "average": 3.6484375,
+      "final100": 91.2109375,
+      "letter": "A",
+      "coverage4": "2/2 instrumen; UTS 2/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "C-R01: second verification sepuluh paper dan uji eksternal UR4",
         "learning_path": "Tidak ada penulisan LP langsung; integrasi kasus mendukung LP02",
@@ -3504,9 +3632,9 @@
         "score2": 3.3333333333333335,
         "score4": 3.458333333333333,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 87.25000000000001,
         "makalah_url": "https://github.com/Fkkhrri/kipp-students/blob/7a26aa104bd7e2fd95f1f231d3ce460d022c28c3/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -3792,132 +3920,154 @@
         "line": 29
       },
       "uts": {
-        "score2": 3,
-        "score4": 2.625,
+        "score2": 4,
+        "score4": 3.416666666666667,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 89.5,
         "makalah_url": "https://github.com/Gunther25/kipp-Students/blob/811adb03cd9438a2015c182af73e71bb6ce00e6a/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
             "scores": [
-              3,
-              3,
-              3,
-              3,
-              3,
-              3
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
             ],
-            "sum24": 18,
-            "score": 3,
-            "nilai100": 75,
-            "status": "Usulan AI diadopsi dosen — 12 Des 2026",
-            "url": "https://github.com/Gunther25/kipp-Students/blob/097ffecd1aac20e43281acfc9543bab46ded3d8d/portfolio/UTS/hasil_1.qmd",
-            "note": "Dosen mengadopsi enam skor per sesi yang diusulkan dalam pemeriksaan ulang. Skor tidak disalin dari penilaian diri laporan. BT bukan nol; rumus dan pemetaan dipertahankan. Buku tidak diperbarui. Tujuan dan konteks=3: U002–U003; Tujuan, kebutuhan dan batas cukup jelas. U002–U003: pesan regulasi diri, 3×45 menit, dua artefak proses dan fallback 20 menit; belum membuktikan kebiasaan nyata. | Persepsi dan validasi=3: U002–U003; Memeriksa dugaan melalui respons. U002–U003: pesan regulasi diri, 3×45 menit, dua artefak proses dan fallback 20 menit; belum membuktikan kebiasaan nyata. | Pemilihan dan urutan repertoar=3: U002–U003; Sesuai kebutuhan serta kesiapan. U002–U003: pesan regulasi diri, 3×45 menit, dua artefak proses dan fallback 20 menit; belum membuktikan kebiasaan nyata. | Eksekusi komunikasi=3: U002–U003; Jelas, peduli dan menghormati pilihan. U002–U003: pesan regulasi diri, 3×45 menit, dua artefak proses dan fallback 20 menit; belum membuktikan kebiasaan nyata. | Evaluasi dan adaptasi=3: U002–U003; Menyesuaikan respons dan menetapkan pemeriksaan hasil. U002–U003: pesan regulasi diri, 3×45 menit, dua artefak proses dan fallback 20 menit; belum membuktikan kebiasaan nyata. | Refleksi dan pelajaran=3: U002–U003; Mengaitkan episode dan perbaikan dengan tindak lanjut. U002–U003: pesan regulasi diri, 3×45 menit, dua artefak proses dan fallback 20 menit; belum membuktikan kebiasaan nyata. Batas: Demonstrasi simulasi tertulis bukan implementasi nyata. Makalah dan nilai administratif UTS tetap BT.",
-            "sha256": "30242f46ea25d7c23d87a80a9fb0c41ffc00e444a16b431ccdd0931ceff6a692",
+            "sum24": 24,
+            "score": 4,
+            "nilai100": 100,
+            "status": "Penilaian ulang AI diadopsi dosen — 2026-12-16",
+            "url": "https://github.com/Gunther25/kipp-Students/blob/cfa2ba7ef312611068f61cbb848ce63a87e274dd/portfolio/UTS/hasil_1.qmd",
+            "note": "Tujuan dan konteks=4: U003–U005 menyeimbangkan pengembangan PM, praktikum dan kebutuhan tidur; sasaran mikro dua minggu serta ukuran mutu pada U008 operasional. Persepsi dan validasi=4: U002–U003 mengoreksi keyakinan bahwa latihan harus minimal dua jam; U006–U007 memeriksa batasnya ketika Dimas membutuhkan deep work. Pemilihan dan urutan repertoar=4: U003 memberi pesan diri baru; U004 membatasi pencarian data; U005 mengganti latihan malam dengan mode20menit pagi. Alternatif dipilih sesuai kendala. Eksekusi jelas, peduli dan konsisten=4: Pesan spesifik, menghormati energi diri dan otonomi Dimas. U006 menahan klaim bahwa metode pasti unggul; U007 membatasi penggunaannya. Evaluasi dan adaptasi=4: U004–U005 memperagakan respons berbeda atas data tidak lengkap dan kelelahan; U008 memperbaiki ukuran keberhasilan dari jumlah file menjadi alasan keputusan/risiko. Refleksi dan lesson learned=4: U009 membandingkan diri dengan Dimas serta sesi mikro dengan pekerjaan teknis mendalam; pelajaran, batas penerapan dan status simulasi dijelaskan. Batas: Enam dimensi berbobot sama menurut rubrik.md. Tabel usulan skor dalam laporan mahasiswa tidak otomatis menjadi nilai. Bukti berupa simulasi tertulis dan laporan reflektif. Penerimaan tokohAI, file, jam dan tindakan teknis pada skenario bukan bukti implementasi lapangan. Makalah praUTS tersedia tetapi nilai administratif makalah/UTS belum ditetapkan. UAS dan nilai mingguan memakai spreadsheet tersimpan, tidak dinilai ulang dalam pemeriksaan ini. Spreadsheet dan buku belum diubah. Kelima versi sumber berubah dari bukti yang diadopsi12Desember. Catatan H-24/H-6 pada2a dan jaminan tidak memakai stok lama sebelum ambang15menit pada3b masih membatasi kejelasan/akurasi. Blob: 3303f99c9469e9283c4aece0182521ed4c746805",
+            "sha256": "b003d17e7532a6283126d8cc14b00b5620dea11f3653440b576ef3cefc280130",
             "locators": [
               "U002",
-              "U003"
+              "U003",
+              "U004",
+              "U005",
+              "U006",
+              "U007",
+              "U008",
+              "U009"
             ],
             "sheet_detail_row": 143,
-            "decision_basis": "Usulan AI diadopsi dosen pada 2026-12-12"
+            "decision_basis": "Usulan AI diadopsi dosen pada 2026-12-16"
           },
           {
             "sesi": "uts-2a",
             "scores": [
+              4,
+              4,
+              4,
               3,
               3,
-              3,
-              3,
-              3,
-              2
+              3
             ],
-            "sum24": 17,
-            "score": 2.8333333333333335,
-            "nilai100": 70.83333333333334,
-            "status": "Usulan AI diadopsi dosen — 12 Des 2026",
-            "url": "https://github.com/Gunther25/kipp-Students/blob/097ffecd1aac20e43281acfc9543bab46ded3d8d/portfolio/UTS/hasil_2a.qmd",
-            "note": "Dosen mengadopsi enam skor per sesi yang diusulkan dalam pemeriksaan ulang. Skor tidak disalin dari penilaian diri laporan. BT bukan nol; rumus dan pemetaan dipertahankan. Buku tidak diperbarui. Tujuan dan konteks=3: U001–U003; Tujuan, kebutuhan dan batas cukup jelas. U001–U003: klarifikasi beban, bantuan draf/data dan pengalihan mendadak; kapasitas pengganti serta tenggat akhir belum diperiksa. | Persepsi dan validasi=3: U001–U003; Memeriksa dugaan melalui respons. U001–U003: klarifikasi beban, bantuan draf/data dan pengalihan mendadak; kapasitas pengganti serta tenggat akhir belum diperiksa. | Pemilihan dan urutan repertoar=3: U001–U003; Sesuai kebutuhan serta kesiapan. U001–U003: klarifikasi beban, bantuan draf/data dan pengalihan mendadak; kapasitas pengganti serta tenggat akhir belum diperiksa. | Eksekusi komunikasi=3: U001–U003; Jelas, peduli dan menghormati pilihan. U001–U003: klarifikasi beban, bantuan draf/data dan pengalihan mendadak; kapasitas pengganti serta tenggat akhir belum diperiksa. | Evaluasi dan adaptasi=3: U001–U003; Menyesuaikan respons dan menetapkan pemeriksaan hasil. U001–U003: klarifikasi beban, bantuan draf/data dan pengalihan mendadak; kapasitas pengganti serta tenggat akhir belum diperiksa. | Refleksi dan pelajaran=2: U001–U003; Pelajaran masih umum atau belum mengoreksi batas klaim. U001–U003: klarifikasi beban, bantuan draf/data dan pengalihan mendadak; kapasitas pengganti serta tenggat akhir belum diperiksa. Batas: Demonstrasi simulasi tertulis bukan implementasi nyata. Makalah dan nilai administratif UTS tetap BT.",
-            "sha256": "37687050ba52ccad2b41e1dfe48e57684a586d1844b19e1580bd329f853953a0",
+            "sum24": 21,
+            "score": 3.5,
+            "nilai100": 87.5,
+            "status": "Penilaian ulang AI diadopsi dosen — 2026-12-16",
+            "url": "https://github.com/Gunther25/kipp-Students/blob/cfa2ba7ef312611068f61cbb848ce63a87e274dd/portfolio/UTS/hasil_2a.qmd",
+            "note": "Tujuan dan konteks=4: U003–U007 mengelola kapasitas diri, beban Fajar dan integrasi kelompok sambil menjaga hubungan; tujuan dan indikator jelas. Persepsi dan validasi=4: U002 mengakui pembagian berdasarkan jumlah bab belum adil; AI002 mengungkap bahwa perapihan dua tabel adalah hambatan utama. Pemilihan dan urutan repertoar=4: U003 membatasi bantuan pada dua jam; U006 menyiapkan pemeriksaan kapasitas Raka dan satu jam cadangan diri ketika urusan keluarga muncul. Eksekusi jelas, peduli dan konsisten=3: Nada peduli dan persetujuan pihak ketiga dihormati, tetapi penanda H-24/H-6 serta tanggal integrasi tidak konsisten. U004 menyebut besok17.00 sebagaiH-24; U007 saatH-24 menyebut besok18.00 sebagaiH-6. Tanggal pada tabel tindak lanjut juga perlu diselaraskan. Evaluasi dan adaptasi=3: U006–U007 menyesuaikan pembagian dan pemeriksaan akhir, tetapi hasil konfirmasi kapasitas Raka belum ditampilkan; belum kuat untuk4. Refleksi dan lesson learned=3: U008 mengoreksi cara membagi tugas dan pengalihan sepihak, serta menyebut batas simulasi. Transfer ke situasi berbeda belum diperagakan. Batas: Enam dimensi berbobot sama menurut rubrik.md. Tabel usulan skor dalam laporan mahasiswa tidak otomatis menjadi nilai. Bukti berupa simulasi tertulis dan laporan reflektif. Penerimaan tokohAI, file, jam dan tindakan teknis pada skenario bukan bukti implementasi lapangan. Makalah praUTS tersedia tetapi nilai administratif makalah/UTS belum ditetapkan. UAS dan nilai mingguan memakai spreadsheet tersimpan, tidak dinilai ulang dalam pemeriksaan ini. Spreadsheet dan buku belum diubah. Kelima versi sumber berubah dari bukti yang diadopsi12Desember. Catatan H-24/H-6 pada2a dan jaminan tidak memakai stok lama sebelum ambang15menit pada3b masih membatasi kejelasan/akurasi. Blob: 1246d8d30a3b033070909dc3949106bf44145b41",
+            "sha256": "488a1890914b37e6c35c140f22bd8dd8939f1a13a42b6ece0bfd8deb5969ddd6",
             "locators": [
-              "U001",
-              "U003"
+              "U002",
+              "U003",
+              "U004",
+              "U006",
+              "U007",
+              "U008"
             ],
             "sheet_detail_row": 144,
-            "decision_basis": "Usulan AI diadopsi dosen pada 2026-12-12"
+            "decision_basis": "Usulan AI diadopsi dosen pada 2026-12-16"
           },
           {
             "sesi": "uts-2b",
             "scores": [
+              4,
               3,
+              4,
+              4,
               3,
-              3,
-              3,
-              2,
-              2
+              3
             ],
-            "sum24": 16,
-            "score": 2.6666666666666665,
-            "nilai100": 66.66666666666666,
-            "status": "Usulan AI diadopsi dosen — 12 Des 2026",
-            "url": "https://github.com/Gunther25/kipp-Students/blob/097ffecd1aac20e43281acfc9543bab46ded3d8d/portfolio/UTS/hasil_2b.qmd",
-            "note": "Dosen mengadopsi enam skor per sesi yang diusulkan dalam pemeriksaan ulang. Skor tidak disalin dari penilaian diri laporan. BT bukan nol; rumus dan pemetaan dipertahankan. Buku tidak diperbarui. Tujuan dan konteks=3: U001–U003; Tujuan, kebutuhan dan batas cukup jelas. U001–U003: contoh/template sesuai gap pengetahuan, tetapi kendala koneksi baru ditunggu hingga H-6 tanpa solusi langsung. | Persepsi dan validasi=3: U001–U003; Memeriksa dugaan melalui respons. U001–U003: contoh/template sesuai gap pengetahuan, tetapi kendala koneksi baru ditunggu hingga H-6 tanpa solusi langsung. | Pemilihan dan urutan repertoar=3: U001–U003; Sesuai kebutuhan serta kesiapan. U001–U003: contoh/template sesuai gap pengetahuan, tetapi kendala koneksi baru ditunggu hingga H-6 tanpa solusi langsung. | Eksekusi komunikasi=3: U001–U003; Jelas, peduli dan menghormati pilihan. U001–U003: contoh/template sesuai gap pengetahuan, tetapi kendala koneksi baru ditunggu hingga H-6 tanpa solusi langsung. | Evaluasi dan adaptasi=2: U001–U003; Perubahan atau pemeriksaan hasil belum memadai. U001–U003: contoh/template sesuai gap pengetahuan, tetapi kendala koneksi baru ditunggu hingga H-6 tanpa solusi langsung. | Refleksi dan pelajaran=2: U001–U003; Pelajaran masih umum atau belum mengoreksi batas klaim. U001–U003: contoh/template sesuai gap pengetahuan, tetapi kendala koneksi baru ditunggu hingga H-6 tanpa solusi langsung. Batas: Demonstrasi simulasi tertulis bukan implementasi nyata. Makalah dan nilai administratif UTS tetap BT.",
-            "sha256": "1f733a0c4325d251d17e9773f8250585fe46e82c8dc2d43033c0b8690e08625c",
+            "sum24": 21,
+            "score": 3.5,
+            "nilai100": 87.5,
+            "status": "Penilaian ulang AI diadopsi dosen — 2026-12-16",
+            "url": "https://github.com/Gunther25/kipp-Students/blob/cfa2ba7ef312611068f61cbb848ce63a87e274dd/portfolio/UTS/hasil_2b.qmd",
+            "note": "Tujuan dan konteks=4: U002–U004 menjaga kemandirian Dimas sekaligus tenggat: satu contoh, dua variabel mandiri, diskusi15menit dan checkpoint. Persepsi dan validasi=3: U001–U003 menggali kendala metode dan keterbatasan waktu, bukan menilai sebagai kemalasan. Respons diperiksa; koreksi dugaan keliru belum cukup eksplisit untuk4. Pemilihan dan urutan repertoar=4: U003 mengganti rapat teori dengan contoh satu variabel. U005 mengganti distribusi data besar dengan CSV kecil dan Colab ketika koneksi menjadi kendala. Eksekusi jelas, peduli dan konsisten=4: Pesan jelas, suportif dan mempertahankan kepemilikan analisis pada Dimas. Paket data merupakan tindakan dalam skenario, bukan klaim file nyata sudah diverifikasi penilai. Evaluasi dan adaptasi=3: U005 memberi alternatif dan AI006 mengonfirmasi aksesnya; konsistensi hasil analisis dua variabel baru akan diperiksa pada checkpoint. Kompeten3, belum pengujian lebih lanjut untuk4. Refleksi dan lesson learned=3: U007 membandingkan pengambilalihan dengan scaffolding dan menjelaskan batas hasil. Penerapan pada proyek lain masih berupa rencana umum. Batas: Enam dimensi berbobot sama menurut rubrik.md. Tabel usulan skor dalam laporan mahasiswa tidak otomatis menjadi nilai. Bukti berupa simulasi tertulis dan laporan reflektif. Penerimaan tokohAI, file, jam dan tindakan teknis pada skenario bukan bukti implementasi lapangan. Makalah praUTS tersedia tetapi nilai administratif makalah/UTS belum ditetapkan. UAS dan nilai mingguan memakai spreadsheet tersimpan, tidak dinilai ulang dalam pemeriksaan ini. Spreadsheet dan buku belum diubah. Kelima versi sumber berubah dari bukti yang diadopsi12Desember. Catatan H-24/H-6 pada2a dan jaminan tidak memakai stok lama sebelum ambang15menit pada3b masih membatasi kejelasan/akurasi. Blob: 3b512e9337bd697b49d8a2428a05703266892782",
+            "sha256": "ddb41e067b57695c7932e1b7aa0e82aac124368730e94ec48af02b8183b9fd6c",
             "locators": [
               "U001",
-              "U003"
+              "U002",
+              "U003",
+              "U004",
+              "U005",
+              "U007"
             ],
             "sheet_detail_row": 145,
-            "decision_basis": "Usulan AI diadopsi dosen pada 2026-12-12"
+            "decision_basis": "Usulan AI diadopsi dosen pada 2026-12-16"
           },
           {
             "sesi": "uts-3a",
             "scores": [
+              4,
+              3,
+              4,
               3,
               3,
-              3,
-              2,
-              2,
-              2
+              3
             ],
-            "sum24": 15,
-            "score": 2.5,
-            "nilai100": 62.5,
-            "status": "Usulan AI diadopsi dosen — 12 Des 2026",
-            "url": "https://github.com/Gunther25/kipp-Students/blob/097ffecd1aac20e43281acfc9543bab46ded3d8d/portfolio/UTS/hasil_3a.qmd",
-            "note": "Dosen mengadopsi enam skor per sesi yang diusulkan dalam pemeriksaan ulang. Skor tidak disalin dari penilaian diri laporan. BT bukan nol; rumus dan pemetaan dipertahankan. Buku tidak diperbarui. Tujuan dan konteks=3: U001–U003; Tujuan, kebutuhan dan batas cukup jelas. U001–U003: solusi hibrida dan pilot dua minggu; tidak ada komplain belum cukup membuktikan berhasil atau siap permanen. | Persepsi dan validasi=3: U001–U003; Memeriksa dugaan melalui respons. U001–U003: solusi hibrida dan pilot dua minggu; tidak ada komplain belum cukup membuktikan berhasil atau siap permanen. | Pemilihan dan urutan repertoar=3: U001–U003; Sesuai kebutuhan serta kesiapan. U001–U003: solusi hibrida dan pilot dua minggu; tidak ada komplain belum cukup membuktikan berhasil atau siap permanen. | Eksekusi komunikasi=2: U001–U003; Kejelasan atau batas klaim belum konsisten. U001–U003: solusi hibrida dan pilot dua minggu; tidak ada komplain belum cukup membuktikan berhasil atau siap permanen. | Evaluasi dan adaptasi=2: U001–U003; Perubahan atau pemeriksaan hasil belum memadai. U001–U003: solusi hibrida dan pilot dua minggu; tidak ada komplain belum cukup membuktikan berhasil atau siap permanen. | Refleksi dan pelajaran=2: U001–U003; Pelajaran masih umum atau belum mengoreksi batas klaim. U001–U003: solusi hibrida dan pilot dua minggu; tidak ada komplain belum cukup membuktikan berhasil atau siap permanen. Batas: Demonstrasi simulasi tertulis bukan implementasi nyata. Makalah dan nilai administratif UTS tetap BT.",
-            "sha256": "a68db7ca922dcb09d368c663fac35e9da7e1adaf314c461ff3c5bcdcedd97467",
+            "sum24": 20,
+            "score": 3.3333333333333335,
+            "nilai100": 83.33333333333334,
+            "status": "Penilaian ulang AI diadopsi dosen — 2026-12-16",
+            "url": "https://github.com/Gunther25/kipp-Students/blob/cfa2ba7ef312611068f61cbb848ce63a87e274dd/portfolio/UTS/hasil_3a.qmd",
+            "note": "Tujuan dan konteks=4: U003–U004 membatasi pilot pada limaFAQ, dua minggu, audit20log dan aturan jeda; manfaat diseimbangkan dengan reputasi serta beban staf. Persepsi dan validasi=3: U001–U002 memeriksa alur, kesalahan yang ditakuti dan proporsiFAQ melalui respons Budi. Penggalian baik, tetapi tidak memperlihatkan koreksi diagnosis awal yang keliru. Pemilihan dan urutan repertoar=4: U003 memilih sistem hibrida, U004 mengganti ukuran pasif dengan audit aktif, U005 merancang eskalasi saat percakapan berubah menjadi pesanan khusus. Eksekusi jelas, peduli dan konsisten=3: Batas akurasi dan beban audit diungkap jujur. Namun, jaminan penguncian sesi lewat kata kunci dan target alih di bawah3menit belum disertai penanganan pemicu terlewat atau kapasitas staf saat ramai; belum konsisten setingkat4. Evaluasi dan adaptasi=3: U005 merespons skenario pesanan khusus dan AI006 menerima. Kasus kata kunci terlewat atau eskalasi gagal belum diuji ulang;3. Refleksi dan lesson learned=3: U007 menjelaskan hubungan kejujuran batas, kepercayaan dan audit. Transfer pada jenis usaha atau situasi lain belum ditunjukkan secara spesifik. Batas: Enam dimensi berbobot sama menurut rubrik.md. Tabel usulan skor dalam laporan mahasiswa tidak otomatis menjadi nilai. Bukti berupa simulasi tertulis dan laporan reflektif. Penerimaan tokohAI, file, jam dan tindakan teknis pada skenario bukan bukti implementasi lapangan. Makalah praUTS tersedia tetapi nilai administratif makalah/UTS belum ditetapkan. UAS dan nilai mingguan memakai spreadsheet tersimpan, tidak dinilai ulang dalam pemeriksaan ini. Spreadsheet dan buku belum diubah. Kelima versi sumber berubah dari bukti yang diadopsi12Desember. Catatan H-24/H-6 pada2a dan jaminan tidak memakai stok lama sebelum ambang15menit pada3b masih membatasi kejelasan/akurasi. Blob: 7de32352d757456dc29a550c25da52598a50b8c0",
+            "sha256": "eca3eb304c775d236771b98d63543a52e4a2c5d4067a1b51e36aecf3da447d7a",
             "locators": [
               "U001",
-              "U003"
+              "U002",
+              "U003",
+              "U004",
+              "U005",
+              "U007"
             ],
             "sheet_detail_row": 146,
-            "decision_basis": "Usulan AI diadopsi dosen pada 2026-12-12"
+            "decision_basis": "Usulan AI diadopsi dosen pada 2026-12-16"
           },
           {
             "sesi": "uts-3b",
             "scores": [
+              4,
+              3,
+              4,
               3,
               3,
-              3,
-              2,
-              2,
-              2
+              3
             ],
-            "sum24": 15,
-            "score": 2.5,
-            "nilai100": 62.5,
-            "status": "Usulan AI diadopsi dosen — 12 Des 2026",
-            "url": "https://github.com/Gunther25/kipp-Students/blob/097ffecd1aac20e43281acfc9543bab46ded3d8d/portfolio/UTS/hasil_3b.qmd",
-            "note": "Dosen mengadopsi enam skor per sesi yang diusulkan dalam pemeriksaan ulang. Skor tidak disalin dari penilaian diri laporan. BT bukan nol; rumus dan pemetaan dipertahankan. Buku tidak diperbarui. Tujuan dan konteks=3: U001–U003; Tujuan, kebutuhan dan batas cukup jelas. U001–U003: identitas kini Faiq; penguncian data dan real-time dijanjikan tanpa batas keandalan; indikator nol komplain dan retest belum kuat. | Persepsi dan validasi=3: U001–U003; Memeriksa dugaan melalui respons. U001–U003: identitas kini Faiq; penguncian data dan real-time dijanjikan tanpa batas keandalan; indikator nol komplain dan retest belum kuat. | Pemilihan dan urutan repertoar=3: U001–U003; Sesuai kebutuhan serta kesiapan. U001–U003: identitas kini Faiq; penguncian data dan real-time dijanjikan tanpa batas keandalan; indikator nol komplain dan retest belum kuat. | Eksekusi komunikasi=2: U001–U003; Kejelasan atau batas klaim belum konsisten. U001–U003: identitas kini Faiq; penguncian data dan real-time dijanjikan tanpa batas keandalan; indikator nol komplain dan retest belum kuat. | Evaluasi dan adaptasi=2: U001–U003; Perubahan atau pemeriksaan hasil belum memadai. U001–U003: identitas kini Faiq; penguncian data dan real-time dijanjikan tanpa batas keandalan; indikator nol komplain dan retest belum kuat. | Refleksi dan pelajaran=2: U001–U003; Pelajaran masih umum atau belum mengoreksi batas klaim. U001–U003: identitas kini Faiq; penguncian data dan real-time dijanjikan tanpa batas keandalan; indikator nol komplain dan retest belum kuat. Batas: Demonstrasi simulasi tertulis bukan implementasi nyata. Makalah dan nilai administratif UTS tetap BT.",
-            "sha256": "16d3a43c913472b526a2dfbae92ffcdf8c948625b68c6c11332e3d2a63e8b5ce",
+            "sum24": 20,
+            "score": 3.3333333333333335,
+            "nilai100": 83.33333333333334,
+            "status": "Penilaian ulang AI diadopsi dosen — 2026-12-16",
+            "url": "https://github.com/Gunther25/kipp-Students/blob/cfa2ba7ef312611068f61cbb848ce63a87e274dd/portfolio/UTS/hasil_3b.qmd",
+            "note": "Tujuan dan konteks=4: U003–U004 menetapkan10produk, pilot dua minggu, audit25log dan aturan henti; menjaga efisiensi serta risiko selisih stok/harga. Persepsi dan validasi=3: U001–U002 menggali pencatatan dan produk dominan. Respons dipakai membatasi solusi, tetapi belum mengoreksi dugaan keliru atau menguji kelayakan ambang stok. Pemilihan dan urutan repertoar=4: U003 membatasi sumber data dan memberi buffer; U005 mengubah layanan menjadi harga saja dan konfirmasi stok manual saat sinkronisasi terganggu. Eksekusi jelas, peduli dan konsisten=3: U003 jujur soal keterlambatan input kasir. Namun, U005 menyimpulkan tidak akan pernah memakai stok lama sementara pengalihan baru dipicu setelah15menit; celah sebelum ambang itu belum dijelaskan. Evaluasi dan adaptasi=3: U005 mengadaptasi layanan pada koneksi terputus; AI006 menyetujui. Keandalan pemicu serta penanganan stok usang sebelum15menit belum diuji. Refleksi dan lesson learned=3: U006 mengoreksi janji real-time dan ukuran nol komplain serta menyatakan batas pilot. Transfer ke konteks berbeda belum diperagakan. Batas: Enam dimensi berbobot sama menurut rubrik.md. Tabel usulan skor dalam laporan mahasiswa tidak otomatis menjadi nilai. Bukti berupa simulasi tertulis dan laporan reflektif. Penerimaan tokohAI, file, jam dan tindakan teknis pada skenario bukan bukti implementasi lapangan. Makalah praUTS tersedia tetapi nilai administratif makalah/UTS belum ditetapkan. UAS dan nilai mingguan memakai spreadsheet tersimpan, tidak dinilai ulang dalam pemeriksaan ini. Spreadsheet dan buku belum diubah. Kelima versi sumber berubah dari bukti yang diadopsi12Desember. Catatan H-24/H-6 pada2a dan jaminan tidak memakai stok lama sebelum ambang15menit pada3b masih membatasi kejelasan/akurasi. Blob: afdc0764c4da7cc7d5f1aacaaf1f214b12d70b5a",
+            "sha256": "092fe5930d223c40841a670afdf29a7daa557eb8db794040fa594b5da49c025a",
             "locators": [
               "U001",
-              "U003"
+              "U002",
+              "U003",
+              "U004",
+              "U005",
+              "U006"
             ],
             "sheet_detail_row": 147,
-            "decision_basis": "Usulan AI diadopsi dosen pada 2026-12-12"
+            "decision_basis": "Usulan AI diadopsi dosen pada 2026-12-16"
           }
         ]
       },
@@ -3979,14 +4129,14 @@
       },
       "cpmk": [
         4,
-        3,
         4,
-        2.99375
+        4,
+        3.3895833333333334
       ],
       "count_cpmk": 4,
-      "average": 3.4984375,
-      "final100": 87.4609375,
-      "letter": "AB",
+      "average": 3.8473958333333336,
+      "final100": 96.18489583333334,
+      "letter": "A",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "K-W01: melengkapi draf Grasella; review K-W02",
@@ -4096,9 +4246,9 @@
         "score2": 3.3333333333333335,
         "score4": 3.5,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 87.99999999999999,
         "makalah_url": "https://github.com/eckmeel/repo/blob/0855576a32e87a3cd0ec2c8ab844b3dccaaf441a/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -4394,9 +4544,9 @@
         "score2": 3.5,
         "score4": 3.291666666666667,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 85,
         "makalah_url": "https://github.com/Eira2510/kipp/blob/56dbccd667eed84fae2ab889c89a4fe3d73b2c94/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -4689,11 +4839,11 @@
       },
       "uts": {
         "score2": 3,
-        "score4": "BT",
-        "count4": 0,
-        "admin100": "BT",
+        "score4": 3.7500000000000004,
+        "count4": 4,
+        "admin100": 91,
         "makalah_url": "https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -4718,94 +4868,114 @@
           {
             "sesi": "uts-2a",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              4,
+              4,
+              3,
+              3,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak memadai/atribusi belum sah",
-            "url": "https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UTS/hasil_2a.qmd",
-            "note": "Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.",
-            "sha256": "78d0eff0410490205b90369592e605ee79e26e3b35bfa5be238506771eaf5630",
+            "sum24": 21,
+            "score": 3.5,
+            "nilai100": 87.5,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/satepadanh/kipp-students/blob/5356702aec28de4a992e4571985f8311931c13e4/portfolio/UTS/hasil_2a.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Mengoreksi penyamaan dua subpoin dengan beban yang adil, menjaga kepemilikan analisis Dimas dan memakai data valid saat input terlambat. Kejelasan beberapa janji bantuan dan ketergantungan pada anggota lain masih membatasi.",
+            "sha256": "7ad3bec9c003ac809bd928817d8cb4333415a9555cc9a67e8a177bba76cd28b0",
             "locators": [
-              "U001",
-              "U001"
+              "U008",
+              "U007",
+              "U014",
+              "U006",
+              "U015",
+              "U016"
             ],
-            "sheet_detail_row": 159
+            "sheet_detail_row": 159,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-2b",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              4,
+              4,
+              4,
+              4,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak memadai/atribusi belum sah",
-            "url": "https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UTS/hasil_2b.qmd",
-            "note": "Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.",
-            "sha256": "5dd03b5c797bd6ca88197549aee2b9eb1a7675d64ac92878bd15b87d220e3ed1",
+            "sum24": 23,
+            "score": 3.8333333333333335,
+            "nilai100": 95.83333333333334,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/satepadanh/kipp-students/blob/5356702aec28de4a992e4571985f8311931c13e4/portfolio/UTS/hasil_2b.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Dugaan enggan bekerja dikoreksi menjadi kurang dihargai dan kesulitan struktur. Retest berturut-turut memeriksa persetujuan bantuan lalu menyiapkan penyederhanaan bila tidak ada yang bisa membantu; batas mutu tetap dijaga.",
+            "sha256": "bf73ab966dd9602a61f038d5c8c2902ff7a485b40b1e85d45ac98a5b533d0580",
             "locators": [
-              "U001",
-              "U001"
+              "U010",
+              "U013",
+              "U015",
+              "U012",
+              "U017",
+              "U019"
             ],
-            "sheet_detail_row": 160
+            "sheet_detail_row": 160,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-3a",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              4,
+              4,
+              4,
+              4,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak memadai/atribusi belum sah",
-            "url": "https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UTS/hasil_3a.qmd",
-            "note": "Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.",
-            "sha256": "34f8a0adbbcdab335eb71e9d4690a8863d57079daff2f6214ca8f00d9d224334",
+            "sum24": 23,
+            "score": 3.8333333333333335,
+            "nilai100": 95.83333333333334,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/satepadanh/kipp-students/blob/5356702aec28de4a992e4571985f8311931c13e4/portfolio/UTS/hasil_3a.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Tujuan berubah menjadi pengecekan teknis dan biaya sebelum pilot. Respons retest mengatasi daftar ganda, penanggung jawab dan pergantian petugas; meminta penilaian target. Kemampuan teknis dan hasil usaha tidak diklaim sudah terbukti.",
+            "sha256": "81100fec6621fbc946a2d4b666eca4ded8cf6f8472291874e3215308dca26230",
             "locators": [
-              "U001",
-              "U001"
+              "U010",
+              "U012",
+              "U013",
+              "U009",
+              "U015",
+              "U018"
             ],
-            "sheet_detail_row": 161
+            "sheet_detail_row": 161,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-3b",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              4,
+              4,
+              4,
+              4,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak memadai/atribusi belum sah",
-            "url": "https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UTS/hasil_3b.qmd",
-            "note": "Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.",
-            "sha256": "026759cad30428455e04704ae99062d02c2945cd793d9993808a79c866ece3ef",
+            "sum24": 23,
+            "score": 3.8333333333333335,
+            "nilai100": 95.83333333333334,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/satepadanh/kipp-students/blob/5356702aec28de4a992e4571985f8311931c13e4/portfolio/UTS/hasil_3b.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Mempertahankan cara lama, membatasi pesanan pilot dan biaya, serta merinci rekonsiliasi setelah gangguan dan petugas cadangan. Adaptasi menghadapi risiko kehilangan atau pemrosesan ganda didialogkan; refleksi masih situasi serupa.",
+            "sha256": "568b4b2cf9dc729ee2bb8f249db17d85347c47e5f60aea21dc28a798475a0f1b",
             "locators": [
-              "U001",
-              "U001"
+              "U010",
+              "U011",
+              "U008",
+              "U007",
+              "U014",
+              "U019"
             ],
-            "sheet_detail_row": 162
+            "sheet_detail_row": 162,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           }
         ]
       },
@@ -4817,14 +4987,14 @@
         "project_scores": [
           3,
           3,
-          "BT",
+          2,
           2,
           3
         ],
-        "project": "BT",
-        "count_aspects": 1,
-        "score": 2.4,
-        "nilai100": 60,
+        "project": 2.5625,
+        "count_aspects": 2,
+        "score": 2.48125,
+        "nilai100": 62.03125000000001,
         "details": [
           {
             "jenis": "paper",
@@ -4858,19 +5028,20 @@
             "sha256": "8e7d3f353043587bd3a5ee2e7bec6e31616cfad297ef693ecd959dc1d0fc7237",
             "sheet_detail_row": 117
           }
-        ]
+        ],
+        "project_update_note": "Komentar baru satepadanh 12 Desember menanggapi review Ariya tentang caption, aksesibilitas dan reproduksibilitas. P3=2: respons relevan tetapi hanya “akan saya jadikan bahan evaluasi”; belum menyatakan revisi selesai atau pemeriksaan pemahaman. Empat kriteria lain dipertahankan, bukan dinilai ulang tanpa perubahan."
       },
       "cpmk": [
         3,
         3,
         3,
-        2.4
+        3.1156250000000005
       ],
       "count_cpmk": 4,
-      "average": 2.85,
-      "final100": 71.25,
+      "average": 3.0289062500000004,
+      "final100": 75.72265625000001,
       "letter": "B",
-      "coverage4": "1/2 instrumen; UTS 0/4 sesi; UAS 1/2 aspek",
+      "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "C-C01: dua visual pendukung heatmap dan scatter",
         "learning_path": "Tidak ada kontribusi LP langsung yang terpisah",
@@ -4881,7 +5052,8 @@
           "DOC-15-04",
           "DOC-15-05",
           "PR-17",
-          "PR-16"
+          "PR-16",
+          "BT-18225041-P3"
         ],
         "head": "3302eaaf009ddae824d33b9010c356751d5d0b8d"
       },
@@ -4909,9 +5081,9 @@
         },
         {
           "kriteria": "K4 Mendengarkan, dialog dan adaptasi",
-          "score": "BT",
-          "alasan": "Belum ditemukan respons individual terhadap reviewer",
-          "source_ids": "PR-17, PR-16",
+          "score": 2,
+          "alasan": "Komentar baru satepadanh 12 Desember menanggapi review Ariya tentang caption, aksesibilitas dan reproduksibilitas. P3=2: respons relevan tetapi hanya “akan saya jadikan bahan evaluasi”; belum menyatakan revisi selesai atau pemeriksaan pemahaman. Empat kriteria lain dipertahankan, bukan dinilai ulang tanpa perubahan.",
+          "source_ids": "BT-18225041-P3",
           "document_ids": "DOC-15-01, DOC-15-02, DOC-15-03, DOC-15-04, DOC-15-05"
         },
         {
@@ -4977,9 +5149,9 @@
         "score2": 3.5,
         "score4": 2.8333333333333335,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 76.75,
         "makalah_url": "https://github.com/DaffaAprilianto-160407/kipp-students/blob/69ab4aedcbe8e02e957101d4de78f7eeec50d9b1/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -5278,9 +5450,9 @@
         "score2": 3.1666666666666665,
         "score4": 4,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 96.24999999999999,
         "makalah_url": "https://github.com/ouksigen/kipp-students/blob/551d27f61c5df7d39749ae970f7bc9a2d22f5ad4/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -5600,9 +5772,9 @@
         "score2": 2.1666666666666665,
         "score4": 2.625,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 67,
         "makalah_url": "https://github.com/MOorrRRrr/repo/blob/8db444ffd43c7170ebb49c39e58e42c94226f1c0/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -5882,9 +6054,9 @@
           "A03": 3,
           "A04": 3,
           "A05": 3,
-          "A06": "BT",
-          "A07": "BT",
-          "A09": "BT",
+          "A06": 2,
+          "A07": 3,
+          "A09": 3,
           "A10": 3,
           "A11": 3,
           "A12": 3,
@@ -5893,16 +6065,16 @@
           "A15": "BT"
         },
         "count1": 3,
-        "count3": 6,
+        "count3": 9,
         "line": 38
       },
       "uts": {
         "score2": 2.5,
         "score4": 2.458333333333333,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 65.5,
         "makalah_url": "https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -6087,12 +6259,12 @@
       "cpmk": [
         3.3333333333333335,
         2.5,
-        3,
+        2.888888888888889,
         2.622916666666667
       ],
       "count_cpmk": 4,
-      "average": 2.8640625,
-      "final100": 71.6015625,
+      "average": 2.8362847222222225,
+      "final100": 70.90711805555556,
       "letter": "B",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
@@ -6203,9 +6375,9 @@
         "score2": 3.5,
         "score4": 3.875,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 95.5,
         "makalah_url": "https://github.com/razkuts/kipp-students/blob/2e65568cdc435f4e4202d7b26cb4718794b6c081/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -6496,9 +6668,9 @@
         "score2": 3.3333333333333335,
         "score4": 3.208333333333333,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 82.75,
         "makalah_url": "https://github.com/dimasrizkk/kipp-students/blob/25335e6e8699a1760389b2e9da4bc38a69d1e30c/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -6791,9 +6963,9 @@
         "score2": 4,
         "score4": 3.0833333333333335,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 83.49999999999999,
         "makalah_url": "https://github.com/YooFromLV/kipp-students/blob/b25c41c02f41d1107b264cdbf3a41f40f84c2f49/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -7090,9 +7262,9 @@
         "score2": 3.1666666666666665,
         "score4": 3.5833333333333335,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 88.75,
         "makalah_url": "https://github.com/keishaanazla-glitch/kipp-students/blob/e5835c5a47aab327b7f4fd180d367220624bc8a9/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -7424,9 +7596,9 @@
         "score2": 3,
         "score4": 3.041666666666667,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 78.25,
         "makalah_url": "https://github.com/CPU-61/kipp-students/blob/9bff580d57d76b66858276c82ace2fb9f552a0bc/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -7753,9 +7925,9 @@
         "score2": 3.5,
         "score4": 3.3333333333333335,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 85.75,
         "makalah_url": "https://github.com/lvdis29/kipp-suci/blob/26b40a49c5069eeee3d7063d4879377e2a17b0bc/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -8054,9 +8226,9 @@
         "score2": 3,
         "score4": 3.3333333333333335,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 83.50000000000001,
         "makalah_url": "https://github.com/sarah-chreta/kipp-students/blob/f2a2f22f503b297b59204bb5267ac179a2c8a60b/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -8187,9 +8359,9 @@
       },
       "uas": {
         "paper": 3.4,
-        "slide": "BT",
-        "count_taida": 1,
-        "taida": 3.4,
+        "slide": 3.8,
+        "count_taida": 2,
+        "taida": 3.5999999999999996,
         "project_scores": [
           3,
           3,
@@ -8199,8 +8371,8 @@
         ],
         "project": 3,
         "count_aspects": 2,
-        "score": 3.2,
-        "nilai100": 80,
+        "score": 3.3,
+        "nilai100": 82.5,
         "details": [
           {
             "jenis": "paper",
@@ -8221,18 +8393,20 @@
           {
             "jenis": "slide",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              4,
+              4,
+              3,
+              4
             ],
-            "score": "BT",
-            "nilai100": "BT",
-            "url": null,
-            "note": "Belum cukup bukti artefak yang dapat dinilai.",
-            "sha256": null,
-            "sheet_detail_row": 139
+            "score": 3.8,
+            "nilai100": 95,
+            "url": "https://github.com/sarah-chreta/kipp-students/blob/11186dd6adbef0f19ffdf679f9236ae49c5997d4/portfolio/UAS/deck.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Kontras 30 detik vs mampu menjelaskan, membedakan studi pekerja dan intervensi tutor, serta THINK Loop dan satu soal variasi pada tugas berikutnya. Manfaat THINK Loop masuk akal tetapi belum diuji langsung; tidak diisi dari studi produk lain.",
+            "sha256": "bba7458b6bb2592a5aa01169a30832dc0b420bfb5a7e876fc43bad91e095f14e",
+            "sheet_detail_row": 139,
+            "blob_sha": "91dbaf631bc921c9b9af8630edcb4a2b5e2a5125",
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           }
         ]
       },
@@ -8240,11 +8414,11 @@
         4,
         3,
         3.5555555555555554,
-        3.2666666666666666
+        3.3166666666666664
       ],
       "count_cpmk": 4,
-      "average": 3.4555555555555557,
-      "final100": 86.38888888888889,
+      "average": 3.4680555555555554,
+      "final100": 86.70138888888889,
       "letter": "AB",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
@@ -8356,9 +8530,9 @@
         "score2": 3.1666666666666665,
         "score4": 2.875,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 75.99999999999999,
         "makalah_url": "https://github.com/Kyaolp/kipp-students/blob/7be938d8fcc8e033b28728a45fa906cea8df2f01/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -8637,8 +8811,8 @@
           "A10": 4,
           "A11": 4,
           "A12": 4,
-          "A13": 3,
-          "A14": 3,
+          "A13": 4,
+          "A14": 4,
           "A15": 4
         },
         "count1": 3,
@@ -8646,35 +8820,44 @@
         "line": 47
       },
       "uts": {
-        "score2": 3.1666666666666665,
+        "score2": 3.5,
         "score4": 3.0416666666666665,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 80.5,
         "makalah_url": "https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
             "scores": [
+              4,
+              4,
+              4,
+              3,
+              3,
+              3
+            ],
+            "sum24": 21,
+            "score": 3.5,
+            "nilai100": 87.5,
+            "status": "Penetapan dosen — 17 Desember 2026",
+            "url": "https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UTS/hasil_1.qmd",
+            "note": "Penetapan dosen 17 Desember 2026: D1 tujuan/konteks dan D2 persepsi/validasi masing-masing 4 sesuai penilaian dosen; D3–D6 dipertahankan. Menggantikan skor UTS-1 sebelumnya 19/24 menjadi 21/24 (87,50/100). Penetapan ini adalah keputusan penilai, bukan klaim adanya bukti baru. Catatan asesmen sebelumnya: U003 menenangkan diri dengan dekomposisi; U005 timer lima belas menit dan satu pertanyaan teknis. Respons batin dilaporkan, perubahan kebiasaan belum diuji.",
+            "sha256": "bc45842c872cd475f3f308b8cb6b097971419b2d135cc686b91af04b39de9609",
+            "locators": [
+              "U003",
+              "U005"
+            ],
+            "sheet_detail_row": 223,
+            "decision_basis": "Penetapan dosen 17 Desember 2026: D1 tujuan/konteks dan D2 persepsi/validasi masing-masing 4 sesuai penilaian dosen; D3–D6 dipertahankan. Menggantikan skor UTS-1 sebelumnya 19/24 menjadi 21/24 (87,50/100). Penetapan ini adalah keputusan penilai, bukan klaim adanya bukti baru.",
+            "previous_scores": [
               3,
               3,
               4,
               3,
               3,
               3
-            ],
-            "sum24": 19,
-            "score": 3.1666666666666665,
-            "nilai100": 79.16666666666666,
-            "status": "Dapat dinilai",
-            "url": "https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UTS/hasil_1.qmd",
-            "note": "U003 menenangkan diri dengan dekomposisi; U005 timer lima belas menit dan satu pertanyaan teknis. Respons batin dilaporkan, perubahan kebiasaan belum diuji.",
-            "sha256": "bc45842c872cd475f3f308b8cb6b097971419b2d135cc686b91af04b39de9609",
-            "locators": [
-              "U003",
-              "U005"
-            ],
-            "sheet_detail_row": 223
+            ]
           },
           {
             "sesi": "uts-2a",
@@ -8773,10 +8956,10 @@
         ]
       },
       "uas": {
-        "paper": 3.6,
+        "paper": 4,
         "slide": 3.6,
         "count_taida": 2,
-        "taida": 3.6,
+        "taida": 3.8,
         "project_scores": [
           3,
           3,
@@ -8786,24 +8969,26 @@
         ],
         "project": 3,
         "count_aspects": 2,
-        "score": 3.3,
-        "nilai100": 82.5,
+        "score": 3.4,
+        "nilai100": 85,
         "details": [
           {
             "jenis": "paper",
             "scores": [
-              3,
               4,
               4,
               4,
-              3
+              4,
+              4
             ],
-            "score": 3.6,
-            "nilai100": 90,
-            "url": "https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UAS/paper.qmd",
-            "note": "Target sumber belajar reusable; Bayes dan pre3→7,5, gain0,64; CTA coba/perbaiki belum seoperasional langkah berwaktu.",
-            "sha256": "6c1abb34501e1a9e0474baad1699d07ea4c350a5d2a37fc2ac4a97b5662f56f1",
-            "sheet_detail_row": 142
+            "score": 4,
+            "nilai100": 100,
+            "url": "https://github.com/ambreluee/kipp-students/blob/b6a30f593d2d24113a79b50b39ca7e8806f51996/portfolio/UAS/paper.qmd",
+            "note": "Pembaruan UAS dosen, 2026-12-16. Target4: dua kelompok sasaran dan luaran dijelaskan, yaitu pembelajar nonprobstat serta pengembang yang memperbaikiS4. Attention4: contoh tes positif memperlihatkan kondisi tertukar, base rate dan risiko menerima angkaAI tanpa penalaran. Interest4: tiga rute dibandingkan; ruteR3 memadukan materi, latihan manual, tutor dan pengujian tanpaAI. Desire4: hasil3→7,5/g0,64 diimbangi batas empat peserta, hanya dua memenuhi kriteria, kelemahanS4 serta form yang tidak identik. Action4: urutan30menit memiliki keluaran, pengembang diberi tugas revisiS4, batas sebelum20Desember dan kanal komentarPR61. Audiens3: C-L01/LP01 menghubungkan kebutuhan belajar mandiri dengan instrumen dan uji empat orang; adaptasi terhadap kelompok berbeda belum cukup untuk4. Makna/struktur3: instrumen, hasil parsial, rubrik dan batas sampel dapat ditelusuri; revisiS4 belum diuji ulang. Dialog/adaptasi3: komentarWinda padaPR61 dan perubahan refleksi terdokumentasi; latihan tambahan kritikAI masih rencana. Partisipasi/tindak lanjut3: C-L01 mengkreditkan penilai kedua/koordinasi; LP01 mengkreditkan Winda bersamaRosianna. Kelanjutan ujiS4 belum tersedia. Akuntabilitas3: bantuanAI, sampel kecil dan hasilS4 yang belum memuaskan diungkap. Keanggotaan tim tidak otomatis menjadi bukti semua kontribusi. Blob ba7a2ab0b6f6488afee3afded2882d577bc8569e",
+            "sha256": "6541a269a1c2f6d648742d6b192b9d2e52dbe16a6c35156264f7d3a36065c901",
+            "sheet_detail_row": 142,
+            "blob_sha": "ba7a2ab0b6f6488afee3afded2882d577bc8569e",
+            "decision_basis": "Pembaruan UAS dosen 2026-12-16"
           },
           {
             "jenis": "slide",
@@ -8816,23 +9001,26 @@
             ],
             "score": 3.6,
             "nilai100": 90,
-            "url": "https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UAS/slides.qmd",
-            "note": "AlurTAIDA dan hasil/batas jelas, notes ajak soal tanpaAI; langkah awal belum waktu/output sejelas target.",
+            "url": "https://github.com/ambreluee/kipp-students/blob/b6a30f593d2d24113a79b50b39ca7e8806f51996/portfolio/UAS/slides.qmd",
+            "note": "Pembaruan UAS dosen, 2026-12-16. Target3: catatan pembicara menyebut mahasiswa yang belum belajar probstat; targetnya jelas tetapi luaran dan kelompok pengembang tidak seoperasional paper terbaru. Attention4: diagram membedakan probabilitas tes dengan peluang sakit setelah hasil positif; risiko menerima jawabanAI konkret. Interest4: urutan K/S/P dan alasan memilihR3 dijelaskan, dengan kewajiban tabel manual serta post-test tanpaAI. Desire4: hasil skor, gain, transfer dan kelemahanS4 ditampilkan bersama batas sampel serta masalah pilot. Action3: mencoba alur, mengerjakan tes tanpaAI dan komentarPR61 jelas, tetapi belum memiliki waktu, batas revisi dan keluaran seoperasional paper. Blob a978aad59e23a1b28018b3a2b6f94e552132e71a",
             "sha256": "55d5e6df127bc75c421c81d95af62b2ae6bac5b571f5e3a1507ce40935ea01d7",
-            "sheet_detail_row": 143
+            "sheet_detail_row": 143,
+            "blob_sha": "a978aad59e23a1b28018b3a2b6f94e552132e71a",
+            "decision_basis": "Pembaruan UAS dosen 2026-12-16"
           }
-        ]
+        ],
+        "project_update_note": "Audiens3: C-L01/LP01 menghubungkan kebutuhan belajar mandiri dengan instrumen dan uji empat orang; adaptasi terhadap kelompok berbeda belum cukup untuk4. Makna/struktur3: instrumen, hasil parsial, rubrik dan batas sampel dapat ditelusuri; revisiS4 belum diuji ulang. Dialog/adaptasi3: komentarWinda padaPR61 dan perubahan refleksi terdokumentasi; latihan tambahan kritikAI masih rencana. Partisipasi/tindak lanjut3: C-L01 mengkreditkan penilai kedua/koordinasi; LP01 mengkreditkan Winda bersamaRosianna. Kelanjutan ujiS4 belum tersedia. Akuntabilitas3: bantuanAI, sampel kecil dan hasilS4 yang belum memuaskan diungkap. Keanggotaan tim tidak otomatis menjadi bukti semua kontribusi."
       },
       "cpmk": [
         4,
-        3.1666666666666665,
-        3.888888888888889,
-        3.1708333333333334
+        3.5,
+        4,
+        3.220833333333333
       ],
       "count_cpmk": 4,
-      "average": 3.556597222222222,
-      "final100": 88.91493055555554,
-      "letter": "AB",
+      "average": 3.6802083333333333,
+      "final100": 92.00520833333333,
+      "letter": "A",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "C-L01: penilai kedua, keputusan/etika dan koordinasi; pembuka PR52–54 bukan penulis tunggal",
@@ -8857,14 +9045,14 @@
         {
           "kriteria": "K1 Kesesuaian audiens dan tujuan",
           "score": 3,
-          "alasan": "Kebutuhan belajar mandiri tanpa paham semu terhubung uji",
+          "alasan": "Audiens3: C-L01/LP01 menghubungkan kebutuhan belajar mandiri dengan instrumen dan uji empat orang; adaptasi terhadap kelompok berbeda belum cukup untuk4. Makna/struktur3: instrumen, hasil parsial, rubrik dan batas sampel dapat ditelusuri; revisiS4 belum diuji ulang. Dialog/adaptasi3: komentarWinda padaPR61 dan perubahan refleksi terdokumentasi; latihan tambahan kritikAI masih rencana. Partisipasi/tindak lanjut3: C-L01 mengkreditkan penilai kedua/koordinasi; LP01 mengkreditkan Winda bersamaRosianna. Kelanjutan ujiS4 belum tersedia. Akuntabilitas3: bantuanAI, sampel kecil dan hasilS4 yang belum memuaskan diungkap. Keanggotaan tim tidak otomatis menjadi bukti semua kontribusi.",
           "source_ids": "PR-61, PR-63, PR-71, PR-54, PR-53, PR-52, KOM-61-1",
           "document_ids": "DOC-28-01, DOC-28-02, DOC-28-03, DOC-28-04, DOC-28-05"
         },
         {
           "kriteria": "K2 Makna, struktur dan bukti",
           "score": 3,
-          "alasan": "Membedakan peningkatan skor dengan kemandirian peserta",
+          "alasan": "Audiens3: C-L01/LP01 menghubungkan kebutuhan belajar mandiri dengan instrumen dan uji empat orang; adaptasi terhadap kelompok berbeda belum cukup untuk4. Makna/struktur3: instrumen, hasil parsial, rubrik dan batas sampel dapat ditelusuri; revisiS4 belum diuji ulang. Dialog/adaptasi3: komentarWinda padaPR61 dan perubahan refleksi terdokumentasi; latihan tambahan kritikAI masih rencana. Partisipasi/tindak lanjut3: C-L01 mengkreditkan penilai kedua/koordinasi; LP01 mengkreditkan Winda bersamaRosianna. Kelanjutan ujiS4 belum tersedia. Akuntabilitas3: bantuanAI, sampel kecil dan hasilS4 yang belum memuaskan diungkap. Keanggotaan tim tidak otomatis menjadi bukti semua kontribusi.",
           "source_ids": "PR-61, PR-63, PR-71, PR-54, PR-53, PR-52, KOM-61-1",
           "document_ids": "DOC-28-01, DOC-28-02, DOC-28-03, DOC-28-04, DOC-28-05"
         },
@@ -8878,21 +9066,21 @@
         {
           "kriteria": "K4 Mendengarkan, dialog dan adaptasi",
           "score": 3,
-          "alasan": "Tanggapan/revisi refleksi dan usulan latihan kritik AI tercatat",
+          "alasan": "Audiens3: C-L01/LP01 menghubungkan kebutuhan belajar mandiri dengan instrumen dan uji empat orang; adaptasi terhadap kelompok berbeda belum cukup untuk4. Makna/struktur3: instrumen, hasil parsial, rubrik dan batas sampel dapat ditelusuri; revisiS4 belum diuji ulang. Dialog/adaptasi3: komentarWinda padaPR61 dan perubahan refleksi terdokumentasi; latihan tambahan kritikAI masih rencana. Partisipasi/tindak lanjut3: C-L01 mengkreditkan penilai kedua/koordinasi; LP01 mengkreditkan Winda bersamaRosianna. Kelanjutan ujiS4 belum tersedia. Akuntabilitas3: bantuanAI, sampel kecil dan hasilS4 yang belum memuaskan diungkap. Keanggotaan tim tidak otomatis menjadi bukti semua kontribusi.",
           "source_ids": "PR-61, PR-63, PR-71, PR-54, PR-53, PR-52, KOM-61-1",
           "document_ids": "DOC-28-01, DOC-28-02, DOC-28-03, DOC-28-04, DOC-28-05"
         },
         {
           "kriteria": "K5 Partisipasi dan tindak lanjut",
           "score": 3,
-          "alasan": "Mengoordinasikan review dan bahan showcase dengan tugas spesifik",
+          "alasan": "Audiens3: C-L01/LP01 menghubungkan kebutuhan belajar mandiri dengan instrumen dan uji empat orang; adaptasi terhadap kelompok berbeda belum cukup untuk4. Makna/struktur3: instrumen, hasil parsial, rubrik dan batas sampel dapat ditelusuri; revisiS4 belum diuji ulang. Dialog/adaptasi3: komentarWinda padaPR61 dan perubahan refleksi terdokumentasi; latihan tambahan kritikAI masih rencana. Partisipasi/tindak lanjut3: C-L01 mengkreditkan penilai kedua/koordinasi; LP01 mengkreditkan Winda bersamaRosianna. Kelanjutan ujiS4 belum tersedia. Akuntabilitas3: bantuanAI, sampel kecil dan hasilS4 yang belum memuaskan diungkap. Keanggotaan tim tidak otomatis menjadi bukti semua kontribusi.",
           "source_ids": "PR-61, PR-63, PR-71, PR-54, PR-53, PR-52, KOM-61-1",
           "document_ids": "DOC-28-01, DOC-28-02, DOC-28-03, DOC-28-04, DOC-28-05"
         },
         {
           "kriteria": "K6 Akuntabilitas komunikasi",
           "score": 3,
-          "alasan": "Mengakui S4 belum penuh dan keterbatasan empat peserta",
+          "alasan": "Audiens3: C-L01/LP01 menghubungkan kebutuhan belajar mandiri dengan instrumen dan uji empat orang; adaptasi terhadap kelompok berbeda belum cukup untuk4. Makna/struktur3: instrumen, hasil parsial, rubrik dan batas sampel dapat ditelusuri; revisiS4 belum diuji ulang. Dialog/adaptasi3: komentarWinda padaPR61 dan perubahan refleksi terdokumentasi; latihan tambahan kritikAI masih rencana. Partisipasi/tindak lanjut3: C-L01 mengkreditkan penilai kedua/koordinasi; LP01 mengkreditkan Winda bersamaRosianna. Kelanjutan ujiS4 belum tersedia. Akuntabilitas3: bantuanAI, sampel kecil dan hasilS4 yang belum memuaskan diungkap. Keanggotaan tim tidak otomatis menjadi bukti semua kontribusi.",
           "source_ids": "PR-61, PR-63, PR-71, PR-54, PR-53, PR-52, KOM-61-1",
           "document_ids": "DOC-28-01, DOC-28-02, DOC-28-03, DOC-28-04, DOC-28-05"
         }
@@ -8947,7 +9135,7 @@
         "count4": 3,
         "admin100": "BT",
         "makalah_url": "https://github.com/minei114/kipp-students/blob/a84b9c3546444232797c9359077934ecfb34affc/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -9240,32 +9428,45 @@
         "line": 50
       },
       "uts": {
-        "score2": "BT",
-        "score4": 3.333333333333333,
-        "count4": 2,
-        "admin100": "BT",
+        "score2": 3.8333333333333335,
+        "score4": 3.5,
+        "count4": 4,
+        "admin100": 90.25000000000001,
         "makalah_url": "https://github.com/davindrarn-commits/repo/blob/64c0c941a7e05876f062bf86efa1444e9c6eb1de/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
             "scores": [
+              4,
+              4,
+              4,
               3,
-              3,
-              3,
-              3,
-              3,
-              "BT"
+              4,
+              4
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "BT — belum ada bukti pengganti",
-            "url": "https://github.com/davindrarn-commits/repo/blob/64c0c941a7e05876f062bf86efa1444e9c6eb1de/portfolio/UTS/hasil_1.qmd",
-            "note": "Periksa ulang 11 Des 2026. Berkas parsial tidak berubah; refleksi mahasiswa tidak tersedia sehingga dimensi6 tetap BT.. Penilaian CPMK2 hanya konteks2.1; bukan bukti keluarga/sahabat atau performa lisan. Skor usulan AI dalam laporan tidak disalin.",
-            "sha256": "08f145c579d41bb32577467b8ba2abcf80d72a6defcc56cffac35f1d996fde65",
-            "locators": [],
-            "sheet_detail_row": 233
+            "sum24": 23,
+            "score": 3.8333333333333335,
+            "nilai100": 95.83333333333334,
+            "status": "Penilaian ulang AI diadopsi dosen — 2026-12-16",
+            "url": "https://github.com/davindrarn-commits/repo/blob/071a938cbb26410f03cbc3aaa8d905e3401dbea4/portfolio/UTS/hasil_1.qmd",
+            "note": "Tujuan dan konteks=4: U006 menetapkan waktu, durasi dan keluaran; U010–U012 menyeimbangkan tenggat tugas lain, ritme belajar dan target dua soal yang dikuasai. Persepsi dan validasi=4: U004 mengenali dampak label malas; U005 menguji keyakinan kurang mampu dengan keberhasilan GDB; U006 mengoreksi pesan berdasarkan bukti. Pemilihan dan urutan repertoar=4: U006 memilih bukti dan langkah mikro; U008 menambah log untuk Fajar; U010–U012 mengubah prosedur ketika simbol hilang, kembali menunda dan membandingkan diri. Eksekusi jelas, peduli dan konsisten=3: Pesan baru jelas dan peduli. U003 sempat menghakimi diri, sedangkan U007 menjanjikan tidak perlu begadang tanpa bukti; Fajar mempertanyakannya. Konsistensi penuh belum4. Evaluasi dan adaptasi=4: U010–U012 memperagakan respons atas tiga hambatan berbeda, termasuk aturan membuka write-up dan revisi target berdasarkan hasil skenario. Refleksi dan lesson learned=4: U009/U013 membandingkan kebutuhan diri dengan Fajar, mengoreksi pesan awal serta membatasi perubahan nyata. U014 mengonfirmasi bahwa tekanan teman merupakan situasi hipotetis. Batas: Enam dimensi berbobot sama menurut rubrik.md. Tabel usulan skor dalam laporan mahasiswa tidak otomatis menjadi nilai. Bukti berupa simulasi tertulis dan laporan reflektif. Penerimaan tokohAI, file, jam dan tindakan teknis pada skenario bukan bukti implementasi lapangan. Makalah praUTS tersedia tetapi nilai administratif makalah/UTS belum ditetapkan. UAS dan nilai mingguan memakai spreadsheet tersimpan, tidak dinilai ulang dalam pemeriksaan ini. Spreadsheet dan buku belum diubah. Sesi1/2b/3b merupakan sesi ulang yang tersedia. Refleksi susulan2a/3a sah sebagai bukti refleksi dan tidak menggantikan transkrip asli yang hilang. U014 pada2b mendapat petunjuk fasilitator. U013–U016 pada3b dinyatakan berbantuanAI di U017 meski tabel awal menyebut tidak ada; atribusi ini dicatat, bukan penalti otomatis. Blob: c0d4443c7271f6aff1e97a7694ceed21805c184f",
+            "sha256": "2ec448a7d7748af4a7f7f94f83e97c0139936c37b5cd48e6e120aea7846d3b20",
+            "locators": [
+              "U003",
+              "U004",
+              "U005",
+              "U006",
+              "U007",
+              "U008",
+              "U009",
+              "U010",
+              "U012",
+              "U013",
+              "U014"
+            ],
+            "sheet_detail_row": 233,
+            "decision_basis": "Usulan AI diadopsi dosen pada 2026-12-16"
           },
           {
             "sesi": "uts-2a",
@@ -9275,46 +9476,57 @@
               4,
               3,
               4,
-              2
+              3
             ],
-            "sum24": 21,
-            "score": 3.5,
-            "nilai100": 87.5,
-            "status": "Dapat dinilai",
-            "url": "https://github.com/davindrarn-commits/repo/blob/64c0c941a7e05876f062bf86efa1444e9c6eb1de/portfolio/UTS/hasil_2a.qmd",
-            "note": "U004 membandingkan bobot bukan jumlah bab; U006 pembagian modul dan jadwal; U008–09 menangani dua variabel dan tidak mengisi data kosong sembarangan. U010 hanya ringkasan refleksi tanpa teks asli.",
-            "sha256": "5f4b8653aafa046834ba2040a5af9c024bb555e1fe4776bf57704f97d5dfddb0",
+            "sum24": 22,
+            "score": 3.6666666666666665,
+            "nilai100": 91.66666666666666,
+            "status": "Penilaian ulang AI diadopsi dosen — 2026-12-16",
+            "url": "https://github.com/davindrarn-commits/repo/blob/071a938cbb26410f03cbc3aaa8d905e3401dbea4/portfolio/UTS/hasil_2a.qmd",
+            "note": "Tujuan dan konteks=4: U004–U006 menyepakati batas modul dan waktu; U008–U009 menjaga akurasi sekaligus tenggat ketika data bermasalah. Persepsi dan validasi=4: U003–U005 menggali ketimpangan, progres dan dependensi sebelum pembagian; dugaan kurang komitmen dikoreksi oleh respons Budi. Pemilihan dan urutan repertoar=4: U006 membagi modul; U008 memisahkan variabel siap pakai dan perbaikan, lalu U009 menandai data hilang tanpa mengarang. Eksekusi jelas, peduli dan konsisten=3: Bahasa mendengarkan dan pembagian jelas. Pengalihan beban tambahan serta keluaran setelah pembersihan belum lengkap untuk konsistensi4. Evaluasi dan adaptasi=4: U008–U009 mengadaptasi alur pada data rusak, menjaga validitas dan memeriksa penerimaan Budi pada AI009. Skor4 yang telah diadopsi dipertahankan. Refleksi dan lesson learned=3: Refleksi susulan16Desember menyebut episode, asumsi yang salah, pesan terlalu umum dan batas ketegasan nyata. Bukti cukup3; rencana semester depan belum demonstrasi transfer4. Batas: Enam dimensi berbobot sama menurut rubrik.md. Tabel usulan skor dalam laporan mahasiswa tidak otomatis menjadi nilai. Bukti berupa simulasi tertulis dan laporan reflektif. Penerimaan tokohAI, file, jam dan tindakan teknis pada skenario bukan bukti implementasi lapangan. Makalah praUTS tersedia tetapi nilai administratif makalah/UTS belum ditetapkan. UAS dan nilai mingguan memakai spreadsheet tersimpan, tidak dinilai ulang dalam pemeriksaan ini. Spreadsheet dan buku belum diubah. Sesi1/2b/3b merupakan sesi ulang yang tersedia. Refleksi susulan2a/3a sah sebagai bukti refleksi dan tidak menggantikan transkrip asli yang hilang. U014 pada2b mendapat petunjuk fasilitator. U013–U016 pada3b dinyatakan berbantuanAI di U017 meski tabel awal menyebut tidak ada; atribusi ini dicatat, bukan penalti otomatis. Blob: 25c4e30d4aefdfe0a922f2f2fe1d79992614922c",
+            "sha256": "cb6fd74a85c4efa74e1451cbe4cb4371130c1a9a572f93a991a35c6e59b8d0c3",
             "locators": [
+              "U003",
               "U004",
+              "U005",
               "U006",
               "U008",
               "U009"
             ],
-            "sheet_detail_row": 234
+            "sheet_detail_row": 234,
+            "decision_basis": "Usulan AI diadopsi dosen pada 2026-12-16"
           },
           {
             "sesi": "uts-2b",
             "scores": [
-              3,
+              4,
+              4,
               4,
               3,
               3,
-              3,
-              "BT"
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Parsial/BT",
-            "url": "https://github.com/davindrarn-commits/repo/blob/64c0c941a7e05876f062bf86efa1444e9c6eb1de/portfolio/UTS/hasil_2b.qmd",
-            "note": "U004–05 menemukan dependensi, spesifikasi variabel dan dummy data. Berkas berhenti pada U006 placeholder evaluasi; uji ulang dan refleksi akhir tidak tersedia, sehingga sesi belum dapat dihitung.",
-            "sha256": "6322164601c07c4a211e61c53aec0ed1f25fa279a6151498166b2a1c8671661d",
+            "sum24": 21,
+            "score": 3.5,
+            "nilai100": 87.5,
+            "status": "Penilaian ulang AI diadopsi dosen — 2026-12-16",
+            "url": "https://github.com/davindrarn-commits/repo/blob/071a938cbb26410f03cbc3aaa8d905e3401dbea4/portfolio/UTS/hasil_2b.qmd",
+            "note": "Tujuan dan konteks=4: U006–U010 dan U015 menyeimbangkan beban analisis, istirahat, kebutuhan Raka dan tenggat17.00; sasaran berubah mengikuti kendala. Persepsi dan validasi=4: U004–U005 mengoreksi pembagian berdasarkan kemampuan menjadi masalah dependensi data; U012 membedakan salinan lokal/cloud sebelum menilai validitas. Pemilihan dan urutan repertoar=4: U008–U010 memilih batas temuan dan peringatan dini; U012–U015 beralih ke pemulihan versi, akses terbatas serta salinan ringkas untuk Raka. Eksekusi jelas, peduli dan konsisten=3: Transparan dan mengakui salah, tetapi berulang mengatur waktu istirahat atau menjanjikan jadwal Raka tanpa persetujuan. Jadwal final Raka masih menunggu konfirmasi. Evaluasi dan adaptasi=3: Rangkaian retest menghasilkan penyesuaian konkret. U014 dijawab setelah petunjuk spesifik fasilitator; persetujuan Raka belum diperiksa, sehingga belum bukti kuat kemandirian setingkat4. Refleksi dan lesson learned=3: U011/U016 mengakui kesalahan berulang dan mengoreksi klaim bahwa Dimas sudah tahu penanggung jawab data. Transfer berikutnya masih rencana;3. Batas: Enam dimensi berbobot sama menurut rubrik.md. Tabel usulan skor dalam laporan mahasiswa tidak otomatis menjadi nilai. Bukti berupa simulasi tertulis dan laporan reflektif. Penerimaan tokohAI, file, jam dan tindakan teknis pada skenario bukan bukti implementasi lapangan. Makalah praUTS tersedia tetapi nilai administratif makalah/UTS belum ditetapkan. UAS dan nilai mingguan memakai spreadsheet tersimpan, tidak dinilai ulang dalam pemeriksaan ini. Spreadsheet dan buku belum diubah. Sesi1/2b/3b merupakan sesi ulang yang tersedia. Refleksi susulan2a/3a sah sebagai bukti refleksi dan tidak menggantikan transkrip asli yang hilang. U014 pada2b mendapat petunjuk fasilitator. U013–U016 pada3b dinyatakan berbantuanAI di U017 meski tabel awal menyebut tidak ada; atribusi ini dicatat, bukan penalti otomatis. Blob: 2431bd528d612a233ea0f51b6979fe3a3c5c2d38",
+            "sha256": "cb334939bcdd19b91007a285090ff2bef946d6bd2ae344ae38f9bf8dfaedad48",
             "locators": [
               "U004",
+              "U005",
               "U006",
-              "U005"
+              "U008",
+              "U010",
+              "U011",
+              "U012",
+              "U014",
+              "U015",
+              "U016"
             ],
-            "sheet_detail_row": 235
+            "sheet_detail_row": 235,
+            "decision_basis": "Usulan AI diadopsi dosen pada 2026-12-16"
           },
           {
             "sesi": "uts-3a",
@@ -9324,44 +9536,55 @@
               4,
               3,
               4,
-              2
+              3
             ],
-            "sum24": 19,
-            "score": 3.1666666666666665,
-            "nilai100": 79.16666666666666,
-            "status": "Dapat dinilai",
-            "url": "https://github.com/davindrarn-commits/repo/blob/64c0c941a7e05876f062bf86efa1444e9c6eb1de/portfolio/UTS/hasil_3a.qmd",
-            "note": "U003–05 discovery saluran dan beban admin; U007 menyesuaikan fallback perubahan pesanan. U008 hanya pernyataan bahwa refleksi disampaikan, bukan isinya; refleksi tertulis terbatas.",
-            "sha256": "78a142a4bfaba3c507010a78df0d4b3a94164b88185df4fc027867e8151fa9aa",
+            "sum24": 20,
+            "score": 3.3333333333333335,
+            "nilai100": 83.33333333333334,
+            "status": "Penilaian ulang AI diadopsi dosen — 2026-12-16",
+            "url": "https://github.com/davindrarn-commits/repo/blob/071a938cbb26410f03cbc3aaa8d905e3401dbea4/portfolio/UTS/hasil_3a.qmd",
+            "note": "Tujuan dan konteks=3: U004–U005 membatasi uji tiga hari, alat familiar, indikator pesanan terlewat dan beban admin. Sasaran kompeten; pengelolaan kepentingan belum sekompleks4. Persepsi dan validasi=3: U003–U005 memeriksa saluran, titik kehilangan pesanan dan kemampuan admin. Cukup validasi; rekonstruksi awal sebagian tetap ringkasan. Pemilihan dan urutan repertoar=4: U004 menunda AI; U005 memberi label/checklist dan U007 mengganti pembaruan langsung dengan jejak perubahan serta rekonsiliasi. Eksekusi jelas, peduli dan konsisten=3: Pesan relevan dan peduli. U004–U007 masih panjang untuk penerima yang waktunya sempit; instruksi pencatatan saat ramai belum konsisten dengan kapasitas admin. Evaluasi dan adaptasi=4: U007 merespons perubahan/pembatalan dengan jejak chat, label dan rekonsiliasi; AI007 memeriksa kesiapan alur. Skor4 yang telah diadopsi dipertahankan. Refleksi dan lesson learned=3: Refleksi susulan mengakui solusi terlalu panjang dan pencatatan saat ramai tidak realistis; membatasi hasil pada simulasi. Transfer ke UMKM/kepanitiaan baru rencana;3. Batas: Enam dimensi berbobot sama menurut rubrik.md. Tabel usulan skor dalam laporan mahasiswa tidak otomatis menjadi nilai. Bukti berupa simulasi tertulis dan laporan reflektif. Penerimaan tokohAI, file, jam dan tindakan teknis pada skenario bukan bukti implementasi lapangan. Makalah praUTS tersedia tetapi nilai administratif makalah/UTS belum ditetapkan. UAS dan nilai mingguan memakai spreadsheet tersimpan, tidak dinilai ulang dalam pemeriksaan ini. Spreadsheet dan buku belum diubah. Sesi1/2b/3b merupakan sesi ulang yang tersedia. Refleksi susulan2a/3a sah sebagai bukti refleksi dan tidak menggantikan transkrip asli yang hilang. U014 pada2b mendapat petunjuk fasilitator. U013–U016 pada3b dinyatakan berbantuanAI di U017 meski tabel awal menyebut tidak ada; atribusi ini dicatat, bukan penalti otomatis. Blob: adc15c3d92c65e7c58de7e4cefeb64304185c378",
+            "sha256": "454ef75aeb257a16c3bd24a2f7736060f91e1804db199c3525860340431e0cd3",
             "locators": [
               "U003",
-              "U007",
-              "U008",
-              "U005"
+              "U004",
+              "U005",
+              "U007"
             ],
-            "sheet_detail_row": 236
+            "sheet_detail_row": 236,
+            "decision_basis": "Usulan AI diadopsi dosen pada 2026-12-16"
           },
           {
             "sesi": "uts-3b",
             "scores": [
+              4,
+              4,
+              4,
               3,
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              3,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Parsial/BT",
-            "url": "https://github.com/davindrarn-commits/repo/blob/64c0c941a7e05876f062bf86efa1444e9c6eb1de/portfolio/UTS/hasil_3b.qmd",
-            "note": "File berakhir pada rencana TAIDA bagian B; klaim identitas bahwa transkrip lengkap tidak diikuti bagian C atau giliran U/AI. Rencana tidak menggantikan demonstrasi.",
-            "sha256": "002a14e1ed9ec799f49388610cc66ca13ac07a2d69fd4d3501783f8782469e70",
+            "sum24": 21,
+            "score": 3.5,
+            "nilai100": 87.5,
+            "status": "Penilaian ulang AI diadopsi dosen — 2026-12-16",
+            "url": "https://github.com/davindrarn-commits/repo/blob/071a938cbb26410f03cbc3aaa8d905e3401dbea4/portfolio/UTS/hasil_3b.qmd",
+            "note": "Tujuan dan konteks=4: U005–U010 menyeimbangkan pencatatan pesanan, kesiapan staf, baseline dan hak menghentikan uji; keputusan bertahap cukup matang. Persepsi dan validasi=4: U003–U006 menggeser fokus teknologi menjadi rasa takut mempermalukan staf dan pesanan terlewat. U011 membedakan kesiapan dengan kemampuan yang belum teruji. Pemilihan dan urutan repertoar=4: U005–U008 memilih solusi non-AI, pesanan contoh, latihan mandiri dan cadangan sesuai kebutuhan, sebelum retest tambahan yang sebagian berbantuanAI. Eksekusi jelas, peduli dan konsisten=3: Bahasa mendukung dan mengakui batasAI; sapaan U012 sempat berubah menjadi kamu, akses data belum dibahas, dan pesan jaminan keamanan pesanan pada U013 terlalu pasti. Evaluasi dan adaptasi=3: U012 secara mandiri menawarkan latihan privat. U013–U015 memberi rekonsiliasi, praktik dan penyesuaian uji dengan bantuanAI yang diakui. Penerimaan, kemampuan staf dan keadilan perbandingan data belum diuji; belum cukup untuk4. Refleksi dan lesson learned=3: U011 dan U016 mengaitkan pesan dengan respons, mengoreksi asumsi serta batas implementasi. U016 merupakan draf berbantuanAI; transfer masih rencana. Tidak diberi penalti otomatis karenaAI. Batas: Enam dimensi berbobot sama menurut rubrik.md. Tabel usulan skor dalam laporan mahasiswa tidak otomatis menjadi nilai. Bukti berupa simulasi tertulis dan laporan reflektif. Penerimaan tokohAI, file, jam dan tindakan teknis pada skenario bukan bukti implementasi lapangan. Makalah praUTS tersedia tetapi nilai administratif makalah/UTS belum ditetapkan. UAS dan nilai mingguan memakai spreadsheet tersimpan, tidak dinilai ulang dalam pemeriksaan ini. Spreadsheet dan buku belum diubah. Sesi1/2b/3b merupakan sesi ulang yang tersedia. Refleksi susulan2a/3a sah sebagai bukti refleksi dan tidak menggantikan transkrip asli yang hilang. U014 pada2b mendapat petunjuk fasilitator. U013–U016 pada3b dinyatakan berbantuanAI di U017 meski tabel awal menyebut tidak ada; atribusi ini dicatat, bukan penalti otomatis. Blob: c71793df62dd7e39c7e69bfc1e4393a7f8c09206",
+            "sha256": "2d9e3273d125fb4df6aa08ac0ce1edf1fee1331ef95a1d0921abed0c36daead5",
             "locators": [
-              "Bagian laporan"
+              "U003",
+              "U005",
+              "U006",
+              "U008",
+              "U010",
+              "U011",
+              "U012",
+              "U013",
+              "U015",
+              "U016"
             ],
-            "sheet_detail_row": 237
+            "sheet_detail_row": 237,
+            "decision_basis": "Usulan AI diadopsi dosen pada 2026-12-16"
           }
         ]
       },
@@ -9418,15 +9641,15 @@
       },
       "cpmk": [
         3.3333333333333335,
-        "BT",
+        3.8333333333333335,
         3.111111111111111,
-        3.3604166666666666
+        3.44375
       ],
-      "count_cpmk": 3,
-      "average": 3.2682870370370374,
-      "final100": "BT",
-      "letter": "BT",
-      "coverage4": "2/2 instrumen; UTS 2/4 sesi; UAS 2/2 aspek",
+      "count_cpmk": 4,
+      "average": 3.4303819444444446,
+      "final100": 85.75954861111111,
+      "letter": "AB",
+      "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "P-W02: penulis V1–V3 dan sembilan uji internal",
         "learning_path": "Tidak ada penulisan LP langsung",
@@ -9532,9 +9755,9 @@
         "score2": 3.8333333333333335,
         "score4": 3.4583333333333335,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 89.5,
         "makalah_url": "https://github.com/qilooooow/kipp-students/blob/50147c76df2a09aef1a8945810eff38765a204ea/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -9847,9 +10070,9 @@
         "score2": 3.8333333333333335,
         "score4": 3.416666666666667,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 88.75,
         "makalah_url": "https://github.com/Owen2907/kipp-students/blob/a20e2a0ba8a4fbc31ac06f61386324be7a97ede1/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -10143,11 +10366,11 @@
       },
       "uts": {
         "score2": 3.3333333333333335,
-        "score4": "BT",
-        "count4": 0,
-        "admin100": "BT",
+        "score4": 3.3333333333333335,
+        "count4": 4,
+        "admin100": 85,
         "makalah_url": "https://github.com/blackcrowcrowd/repo/blob/80dae312e6b8c2daa3c5854504a89104d0c0b824/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -10172,82 +10395,114 @@
           {
             "sesi": "uts-2a",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              4,
+              4,
+              3,
+              3,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak ada tautan",
-            "url": null,
-            "note": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
-            "sha256": null,
-            "locators": [],
-            "sheet_detail_row": 249
+            "sum24": 21,
+            "score": 3.5,
+            "nilai100": 87.5,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/blackcrowcrowd/repo/blob/80dae312e6b8c2daa3c5854504a89104d0c0b824/portfolio/UTS/hasil_2a_18225085.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Beban dan tenggat menjadi spesifik; dugaan tidak mampu dibatalkan. Retest memeriksa dua grafik, tetapi keterlambatan mengabari rapat mengganggu janji review; tindak lanjut belum seluruhnya menguji respons terakhir Fajar.",
+            "sha256": "8666ae082f9eb0606c1f0b1638aa1483d173d21d8898cfe7bdd3b7301a7c53a3",
+            "locators": [
+              "U010",
+              "U007",
+              "U010",
+              "U015",
+              "U017",
+              "U017"
+            ],
+            "sheet_detail_row": 249,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-2b",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              4,
+              4,
+              3,
+              3,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak ada tautan",
-            "url": null,
-            "note": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
-            "sha256": null,
-            "locators": [],
-            "sheet_detail_row": 250
+            "sum24": 21,
+            "score": 3.5,
+            "nilai100": 87.5,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/blackcrowcrowd/repo/blob/80dae312e6b8c2daa3c5854504a89104d0c0b824/portfolio/UTS/hasil_2b_18225085.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Beralih dari jumlah halaman ke estimasi jam dan ketergantungan tugas; mengoreksi salah orang saat retest. Pembagian default untuk anggota yang belum merespons serta asumsi kesediaan mereka membatasi konsistensi dan tingkat adaptasi.",
+            "sha256": "644ce9a5cc5efd16fa3fa610b50b013b873aaf0e3e7a38bfc119e1c3f6bec8e8",
+            "locators": [
+              "U009",
+              "U008",
+              "U010",
+              "U012",
+              "U016",
+              "U018"
+            ],
+            "sheet_detail_row": 250,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-3a",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              3,
+              4,
+              2,
+              2,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak ada tautan",
-            "url": null,
-            "note": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
-            "sha256": null,
-            "locators": [],
-            "sheet_detail_row": 251
+            "sum24": 18,
+            "score": 3,
+            "nilai100": 75,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/blackcrowcrowd/repo/blob/80dae312e6b8c2daa3c5854504a89104d0c0b824/portfolio/UTS/hasil_3a_18225085.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Ada penggalian kebutuhan dan fallback manual. Janji otomasi lintas WA/IG serta pengaturan FAQ diasumsikan mudah tanpa verifikasi; solusi retest menduga salah setelan, bukan memeriksa sebab dan fungsi yang dibutuhkan.",
+            "sha256": "1e7e7bc67a9dd96476e3ada46fe419ded3678c51eb62ee2d0367b468b92029bb",
+            "locators": [
+              "U013",
+              "U007",
+              "U010",
+              "U011",
+              "U016",
+              "U018"
+            ],
+            "sheet_detail_row": 251,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-3b",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              4,
+              4,
+              2,
+              3,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak ada tautan",
-            "url": null,
-            "note": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
-            "sha256": null,
-            "locators": [],
-            "sheet_detail_row": 252
+            "sum24": 20,
+            "score": 3.3333333333333335,
+            "nilai100": 83.33333333333334,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/blackcrowcrowd/repo/blob/80dae312e6b8c2daa3c5854504a89104d0c0b824/portfolio/UTS/hasil_3b_18225085.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Mengoreksi penyebutan machine learning dan memisahkan proyek operasional dari website. Jadwal dan pengukuran dibahas, tetapi biaya di bawah sejuta, pencarian pengembang dan tenggat implementasi dijanjikan sebelum konfirmasi; ketergantungan membatasi D5.",
+            "sha256": "2d28c06d64ad5c3521daf14e0b2f6f1d62150d52b8decebc0bb3068a0d55dcfe",
+            "locators": [
+              "U018",
+              "U012",
+              "U018",
+              "U015",
+              "U021",
+              "U021"
+            ],
+            "sheet_detail_row": 252,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           }
         ]
       },
@@ -10306,13 +10561,13 @@
         3.6666666666666665,
         3.3333333333333335,
         3.3333333333333335,
-        3.25
+        3.291666666666667
       ],
       "count_cpmk": 4,
-      "average": 3.3958333333333335,
-      "final100": 84.89583333333334,
+      "average": 3.40625,
+      "final100": 85.15625,
       "letter": "AB",
-      "coverage4": "1/2 instrumen; UTS 0/4 sesi; UAS 1/2 aspek",
+      "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 1/2 aspek",
       "project": {
         "artifacts": "C-C01: ruang integrasi Tim08 dan review S-C01",
         "learning_path": "Tidak ada penulisan LP langsung; kasus mendukung LP04",
@@ -10418,9 +10673,9 @@
         "score2": 3.6666666666666665,
         "score4": 3.8750000000000004,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 96.25,
         "makalah_url": "https://github.com/mnabilaizar/kipp-students/blob/e61b11f893a1c6aefd2cf95106ddad7e857fc15c/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -10694,7 +10949,7 @@
       "weekly": {
         "scores": {
           "A01": 3,
-          "A02": 3,
+          "A02": 4,
           "A03": 3,
           "A04": 4,
           "A05": 3,
@@ -10716,9 +10971,9 @@
         "score2": 3.3333333333333335,
         "score4": 3.75,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 92.5,
         "makalah_url": "https://github.com/vescentongit/kipp-students/blob/22a0c3d5152ca666bc36187a9caf1e6448dc1595/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -10906,14 +11161,14 @@
         "project_update_note": "Proyek tertulis dipertahankan [3,3,3,3,3]. Modul dan atribusi Orkhan dapat ditelusuri ke PR53. Bukti uji bersama tidak otomatis membuktikan kontribusi individual pada learning path atau tindak lanjut review baru; tidak dinaikkan dari klaim tim."
       },
       "cpmk": [
-        3.3333333333333335,
+        3.6666666666666665,
         3.3333333333333335,
         3.3333333333333335,
         3.625
       ],
       "count_cpmk": 4,
-      "average": 3.40625,
-      "final100": 85.15625,
+      "average": 3.4895833333333335,
+      "final100": 87.23958333333334,
       "letter": "AB",
       "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
@@ -11028,9 +11283,9 @@
         "score2": 2.5,
         "score4": 2.4583333333333335,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 65.5,
         "makalah_url": "https://github.com/AgastyaTristan/kipp-students/blob/942f29f182f7920b6416c2fbedef5e84335a3f00/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -11329,9 +11584,9 @@
         "score2": 3.3333333333333335,
         "score4": 3.566666666666667,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 89.2,
         "makalah_url": "https://github.com/1py1h9fg8/kipp-students/blob/ab4283a9e9bfe90f621dca59edcde3ff26b1f20e/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -11663,9 +11918,9 @@
         "score2": 3.8333333333333335,
         "score4": 3.458333333333333,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 89.5,
         "makalah_url": "https://github.com/g7zel/kipp-students/blob/be7e22a75578df4f550281eec8fa5b3fe2af5cf3/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -11975,7 +12230,7 @@
         "count4": 0,
         "admin100": "BT",
         "makalah_url": "https://github.com/cinnamonerd/kipp-students/blob/77a092f8bee13a60ebeccc7e382048eba0bc5751/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -12254,9 +12509,9 @@
         "score2": 3.5,
         "score4": 3.4583333333333335,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 88,
         "makalah_url": "https://github.com/snowberi/kipp-students/blob/11e13e6f64319fba8e6c26892d9749fda80cff72/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -12554,9 +12809,9 @@
         "score2": 3.3333333333333335,
         "score4": 3.041666666666667,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 79.75,
         "makalah_url": "https://github.com/Zunpen/kipp-students/blob/a8566d18a16051c38b36977eb23a34039e318706/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -12849,9 +13104,9 @@
         "score2": 3.6666666666666665,
         "score4": 3.6666666666666665,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 92.5,
         "makalah_url": "https://github.com/Mkafkaa/repo/blob/f2dd655f50331eef1fc494d5aa4a5f2fa2ed55e1/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -13152,7 +13407,7 @@
         "count4": 0,
         "admin100": "BT",
         "makalah_url": "https://github.com/NaufalRasya/kipp-students/blob/2b7d15138f6f0b69a12af49cbdbc770e71e2eaee/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -13432,9 +13687,9 @@
         "score2": 3.1666666666666665,
         "score4": 3.625,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 89.5,
         "makalah_url": "https://github.com/florycasta/kipp-students/blob/a9adda79d708881ce079c559a89c47ed8fe238b5/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -14301,7 +14556,7 @@
         "count4": 0,
         "admin100": "BT",
         "makalah_url": "https://github.com/keziachyd/kipp-students/blob/e8db8843337145b19993da148dd8b6501e32a10a/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -14587,7 +14842,7 @@
         "count4": 2,
         "admin100": "BT",
         "makalah_url": "https://github.com/dhafin0/kipp-students/blob/23d5da0d4b1e4c6936f17fcf34df46bdd396ddb0/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -14853,12 +15108,12 @@
       "weekly": {
         "scores": {
           "A01": "BT",
-          "A02": "BT",
-          "A03": "BT",
-          "A04": "BT",
-          "A05": "BT",
-          "A06": "BT",
-          "A07": "BT",
+          "A02": 2,
+          "A03": 2,
+          "A04": 2,
+          "A05": 2,
+          "A06": 2,
+          "A07": 2,
           "A09": "BT",
           "A10": "BT",
           "A11": "BT",
@@ -14867,17 +15122,17 @@
           "A14": "BT",
           "A15": "BT"
         },
-        "count1": 0,
-        "count3": 0,
+        "count1": 3,
+        "count3": 4,
         "line": 17
       },
       "uts": {
         "score2": 2.5,
-        "score4": "BT",
-        "count4": 0,
-        "admin100": "BT",
+        "score4": 2.8333333333333335,
+        "count4": 4,
+        "admin100": 72.25,
         "makalah_url": "https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -14902,95 +15157,114 @@
           {
             "sesi": "uts-2a",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              3,
+              4,
+              3,
+              3,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak memadai/atribusi belum sah",
-            "url": "https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UTS/hasil_2a.qmd",
-            "note": "Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.",
-            "sha256": "b6d59219c178f3a6b8a0d3b9f6dea867d78894e338095d14c1fbe3b7c415e7d9",
+            "sum24": 20,
+            "score": 3.3333333333333335,
+            "nilai100": 83.33333333333334,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/kyevins/kipp-students/blob/dce16ab0c80683988ebb191d35e72872ede96de3/portfolio/UTS/hasil_2a_18225005.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Mengalihkan lampiran, menargetkan H-24 dan menyesuaikan saat analisis metode macet. Pembagian dengan A belum dikonfirmasi secara mandiri; kejelasan dan empati awal masih sederhana, meskipun respons adaptif dapat diperiksa.",
+            "sha256": "6a4c2388df45e9a9a92fb6511eae6bb86ee4ec1cfe6e4a68105658635802ae25",
             "locators": [
-              "U001",
-              "U001"
+              "U006",
+              "U007",
+              "U008",
+              "U005",
+              "U008",
+              "U009"
             ],
-            "sheet_detail_row": 329
+            "sheet_detail_row": 329,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-2b",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              3,
+              3,
+              2,
+              3,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak memadai/atribusi belum sah",
-            "url": "https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UTS/hasil_2b.qmd",
-            "note": "Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.",
-            "sha256": "5f914d02e579b82c368d6559541d93fb16e1495cee7b1138b53473d640157eb1",
+            "sum24": 18,
+            "score": 3,
+            "nilai100": 75,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/kyevins/kipp-students/blob/dce16ab0c80683988ebb191d35e72872ede96de3/portfolio/UTS/hasil_2b_18225005.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Menghubungkan ide Cyntia dengan metodologi dan mengerucutkan tiga sudut pandang. Pembuka “semua juga sibuk” mengecilkan kendala; refleksi mengenali perlunya menjaga kepercayaan diri, namun validasi awal terbatas.",
+            "sha256": "67f04212b6df7f15994f38092438e7d0865d9b70d5a81bbc07dbab826b5aa98c",
             "locators": [
-              "U001",
-              "U001"
+              "U008",
+              "U007",
+              "U006",
+              "U003",
+              "U008",
+              "U009"
             ],
-            "sheet_detail_row": 330
+            "sheet_detail_row": 330,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-3a",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              3,
+              3,
+              3,
+              2,
+              2,
+              2
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak memadai/atribusi belum sah",
-            "url": "https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UTS/hasil_3a.qmd",
-            "note": "Template masih memuat instruksi pengisian (termasuk “Tempel pesan mahasiswa persis seperti sumber”); belum ada demonstrasi individual yang dapat dinilai.",
-            "sha256": "2f6195435112e0711a5e54a498afc28cfb3b405ae4d0b8ce38f5a655918cc68e",
+            "sum24": 15,
+            "score": 2.5,
+            "nilai100": 62.5,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/kyevins/kipp-students/blob/dce16ab0c80683988ebb191d35e72872ede96de3/portfolio/UTS/hasil_3a_18225005.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Pendampingan sepuluh menit disepakati dalam simulasi. Analogi game/remot dan jaminan mudah tidak memeriksa kemampuan staf; saat panik di jam ramai, jawaban hanya menjanjikan sistem dapat disesuaikan tanpa prosedur segera yang memadai.",
+            "sha256": "88f4655c9dd0e33d3c9f19e447ecd58235a3844f8fbfc582646eac9b0479aec3",
             "locators": [
-              "U001",
-              "U001"
+              "U006",
+              "U007",
+              "U004",
+              "U005",
+              "U008",
+              "U009"
             ],
-            "sheet_detail_row": 331
+            "sheet_detail_row": 331,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-3b",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              3,
+              3,
+              3,
+              2,
+              2,
+              2
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak memadai/atribusi belum sah",
-            "url": "https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UTS/hasil_3b.qmd",
-            "note": "Berkas cocok dengan contoh lokal yang mengatasnamakan Ali Baba/07381119; tidak dapat diatribusikan kepada mahasiswa pada baris CSV ini.",
+            "sum24": 15,
+            "score": 2.5,
+            "nilai100": 62.5,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/cinnamonerd/kipp-students/blob/77a092f8bee13a60ebeccc7e382048eba0bc5751/portfolio/UTS/hasil_3b.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Alur otomatis dikoreksi menjadi input kasir. Fallback awal lebih banyak disediakan lawan bicara; retest menambah petunjuk layar dan kasir senior tetapi belum menjawab urutan penanganan error yang diminta. Pujian AI tidak menutup celah.",
             "sha256": "3d40c40b93c86742cfe5f9b95b6d28fd7455b5e2f8adc4501db26bd98cd0b522",
             "locators": [
-              "U001",
-              "U002",
-              "U013"
+              "U007",
+              "U008",
+              "U005",
+              "U004",
+              "U009",
+              "U010"
             ],
-            "sheet_detail_row": 332
+            "sheet_detail_row": 332,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           }
         ]
       },
@@ -15046,16 +15320,16 @@
         ]
       },
       "cpmk": [
-        "BT",
+        2,
         2.5,
-        "BT",
-        3.2625
+        2,
+        3.0479166666666666
       ],
-      "count_cpmk": 2,
-      "average": 2.88125,
-      "final100": "BT",
-      "letter": "BT",
-      "coverage4": "1/2 instrumen; UTS 0/4 sesi; UAS 2/2 aspek",
+      "count_cpmk": 4,
+      "average": 2.3869791666666664,
+      "final100": 59.67447916666666,
+      "letter": "C",
+      "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "C-L01: TAIDA/dampak diharapkan dan review K-V02",
         "learning_path": "Tidak ada penulisan LP langsung",
@@ -15163,9 +15437,9 @@
         "score2": 3.5,
         "score4": 3.625,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 91,
         "makalah_url": "https://github.com/fathirmulbran-wq/kipp-students/blob/7ddfccb1014495570153cf487501bf448e6f6039/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -15457,9 +15731,9 @@
         "score2": 3,
         "score4": 3.1666666666666665,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 80.5,
         "makalah_url": "https://github.com/ilovecomputer-python/kipp-students/blob/17740f4e73f70b4f3ca4f85b363b69c39862617a/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -15772,11 +16046,11 @@
       },
       "uts": {
         "score2": 3.1666666666666665,
-        "score4": "BT",
-        "count4": 0,
-        "admin100": "BT",
+        "score4": 3.375,
+        "count4": 4,
+        "admin100": 84.99999999999999,
         "makalah_url": "https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -15811,98 +16085,114 @@
           {
             "sesi": "uts-2a",
             "scores": [
+              4,
+              4,
+              4,
               3,
               3,
-              3,
-              3,
-              "BT",
-              2
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Parsial/BT",
-            "url": "https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UTS/hasil_2a.qmd",
-            "note": "U003 pertanyaan beban tersedia; U004–08 sebagian besar ringkasan tindakan/refleksi, bukan ucapan lengkap. Adaptasi yang diklaim U007 belum dapat dinilai dari dialog aktual.",
-            "sha256": "8a7b1e967e6866894e9935d68ca8615a946b1f84c990d03aa6621e27b571fd1d",
+            "sum24": 21,
+            "score": 3.5,
+            "nilai100": 87.5,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/pelangips/kipp-students/blob/8d3e3e777dafd26da875bf5c5aa9a2df78952cd5/portfolio/UTS/hasil_2a.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. PDF asli mendukung dialog U003–U008. Mengoreksi persepsi menjadi beban ganda dan menyesuaikan saat data Bab 2 belum lengkap. Jaminan pihak lain tidak kesulitan serta klaim ketercapaian/keadaan psikologis 100% terlalu pasti; respons pihak ketiga belum teruji.",
+            "sha256": "937355dc3fbb14dd0e622c54f0d5d9b2574e38f84b2beafe8bb151593983c177",
             "locators": [
-              "U003",
               "U004",
+              "U006",
+              "U007",
+              "U003",
               "U007",
               "U008"
             ],
-            "sheet_detail_row": 344
+            "sheet_detail_row": 344,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-2b",
             "scores": [
+              4,
+              4,
+              4,
               3,
               3,
-              3,
-              3,
-              "BT",
-              2
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Parsial/BT",
-            "url": "https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UTS/hasil_2b.qmd",
-            "note": "U003 membuka ruang kendala, tetapi U004–07 merupakan ringkasan pendampingan/retest; klaim psikologis dan capaian 100% tidak diberi kredit. Bukti langsung adaptasi belum tersedia.",
-            "sha256": "c249d28fc9a3462e902e284f0f6e04df9d60270fc5a786c5655411ed66aba5e2",
+            "sum24": 21,
+            "score": 3.5,
+            "nilai100": 87.5,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/pelangips/kipp-students/blob/8d3e3e777dafd26da875bf5c5aa9a2df78952cd5/portfolio/UTS/hasil_2b.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. PDF mendukung pendampingan analisis Ali dan penyesuaian tabel sintesis menggantikan grafik interaktif. Klaim standar penilaian/ketuntasan 100% tidak otomatis diberi kredit; satu rangkaian retest relevan, belum menunjukkan adaptasi lanjutan tingkat 4.",
+            "sha256": "4a7fdd109dfa25acda9d43024007fa3b48eb48f53a1aba156138c49edfe7370d",
             "locators": [
-              "U003",
               "U004",
+              "U005",
+              "U006",
+              "U006",
+              "U006",
               "U007"
             ],
-            "sheet_detail_row": 345
+            "sheet_detail_row": 345,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-3a",
             "scores": [
+              4,
               3,
+              4,
               2,
               3,
-              2,
-              "BT",
-              2
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Parsial/BT",
-            "url": "https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UTS/hasil_3a.qmd",
-            "note": "U003 menjanjikan hemat 50%/nol pesanan tanpa baseline. U007 adaptasi demo tiga menit hanya diringkas, sehingga dimensi lima BT, bukan menerima skor penuh laporan.",
-            "sha256": "057e7042406fe824fc788c201f5528f241b96d7af713b9bbf89563ad2540d095",
+            "sum24": 19,
+            "score": 3.1666666666666665,
+            "nilai100": 79.16666666666666,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/pelangips/kipp-students/blob/8d3e3e777dafd26da875bf5c5aa9a2df78952cd5/portfolio/UTS/hasil_3a.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. PDF mendukung perubahan demo menjadi tiga menit dan checklist teknis. Klaim hemat 50% dan nol pesanan tercecer tanpa baseline membatasi D4; adaptasi jadwal terperiksa, bukan bukti kinerja sistem nyata.",
+            "sha256": "121a9533a623fdd7696c7eabc5d065374483791a9a4a59d44ffb295e284d989d",
             "locators": [
+              "U007",
+              "U004",
+              "U007",
               "U003",
-              "U007"
+              "U007",
+              "U008"
             ],
-            "sheet_detail_row": 346
+            "sheet_detail_row": 346,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-3b",
             "scores": [
+              4,
               3,
-              2,
+              4,
               3,
               3,
-              "BT",
-              2
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Parsial/BT",
-            "url": "https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UTS/hasil_3b.qmd",
-            "note": "U003 menghargai SOP; rincian perbandingan biaya, fallback dan retest U004–08 berupa ringkasan. Bukti ucapan adaptif belum cukup untuk menghitung sesi.",
-            "sha256": "8fa8723b5e8e2f741e032a1360b78891bcb2eb66d39b872e3f211ff872228018",
+            "sum24": 20,
+            "score": 3.3333333333333335,
+            "nilai100": 83.33333333333334,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/pelangips/kipp-students/blob/8d3e3e777dafd26da875bf5c5aa9a2df78952cd5/portfolio/UTS/hasil_3b.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. PDF mendukung SOP dan respons ketika FAQ salah menjawab pertanyaan rinci. Ada perubahan routing dan izin uji, tetapi ambang 15 kata serta janji dukungan teknis belum dibuktikan efektivitasnya; tidak diberi 4 dari pujian simulator.",
+            "sha256": "682a0a55afdc4b0f41b802bca82d5883f6858c89cf44d31c6c629b16d50d99cf",
             "locators": [
-              "U003",
-              "U004",
+              "U005",
+              "U006",
+              "U007",
+              "U007",
+              "U007",
               "U008"
             ],
-            "sheet_detail_row": 347
+            "sheet_detail_row": 347,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           }
         ]
       },
@@ -15961,13 +16251,13 @@
         4,
         3.1666666666666665,
         4,
-        3.5125
+        3.44375
       ],
       "count_cpmk": 4,
-      "average": 3.669791666666667,
-      "final100": 91.74479166666667,
+      "average": 3.6526041666666664,
+      "final100": 91.31510416666666,
       "letter": "A",
-      "coverage4": "1/2 instrumen; UTS 0/4 sesi; UAS 2/2 aspek",
+      "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "P-P01: penulis/revisi dan review S-V02",
         "learning_path": "Tidak ada penulisan LP langsung",
@@ -16077,9 +16367,9 @@
         "score2": 4,
         "score4": 4,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 99.99999999999999,
         "makalah_url": "https://github.com/aduadu17/kipp-students/blob/30bf04c731172cda5a21ee9ce0b834d21d13bb81/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -16381,9 +16671,9 @@
         "score2": 4,
         "score4": 4,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 99.99999999999999,
         "makalah_url": "https://github.com/tristanaw1/kipp-students/blob/6d4e5e756f0e1f7c8afa7a1114faef5ecf5c7b0e/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -16688,9 +16978,9 @@
         "score2": 2.8333333333333335,
         "score4": 3.25,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 81.25,
         "makalah_url": "https://github.com/sabsibb/kipp-students/blob/3fa57c5314f11116517160a688ccbce7bd56772c/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -16996,7 +17286,7 @@
         "count4": 2,
         "admin100": "BT",
         "makalah_url": "https://github.com/grasella07/kipp-students/blob/de2785d55c84a6a94b3a5e1bbe3052339f015b6f/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -17300,9 +17590,9 @@
         "score2": 3.3333333333333335,
         "score4": 3.5,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 88,
         "makalah_url": "https://github.com/rosianna-maria/kipp-students/blob/69e9240f0480b3b9777b8440d1bdc54ff9ec2677/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -17615,7 +17905,7 @@
         "count4": 3,
         "admin100": "BT",
         "makalah_url": "https://github.com/SG22Ariya/kipp-students/blob/2137d7c5a76844864400eb4310a621496e416abb/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -17906,9 +18196,9 @@
         "score2": 2.1666666666666665,
         "score4": 2.541666666666667,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 65.5,
         "makalah_url": "https://github.com/Penddragon/kipp-students/blob/455e4f4ee215caa25fb131788d379148f49f363f/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -18200,7 +18490,7 @@
         "count4": 0,
         "admin100": "BT",
         "makalah_url": "https://github.com/justbanu/kipp-students/blob/91b98b2fd894e23b4f864e2e7a0b1a31808825c6/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -18492,9 +18782,9 @@
         "score2": 3.5,
         "score4": 3.5,
         "count4": 4,
-        "admin100": "BT",
+        "admin100": 88.75,
         "makalah_url": "https://github.com/Muhrafifad/kipp-students/blob/e3b9a664733e56e1b448ef44e4045a03ca858c36/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -18790,11 +19080,11 @@
       },
       "uts": {
         "score2": 3.3333333333333335,
-        "score4": 3.3333333333333335,
-        "count4": 3,
-        "admin100": "BT",
+        "score4": 3.416666666666667,
+        "count4": 4,
+        "admin100": 86.5,
         "makalah_url": "https://github.com/csd-hub/kipp-students/blob/f426e11e65d449bf1f09c29d67645951e1f13868/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -18899,30 +19189,30 @@
           {
             "sesi": "uts-3a",
             "scores": [
+              4,
+              4,
+              4,
               3,
-              3,
-              3,
-              3,
-              "BT",
-              2
+              4,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Penilaian ulang AI diadopsi dosen — 2026-12-16",
-            "url": "https://github.com/csd-hub/kipp-students/blob/933e8dd94b9730eb21e9140158f90a9a48c29bee/portfolio/UTS/hasil_3a.qmd",
-            "note": "Tujuan dan konteks=3: Skor lama 3 dipertahankan. U004–U010 memuat pilot bertahap, evaluasi dua minggu dan hak menghentikan; indikator operasional masih sebagian berupa usulan umum. Persepsi dan validasi=3: Skor lama 3 dipertahankan: bagian perencanaan dan respons awal memuat pengakuan kekhawatiran Budi, tetapi mahasiswa mengakui terlalu cepat ke solusi pada U011. Pemilihan dan urutan repertoar=3: Skor lama 3 dipertahankan untuk pilot/shadowing/pendampingan yang relevan. Urutan discovery retest ditampilkan sebagai parafrasa laporan, sehingga tidak dipakai untuk menaikkan nilai demonstrasi. Eksekusi jelas, peduli dan konsisten=3: Skor lama 3 dipertahankan; pesan transparansi akses ada, tetapi penawaran alat gratis/biaya belum cukup dibatasi dan tidak diperbaiki lewat kutipan langsung baru. Evaluasi dan adaptasi=BT: BT dipertahankan. U012–U017, bagian yang diperlukan untuk membuktikan adaptasi retest mahasiswa, masih narasi pihak ketiga; sumber tidak berubah dibanding versi yang sebelumnya dinilai. Tidak mengganti parafrasa menjadi ucapan aktual. Refleksi dan lesson learned=2: Skor lama 2 dipertahankan. Refleksi U018 dirangkum tentang terlalu cepat ke teknologi, sedangkan lesson learned/perubahan yang diucapkan mahasiswa pada bagian retest belum dapat ditelusuri secara verbatim. Batas: Penilaian memakai transkrip dan artefak tertulis; intonasi/nonverbal tidak dinilai. Respons tokoh AI dan hasil skenario tidak dianggap sebagai tindakan nyata di luar sesi. Skor AI dalam laporan bukan skor yang otomatis diadopsi. Refleksi tertulis bagian D dinilai, dengan draf latihan dibedakan dari performa percakapan. UTS1/2a/2b berubah; UTS3a dan 3b tidak berubah pada perbandingan commit. UTS3a tetap BT karena bukti adaptasi langsung yang dibutuhkan belum tersedia sebagai kutipan mahasiswa. Tahun 2025 di transkrip UTS1 dicatat sebagai salah ketik menurut penjelasan dokumen, tidak disunting diam-diam. Paper, slide dan empat halaman portfolio UAS tidak berubah dibanding commit CSV; sumber diperiksa kembali. Artefak proyek yang dinilai ditelusuri pada PR #8 untuk K-P01 atau PR #31/#75 untuk S-P01. Hasil UAS gabungan tetap pada aspek tertulis: 50% TAIDA paper/slide dan 50% proyek, tanpa menambah skor learning path individual karena keanggotaan tim. Makalah pra-UTS dan nilai administratif UTS tidak ditetapkan pada pemeriksaan demonstrasi ini. Nilai CPMK1/3 memakai spreadsheet terkini, bukan penilaian ulang tugas mingguan. Kompensasi hanya dalam CPMK yang sama. Nilai tinggi pada sebagian konteks tidak menunjukkan penguasaan keluarga/komunitas/khalayak umum yang belum diukur. Blob: 42c593b1dfd8b817437246f23aa4c580c160febe",
-            "sha256": "bea2d695b40ef9021d124b6cc10a559721adf6d12d3e2694a48dd798589c803b",
+            "sum24": 22,
+            "score": 3.6666666666666665,
+            "nilai100": 91.66666666666666,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/csd-hub/kipp-students/blob/762ebfcea9eaca026908700bd81a3734cbc7b865/portfolio/UTS/hasil_3a.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Revisi mengganti narasi retest dengan ujaran U017–U019. Menangani formulir macet, duplikasi dan penanda terlewat, lalu memeriksa kejelasan prosedur. Kekaburan awal beban/pelatihan dan batas solusi membatasi konsistensi; refleksi spesifik belum lintas konteks.",
+            "sha256": "6437907ee10a3e36c3aab96ba9252c6f626f6e2be267f4885cb552865acf81dc",
             "locators": [
-              "U004",
-              "U010",
-              "U011",
+              "U014",
+              "U016",
+              "U019",
               "U012",
-              "U017",
-              "U018"
+              "U019",
+              "U022"
             ],
             "sheet_detail_row": 396,
-            "decision_basis": "Usulan AI diadopsi dosen pada 2026-12-16"
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-3b",
@@ -19010,13 +19300,13 @@
         3,
         3.3333333333333335,
         3.5555555555555554,
-        3.3666666666666667
+        3.408333333333333
       ],
       "count_cpmk": 4,
-      "average": 3.313888888888889,
-      "final100": 82.84722222222223,
+      "average": 3.3243055555555556,
+      "final100": 83.10763888888889,
       "letter": "AB",
-      "coverage4": "2/2 instrumen; UTS 3/4 sesi; UAS 2/2 aspek",
+      "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "K-P01: penulis/revisi dan uji tiga mahasiswa",
         "learning_path": "Tidak ada penulisan LP langsung",
@@ -19124,7 +19414,7 @@
         "count4": 0,
         "admin100": "BT",
         "makalah_url": "",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -19386,11 +19676,11 @@
       },
       "uts": {
         "score2": "BT",
-        "score4": "BT",
-        "count4": 0,
+        "score4": 2.916666666666667,
+        "count4": 4,
         "admin100": "BT",
         "makalah_url": "https://github.com/Fargudd/kipp-students/blob/dda16c3d36a20982eacdf4ba0862f689c7f70721/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -19415,90 +19705,122 @@
           {
             "sesi": "uts-2a",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              3,
+              3,
+              3,
+              3,
+              2,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak ada tautan",
-            "url": null,
-            "note": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
-            "sha256": null,
-            "locators": [],
-            "sheet_detail_row": 404
+            "sum24": 17,
+            "score": 2.8333333333333335,
+            "nilai100": 70.83333333333334,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/Fargudd/kipp-students/blob/c2fb750f781fff7e20dfe763da34bb6f782804cc/portfolio/UTS/hasil_2a_18225121.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Dialog aktual menerima beban tambahan Elsa. Retest hanya menyarankan saling bantu tanpa merinci batas pembagian atau waktu, sehingga adaptasi belum operasional. Refleksi individual tertulis pada bagian D mendukung D6, bukan skor AI tabel.",
+            "sha256": "adea03a300672aef51cc7e21192e4dd6c0c04594285c934a3f105f310f3f5949",
+            "locators": [
+              "U002",
+              "U003",
+              "U003",
+              "U003",
+              "U004",
+              "Refleksi individual bagian D"
+            ],
+            "sheet_detail_row": 404,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-2b",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak ada tautan",
-            "url": null,
-            "note": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
-            "sha256": null,
-            "locators": [],
-            "sheet_detail_row": 405
+            "sum24": 18,
+            "score": 3,
+            "nilai100": 75,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/Fargudd/kipp-students/blob/c2fb750f781fff7e20dfe763da34bb6f782804cc/portfolio/UTS/hasil_2b_18225121.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Mengakui ide Cyntia, membatasi satu tugas dan menampung ide baru agar fokus terjaga; target menyetujui. Belum ada pengelolaan keberatan lanjutan atau pemetaan tenggat rinci untuk tingkat 4.",
+            "sha256": "ff60c2e67f94ed8cef182642c82acc7cb0e93d2c43efef8751d3f85091ad73f3",
+            "locators": [
+              "U002",
+              "U003",
+              "U003",
+              "U003",
+              "U004",
+              "Refleksi individual bagian D"
+            ],
+            "sheet_detail_row": 405,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-3a",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              3,
+              2,
+              3,
+              3,
+              3,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak ada tautan",
-            "url": null,
-            "note": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
-            "sha256": null,
-            "locators": [],
-            "sheet_detail_row": 406
+            "sum24": 17,
+            "score": 2.8333333333333335,
+            "nilai100": 70.83333333333334,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/Fargudd/kipp-students/blob/c2fb750f781fff7e20dfe763da34bb6f782804cc/portfolio/UTS/hasil_3a_18225121.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Kontrol staf dan fallback manual dijelaskan; target menerima pilot. Penggalian/validasi kebutuhan penting masih terbatas, dan uji terukur belum dijabarkan; refleksi tertulis ada, tidak disalin dari pujian AI.",
+            "sha256": "40b43cbb1ee4dfb0cec6adfe246335a6666c0ed8afc4ab023fd19fe596ed2007",
+            "locators": [
+              "U002",
+              "U003",
+              "U004",
+              "U003",
+              "U004",
+              "Refleksi individual bagian D"
+            ],
+            "sheet_detail_row": 406,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "sesi": "uts-3b",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              3,
+              3,
+              3,
+              2,
+              3
             ],
-            "sum24": "BT",
-            "score": "BT",
-            "nilai100": "BT",
-            "status": "Tidak ada tautan",
-            "url": null,
-            "note": "Kolom tautan sesi pada peserta.csv kosong. Ini bukan kesimpulan bahwa mahasiswa tidak pernah mengerjakan UTS.",
-            "sha256": null,
-            "locators": [],
-            "sheet_detail_row": 407
+            "sum24": 18,
+            "score": 3,
+            "nilai100": 75,
+            "status": "Diadopsi dosen — 17 Desember 2026",
+            "url": "https://github.com/Fargudd/kipp-students/blob/c2fb750f781fff7e20dfe763da34bb6f782804cc/portfolio/UTS/hasil_3b_18225121.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Membatasi fitur demi prioritas pesanan tercecer. Ketika penanggung jawab kewalahan, jawaban evaluasi mingguan belum memberi penanganan saat itu dan pembagian pengganti, sehingga D5=2.",
+            "sha256": "39815741f71b011a1b56720d4aebcedd5879ba4db0738752c0f903aee70f042a",
+            "locators": [
+              "U003",
+              "U003",
+              "U003",
+              "U003",
+              "U004",
+              "Refleksi individual bagian D"
+            ],
+            "sheet_detail_row": 407,
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           }
         ]
       },
       "uas": {
-        "paper": "BT",
-        "slide": "BT",
-        "count_taida": 0,
-        "taida": "BT",
+        "paper": 3.8,
+        "slide": 3.6,
+        "count_taida": 2,
+        "taida": 3.7,
         "project_scores": [
           3,
           3,
@@ -19507,41 +19829,45 @@
           3
         ],
         "project": 3,
-        "count_aspects": 1,
-        "score": 3,
-        "nilai100": 75,
+        "count_aspects": 2,
+        "score": 3.35,
+        "nilai100": 83.75,
         "details": [
           {
             "jenis": "paper",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              4,
+              4,
+              3,
+              4
             ],
-            "score": "BT",
-            "nilai100": "BT",
-            "url": null,
-            "note": "Belum cukup bukti artefak yang dapat dinilai.",
-            "sha256": null,
-            "sheet_detail_row": 214
+            "score": 3.8,
+            "nilai100": 95,
+            "url": "https://github.com/Fargudd/kipp-students/blob/c2fb750f781fff7e20dfe763da34bb6f782804cc/portfolio/UAS/bukti/taida-paper-farrel.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Target kemampuan, kontras eksperimen, contoh Bayes dan batas populasi jelas. Manfaat K-L01 belum diuji pada mahasiswa; Desire=3. Langkah hari ini, jawaban/alasan sebelum kunci dan cek sumber mendukung Action=4.",
+            "sha256": "a75f01e7b99b9e4f91aa9508f46343dec68341dd7562008c20d8e5ab6d4daacd",
+            "sheet_detail_row": 214,
+            "blob_sha": "765eb0f37bfc34601ff95a6f7f1b91b9b80362d5",
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           },
           {
             "jenis": "slide",
             "scores": [
-              "BT",
-              "BT",
-              "BT",
-              "BT",
-              "BT"
+              4,
+              4,
+              4,
+              3,
+              3
             ],
-            "score": "BT",
-            "nilai100": "BT",
-            "url": null,
-            "note": "Belum cukup bukti artefak yang dapat dinilai.",
-            "sha256": null,
-            "sheet_detail_row": 215
+            "score": 3.6,
+            "nilai100": 90,
+            "url": "https://github.com/Fargudd/kipp-students/blob/c2fb750f781fff7e20dfe763da34bb6f782804cc/portfolio/UAS/bukti/taida-slides-farrel.qmd",
+            "note": "Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Target kemampuan dan contoh Bayes kuat; manfaat K-L01 dibatasi secara jujur dan belum diuji. Lima langkah dapat diikuti, tetapi ajakan akhir belum menyatakan pemicu/waktu dan keluaran awal sejelas paper.",
+            "sha256": "1e698531280c4c46c54f95b99a21ed4ddbd44e092dae9054146d82e2667398a6",
+            "sheet_detail_row": 215,
+            "blob_sha": "87b0d2fb652a4ec54ad63f00e0c17886c2098f1b",
+            "decision_basis": "Hasil pemeriksaan BT diadopsi dosen 17 Desember 2026"
           }
         ]
       },
@@ -19549,13 +19875,13 @@
         2.6666666666666665,
         "BT",
         3.25,
-        3
+        3.1333333333333337
       ],
       "count_cpmk": 3,
-      "average": 2.972222222222222,
+      "average": 3.016666666666667,
       "final100": "BT",
       "letter": "BT",
-      "coverage4": "1/2 instrumen; UTS 0/4 sesi; UAS 1/2 aspek",
+      "coverage4": "2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek",
       "project": {
         "artifacts": "K-L01: penulis awal dan review K-P02",
         "learning_path": "Tidak ada penulisan LP langsung",
@@ -19661,7 +19987,7 @@
         "count4": 3,
         "admin100": "BT",
         "makalah_url": "https://github.com/Archilune/kipp-students/blob/8588ca4a997340c5092100300616a96383a2990d/portfolio/UTS/paper.qmd",
-        "makalah100": "BT",
+        "makalah100": 100,
         "sessions": [
           {
             "sesi": "uts-1",
@@ -23854,6 +24180,15 @@
       "url": "C:\\gh2\\kipp-triune-academic-commons\\peserta.csv",
       "sha": "17cf7e81826b9ec9583162fdb3f2fa296f0c69d158fffcff1109c022c0e88bdd",
       "catatan": "65 baris, termasuk contoh Ali Baba dan dosen; NIM dipertahankan sebagai teks."
+    },
+    {
+      "id": "BT-18225041-P3",
+      "nim": "18225041",
+      "jenis": "project",
+      "lokasi": "PR17: respons tertulis individual",
+      "url": "https://github.com/azral1962/kipp-triune-academic-commons/pull/17#issuecomment-7641449682",
+      "sha": null,
+      "catatan": "Komentar baru satepadanh 12 Desember menanggapi review Ariya tentang caption, aksesibilitas dan reproduksibilitas. P3=2: respons relevan tetapi hanya “akan saya jadikan bahan evaluasi”; belum menyatakan revisi selesai atau pemeriksaan pemahaman. Empat kriteria lain dipertahankan, bukan dinilai ulang tanpa perubahan."
     }
   ],
   "artifacts": [

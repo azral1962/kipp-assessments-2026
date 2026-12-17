@@ -13,3 +13,5 @@ Bab 1–4 menjelaskan dasar dan instrumen. Bab 5–8 menjelaskan pengolahan tuga
 Status umum laporan adalah **penilaian berbantuan AI untuk moderasi dan penetapan dosen**. Khusus Keisha (18225059) dan Rijal (18225047), dosen menetapkan adopsi skor usulan AI untuk masing-masing lima sesi UTS pada 12 Desember 2026. Persetujuan penggabungan atau adopsi angka tidak diartikan sebagai bukti bahwa reliabilitas antarpenilai telah diuji. Buku ini tidak menyatakan bahwa seluruh konteks sub-CPMK atau performa lisan telah terukur.
 
 Rincian skor diterbitkan sebagai hasil render lokal proyek ini. Pembuatan buku tidak dengan sendirinya mengunggah hasil ke GitHub atau layanan publik.
+
+Snapshot 17 Desember 2026 memuat pembaruan nilai mingguan, adopsi pemeriksaan BT pada UTS/UAS, penetapan makalah UTS 100, dan revisi dua kriteria awal UTS-1 Winda. Rincian keputusan, skor dan dampaknya disajikan pada bab UTS/UAS serta lampiran audit.

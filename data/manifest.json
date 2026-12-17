@@ -1,13 +1,13 @@
 {
-  "snapshot_date": "2026-12-16",
+  "snapshot_date": "2026-12-17",
   "timezone": "Asia/Jakarta",
-  "status": "Snapshot 16 Desember 2026: adopsi UTS Mouristio (18225119), Sabrina (18225073), dan Olsen (18225061) diterapkan. Skor mingguan serta UAS tersimpan dipertahankan. Refleksi tertulis dibedakan dari pelaksanaan dialog; BT tetap bukan nol.",
+  "status": "Snapshot 17 Desember 2026: nilai mingguan terkini serta hasil pemeriksaan BT UTS/UAS telah diadopsi dosen. Sebanyak 28 sesi UTS dan 6 komponen UAS kini numerik; dua sesi memperoleh skor parsial dan tetap BT. Penetapan makalah UTS 100 dan UTS3b Tirta 90 dipertahankan. Winda (18225069): D1 dan D2 UTS1 ditetapkan 4 oleh dosen; UTS1/CPMK2 87,50 dan nilai akhir 92,01 (A).",
   "workbook": "rekap-nilai-akhir-kipp.xlsx",
   "source_files": [
     {
       "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
-      "sha256": "af681dbb8baacab4d422a477a2be9543142b9a2b49eac68ce14ad58739b955a6",
-      "bytes": 218604
+      "sha256": "ff5eeca2680733b618ce44c55eabe8643d186a27c495976a03bc4bc582ba5d61",
+      "bytes": 214711
     },
     {
       "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
@@ -16,8 +16,8 @@
     },
     {
       "path": "rubrik.md",
-      "sha256": "d007e4910747458751daaca20bf75bb04d5818b3b98e0a30e4072b57aec63325",
-      "bytes": 22052
+      "sha256": "79348aabee6aae40ac469bafef0da31633a27a9812edb10c3dc3e473443aaaec",
+      "bytes": 25971
     },
     {
       "path": "peserta.csv",
@@ -31,8 +31,8 @@
     },
     {
       "path": "assessments/bahan/nilai-sementara.md",
-      "sha256": "7e0ba26e486c525cfa8e6845ebe928c6bdbdd547fc7a7a501386584cd4dfe97f",
-      "bytes": 7823
+      "sha256": "4695f7304f22ca4ffc1083755424cdba43f9189ddca18225d72050d24f89e412",
+      "bytes": 7804
     },
     {
       "path": "assessment-uts/recheck-cpmk2/decisions.json",
@@ -91,8 +91,8 @@
     },
     {
       "path": "assessment-uts/adopt-ai-18225033/adoption.json",
-      "sha256": "1e0fac589f7ce7e68af6567f99d6108e1eb25019e76e25646086c8520c4b4661",
-      "bytes": 70483
+      "sha256": "36348baf91cc79b10008800b7ee71e805e906c8513791648541ff8f22ad8e1c1",
+      "bytes": 122345
     },
     {
       "path": "assessment-uts/adopt-ai-18225037/adoption.json",
@@ -128,6 +128,11 @@
       "path": "assessment-uts/adopt-ai-18225073/adoption.json",
       "sha256": "014bbbf96d3a5924d0dfb638fbffd54dbe77531ff9e5d57ae79a0ad9d372be2c",
       "bytes": 175571
+    },
+    {
+      "path": "assessment-uts/adopt-ai-18225075/adoption.json",
+      "sha256": "bc9217bf108819819a457ba15eb9fb9caa8eb88b86fba4678bd0b9567634802b",
+      "bytes": 227005
     },
     {
       "path": "assessment-uts/adopt-ai-18225077/adoption.json",
@@ -210,6 +215,21 @@
       "bytes": 14319
     },
     {
+      "path": "assessment-taida/update-uas-18225069-20261216/18225069.json",
+      "sha256": "7a3d5f4dd2670aca1984b61cdffc73233d6810fc51cb1ed2c8f6019c2f86bd3b",
+      "bytes": 29706
+    },
+    {
+      "path": "assessment-uts/adopt-bt-20261217/decision.json",
+      "sha256": "b3160479e7212ec4b8a941d072a83ab1b51fa8f1936979826f88639734a4faf7",
+      "bytes": 227713
+    },
+    {
+      "path": "assessment-uts/override-winda-uts1-20261217/decision.json",
+      "sha256": "96bfcdf61154eb3d74f2f82ce1c8c162030e148303e26cf0aad2af951c6d56d7",
+      "bytes": 1003
+    },
+    {
       "path": "assessment-taida/update-uas-jfa-20261213/source-check.json",
       "sha256": "51e8acb2dea2cb9115a096a5e9084db1762095df96515c8dc68158f79c2605eb",
       "bytes": 235289
@@ -255,14 +275,14 @@
       "bytes": 188077
     },
     {
-      "path": "assessment-portal/refresh-weekly-20261215-2208/input.json",
-      "sha256": "d934f84635e2d26e41bec8824e825f5ad50bc19e47c42c50b886c09e9b6acfc4",
-      "bytes": 24122
+      "path": "assessment-portal/refresh-weekly-20261217-0634/input.json",
+      "sha256": "6634bce27d174e4d4013eb21fed7f0287a2281cb041b60ff7021ab2eabf85460",
+      "bytes": 21421
     },
     {
-      "path": "assessment-portal/refresh-weekly-20261215-2208/verification.json",
-      "sha256": "3f4f20ec1c287b6533deea081244a776d6548d6c29259bef50679808f07a0d13",
-      "bytes": 967
+      "path": "assessment-portal/refresh-weekly-20261217-0634/verification.json",
+      "sha256": "318ff5b8d6ecd7139163f2260928dd17911f05bc9bb9c690cfb2b10943cdabe5",
+      "bytes": 488
     },
     {
       "path": "assessment-uts/recheck-18225003-20261214/18225003.json",
@@ -398,6 +418,11 @@
       "path": "assessment-uts/recheck-18225027-uts1-20261214/verification.json",
       "sha256": "6e28cfd955ad220aa43d15f95ede67dc68b71c6855b365a8d4d683555413707b",
       "bytes": 347
+    },
+    {
+      "path": "assessment-uts/paper-override-20261217/decision.json",
+      "sha256": "a194559c97455166ccd4f43410288cb20ce1f35b32b050c8db269b6e67df8df5",
+      "bytes": 8352
     }
   ],
   "reconciliation": {
@@ -412,37 +437,80 @@
     "peserta_csv": 65,
     "mahasiswa": 63,
     "nonmahasiswa": 2,
-    "nilai_akhir_lengkap": 53,
-    "BT_nilai_akhir": 10,
+    "nilai_akhir_lengkap": 56,
+    "BT_nilai_akhir": 7,
     "huruf": {
-      "AB": 20,
-      "A": 29,
-      "BT": 10,
-      "B": 4
+      "AB": 19,
+      "A": 32,
+      "B": 4,
+      "BT": 7,
+      "C": 1
     },
     "CPMK_numerik": [
+      59,
       58,
-      56,
-      57,
+      58,
       60
     ],
     "CPMK_BT": [
+      4,
       5,
-      7,
-      6,
+      5,
       3
     ],
     "pages_tercantum": 60,
-    "UTS_admin_terukur": 0,
+    "UTS_admin_terukur": 50,
     "UTS_sesi_terukur": [
+      58,
+      58,
+      55,
       56,
-      51,
-      48,
-      48,
-      46
+      53
     ],
-    "UAS_TAIDA_terukur": 52,
-    "UAS_proyek_terukur": 55,
+    "UAS_TAIDA_terukur": 54,
+    "UAS_proyek_terukur": 56,
     "UAS_aspek_terukur": 57
-  }
+  },
+  "local_llm_approved_decisions": [],
+  "local_weekly_synchronizations": [],
+  "paper_score_decisions": [
+    {
+      "date": "2026-12-17",
+      "basis": "Penetapan eksplisit dosen: tetapkan semua skor makalah UTS 100",
+      "paper100": 100,
+      "student_count": 63
+    }
+  ],
+  "bt_sweep_adoptions": [
+    {
+      "date": "2026-12-17",
+      "basis": "Instruksi pengguna: adopsi uts dan uas hasil pemeriksaan BT",
+      "students": 9,
+      "UTS_numeric": 28,
+      "UAS_numeric": 6
+    }
+  ],
+  "lecturer_criterion_decisions": [
+    {
+      "nim": "18225069",
+      "date": "2026-12-17",
+      "previous_scores": [
+        3,
+        3,
+        4,
+        3,
+        3,
+        3
+      ],
+      "scores": [
+        4,
+        4,
+        4,
+        3,
+        3,
+        3
+      ],
+      "reason": "Penetapan dosen 17 Desember 2026: D1 tujuan/konteks dan D2 persepsi/validasi masing-masing 4 sesuai penilaian dosen; D3–D6 dipertahankan. Menggantikan skor UTS-1 sebelumnya 19/24 menjadi 21/24 (87,50/100). Penetapan ini adalah keputusan penilai, bukan klaim adanya bukti baru."
+    }
+  ]
 }

@@ -7,7 +7,7 @@ Semua skor CPMK dan rata-rata berskala /4; nilai akhir berskala /100. Rata-rata 
 | NIM | C1 | C2 | C3 | C4 | Rerata | Terukur | Akhir | Huruf |
 |---|---|---|---|---|---|---|---|---|
 | 18222009 | 4 | 3,50 | 3,50 | 3,18 | 3,55 | 4/4 | 88,63 | AB |
-| 18225001 | 4 | 3,33 | 4 | 3,26 | 3,65 | 4/4 | 91,22 | A |
+| 18225001 | 4 | 3,33 | 4 | 3,46 | 3,70 | 4/4 | 92,49 | A |
 | 18225003 | 4 | 3,50 | 4 | 3,55 | 3,76 | 4/4 | 94,04 | A |
 | 18225007 | 4 | 3,17 | 4 | 2,97 | 3,53 | 4/4 | 88,37 | AB |
 | 18225011 | 4 | 3,33 | 4 | 3,53 | 3,72 | 4/4 | 92,91 | A |
@@ -15,32 +15,32 @@ Semua skor CPMK dan rata-rata berskala /4; nilai akhir berskala /100. Rata-rata 
 | 18225015 | 4 | 4 | 4 | 3,01 | 3,75 | 4/4 | 93,83 | A |
 | 18225017 | 3,33 | 3 | 3,78 | 3,23 | 3,33 | 4/4 | 83,36 | AB |
 | 18225021 | 4 | 3,83 | 4 | 3,66 | 3,87 | 4/4 | 96,84 | A |
-| 18225025 | 4 | BT | 4 | 3,38 | 3,79 | 3/4 | BT | BT |
+| 18225025 | 4 | 3,33 | 4 | 3,26 | 3,65 | 4/4 | 91,21 | A |
 | 18225029 | 4 | 3,33 | 4 | 3,43 | 3,69 | 4/4 | 92,27 | A |
-| 18225033 | 4 | 3 | 4 | 2,99 | 3,50 | 4/4 | 87,46 | AB |
+| 18225033 | 4 | 4 | 4 | 3,39 | 3,85 | 4/4 | 96,18 | A |
 | 18225035 | 3,67 | 3,33 | 4 | 3,58 | 3,65 | 4/4 | 91,13 | A |
 | 18225039 | 4 | 3,50 | 4 | 3,35 | 3,71 | 4/4 | 92,79 | A |
-| 18225041 | 3 | 3 | 3 | 2,40 | 2,85 | 4/4 | 71,25 | B |
+| 18225041 | 3 | 3 | 3 | 3,12 | 3,03 | 4/4 | 75,72 | B |
 | 18225043 | 4 | 3,50 | 4 | 3,34 | 3,71 | 4/4 | 92,78 | A |
 | 18225047 | 4 | 3,17 | 4 | 3,75 | 3,73 | 4/4 | 93,23 | A |
 | 18225049 | 4 | 2,17 | 3,56 | 2,82 | 3,14 | 4/4 | 78,38 | B |
-| 18225051 | 3,33 | 2,50 | 3 | 2,62 | 2,86 | 4/4 | 71,60 | B |
+| 18225051 | 3,33 | 2,50 | 2,89 | 2,62 | 2,84 | 4/4 | 70,91 | B |
 | 18225053 | 3 | 3,50 | 3 | 3,44 | 3,23 | 4/4 | 80,86 | AB |
 | 18225055 | 3,67 | 3,33 | 3,67 | 3,25 | 3,48 | 4/4 | 87,01 | AB |
 | 18225057 | 4 | 4 | 3,67 | 3,04 | 3,68 | 4/4 | 91,89 | A |
 | 18225059 | 4 | 3,17 | 4 | 3,43 | 3,65 | 4/4 | 91,22 | A |
 | 18225061 | 4 | 3 | 4 | 3,29 | 3,57 | 4/4 | 89,31 | AB |
 | 18225063 | 4 | 3,50 | 3,89 | 3,34 | 3,68 | 4/4 | 92,05 | A |
-| 18225065 | 4 | 3 | 3,56 | 3,27 | 3,46 | 4/4 | 86,39 | AB |
+| 18225065 | 4 | 3 | 3,56 | 3,32 | 3,47 | 4/4 | 86,70 | AB |
 | 18225067 | 3 | 3,17 | 3,22 | 3,17 | 3,14 | 4/4 | 78,49 | B |
-| 18225069 | 4 | 3,17 | 3,89 | 3,17 | 3,56 | 4/4 | 88,91 | AB |
+| 18225069 | 4 | 3,50 | 4 | 3,22 | 3,68 | 4/4 | 92,01 | A |
 | 18225071 | 4 | 3,33 | 4 | 3,21 | 3,64 | 4/4 | 90,90 | A |
-| 18225075 | 3,33 | BT | 3,11 | 3,36 | 3,27 | 3/4 | BT | BT |
+| 18225075 | 3,33 | 3,83 | 3,11 | 3,44 | 3,43 | 4/4 | 85,76 | AB |
 | 18225077 | 4 | 3,83 | 4 | 3,61 | 3,86 | 4/4 | 96,52 | A |
 | 18225081 | 4 | 3,83 | 4 | 3,53 | 3,84 | 4/4 | 96,00 | A |
-| 18225085 | 3,67 | 3,33 | 3,33 | 3,25 | 3,40 | 4/4 | 84,90 | AB |
+| 18225085 | 3,67 | 3,33 | 3,33 | 3,29 | 3,41 | 4/4 | 85,16 | AB |
 | 18225087 | 4 | 3,67 | 4 | 3,64 | 3,83 | 4/4 | 95,65 | A |
-| 18225091 | 3,33 | 3,33 | 3,33 | 3,62 | 3,41 | 4/4 | 85,16 | AB |
+| 18225091 | 3,67 | 3,33 | 3,33 | 3,62 | 3,49 | 4/4 | 87,24 | AB |
 | 18225093 | 4 | 2,50 | 3,89 | 3,00 | 3,35 | 4/4 | 83,67 | AB |
 | 18225095 | 3 | 3,33 | 3,56 | 3,26 | 3,29 | 4/4 | 82,17 | AB |
 | 18225097 | 4 | 3,83 | 4 | 3,68 | 3,88 | 4/4 | 96,97 | A |
@@ -52,10 +52,10 @@ Semua skor CPMK dan rata-rata berskala /4; nilai akhir berskala /100. Rata-rata 
 | 18225117 | 4 | 3,17 | 4 | 3,51 | 3,67 | 4/4 | 91,74 | A |
 | 18222041 | BT | BT | BT | BT | BT | 0/4 | BT | BT |
 | 18223103 | BT | 2,17 | BT | 2,58 | 2,38 | 2/4 | BT | BT |
-| 18225005 | BT | 2,50 | BT | 3,26 | 2,88 | 2/4 | BT | BT |
+| 18225005 | 2 | 2,50 | 2 | 3,05 | 2,39 | 4/4 | 59,67 | C |
 | 18225019 | 4 | 3,50 | 3,89 | 3,59 | 3,75 | 4/4 | 93,64 | A |
 | 18225023 | 4 | 3 | 3,78 | 3,41 | 3,55 | 4/4 | 88,68 | AB |
-| 18225027 | 4 | 3,17 | 4 | 3,51 | 3,67 | 4/4 | 91,74 | A |
+| 18225027 | 4 | 3,17 | 4 | 3,44 | 3,65 | 4/4 | 91,32 | A |
 | 18225037 | 4 | 4 | 4 | 3,78 | 3,95 | 4/4 | 98,63 | A |
 | 18225045 | 4 | 4 | 4 | 3,67 | 3,92 | 4/4 | 97,93 | A |
 | 18225073 | 4 | 2,83 | 3,78 | 3,47 | 3,52 | 4/4 | 87,98 | AB |
@@ -65,9 +65,9 @@ Semua skor CPMK dan rata-rata berskala /4; nilai akhir berskala /100. Rata-rata 
 | 18225105 | BT | 2,17 | BT | 2,54 | 2,35 | 2/4 | BT | BT |
 | 18225109 | 4 | 3,33 | 3,89 | 3,61 | 3,71 | 4/4 | 92,72 | A |
 | 18225115 | 4 | 3,50 | 4 | 3,54 | 3,76 | 4/4 | 94,02 | A |
-| 18225119 | 3 | 3,33 | 3,56 | 3,37 | 3,31 | 4/4 | 82,85 | AB |
+| 18225119 | 3 | 3,33 | 3,56 | 3,41 | 3,32 | 4/4 | 83,11 | AB |
 | 18225123 | BT | BT | BT | BT | BT | 0/4 | BT | BT |
-| 18225121 | 2,67 | BT | 3,25 | 3 | 2,97 | 3/4 | BT | BT |
+| 18225121 | 2,67 | BT | 3,25 | 3,13 | 3,02 | 3/4 | BT | BT |
 | 18225111 | 3,33 | 3,17 | 3,56 | 2,94 | 3,25 | 4/4 | 81,25 | AB |
 
 ## Identitas dan cakupan bukti
@@ -75,7 +75,7 @@ Semua skor CPMK dan rata-rata berskala /4; nilai akhir berskala /100. Rata-rata 
 | NIM | Nama | Cakupan CPMK4 |
 |---|---|---|
 | 18222009 | Daffa Ramadhan Elengi | 2/2 instrumen; UTS 3/4 sesi; UAS 1/2 aspek |
-| 18225001 | Kezia Josephine Manik | 1/2 instrumen; UTS 0/4 sesi; UAS 2/2 aspek |
+| 18225001 | Kezia Josephine Manik | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225003 | Erin Cherryl Angela | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225007 | Ammar Zharif Fakhrudin | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225011 | Azka Atha'Us Salam | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
@@ -83,12 +83,12 @@ Semua skor CPMK dan rata-rata berskala /4; nilai akhir berskala /100. Rata-rata 
 | 18225015 | Nathanael Louis Cahyono | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225017 | Muhammad Aquilla Arizqy | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225021 | Ihsan Fadhlih Akbar | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
-| 18225025 | Rulyansyah Fajar Ramadhan | 1/2 instrumen; UTS 0/4 sesi; UAS 1/2 aspek |
+| 18225025 | Rulyansyah Fajar Ramadhan | 2/2 instrumen; UTS 2/4 sesi; UAS 2/2 aspek |
 | 18225029 | Fakhri Athallah Dwi Andeo | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225033 | Faiq Fadhlul Bahri | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225035 | Akmal Nararya Hasan | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225039 | Obert Chandra | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
-| 18225041 | Azka Fathiyya Haryadi | 1/2 instrumen; UTS 0/4 sesi; UAS 1/2 aspek |
+| 18225041 | Azka Fathiyya Haryadi | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225043 | Muhammad Daffa Aprilianto | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225047 | Rijal Kholis Al-Ausath | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225049 | Cecilia Maura Ciptami P | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
@@ -103,10 +103,10 @@ Semua skor CPMK dan rata-rata berskala /4; nilai akhir berskala /100. Rata-rata 
 | 18225067 | Davin Manuel Halim | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225069 | Winda Naila Nur Aisyah | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225071 | Michelle Nataneilla | 2/2 instrumen; UTS 3/4 sesi; UAS 2/2 aspek |
-| 18225075 | Davindra Rasya Nugroho | 2/2 instrumen; UTS 2/4 sesi; UAS 2/2 aspek |
+| 18225075 | Davindra Rasya Nugroho | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225077 | Aqila Zahra Athaya | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225081 | Owen Reyhan Martua Pasaribu | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
-| 18225085 | Muhammad Faisal Ramadhan | 1/2 instrumen; UTS 0/4 sesi; UAS 1/2 aspek |
+| 18225085 | Muhammad Faisal Ramadhan | 2/2 instrumen; UTS 4/4 sesi; UAS 1/2 aspek |
 | 18225087 | Muhammad Nabil Aizar Ramadhan | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225091 | Muhammad Orkhan | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225093 | Agastya Tristan Dhaniswara | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
@@ -120,10 +120,10 @@ Semua skor CPMK dan rata-rata berskala /4; nilai akhir berskala /100. Rata-rata 
 | 18225117 | Omerio Orlando Manalu | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18222041 | Kezia Caren Cahyadi | 0/2 instrumen; UTS 0/4 sesi; UAS 0/2 aspek |
 | 18223103 | Muhammad Dhafin Faidhulhaq | 1/2 instrumen; UTS 2/4 sesi; UAS 0/2 aspek |
-| 18225005 | Virdhi Yastana Buma | 1/2 instrumen; UTS 0/4 sesi; UAS 2/2 aspek |
+| 18225005 | Virdhi Yastana Buma | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225019 | Fathir Mulya Gibran | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225023 | Maximillian Jose Andreas A | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
-| 18225027 | Pelangi Putri Sanyoto | 1/2 instrumen; UTS 0/4 sesi; UAS 2/2 aspek |
+| 18225027 | Pelangi Putri Sanyoto | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225037 | Ragawa Bhramastya Aquila S | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225045 | Tristan Anthony Wijaya | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225073 | Sabrina Aurelyn Sibarani | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
@@ -133,7 +133,7 @@ Semua skor CPMK dan rata-rata berskala /4; nilai akhir berskala /100. Rata-rata 
 | 18225105 | Athaillah Akmalu Ramadhan | 1/2 instrumen; UTS 4/4 sesi; UAS 0/2 aspek |
 | 18225109 | Banu Agil Triyanto | 1/2 instrumen; UTS 0/4 sesi; UAS 2/2 aspek |
 | 18225115 | Muhammad Rafi Fadillah | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
-| 18225119 | Mouristio R. A. K. L. Praing | 2/2 instrumen; UTS 3/4 sesi; UAS 2/2 aspek |
+| 18225119 | Mouristio R. A. K. L. Praing | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225123 | Leroy Keane Muhammad Del Oro A | 0/2 instrumen; UTS 0/4 sesi; UAS 0/2 aspek |
-| 18225121 | Farrel Garuda Haryono | 1/2 instrumen; UTS 0/4 sesi; UAS 1/2 aspek |
+| 18225121 | Farrel Garuda Haryono | 2/2 instrumen; UTS 4/4 sesi; UAS 2/2 aspek |
 | 18225111 | Putu Nasya Adfarizka Winarta | 1/2 instrumen; UTS 3/4 sesi; UAS 0/2 aspek |

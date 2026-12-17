@@ -5,6 +5,7 @@ project:
     - data/**
     - bahan/Mata Kuliah _ SIX.pdf
     - bahan/rubrik.md
+    - bahan/assessment-local-llm/**
     - bahan/peserta.csv
     - bahan/nilai-sementara.md
 
@@ -12,7 +13,7 @@ book:
   title: "Asesmen CPMK 2026"
   subtitle: "II-2100 Komunikasi Interpersonal dan Publik"
   author: "Armein Z. R. Langi"
-  date: "2026-12-16"
+  date: "2026-12-17"
   date-format: "D MMMM YYYY"
   output-file: asesmen-cpmk-kipp-2026
   chapters:

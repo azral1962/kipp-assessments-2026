@@ -1,0 +1,6 @@
+## Penilaian LLM lokal
+
+Prompt UTS, TAIDA, dan proyek tertulis memakai paket kalibrasi Commons 20261216-v4. Model hanya mengusulkan skor; setiap perubahan resmi menyimpan persetujuan dosen, hash sumber, prompt, workbook sebelum/sesudah dan kutipan bukti. Formula workbook yang sama menghitung CPMK dan nilai akhir. BT tidak diubah menjadi nol; nilai dosen yang ditetapkan eksplisit dipertahankan kecuali diganti secara eksplisit.
+
+| NIM | Jenis | Penilai | Waktu UTC | Unit diterapkan |
+|---|---|---|---|---|

@@ -269,9 +269,10 @@ div.csl-indent {
    
   <ul>
   <li><a href="#pemeriksaan-yang-dilaksanakan" id="toc-pemeriksaan-yang-dilaksanakan" class="nav-link active" data-scroll-target="#pemeriksaan-yang-dilaksanakan"><span class="header-section-number">10.1</span> Pemeriksaan yang dilaksanakan</a></li>
-  <li><a href="#versi-dan-riwayat" id="toc-versi-dan-riwayat" class="nav-link" data-scroll-target="#versi-dan-riwayat"><span class="header-section-number">10.2</span> Versi dan riwayat</a></li>
-  <li><a href="#moderasi-yang-masih-diperlukan" id="toc-moderasi-yang-masih-diperlukan" class="nav-link" data-scroll-target="#moderasi-yang-masih-diperlukan"><span class="header-section-number">10.3</span> Moderasi yang masih diperlukan</a></li>
-  <li><a href="#memperbarui-buku" id="toc-memperbarui-buku" class="nav-link" data-scroll-target="#memperbarui-buku"><span class="header-section-number">10.4</span> Memperbarui buku</a></li>
+  <li><a href="#penilaian-llm-lokal" id="toc-penilaian-llm-lokal" class="nav-link" data-scroll-target="#penilaian-llm-lokal"><span class="header-section-number">10.2</span> Penilaian LLM lokal</a></li>
+  <li><a href="#versi-dan-riwayat" id="toc-versi-dan-riwayat" class="nav-link" data-scroll-target="#versi-dan-riwayat"><span class="header-section-number">10.3</span> Versi dan riwayat</a></li>
+  <li><a href="#moderasi-yang-masih-diperlukan" id="toc-moderasi-yang-masih-diperlukan" class="nav-link" data-scroll-target="#moderasi-yang-masih-diperlukan"><span class="header-section-number">10.4</span> Moderasi yang masih diperlukan</a></li>
+  <li><a href="#memperbarui-buku" id="toc-memperbarui-buku" class="nav-link" data-scroll-target="#memperbarui-buku"><span class="header-section-number">10.5</span> Memperbarui buku</a></li>
   </ul>
 </nav>
     </div>
@@ -303,18 +304,35 @@ div.csl-indent {
 <p>Pemeriksaan juga memastikan tidak ada cache kesalahan formula Excel pada workbook. Snapshot, formula, sumber, checksum serta hasil rekonsiliasi disimpan bersama buku. Pemeriksaan ini menguji konsistensi pengolahan data; ia tidak menilai ulang kualitas seluruh bukti mahasiswa.</p>
 <p>Pada pembaruan spreadsheet sebelumnya, uji perubahan satu dimensi menjadi BT telah memastikan propagasi ke CPMK2 dan gerbang nilai akhir. Pemeriksaan batas konversi huruf dilakukan pada angka tepat dan di sekitar ambang. Buku mempertahankan aturan tersebut dan merekonsiliasi hasil akhirnya. <span class="citation" data-cites="rekap2026">Tim asesmen II2100 KIPP (<a href="references.html#ref-rekap2026" role="doc-biblioref">2026</a>)</span></p>
 </section>
-<section id="versi-dan-riwayat" class="level2" data-number="10.2">
-<h2 data-number="10.2" class="anchored" data-anchor-id="versi-dan-riwayat"><span class="header-section-number">10.2</span> Versi dan riwayat</h2>
+<section id="penilaian-llm-lokal" class="level2" data-number="10.2">
+<h2 data-number="10.2" class="anchored" data-anchor-id="penilaian-llm-lokal"><span class="header-section-number">10.2</span> Penilaian LLM lokal</h2>
+<p>Prompt UTS, TAIDA, dan proyek tertulis memakai paket kalibrasi Commons 20261216-v4. Model hanya mengusulkan skor; setiap perubahan resmi menyimpan persetujuan dosen, hash sumber, prompt, workbook sebelum/sesudah dan kutipan bukti. Formula workbook yang sama menghitung CPMK dan nilai akhir. BT tidak diubah menjadi nol; nilai dosen yang ditetapkan eksplisit dipertahankan kecuali diganti secara eksplisit.</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>NIM</th>
+<th>Jenis</th>
+<th>Penilai</th>
+<th>Waktu UTC</th>
+<th>Unit diterapkan</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+</section>
+<section id="versi-dan-riwayat" class="level2" data-number="10.3">
+<h2 data-number="10.3" class="anchored" data-anchor-id="versi-dan-riwayat"><span class="header-section-number">10.3</span> Versi dan riwayat</h2>
 <p>Salinan rubrik lama dalam <code>bahan</code> diarsipkan sebelum diselaraskan dengan rubrik yang berlaku di akar proyek. Perubahan pemeriksaan ulang UTS1 disimpan dengan URL versi commit, hash, skor per dimensi, alasan dan status. Dokumen historis tidak dihapus atau ditulis ulang seolah-olah sudah memuat pemeriksaan terbaru.</p>
 <p>Daftar sumber dan checksum ringkas disajikan pada <a href="lampiran/g-instrumen.html" class="quarto-xref"><span>Lampiran G</span></a>. Checksum lengkap pada manifest menjadi pembanding ketika laporan diperbarui. Bila workbook berubah, pembentukan snapshot dan lampiran harus diulang sebelum render; menyalin satu angka manual ke tabel buku akan memutus keterlacakan.</p>
 </section>
-<section id="moderasi-yang-masih-diperlukan" class="level2" data-number="10.3">
-<h2 data-number="10.3" class="anchored" data-anchor-id="moderasi-yang-masih-diperlukan"><span class="header-section-number">10.3</span> Moderasi yang masih diperlukan</h2>
+<section id="moderasi-yang-masih-diperlukan" class="level2" data-number="10.4">
+<h2 data-number="10.4" class="anchored" data-anchor-id="moderasi-yang-masih-diperlukan"><span class="header-section-number">10.4</span> Moderasi yang masih diperlukan</h2>
 <p>Rubrik dan pertimbangan penilaian berbantuan AI masih memerlukan moderasi serta penetapan dosen. Belum tersedia hasil penilaian ganda independen untuk mengukur kesepakatan antarpenilai. Ambang ketercapaian ≥3/4 pada rubrik masih perlu dibedakan dari kebijakan nilai huruf yang telah digunakan.</p>
 <p>Moderasi dapat dilakukan pada bukti yang sudah ada: pilih sampel lintas skor dan jenis bukti, nilai secara independen dengan deskriptor yang sama, bandingkan alasan serta lokasi bukti, lalu dokumentasikan keputusan. Langkah tersebut tidak menambah penugasan mahasiswa. Jangan melaporkan reliabilitas atau validitas empiris sebelum pengujian tersebut benar-benar dilakukan.</p>
 </section>
-<section id="memperbarui-buku" class="level2" data-number="10.4">
-<h2 data-number="10.4" class="anchored" data-anchor-id="memperbarui-buku"><span class="header-section-number">10.4</span> Memperbarui buku</h2>
+<section id="memperbarui-buku" class="level2" data-number="10.5">
+<h2 data-number="10.5" class="anchored" data-anchor-id="memperbarui-buku"><span class="header-section-number">10.5</span> Memperbarui buku</h2>
 <ol type="1">
 <li>Tetapkan versi sumber workbook dan rubrik yang akan dipakai.</li>
 <li>Jalankan <code>scripts/build_data.py</code> dengan Python yang menyediakan <code>openpyxl</code>.</li>

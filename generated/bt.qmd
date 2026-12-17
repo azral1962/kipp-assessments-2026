@@ -1,12 +1,9 @@
 | NIM | Nama | Belum lengkap | Penyebab |
 |---|---|---|---|
-| 18225025 | Rulyansyah Fajar Ramadhan | CPMK2 | Template hasil_1.qmd tidak berubah; identitas dan transkrip belum terisi. |
-| 18225075 | Davindra Rasya Nugroho | CPMK2 | Berkas parsial tidak berubah; refleksi mahasiswa tidak tersedia sehingga dimensi6 tetap BT. |
 | 18225099 | Lana Dzakira Cahyadi | CPMK2, CPMK3, CPMK4 | Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. Laporan ringkasan tanpa kutipan/transkrip dialog diri untuk memeriksa eksekusi Seluruh sesi profesional UTS dan kedua aspek UAS masih BT. |
 | 18225113 | Naufal Rasya | CPMK2 | Berkas parsial tidak berubah; ringkasan tanpa transkrip yang memadai. Tautan bernomor NIM belum memiliki berkas pada cabang yang diperiksa. |
 | 18222041 | Kezia Caren Cahyadi | CPMK1, CPMK2, CPMK3, CPMK4 | A02–A04 belum memiliki skor numerik. Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. Template hasil_1.qmd tidak berubah; alternatif UAS intrapersonal juga placeholder. Seluruh sesi profesional UTS dan kedua aspek UAS masih BT. |
 | 18223103 | Muhammad Dhafin Faidhulhaq | CPMK1, CPMK3 | A02–A04 belum memiliki skor numerik. Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. |
-| 18225005 | Virdhi Yastana Buma | CPMK1, CPMK3 | A02–A04 belum memiliki skor numerik. Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. |
 | 18225105 | Athaillah Akmalu Ramadhan | CPMK1, CPMK3 | A02–A04 belum memiliki skor numerik. Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. |
 | 18225123 | Leroy Keane Muhammad Del Oro A | CPMK1, CPMK2, CPMK3, CPMK4 | A02–A04 belum memiliki skor numerik. Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. Tidak ditemukan laporan UTS-1 beridentitas mahasiswa; kartu Minggu08 masih kosong. Seluruh sesi profesional UTS dan kedua aspek UAS masih BT. |
 | 18225121 | Farrel Garuda Haryono | CPMK2 | Tidak ada pesan dialog diri yang diperagakan; U003/U004 untuk Budi |

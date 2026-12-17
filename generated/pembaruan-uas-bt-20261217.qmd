@@ -1,0 +1,14 @@
+## Adopsi UAS dari pemeriksaan BT — 17 Desember 2026
+
+Lima artefak TAIDA dan satu proyek tertulis yang sebelumnya BT kini dapat dinilai. Skor paper/slide tidak digunakan sebagai pengganti performa lisan.
+
+| NIM | Nama | Unit | Skor kriteria /4 | Nilai /100 |
+|---|---|---|---|---|
+| 18225025 | Rulyansyah Fajar Ramadhan | paper | 4, 4, 4, 4, 4 | 100 |
+| 18225025 | Rulyansyah Fajar Ramadhan | slide | 4, 4, 4, 4, 4 | 100 |
+| 18225041 | Azka Fathiyya Haryadi | project | 3, 3, 2, 2, 3 | 64,06 |
+| 18225065 | Sarah Christine R. Tambunan | slide | 4, 4, 4, 3, 4 | 95 |
+| 18225121 | Farrel Garuda Haryono | paper | 4, 4, 4, 3, 4 | 95 |
+| 18225121 | Farrel Garuda Haryono | slide | 4, 4, 4, 3, 3 | 90 |
+
+**Azka:** dialog/adaptasi proyek menjadi 2 karena respons review tersedia tetapi baru menerima masukan dan merencanakan evaluasi, belum menunjukkan revisi selesai. Empat kriteria lain dipertahankan. **Rulyansyah:** manfaat yang dipaparkan ditelusuri ke uji C-R01 UR4 dan PR74; keterbatasan uji tetap dicatat. **Sarah dan Farrel:** manfaat rancangan sendiri yang belum diuji langsung tidak dianggap sudah terbukti hanya karena ada hasil studi pendukung.

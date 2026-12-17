@@ -41,13 +41,10 @@ Pemeriksaan 11 Desember 2026 menghasilkan 16 CPMK2 numerik baru dan 12 tetap BT.
 
 | NIM | Nama | Belum lengkap | Penyebab |
 |---|---|---|---|
-| 18225025 | Rulyansyah Fajar Ramadhan | CPMK2 | Template hasil_1.qmd tidak berubah; identitas dan transkrip belum terisi. |
-| 18225075 | Davindra Rasya Nugroho | CPMK2 | Berkas parsial tidak berubah; refleksi mahasiswa tidak tersedia sehingga dimensi6 tetap BT. |
 | 18225099 | Lana Dzakira Cahyadi | CPMK2, CPMK3, CPMK4 | Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. Laporan ringkasan tanpa kutipan/transkrip dialog diri untuk memeriksa eksekusi Seluruh sesi profesional UTS dan kedua aspek UAS masih BT. |
 | 18225113 | Naufal Rasya | CPMK2 | Berkas parsial tidak berubah; ringkasan tanpa transkrip yang memadai. Tautan bernomor NIM belum memiliki berkas pada cabang yang diperiksa. |
 | 18222041 | Kezia Caren Cahyadi | CPMK1, CPMK2, CPMK3, CPMK4 | A02–A04 belum memiliki skor numerik. Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. Template hasil_1.qmd tidak berubah; alternatif UAS intrapersonal juga placeholder. Seluruh sesi profesional UTS dan kedua aspek UAS masih BT. |
 | 18223103 | Muhammad Dhafin Faidhulhaq | CPMK1, CPMK3 | A02–A04 belum memiliki skor numerik. Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. |
-| 18225005 | Virdhi Yastana Buma | CPMK1, CPMK3 | A02–A04 belum memiliki skor numerik. Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. |
 | 18225105 | Athaillah Akmalu Ramadhan | CPMK1, CPMK3 | A02–A04 belum memiliki skor numerik. Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. |
 | 18225123 | Leroy Keane Muhammad Del Oro A | CPMK1, CPMK2, CPMK3, CPMK4 | A02–A04 belum memiliki skor numerik. Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. Tidak ditemukan laporan UTS-1 beridentitas mahasiswa; kartu Minggu08 masih kosong. Seluruh sesi profesional UTS dan kedua aspek UAS masih BT. |
 | 18225121 | Farrel Garuda Haryono | CPMK2 | Tidak ada pesan dialog diri yang diperagakan; U003/U004 untuk Budi |
@@ -73,10 +70,10 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
 | uts-1 | [Bukti](<https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UTS/hasil_1_18225001.qmd>) | `3641a6844458` |
-| uts-2a | BT | BT |
-| uts-2b | BT | BT |
-| uts-3a | BT | BT |
-| uts-3b | [Bukti](<https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UTS/hasil_3b.qmd>) | `3641a6844458` |
+| uts-2a | [Bukti](<https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UTS/hasil_2a_18225001.qmd>) | `3641a6844458` |
+| uts-2b | [Bukti](<https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UTS/hasil_2b_18225001.qmd>) | `3641a6844458` |
+| uts-3a | [Bukti](<https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UTS/hasil_3a_18225001.qmd>) | `3641a6844458` |
+| uts-3b | [Bukti](<https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UTS/hasil_3b_18225001.qmd>) | `3641a6844458` |
 | paper | [Bukti](<https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UAS/bukti/paper-taida-kezia.qmd>) | `3641a6844458` |
 | slide | [Bukti](<https://github.com/kazei0/kipp-students/blob/3641a68444581061c2c809ed7f0fc5314f4a5c8d/portfolio/UAS/bukti/slide-taida-kezia.qmd>) | `3641a6844458` |
 
@@ -168,13 +165,13 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
-| uts-1 | [Bukti](<https://github.com/Rulyansyahfr/kipp-students/blob/fce05f33f9fff74dc02a5c45ae53b1f32f39e62b/portfolio/UTS/hasil_1.qmd>) | `fce05f33f9ff` |
-| uts-2a | [Bukti](<https://github.com/Rulyansyahfr/kipp-students/blob/fce05f33f9fff74dc02a5c45ae53b1f32f39e62b/portfolio/UTS/hasil_2a.qmd>) | `fce05f33f9ff` |
-| uts-2b | [Bukti](<https://github.com/Rulyansyahfr/kipp-students/blob/fce05f33f9fff74dc02a5c45ae53b1f32f39e62b/portfolio/UTS/hasil_2b.qmd>) | `fce05f33f9ff` |
-| uts-3a | [Bukti](<https://github.com/Rulyansyahfr/kipp-students/blob/fce05f33f9fff74dc02a5c45ae53b1f32f39e62b/portfolio/UTS/hasil_3a.qmd>) | `fce05f33f9ff` |
-| uts-3b | [Bukti](<https://github.com/Rulyansyahfr/kipp-students/blob/fce05f33f9fff74dc02a5c45ae53b1f32f39e62b/portfolio/UTS/hasil_3b.qmd>) | `fce05f33f9ff` |
-| paper | BT | BT |
-| slide | BT | BT |
+| uts-1 | [Bukti](<https://github.com/Rulyansyahfr/kipp-students/blob/5f17a917df92d7bf727f901beae45409e2995840/portfolio/UTS/hasil_1.qmd>) | `5f17a917df92` |
+| uts-2a | [Bukti](<https://github.com/Rulyansyahfr/kipp-students/blob/5f17a917df92d7bf727f901beae45409e2995840/portfolio/UTS/hasil_2a.qmd>) | `5f17a917df92` |
+| uts-2b | [Bukti](<https://github.com/Rulyansyahfr/kipp-students/blob/5f17a917df92d7bf727f901beae45409e2995840/portfolio/UTS/hasil_2b.qmd>) | `5f17a917df92` |
+| uts-3a | [Bukti](<https://github.com/Rulyansyahfr/kipp-students/blob/5f17a917df92d7bf727f901beae45409e2995840/portfolio/UTS/hasil_3a.qmd>) | `5f17a917df92` |
+| uts-3b | [Bukti](<https://github.com/Rulyansyahfr/kipp-students/blob/5f17a917df92d7bf727f901beae45409e2995840/portfolio/UTS/hasil_3b.qmd>) | `5f17a917df92` |
+| paper | [Bukti](<https://github.com/Rulyansyahfr/kipp-students/blob/5f17a917df92d7bf727f901beae45409e2995840/docs/portfolio/UAS/bukti/paper-taida-ruly.html>) | `5f17a917df92` |
+| slide | [Bukti](<https://github.com/Rulyansyahfr/kipp-students/blob/5f17a917df92d7bf727f901beae45409e2995840/docs/portfolio/UAS/bukti/slide-taida-ruly.html>) | `5f17a917df92` |
 
 ### 18225029 — Fakhri Athallah Dwi Andeo
 
@@ -192,11 +189,11 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
-| uts-1 | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/097ffecd1aac20e43281acfc9543bab46ded3d8d/portfolio/UTS/hasil_1.qmd>) | `097ffecd1aac` |
-| uts-2a | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/097ffecd1aac20e43281acfc9543bab46ded3d8d/portfolio/UTS/hasil_2a.qmd>) | `097ffecd1aac` |
-| uts-2b | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/097ffecd1aac20e43281acfc9543bab46ded3d8d/portfolio/UTS/hasil_2b.qmd>) | `097ffecd1aac` |
-| uts-3a | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/097ffecd1aac20e43281acfc9543bab46ded3d8d/portfolio/UTS/hasil_3a.qmd>) | `097ffecd1aac` |
-| uts-3b | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/097ffecd1aac20e43281acfc9543bab46ded3d8d/portfolio/UTS/hasil_3b.qmd>) | `097ffecd1aac` |
+| uts-1 | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/cfa2ba7ef312611068f61cbb848ce63a87e274dd/portfolio/UTS/hasil_1.qmd>) | `cfa2ba7ef312` |
+| uts-2a | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/cfa2ba7ef312611068f61cbb848ce63a87e274dd/portfolio/UTS/hasil_2a.qmd>) | `cfa2ba7ef312` |
+| uts-2b | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/cfa2ba7ef312611068f61cbb848ce63a87e274dd/portfolio/UTS/hasil_2b.qmd>) | `cfa2ba7ef312` |
+| uts-3a | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/cfa2ba7ef312611068f61cbb848ce63a87e274dd/portfolio/UTS/hasil_3a.qmd>) | `cfa2ba7ef312` |
+| uts-3b | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/cfa2ba7ef312611068f61cbb848ce63a87e274dd/portfolio/UTS/hasil_3b.qmd>) | `cfa2ba7ef312` |
 | paper | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/fddc0fbf0fa77bf49f2fd6f30e11a9ddb2f286a4/portfolio/UAS/paper-taida.qmd>) | `fddc0fbf0fa7` |
 | slide | [Bukti](<https://github.com/Gunther25/kipp-Students/blob/fddc0fbf0fa77bf49f2fd6f30e11a9ddb2f286a4/portfolio/UAS/slide-taida.qmd>) | `fddc0fbf0fa7` |
 
@@ -229,10 +226,10 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
 | uts-1 | [Bukti](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UTS/hasil_1_18225041.qmd>) | `3302eaaf009d` |
-| uts-2a | [Bukti](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UTS/hasil_2a.qmd>) | `3302eaaf009d` |
-| uts-2b | [Bukti](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UTS/hasil_2b.qmd>) | `3302eaaf009d` |
-| uts-3a | [Bukti](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UTS/hasil_3a.qmd>) | `3302eaaf009d` |
-| uts-3b | [Bukti](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UTS/hasil_3b.qmd>) | `3302eaaf009d` |
+| uts-2a | [Bukti](<https://github.com/satepadanh/kipp-students/blob/5356702aec28de4a992e4571985f8311931c13e4/portfolio/UTS/hasil_2a.qmd>) | `5356702aec28` |
+| uts-2b | [Bukti](<https://github.com/satepadanh/kipp-students/blob/5356702aec28de4a992e4571985f8311931c13e4/portfolio/UTS/hasil_2b.qmd>) | `5356702aec28` |
+| uts-3a | [Bukti](<https://github.com/satepadanh/kipp-students/blob/5356702aec28de4a992e4571985f8311931c13e4/portfolio/UTS/hasil_3a.qmd>) | `5356702aec28` |
+| uts-3b | [Bukti](<https://github.com/satepadanh/kipp-students/blob/5356702aec28de4a992e4571985f8311931c13e4/portfolio/UTS/hasil_3b.qmd>) | `5356702aec28` |
 | paper | [Bukti](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/paper-UAS.qmd>) | `3302eaaf009d` |
 | slide | [Bukti](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/slide-UAS.qmd>) | `3302eaaf009d` |
 
@@ -366,7 +363,7 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 | uts-3a | [Bukti](<https://github.com/sarah-chreta/kipp-students/blob/f2a2f22f503b297b59204bb5267ac179a2c8a60b/portfolio/UTS/hasil_3a_18225065.qmd>) | `f2a2f22f503b` |
 | uts-3b | [Bukti](<https://github.com/sarah-chreta/kipp-students/blob/f2a2f22f503b297b59204bb5267ac179a2c8a60b/portfolio/UTS/hasil_3b_18225065.qmd>) | `f2a2f22f503b` |
 | paper | [Bukti](<https://github.com/sarah-chreta/kipp-students/blob/f2a2f22f503b297b59204bb5267ac179a2c8a60b/portfolio/UAS/paper.qmd>) | `f2a2f22f503b` |
-| slide | BT | BT |
+| slide | [Bukti](<https://github.com/sarah-chreta/kipp-students/blob/11186dd6adbef0f19ffdf679f9236ae49c5997d4/portfolio/UAS/deck.qmd>) | `11186dd6adbe` |
 
 ### 18225067 — Davin Manuel Halim
 
@@ -389,8 +386,8 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 | uts-2b | [Bukti](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UTS/hasil_2b.qmd>) | `c39a35b087a4` |
 | uts-3a | [Bukti](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UTS/hasil_3a.qmd>) | `c39a35b087a4` |
 | uts-3b | [Bukti](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UTS/hasil_3b.qmd>) | `c39a35b087a4` |
-| paper | [Bukti](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UAS/paper.qmd>) | `c39a35b087a4` |
-| slide | [Bukti](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UAS/slides.qmd>) | `c39a35b087a4` |
+| paper | [Bukti](<https://github.com/ambreluee/kipp-students/blob/b6a30f593d2d24113a79b50b39ca7e8806f51996/portfolio/UAS/paper.qmd>) | `b6a30f593d2d` |
+| slide | [Bukti](<https://github.com/ambreluee/kipp-students/blob/b6a30f593d2d24113a79b50b39ca7e8806f51996/portfolio/UAS/slides.qmd>) | `b6a30f593d2d` |
 
 ### 18225071 — Michelle Nataneilla
 
@@ -408,11 +405,11 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
-| uts-1 | [Bukti](<https://github.com/davindrarn-commits/repo/blob/64c0c941a7e05876f062bf86efa1444e9c6eb1de/portfolio/UTS/hasil_1.qmd>) | `64c0c941a7e0` |
-| uts-2a | [Bukti](<https://github.com/davindrarn-commits/repo/blob/64c0c941a7e05876f062bf86efa1444e9c6eb1de/portfolio/UTS/hasil_2a.qmd>) | `64c0c941a7e0` |
-| uts-2b | [Bukti](<https://github.com/davindrarn-commits/repo/blob/64c0c941a7e05876f062bf86efa1444e9c6eb1de/portfolio/UTS/hasil_2b.qmd>) | `64c0c941a7e0` |
-| uts-3a | [Bukti](<https://github.com/davindrarn-commits/repo/blob/64c0c941a7e05876f062bf86efa1444e9c6eb1de/portfolio/UTS/hasil_3a.qmd>) | `64c0c941a7e0` |
-| uts-3b | [Bukti](<https://github.com/davindrarn-commits/repo/blob/64c0c941a7e05876f062bf86efa1444e9c6eb1de/portfolio/UTS/hasil_3b.qmd>) | `64c0c941a7e0` |
+| uts-1 | [Bukti](<https://github.com/davindrarn-commits/repo/blob/071a938cbb26410f03cbc3aaa8d905e3401dbea4/portfolio/UTS/hasil_1.qmd>) | `071a938cbb26` |
+| uts-2a | [Bukti](<https://github.com/davindrarn-commits/repo/blob/071a938cbb26410f03cbc3aaa8d905e3401dbea4/portfolio/UTS/hasil_2a.qmd>) | `071a938cbb26` |
+| uts-2b | [Bukti](<https://github.com/davindrarn-commits/repo/blob/071a938cbb26410f03cbc3aaa8d905e3401dbea4/portfolio/UTS/hasil_2b.qmd>) | `071a938cbb26` |
+| uts-3a | [Bukti](<https://github.com/davindrarn-commits/repo/blob/071a938cbb26410f03cbc3aaa8d905e3401dbea4/portfolio/UTS/hasil_3a.qmd>) | `071a938cbb26` |
+| uts-3b | [Bukti](<https://github.com/davindrarn-commits/repo/blob/071a938cbb26410f03cbc3aaa8d905e3401dbea4/portfolio/UTS/hasil_3b.qmd>) | `071a938cbb26` |
 | paper | [Bukti](<https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/Paper_TAIDA_P-W02_Davindra.pdf>) | BT |
 | slide | [Bukti](<https://github.com/davindrarn-commits/repo/blob/main/portfolio/UAS/Slide_Deck_TAIDA_P-W02_Canva.pdf>) | BT |
 
@@ -445,10 +442,10 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
 | uts-1 | [Bukti](<https://github.com/blackcrowcrowd/repo/blob/80dae312e6b8c2daa3c5854504a89104d0c0b824/portfolio/UTS/hasil_1_18225085.qmd>) | `80dae312e6b8` |
-| uts-2a | BT | BT |
-| uts-2b | BT | BT |
-| uts-3a | BT | BT |
-| uts-3b | BT | BT |
+| uts-2a | [Bukti](<https://github.com/blackcrowcrowd/repo/blob/80dae312e6b8c2daa3c5854504a89104d0c0b824/portfolio/UTS/hasil_2a_18225085.qmd>) | `80dae312e6b8` |
+| uts-2b | [Bukti](<https://github.com/blackcrowcrowd/repo/blob/80dae312e6b8c2daa3c5854504a89104d0c0b824/portfolio/UTS/hasil_2b_18225085.qmd>) | `80dae312e6b8` |
+| uts-3a | [Bukti](<https://github.com/blackcrowcrowd/repo/blob/80dae312e6b8c2daa3c5854504a89104d0c0b824/portfolio/UTS/hasil_3a_18225085.qmd>) | `80dae312e6b8` |
+| uts-3b | [Bukti](<https://github.com/blackcrowcrowd/repo/blob/80dae312e6b8c2daa3c5854504a89104d0c0b824/portfolio/UTS/hasil_3b_18225085.qmd>) | `80dae312e6b8` |
 | paper | BT | BT |
 | slide | BT | BT |
 
@@ -613,10 +610,10 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
 | uts-1 | [Bukti](<https://github.com/kyevins/kipp-students/blob/5392ff0a54cc3a1e9d742db9dbc681a0f33ac3d6/portfolio/UTS/hasil_1_18225005.qmd>) | `5392ff0a54cc` |
-| uts-2a | [Bukti](<https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UTS/hasil_2a.qmd>) | `3607931bf326` |
-| uts-2b | [Bukti](<https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UTS/hasil_2b.qmd>) | `3607931bf326` |
-| uts-3a | [Bukti](<https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UTS/hasil_3a.qmd>) | `3607931bf326` |
-| uts-3b | [Bukti](<https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UTS/hasil_3b.qmd>) | `3607931bf326` |
+| uts-2a | [Bukti](<https://github.com/kyevins/kipp-students/blob/dce16ab0c80683988ebb191d35e72872ede96de3/portfolio/UTS/hasil_2a_18225005.qmd>) | `dce16ab0c806` |
+| uts-2b | [Bukti](<https://github.com/kyevins/kipp-students/blob/dce16ab0c80683988ebb191d35e72872ede96de3/portfolio/UTS/hasil_2b_18225005.qmd>) | `dce16ab0c806` |
+| uts-3a | [Bukti](<https://github.com/kyevins/kipp-students/blob/dce16ab0c80683988ebb191d35e72872ede96de3/portfolio/UTS/hasil_3a_18225005.qmd>) | `dce16ab0c806` |
+| uts-3b | [Bukti](<https://github.com/cinnamonerd/kipp-students/blob/77a092f8bee13a60ebeccc7e382048eba0bc5751/portfolio/UTS/hasil_3b.qmd>) | `77a092f8bee1` |
 | paper | [Bukti](<https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UAS/05-paper-taida.qmd>) | `3607931bf326` |
 | slide | [Bukti](<https://github.com/kyevins/kipp-students/blob/3607931bf3269ce865b53d385abafd543a662b86/portfolio/UAS/06-slide-taida.qmd>) | `3607931bf326` |
 
@@ -649,10 +646,10 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
 | uts-1 | [Bukti](<https://github.com/pelangips/kipp-students/blob/8d3e3e777dafd26da875bf5c5aa9a2df78952cd5/portfolio/UTS/hasil_1.qmd>) | `8d3e3e777daf` |
-| uts-2a | [Bukti](<https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UTS/hasil_2a.qmd>) | `2260a428f4ba` |
-| uts-2b | [Bukti](<https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UTS/hasil_2b.qmd>) | `2260a428f4ba` |
-| uts-3a | [Bukti](<https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UTS/hasil_3a.qmd>) | `2260a428f4ba` |
-| uts-3b | [Bukti](<https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UTS/hasil_3b.qmd>) | `2260a428f4ba` |
+| uts-2a | [Bukti](<https://github.com/pelangips/kipp-students/blob/8d3e3e777dafd26da875bf5c5aa9a2df78952cd5/portfolio/UTS/hasil_2a.qmd>) | `8d3e3e777daf` |
+| uts-2b | [Bukti](<https://github.com/pelangips/kipp-students/blob/8d3e3e777dafd26da875bf5c5aa9a2df78952cd5/portfolio/UTS/hasil_2b.qmd>) | `8d3e3e777daf` |
+| uts-3a | [Bukti](<https://github.com/pelangips/kipp-students/blob/8d3e3e777dafd26da875bf5c5aa9a2df78952cd5/portfolio/UTS/hasil_3a.qmd>) | `8d3e3e777daf` |
+| uts-3b | [Bukti](<https://github.com/pelangips/kipp-students/blob/8d3e3e777dafd26da875bf5c5aa9a2df78952cd5/portfolio/UTS/hasil_3b.qmd>) | `8d3e3e777daf` |
 | paper | [Bukti](<https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UAS/paper.qmd>) | `2260a428f4ba` |
 | slide | [Bukti](<https://github.com/pelangips/kipp-students/blob/2260a428f4ba83790952cef2c456f310b317e752/portfolio/UAS/slide.qmd>) | `2260a428f4ba` |
 
@@ -771,7 +768,7 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 | uts-1 | [Bukti](<https://github.com/csd-hub/kipp-students/blob/933e8dd94b9730eb21e9140158f90a9a48c29bee/portfolio/UTS/hasil_1.qmd>) | `933e8dd94b97` |
 | uts-2a | [Bukti](<https://github.com/csd-hub/kipp-students/blob/933e8dd94b9730eb21e9140158f90a9a48c29bee/portfolio/UTS/hasil_2a.qmd>) | `933e8dd94b97` |
 | uts-2b | [Bukti](<https://github.com/csd-hub/kipp-students/blob/933e8dd94b9730eb21e9140158f90a9a48c29bee/portfolio/UTS/hasil_2b.qmd>) | `933e8dd94b97` |
-| uts-3a | [Bukti](<https://github.com/csd-hub/kipp-students/blob/933e8dd94b9730eb21e9140158f90a9a48c29bee/portfolio/UTS/hasil_3a.qmd>) | `933e8dd94b97` |
+| uts-3a | [Bukti](<https://github.com/csd-hub/kipp-students/blob/762ebfcea9eaca026908700bd81a3734cbc7b865/portfolio/UTS/hasil_3a.qmd>) | `762ebfcea9ea` |
 | uts-3b | [Bukti](<https://github.com/csd-hub/kipp-students/blob/933e8dd94b9730eb21e9140158f90a9a48c29bee/portfolio/UTS/hasil_3b.qmd>) | `933e8dd94b97` |
 | paper | [Bukti](<https://github.com/csd-hub/kipp-students/blob/f426e11e65d449bf1f09c29d67645951e1f13868/portfolio/UAS/paper-k-p01.qmd>) | `f426e11e65d4` |
 | slide | [Bukti](<https://github.com/csd-hub/kipp-students/blob/main/portfolio/UAS/showcase-k-p01.qmd>) | BT |
@@ -793,12 +790,12 @@ Daftar lengkap URL, hash dan lokasi sel ada pada snapshot JSON. Commit pada tabe
 | Bukti | Sumber | Commit (12 karakter) |
 |---|---|---|
 | uts-1 | [Bukti](<https://github.com/Fargudd/kipp-students/blob/dda16c3d36a20982eacdf4ba0862f689c7f70721/portfolio/UTS/hasil_1_18225121.qmd>) | `dda16c3d36a2` |
-| uts-2a | BT | BT |
-| uts-2b | BT | BT |
-| uts-3a | BT | BT |
-| uts-3b | BT | BT |
-| paper | BT | BT |
-| slide | BT | BT |
+| uts-2a | [Bukti](<https://github.com/Fargudd/kipp-students/blob/c2fb750f781fff7e20dfe763da34bb6f782804cc/portfolio/UTS/hasil_2a_18225121.qmd>) | `c2fb750f781f` |
+| uts-2b | [Bukti](<https://github.com/Fargudd/kipp-students/blob/c2fb750f781fff7e20dfe763da34bb6f782804cc/portfolio/UTS/hasil_2b_18225121.qmd>) | `c2fb750f781f` |
+| uts-3a | [Bukti](<https://github.com/Fargudd/kipp-students/blob/c2fb750f781fff7e20dfe763da34bb6f782804cc/portfolio/UTS/hasil_3a_18225121.qmd>) | `c2fb750f781f` |
+| uts-3b | [Bukti](<https://github.com/Fargudd/kipp-students/blob/c2fb750f781fff7e20dfe763da34bb6f782804cc/portfolio/UTS/hasil_3b_18225121.qmd>) | `c2fb750f781f` |
+| paper | [Bukti](<https://github.com/Fargudd/kipp-students/blob/c2fb750f781fff7e20dfe763da34bb6f782804cc/portfolio/UAS/bukti/taida-paper-farrel.qmd>) | `c2fb750f781f` |
+| slide | [Bukti](<https://github.com/Fargudd/kipp-students/blob/c2fb750f781fff7e20dfe763da34bb6f782804cc/portfolio/UAS/bukti/taida-slides-farrel.qmd>) | `c2fb750f781f` |
 
 ### 18225111 — Putu Nasya Adfarizka Winarta
 
@@ -946,14 +943,15 @@ Tabel berikut memakai nilai semester terkini setelah pembaruan mingguan dan peni
 | NIM | Paper /100 | Slide /100 | Proyek /100 | UAS /100 | CPMK4 /100 | Akhir /100 | Huruf |
 |---|---|---|---|---|---|---|---|
 | 18225017 | 95 | 90 | 84,38 | 88,44 | 80,68 | 83,36 | AB |
-| 18225033 | 85 | 95 | 78,12 | 84,06 | 74,84 | 87,46 | AB |
-| 18225091 | 100 | 100 | 75 | 87,50 | 90,62 | 85,16 | AB |
-| 18225051 | 70 | 65 | 71,88 | 69,69 | 65,57 | 71,60 | B |
+| 18225033 | 85 | 95 | 78,12 | 84,06 | 84,74 | 96,18 | A |
+| 18225091 | 100 | 100 | 75 | 87,50 | 90,62 | 87,24 | AB |
+| 18225051 | 70 | 65 | 71,88 | 69,69 | 65,57 | 70,91 | B |
 | 18225097 | 100 | 100 | 95,31 | 97,66 | 92,06 | 96,97 | A |
 | 18225003 | 95 | 85 | 75 | 82,50 | 88,65 | 94,04 | A |
 | 18225095 | 75 | 70 | 75 | 73,75 | 81,46 | 82,17 | AB |
 | 18225023 | 100 | 100 | 82,81 | 91,41 | 85,29 | 88,68 | AB |
 | 18225107 | 100 | 100 | 92,19 | 96,09 | 93,88 | 92,22 | A |
+| 18225069 | 100 | 90 | 75 | 85 | 80,52 | 92,01 | A |
 
 ### 18225017 — Muhammad Aquilla Arizqy
 
@@ -1048,6 +1046,15 @@ Pemetaan R05→VKS/DECIDE/ACT/LEARN secara eksplisit menghubungkan kebutuhan aku
 **Bukti kontribusi proyek:** [Bukti 1](<https://github.com/Mkafkaa/repo/blob/8eaf25999d480a464d10c3e11a03a36280ec9028/portfolio/UAS/02-review-dan-uji.qmd>); [Bukti 2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/45#issuecomment-7470635248>); [Bukti 3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/33#pullrequestreview-6212077196>).
 
 
+### 18225069 — Winda Naila Nur Aisyah
+
+Audiens3: C-L01/LP01 menghubungkan kebutuhan belajar mandiri dengan instrumen dan uji empat orang; adaptasi terhadap kelompok berbeda belum cukup untuk4. Makna/struktur3: instrumen, hasil parsial, rubrik dan batas sampel dapat ditelusuri; revisiS4 belum diuji ulang. Dialog/adaptasi3: komentarWinda padaPR61 dan perubahan refleksi terdokumentasi; latihan tambahan kritikAI masih rencana. Partisipasi/tindak lanjut3: C-L01 mengkreditkan penilai kedua/koordinasi; LP01 mengkreditkan Winda bersamaRosianna. Kelanjutan ujiS4 belum tersedia. Akuntabilitas3: bantuanAI, sampel kecil dan hasilS4 yang belum memuaskan diungkap. Keanggotaan tim tidak otomatis menjadi bukti semua kontribusi.
+
+**paper**: skor Target–Attention–Interest–Desire–Action 4, 4, 4, 4, 4. Target4: dua kelompok sasaran dan luaran dijelaskan, yaitu pembelajar nonprobstat serta pengembang yang memperbaikiS4. Attention4: contoh tes positif memperlihatkan kondisi tertukar, base rate dan risiko menerima angkaAI tanpa penalaran. Interest4: tiga rute dibandingkan; ruteR3 memadukan materi, latihan manual, tutor dan pengujian tanpaAI. Desire4: hasil3→7,5/g0,64 diimbangi batas empat peserta, hanya dua memenuhi kriteria, kelemahanS4 serta form yang tidak identik. Action4: urutan30menit memiliki keluaran, pengembang diberi tugas revisiS4, batas sebelum20Desember dan kanal komentarPR61. [Bukti versi yang diperiksa](<https://github.com/ambreluee/kipp-students/blob/b6a30f593d2d24113a79b50b39ca7e8806f51996/portfolio/UAS/paper.qmd>).
+
+**slide**: skor Target–Attention–Interest–Desire–Action 3, 4, 4, 4, 3. Target3: catatan pembicara menyebut mahasiswa yang belum belajar probstat; targetnya jelas tetapi luaran dan kelompok pengembang tidak seoperasional paper terbaru. Attention4: diagram membedakan probabilitas tes dengan peluang sakit setelah hasil positif; risiko menerima jawabanAI konkret. Interest4: urutan K/S/P dan alasan memilihR3 dijelaskan, dengan kewajiban tabel manual serta post-test tanpaAI. Desire4: hasil skor, gain, transfer dan kelemahanS4 ditampilkan bersama batas sampel serta masalah pilot. Action3: mencoba alur, mengerjakan tes tanpaAI dan komentarPR61 jelas, tetapi belum memiliki waktu, batas revisi dan keluaran seoperasional paper. [Bukti versi yang diperiksa](<https://github.com/ambreluee/kipp-students/blob/b6a30f593d2d24113a79b50b39ca7e8806f51996/portfolio/UAS/slides.qmd>).
+
+
 ## Riwayat adopsi UTS tujuh mahasiswa — mulai 13 Desember 2026
 
 Adopsi awal 13 Desember memuat 34 sesi numerik dan satu sesi BT, yaitu UTS2a Aqila yang saat itu dinyatakan sebagai rekonstruksi ilustratif. Tabel berikut memakai keputusan sesi terbaru yang telah diadopsi, nilai mingguan terbaru dan UAS terkini. Makalah dan nilai administratif UTS tetap BT.
@@ -1072,7 +1079,7 @@ Pemeriksaan Erin pada 14 Desember menggantikan UTS1 lama. Pada 15 Desember, UTS1
 | 18225057 | 100 | 77,08 | 75,89 | 91,89 | A |
 | 18225063 | 87,50 | 83,33 | 83,46 | 92,05 | A |
 | 18225077 | 95,83 | 86,46 | 90,26 | 96,52 | A |
-| 18225091 | 83,33 | 93,75 | 90,62 | 85,16 | AB |
+| 18225091 | 83,33 | 93,75 | 90,62 | 87,24 | AB |
 
 ### 18225003 — Erin Cherryl Angela
 
@@ -1169,16 +1176,13 @@ Khusus Tio, UTS1 versi lengkap menggantikan keputusan historis 12 Desember yang 
 
 ## Pembaruan nilai mingguan terbaru
 
-Diperbarui: 15-12-2026 22:08 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
+Diperbarui: 17-12-2026 06:04 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
 
-Sumber: `assessments/bahan/nilai-sementara.md`. Sebanyak 21 skor pada 4 peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. Tabel berikut mengisolasi dampak pembaruan mingguan dengan UTS/UAS yang telah diadopsi tetap; hasil akhir terkini seluruh mahasiswa ada pada lampiran rekap. Penurunan skor sumber diterapkan sebagaimana kenaikan; nilai tidak ditahan pada angka lama.
+Sumber: `assessments/bahan/nilai-sementara.md`. Sebanyak 2 skor pada 1 peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. Tabel berikut mengisolasi dampak pembaruan mingguan dengan UTS/UAS yang telah diadopsi tetap; hasil akhir terkini seluruh mahasiswa ada pada lampiran rekap. Penurunan skor sumber diterapkan sebagaimana kenaikan; nilai tidak ditahan pada angka lama.
 
 | NIM | Nama | Akhir sebelumnya | Akhir terkini | Huruf terkini |
 |---|---|---|---|---|
-| 18225049 | Cecilia Maura Ciptami P | 74,21 | 78,38 | B |
-| 18225055 | Dimas Nurizki Falah | 91,17 | 87,01 | AB |
-| 18225091 | Muhammad Orkhan | 81,68 | 85,16 | AB |
-| 18225101 | Natasha Aurellia | 85,59 | 83,93 | AB |
+| 18225069 | Winda Naila Nur Aisyah | 89,23 | 89,92 | AB |
 
 ## Adopsi UTS/UAS Tirta — 14 Desember 2026
 
@@ -1229,7 +1233,7 @@ D6=3. U007 menjelaskan episode, perubahan pendekatan dan rencana retrospective. 
 
 [Bukti versi yang dinilai](<https://github.com/pelangips/kipp-students/blob/8d3e3e777dafd26da875bf5c5aa9a2df78952cd5/portfolio/UTS/hasil_1.qmd>). Sumber yang dinilai adalah QMD repo pada commit tercatat. Transkrip merujuk PDF sebagai sumber, tetapi kesesuaian PDF asli belum diaudit. Retest dan hasil proyek nyata dibedakan: tulisan menunjukkan respons simulasi, bukan bukti realisasi timeline 90%, pelaksanaan tiga jam atau batas beban 50%. UTS2a/2b/3a/3b tidak dinilai ulang pada permintaan ini. CPMK4 semester sebelumnya berasal dari UAS karena CPMK4 UTS masih BT.
 
-CPMK2 **79,17/100** dan nilai akhir **91,74/100 (A)**. CPMK4 semester **87,81/100** tetap berasal dari UAS; CPMK4 UTS dan nilai administratif UTS tetap BT.
+CPMK2 **79,17/100** dan nilai akhir **91,32/100 (A)**. CPMK4 semester **86,09/100** tetap berasal dari UAS; CPMK4 UTS dan nilai administratif UTS tetap BT.
 
 ## Adopsi UTS dan UAS Kafka — 14 Desember 2026
 
@@ -1263,7 +1267,7 @@ CPMK2 **91,67/100**, CPMK4 UTS **91,67/100**, CPMK4 semester **93,88/100**, dan 
 
 ## Adopsi UTS Dimas dan Aqila — 15 Desember 2026
 
-Penilaian ulang independen pada bukti versi terbaru diadopsi dosen dalam spreadsheet. Tabel sesi dan alasan berikut memakai keputusan tersebut; nilai semester memakai skor mingguan terbaru 15 Desember pukul 22.08 WIB. Nilai administratif UTS tetap BT karena nilai makalah resmi belum ditetapkan.
+**Riwayat keputusan 15 Desember.** Penilaian ulang independen pada bukti versi tersebut diadopsi dosen. Nilai administratif saat itu masih BT karena makalah belum ditetapkan; pada 17 Desember makalah ditetapkan 100. Tabel semester berikut membaca snapshot terbaru, sedangkan penjelasan perubahan bertanggal mempertahankan konteks riwayatnya.
 
 | NIM | UTS1 | UTS2a | UTS2b | UTS3a | UTS3b |
 |---|---|---|---|---|---|
@@ -1305,21 +1309,25 @@ Penilaian ulang independen pada bukti versi terbaru diadopsi dosen dalam spreads
 
 Bukti berupa transkrip tertulis/simulasi. Rencana pelaksanaan, respons tokoh AI dan hasil yang dilaporkan tidak otomatis membuktikan dampak nyata atau kemampuan lisan/nonverbal.
 
-## Adopsi UTS terbaru — 16 Desember 2026
+## Adopsi UTS — 16 Desember 2026
 
-Dosen mengadopsi penilaian ulang UTS Mouristio (18225119), Sabrina (18225073), dan Olsen (18225061). Angka semester dihitung ulang dari skor mingguan dan UAS yang tersimpan. Nilai administratif UTS tetap BT sampai nilai makalah ditetapkan.
+**Riwayat keputusan 16 Desember.** Dosen mengadopsi penilaian ulang UTS Mouristio (18225119), Sabrina (18225073), dan Olsen (18225061). Tabel sesi dan uraian perubahannya merekam keputusan saat itu; tabel semester membaca snapshot terbaru. UTS3a Mouristio yang saat itu BT sudah digantikan oleh adopsi 17 Desember di bagian berikut. Nilai administratif saat itu menunggu makalah; makalah kemudian ditetapkan 100 pada 17 Desember.
 
 | NIM | UTS1 | UTS2a | UTS2b | UTS3a | UTS3b |
 |---|---|---|---|---|---|
 | 18225061 | 75 | 70,83 | 83,33 | 75 | 75 |
+| 18225033 | 100 | 87,50 | 87,50 | 83,33 | 83,33 |
 | 18225073 | 70,83 | 70,83 | 75 | 87,50 | 91,67 |
+| 18225075 | 95,83 | 91,67 | 87,50 | 83,33 | 87,50 |
 | 18225119 | 83,33 | 95,83 | 95,83 | BT | 58,33 |
 
 | NIM | CPMK2 /100 | CPMK4 UTS /100 | CPMK4 semester /100 | Akhir /100 | Huruf |
 |---|---|---|---|---|---|
 | 18225061 | 75 | 76,04 | 82,24 | 89,31 | AB |
+| 18225033 | 100 | 85,42 | 84,74 | 96,18 | A |
 | 18225073 | 70,83 | 81,25 | 86,64 | 87,98 | AB |
-| 18225119 | 83,33 | 83,33 | 84,17 | 82,85 | AB |
+| 18225075 | 95,83 | 87,50 | 86,09 | 85,76 | AB |
+| 18225119 | 83,33 | 85,42 | 85,21 | 83,11 | AB |
 
 **Olsen:** ujaran mahasiswa pada kelima transkrip tetap sama sesudah normalisasi format. Audit kritis dan refleksi bagian D kini mengoreksi klaim berlebihan, membandingkan penerapan pada situasi berbeda, dan menjelaskan batasnya. Dimensi refleksi menjadi 4 pada setiap sesi; dimensi pelaksanaan 1–5 dipertahankan. Koreksi pasca-sesi tidak dianggap telah disampaikan ulang kepada lawan bicara. Nilai akhir naik dari 87,23 menjadi 89,31 (AB).
 
@@ -1339,6 +1347,18 @@ Dosen mengadopsi penilaian ulang UTS Mouristio (18225119), Sabrina (18225073), d
 
 **uts-3b**: Tujuan dan konteks=3: U005–U006 memuat tiga KPI, hak berhenti, jadwal dan dokumen dua halaman; baseline masih diasumsikan sehingga belum pengelolaan tujuan/risiko yang utuh untuk4. Persepsi dan validasi=3: U003 menggali volume/toleransi dan AI003–AI004 menegaskan kontrol/beban review. Masih menyodorkan angka benchmark sebelum baseline customer, label U007 tidak menguji kebutuhan. Pemilihan dan urutan repertoar=3: U004–U005 mengubah keraguan menjadi kendali staf/pilot mandiri; U008–U009 menambah threshold dan slider. Relevan namun belum menimbang kalibrasi dan biaya review dalam dialog. Eksekusi jelas, peduli dan konsisten=2: U003 menyebut data uji92%/waktu tanpa sumber dalam dialog dan U010 mengklaim dashboard sudah diperbarui. Parameter kemudian dilabel ilustrasi dalam analisis; keterbukaan pada saat penawaran belum konsisten. Evaluasi dan adaptasi=3: U008–U010 merespons ambiguitas serta permintaan kontrol parameter dan memeriksa penerimaan; belum uji kelayakan threshold/hasil ukur. Respons adaptif cukup, bukan hasil pilot nyata. Refleksi dan lesson learned=4: D.2/D.6 mengoreksi benchmark sebelum baseline, klaim kesiapan dan kalibrasi confidence, membedakan konsep dengan sistem teruji, serta membandingkan penerapan pada staf terbatas, dialek dominan dan kebutuhan respons otomatis24/7. Refleksi transfer dan keterbatasan kuat. [Bukti versi yang dinilai](<https://github.com/CPU-61/kipp-students/blob/58de8af57c5fbe955705669b4931acff62c69927/portfolio/UTS/hasil_3b_18225061.qmd>).
 
+### 18225033 — Faiq Fadhlul Bahri
+
+**uts-1**: Tujuan dan konteks=4: U003–U005 menyeimbangkan pengembangan PM, praktikum dan kebutuhan tidur; sasaran mikro dua minggu serta ukuran mutu pada U008 operasional. Persepsi dan validasi=4: U002–U003 mengoreksi keyakinan bahwa latihan harus minimal dua jam; U006–U007 memeriksa batasnya ketika Dimas membutuhkan deep work. Pemilihan dan urutan repertoar=4: U003 memberi pesan diri baru; U004 membatasi pencarian data; U005 mengganti latihan malam dengan mode20menit pagi. Alternatif dipilih sesuai kendala. Eksekusi jelas, peduli dan konsisten=4: Pesan spesifik, menghormati energi diri dan otonomi Dimas. U006 menahan klaim bahwa metode pasti unggul; U007 membatasi penggunaannya. Evaluasi dan adaptasi=4: U004–U005 memperagakan respons berbeda atas data tidak lengkap dan kelelahan; U008 memperbaiki ukuran keberhasilan dari jumlah file menjadi alasan keputusan/risiko. Refleksi dan lesson learned=4: U009 membandingkan diri dengan Dimas serta sesi mikro dengan pekerjaan teknis mendalam; pelajaran, batas penerapan dan status simulasi dijelaskan. [Bukti versi yang dinilai](<https://github.com/Gunther25/kipp-Students/blob/cfa2ba7ef312611068f61cbb848ce63a87e274dd/portfolio/UTS/hasil_1.qmd>).
+
+**uts-2a**: Tujuan dan konteks=4: U003–U007 mengelola kapasitas diri, beban Fajar dan integrasi kelompok sambil menjaga hubungan; tujuan dan indikator jelas. Persepsi dan validasi=4: U002 mengakui pembagian berdasarkan jumlah bab belum adil; AI002 mengungkap bahwa perapihan dua tabel adalah hambatan utama. Pemilihan dan urutan repertoar=4: U003 membatasi bantuan pada dua jam; U006 menyiapkan pemeriksaan kapasitas Raka dan satu jam cadangan diri ketika urusan keluarga muncul. Eksekusi jelas, peduli dan konsisten=3: Nada peduli dan persetujuan pihak ketiga dihormati, tetapi penanda H-24/H-6 serta tanggal integrasi tidak konsisten. U004 menyebut besok17.00 sebagaiH-24; U007 saatH-24 menyebut besok18.00 sebagaiH-6. Tanggal pada tabel tindak lanjut juga perlu diselaraskan. Evaluasi dan adaptasi=3: U006–U007 menyesuaikan pembagian dan pemeriksaan akhir, tetapi hasil konfirmasi kapasitas Raka belum ditampilkan; belum kuat untuk4. Refleksi dan lesson learned=3: U008 mengoreksi cara membagi tugas dan pengalihan sepihak, serta menyebut batas simulasi. Transfer ke situasi berbeda belum diperagakan. [Bukti versi yang dinilai](<https://github.com/Gunther25/kipp-Students/blob/cfa2ba7ef312611068f61cbb848ce63a87e274dd/portfolio/UTS/hasil_2a.qmd>).
+
+**uts-2b**: Tujuan dan konteks=4: U002–U004 menjaga kemandirian Dimas sekaligus tenggat: satu contoh, dua variabel mandiri, diskusi15menit dan checkpoint. Persepsi dan validasi=3: U001–U003 menggali kendala metode dan keterbatasan waktu, bukan menilai sebagai kemalasan. Respons diperiksa; koreksi dugaan keliru belum cukup eksplisit untuk4. Pemilihan dan urutan repertoar=4: U003 mengganti rapat teori dengan contoh satu variabel. U005 mengganti distribusi data besar dengan CSV kecil dan Colab ketika koneksi menjadi kendala. Eksekusi jelas, peduli dan konsisten=4: Pesan jelas, suportif dan mempertahankan kepemilikan analisis pada Dimas. Paket data merupakan tindakan dalam skenario, bukan klaim file nyata sudah diverifikasi penilai. Evaluasi dan adaptasi=3: U005 memberi alternatif dan AI006 mengonfirmasi aksesnya; konsistensi hasil analisis dua variabel baru akan diperiksa pada checkpoint. Kompeten3, belum pengujian lebih lanjut untuk4. Refleksi dan lesson learned=3: U007 membandingkan pengambilalihan dengan scaffolding dan menjelaskan batas hasil. Penerapan pada proyek lain masih berupa rencana umum. [Bukti versi yang dinilai](<https://github.com/Gunther25/kipp-Students/blob/cfa2ba7ef312611068f61cbb848ce63a87e274dd/portfolio/UTS/hasil_2b.qmd>).
+
+**uts-3a**: Tujuan dan konteks=4: U003–U004 membatasi pilot pada limaFAQ, dua minggu, audit20log dan aturan jeda; manfaat diseimbangkan dengan reputasi serta beban staf. Persepsi dan validasi=3: U001–U002 memeriksa alur, kesalahan yang ditakuti dan proporsiFAQ melalui respons Budi. Penggalian baik, tetapi tidak memperlihatkan koreksi diagnosis awal yang keliru. Pemilihan dan urutan repertoar=4: U003 memilih sistem hibrida, U004 mengganti ukuran pasif dengan audit aktif, U005 merancang eskalasi saat percakapan berubah menjadi pesanan khusus. Eksekusi jelas, peduli dan konsisten=3: Batas akurasi dan beban audit diungkap jujur. Namun, jaminan penguncian sesi lewat kata kunci dan target alih di bawah3menit belum disertai penanganan pemicu terlewat atau kapasitas staf saat ramai; belum konsisten setingkat4. Evaluasi dan adaptasi=3: U005 merespons skenario pesanan khusus dan AI006 menerima. Kasus kata kunci terlewat atau eskalasi gagal belum diuji ulang;3. Refleksi dan lesson learned=3: U007 menjelaskan hubungan kejujuran batas, kepercayaan dan audit. Transfer pada jenis usaha atau situasi lain belum ditunjukkan secara spesifik. [Bukti versi yang dinilai](<https://github.com/Gunther25/kipp-Students/blob/cfa2ba7ef312611068f61cbb848ce63a87e274dd/portfolio/UTS/hasil_3a.qmd>).
+
+**uts-3b**: Tujuan dan konteks=4: U003–U004 menetapkan10produk, pilot dua minggu, audit25log dan aturan henti; menjaga efisiensi serta risiko selisih stok/harga. Persepsi dan validasi=3: U001–U002 menggali pencatatan dan produk dominan. Respons dipakai membatasi solusi, tetapi belum mengoreksi dugaan keliru atau menguji kelayakan ambang stok. Pemilihan dan urutan repertoar=4: U003 membatasi sumber data dan memberi buffer; U005 mengubah layanan menjadi harga saja dan konfirmasi stok manual saat sinkronisasi terganggu. Eksekusi jelas, peduli dan konsisten=3: U003 jujur soal keterlambatan input kasir. Namun, U005 menyimpulkan tidak akan pernah memakai stok lama sementara pengalihan baru dipicu setelah15menit; celah sebelum ambang itu belum dijelaskan. Evaluasi dan adaptasi=3: U005 mengadaptasi layanan pada koneksi terputus; AI006 menyetujui. Keandalan pemicu serta penanganan stok usang sebelum15menit belum diuji. Refleksi dan lesson learned=3: U006 mengoreksi janji real-time dan ukuran nol komplain serta menyatakan batas pilot. Transfer ke konteks berbeda belum diperagakan. [Bukti versi yang dinilai](<https://github.com/Gunther25/kipp-Students/blob/cfa2ba7ef312611068f61cbb848ce63a87e274dd/portfolio/UTS/hasil_3b.qmd>).
+
 ### 18225073 — Sabrina Aurelyn Sibarani
 
 **uts-1**: Tujuan dan konteks=3: Bagian B dan refleksi menghubungkan kesulitan menerima perubahan dengan tugas kelompok dan perubahan peran MC H-1; kebutuhan, kendala dan indikator evaluasi dinyatakan layak. Belum bukti pengelolaan konflik tujuan yang terukur dalam dialog. Persepsi dan validasi=3: U001 mengidentifikasi emosi dan kebiasaan; klarifikasi retrospektif MC membedakan panik dari keputusan menerima/berlatih dan memuat umpan balik panitia yang dilaporkan. Tidak menjadikan ESFJ sebagai bukti kemampuan. Pemilihan dan urutan repertoar=2: U002–U003 masih berupa tenang, memahami alasan dan menyusun prioritas secara umum. Pendalaman Dimas dan urutan self-talk yang lebih rinci secara eksplisit berlabel draf setelah sesi; tidak dihitung sebagai repertoar yang telah diperagakan. Eksekusi jelas, peduli dan konsisten=2: Pesan diri aktual pada U002–U003 tetap singkat dan umum; tidak ada respons internal lanjutan atau langkah komunikasi spesifik ketika emosi berubah. Draf self-talk baru bukan kutipan pengalaman MC, sehingga D4 tetap 2. Evaluasi dan adaptasi=3: Uji ulang asli belum menunjukkan pemeriksaan hasil. Namun klarifikasi pengalaman MC melaporkan perubahan dari panik/ingin menolak menjadi menerima dan latihan, hasil acara serta umpan balik panitia. Ini laporan retrospektif yang cukup untuk 3, bukan observasi independen. Refleksi dan lesson learned=4: Refleksi membandingkan respons perubahan rencana dengan pengalaman MC, menyebut tindakan yang dapat dipastikan, membedakan draf/kejadian asli, dan membatasi generalisasi satu peristiwa. Skor 4 diberikan pada kualitas refleksi transfer dan batas, bukan jumlah 700 tamu atau kemampuan lisan. [Bukti versi yang dinilai](<https://github.com/sabsibb/kipp-students/blob/a94ed3c1281c5623c04d531f53944b5b8843b880/portfolio/UTS/hasil_1_18225073.qmd>).
@@ -1350,6 +1370,18 @@ Dosen mengadopsi penilaian ulang UTS Mouristio (18225119), Sabrina (18225073), d
 **uts-3a**: Tujuan dan konteks=4: U002–U004 mengelola stabilitas operasi, biaya, peran staf dan eksperimen terbatas. Saat alamat gagal, memisahkan fitur bermasalah dari FAQ melindungi layanan tanpa memaksakan implementasi penuh; 4. Persepsi dan validasi=3: Respons Budi dipakai untuk memperjelas kebutuhan kontrol, biaya dan fallback. Discovery kuantitatif/diagnosis alternatif masih terbatas; 3. Pemilihan dan urutan repertoar=4: U003 menawarkan pilot dengan prosedur manual; U004 beralih ke pencatatan manual, isolasi fitur dan SOP saat error. Alternatif mengikuti kondisi yang berubah; 4. Eksekusi jelas, peduli dan konsisten=3: Pesan jelas dan peduli; tetap perlu rincian biaya/SOP yang belum dikirim dan tidak mengklaim seluruh fitur pasti aman. Ketepatan tindak lanjut belum konsisten untuk 4; 3. Evaluasi dan adaptasi=4: AI004 memberi error alamat dan kepanikan staf, U004 memperbaiki alur/fallback lalu AI005 melaporkan manual berjalan dan FAQ tetap dipakai. Skor 4 untuk adaptasi komunikasi dalam simulasi, bukan bukti teknis perbaikan AI. Refleksi dan lesson learned=3: Bagian D secara spesifik membedakan biaya yang belum dikirim, SOP belum selesai dan pilot bersyarat. Pelajaran rinci, tetapi penerapan pada situasi lain masih rencana; 3. [Bukti versi yang dinilai](<https://github.com/sabsibb/kipp-students/blob/a94ed3c1281c5623c04d531f53944b5b8843b880/portfolio/UTS/hasil_3a_18225073.qmd>).
 
 **uts-3b**: Tujuan dan konteks=4: Awalnya mengejar demo/pembelian; U-RU03–U-RU10 menyesuaikan sasaran menjadi peninjauan ringkasan dan keputusan bebas setelah biaya, data, staf serta stabilitas operasi dipertimbangkan. Persepsi dan validasi=4: U-RU01–U-RU04 menggali alur dan prioritas, mengoreksi dugaan bahwa customer membutuhkan produk segera, merangkum serta meminta konfirmasi; ketiadaan baseline membuat klaim angka ditahan. Pemilihan dan urutan repertoar=4: U-RU04–U-RU09 memilih AI sebagai pembantu draf/klasifikasi, data contoh, kendali staf dan persetujuan bertahap sebagai alternatif atas pendekatan penjualan awal. Eksekusi jelas, peduli dan konsisten=3: U007–U008 awal menjanjikan kapasitas tiga kali lipat/biaya satu staf tanpa bukti. Klaim tidak diulang dan dibatasi pada retest, sehingga kompeten 3 untuk keseluruhan proses; belum konsistensi dari awal untuk 4. Evaluasi dan adaptasi=4: Role-play ulang menerapkan U015 dan terus menyesuaikan jawaban pada keberatan kendali, data, biaya dan ketidakpastian hasil. U-RU10 memeriksa ulang bahwa baru peninjauan dokumen, bukan jadwal demo/pembelian. Refleksi dan lesson learned=3: U-RU11–U-RU12 membandingkan pesan awal dengan retest, mengutip respons Budi dan membatasi klaim kepercayaan. Transfer ke orang/situasi di luar skenario Budi belum diperagakan; 3. [Bukti versi yang dinilai](<https://github.com/sabsibb/kipp-students/blob/a94ed3c1281c5623c04d531f53944b5b8843b880/portfolio/UTS/hasil_3b_18225073.qmd>).
+
+### 18225075 — Davindra Rasya Nugroho
+
+**uts-1**: Tujuan dan konteks=4: U006 menetapkan waktu, durasi dan keluaran; U010–U012 menyeimbangkan tenggat tugas lain, ritme belajar dan target dua soal yang dikuasai. Persepsi dan validasi=4: U004 mengenali dampak label malas; U005 menguji keyakinan kurang mampu dengan keberhasilan GDB; U006 mengoreksi pesan berdasarkan bukti. Pemilihan dan urutan repertoar=4: U006 memilih bukti dan langkah mikro; U008 menambah log untuk Fajar; U010–U012 mengubah prosedur ketika simbol hilang, kembali menunda dan membandingkan diri. Eksekusi jelas, peduli dan konsisten=3: Pesan baru jelas dan peduli. U003 sempat menghakimi diri, sedangkan U007 menjanjikan tidak perlu begadang tanpa bukti; Fajar mempertanyakannya. Konsistensi penuh belum4. Evaluasi dan adaptasi=4: U010–U012 memperagakan respons atas tiga hambatan berbeda, termasuk aturan membuka write-up dan revisi target berdasarkan hasil skenario. Refleksi dan lesson learned=4: U009/U013 membandingkan kebutuhan diri dengan Fajar, mengoreksi pesan awal serta membatasi perubahan nyata. U014 mengonfirmasi bahwa tekanan teman merupakan situasi hipotetis. [Bukti versi yang dinilai](<https://github.com/davindrarn-commits/repo/blob/071a938cbb26410f03cbc3aaa8d905e3401dbea4/portfolio/UTS/hasil_1.qmd>).
+
+**uts-2a**: Tujuan dan konteks=4: U004–U006 menyepakati batas modul dan waktu; U008–U009 menjaga akurasi sekaligus tenggat ketika data bermasalah. Persepsi dan validasi=4: U003–U005 menggali ketimpangan, progres dan dependensi sebelum pembagian; dugaan kurang komitmen dikoreksi oleh respons Budi. Pemilihan dan urutan repertoar=4: U006 membagi modul; U008 memisahkan variabel siap pakai dan perbaikan, lalu U009 menandai data hilang tanpa mengarang. Eksekusi jelas, peduli dan konsisten=3: Bahasa mendengarkan dan pembagian jelas. Pengalihan beban tambahan serta keluaran setelah pembersihan belum lengkap untuk konsistensi4. Evaluasi dan adaptasi=4: U008–U009 mengadaptasi alur pada data rusak, menjaga validitas dan memeriksa penerimaan Budi pada AI009. Skor4 yang telah diadopsi dipertahankan. Refleksi dan lesson learned=3: Refleksi susulan16Desember menyebut episode, asumsi yang salah, pesan terlalu umum dan batas ketegasan nyata. Bukti cukup3; rencana semester depan belum demonstrasi transfer4. [Bukti versi yang dinilai](<https://github.com/davindrarn-commits/repo/blob/071a938cbb26410f03cbc3aaa8d905e3401dbea4/portfolio/UTS/hasil_2a.qmd>).
+
+**uts-2b**: Tujuan dan konteks=4: U006–U010 dan U015 menyeimbangkan beban analisis, istirahat, kebutuhan Raka dan tenggat17.00; sasaran berubah mengikuti kendala. Persepsi dan validasi=4: U004–U005 mengoreksi pembagian berdasarkan kemampuan menjadi masalah dependensi data; U012 membedakan salinan lokal/cloud sebelum menilai validitas. Pemilihan dan urutan repertoar=4: U008–U010 memilih batas temuan dan peringatan dini; U012–U015 beralih ke pemulihan versi, akses terbatas serta salinan ringkas untuk Raka. Eksekusi jelas, peduli dan konsisten=3: Transparan dan mengakui salah, tetapi berulang mengatur waktu istirahat atau menjanjikan jadwal Raka tanpa persetujuan. Jadwal final Raka masih menunggu konfirmasi. Evaluasi dan adaptasi=3: Rangkaian retest menghasilkan penyesuaian konkret. U014 dijawab setelah petunjuk spesifik fasilitator; persetujuan Raka belum diperiksa, sehingga belum bukti kuat kemandirian setingkat4. Refleksi dan lesson learned=3: U011/U016 mengakui kesalahan berulang dan mengoreksi klaim bahwa Dimas sudah tahu penanggung jawab data. Transfer berikutnya masih rencana;3. [Bukti versi yang dinilai](<https://github.com/davindrarn-commits/repo/blob/071a938cbb26410f03cbc3aaa8d905e3401dbea4/portfolio/UTS/hasil_2b.qmd>).
+
+**uts-3a**: Tujuan dan konteks=3: U004–U005 membatasi uji tiga hari, alat familiar, indikator pesanan terlewat dan beban admin. Sasaran kompeten; pengelolaan kepentingan belum sekompleks4. Persepsi dan validasi=3: U003–U005 memeriksa saluran, titik kehilangan pesanan dan kemampuan admin. Cukup validasi; rekonstruksi awal sebagian tetap ringkasan. Pemilihan dan urutan repertoar=4: U004 menunda AI; U005 memberi label/checklist dan U007 mengganti pembaruan langsung dengan jejak perubahan serta rekonsiliasi. Eksekusi jelas, peduli dan konsisten=3: Pesan relevan dan peduli. U004–U007 masih panjang untuk penerima yang waktunya sempit; instruksi pencatatan saat ramai belum konsisten dengan kapasitas admin. Evaluasi dan adaptasi=4: U007 merespons perubahan/pembatalan dengan jejak chat, label dan rekonsiliasi; AI007 memeriksa kesiapan alur. Skor4 yang telah diadopsi dipertahankan. Refleksi dan lesson learned=3: Refleksi susulan mengakui solusi terlalu panjang dan pencatatan saat ramai tidak realistis; membatasi hasil pada simulasi. Transfer ke UMKM/kepanitiaan baru rencana;3. [Bukti versi yang dinilai](<https://github.com/davindrarn-commits/repo/blob/071a938cbb26410f03cbc3aaa8d905e3401dbea4/portfolio/UTS/hasil_3a.qmd>).
+
+**uts-3b**: Tujuan dan konteks=4: U005–U010 menyeimbangkan pencatatan pesanan, kesiapan staf, baseline dan hak menghentikan uji; keputusan bertahap cukup matang. Persepsi dan validasi=4: U003–U006 menggeser fokus teknologi menjadi rasa takut mempermalukan staf dan pesanan terlewat. U011 membedakan kesiapan dengan kemampuan yang belum teruji. Pemilihan dan urutan repertoar=4: U005–U008 memilih solusi non-AI, pesanan contoh, latihan mandiri dan cadangan sesuai kebutuhan, sebelum retest tambahan yang sebagian berbantuanAI. Eksekusi jelas, peduli dan konsisten=3: Bahasa mendukung dan mengakui batasAI; sapaan U012 sempat berubah menjadi kamu, akses data belum dibahas, dan pesan jaminan keamanan pesanan pada U013 terlalu pasti. Evaluasi dan adaptasi=3: U012 secara mandiri menawarkan latihan privat. U013–U015 memberi rekonsiliasi, praktik dan penyesuaian uji dengan bantuanAI yang diakui. Penerimaan, kemampuan staf dan keadilan perbandingan data belum diuji; belum cukup untuk4. Refleksi dan lesson learned=3: U011 dan U016 mengaitkan pesan dengan respons, mengoreksi asumsi serta batas implementasi. U016 merupakan draf berbantuanAI; transfer masih rencana. Tidak diberi penalti otomatis karenaAI. [Bukti versi yang dinilai](<https://github.com/davindrarn-commits/repo/blob/071a938cbb26410f03cbc3aaa8d905e3401dbea4/portfolio/UTS/hasil_3b.qmd>).
 
 ### 18225119 — Mouristio R. A. K. L. Praing
 
@@ -1364,3 +1396,56 @@ Dosen mengadopsi penilaian ulang UTS Mouristio (18225119), Sabrina (18225073), d
 **uts-3b**: Tujuan dan konteks=3: U002 memberi tujuan discovery dan pilot; lingkup satu saluran serta satu minggu ada, tetapi ukuran keberhasilan/biaya belum operasional. Nilai lama 3 dipertahankan. Persepsi dan validasi=2: U003–U004 belum menggali alur, volume atau kesiapan staf sebelum solusi, sehingga dugaan penting tidak diperiksa. Nilai lama 2 dipertahankan. Pemilihan dan urutan repertoar=3: U005–U006 menawarkan balasan FAQ, rekap dan pilot WhatsApp tanpa dashboard baru; sebagian sesuai kesiapan, belum pilihan alternatif yang diperiksa mendalam. Nilai lama 3. Eksekusi jelas, peduli dan konsisten=2: U005 menyebut otomatis 70–80% dan tidak ada pesanan terlewat; U006 menyebut tanpa risiko. Klaim hasil tidak didukung pengukuran atau batas; 2. Evaluasi dan adaptasi=2: U008 merespons staf berkurang dengan menambah otomatisasi konfirmasi tanpa menilai kapasitas, kesalahan atau kebutuhan menghentikan pilot. Persetujuan Elsa tidak membuktikan mitigasi tepat; 2. Refleksi dan lesson learned=2: U010 hanya memberi refleksi singkat umum tentang lebih tenang dan komunikasi. Ringkasan bagian D tidak cukup mengoreksi klaim teknis yang berlebihan; 2. [Bukti versi yang dinilai](<https://github.com/csd-hub/kipp-students/blob/933e8dd94b9730eb21e9140158f90a9a48c29bee/portfolio/UTS/hasil_3b.qmd>).
 
 Bukti simulasi tertulis tidak membuktikan pelaksanaan teknis di luar sesi atau kemampuan lisan/nonverbal. Nilai UAS dan tugas mingguan dipertahankan.
+
+## Adopsi hasil pemeriksaan BT — 17 Desember 2026
+
+Dosen mengadopsi hasil pemeriksaan sumber: **28 sesi UTS pada 8 mahasiswa menjadi numerik**. Dua sesi Rulyansyah (2b dan 3b) memperoleh skor parsial dan tetap BT karena eksekusi/adaptasi belum cukup dibuktikan. Bukti yang ditemukan mencakup revisi dan berkas lama yang belum tertaut. Nilai rendah yang sah tetap dihitung; BT tidak diganti nol.
+
+| NIM | Nama | UTS1 | UTS2a | UTS2b | UTS3a | UTS3b |
+|---|---|---|---|---|---|---|
+| 18225001 | Kezia Josephine Manik | 83,33 | 87,50 | 91,67 | 95,83 | 91,67 |
+| 18225005 | Virdhi Yastana Buma | 62,50 | 83,33 | 75 | 62,50 | 62,50 |
+| 18225025 | Rulyansyah Fajar Ramadhan | 83,33 | 75 | BT | 66,67 | BT |
+| 18225027 | Pelangi Putri Sanyoto | 79,17 | 87,50 | 87,50 | 79,17 | 83,33 |
+| 18225041 | Azka Fathiyya Haryadi | 75 | 87,50 | 95,83 | 95,83 | 95,83 |
+| 18225085 | Muhammad Faisal Ramadhan | 83,33 | 87,50 | 87,50 | 75 | 83,33 |
+| 18225119 | Mouristio R. A. K. L. Praing | 83,33 | 95,83 | 95,83 | 91,67 | 58,33 |
+| 18225121 | Farrel Garuda Haryono | BT | 70,83 | 75 | 70,83 | 75 |
+
+| NIM | CPMK2 /100 | CPMK4 semester /100 | Nilai akhir /100 | Huruf |
+|---|---|---|---|---|
+| 18225001 | 83,33 | 86,61 | 92,49 | A |
+| 18225005 | 62,50 | 76,20 | 59,67 | C |
+| 18225025 | 83,33 | 81,51 | 91,21 | A |
+| 18225027 | 79,17 | 86,09 | 91,32 | A |
+| 18225041 | 75 | 77,89 | 75,72 | B |
+| 18225085 | 83,33 | 82,29 | 85,16 | AB |
+| 18225119 | 83,33 | 85,21 | 83,11 | AB |
+| 18225121 | BT | 78,33 | BT | BT |
+
+Rulyansyah kini memiliki nilai akhir karena UTS1/CPMK2 terukur meskipun dua sesi profesional masih BT. Farrel tetap BT pada nilai akhir karena UTS1/CPMK2 belum terukur. Penambahan nilai UTS Virdhi yang lebih rendah daripada UAS menurunkan rata-rata semester menjadi 59,67 (C); ini bukan pengisian BT dengan nol. Rincian dimensi, URL versi bukti dan alasan ada pada lampiran UTS.
+
+## Adopsi UAS dari pemeriksaan BT — 17 Desember 2026
+
+Lima artefak TAIDA dan satu proyek tertulis yang sebelumnya BT kini dapat dinilai. Skor paper/slide tidak digunakan sebagai pengganti performa lisan.
+
+| NIM | Nama | Unit | Skor kriteria /4 | Nilai /100 |
+|---|---|---|---|---|
+| 18225025 | Rulyansyah Fajar Ramadhan | paper | 4, 4, 4, 4, 4 | 100 |
+| 18225025 | Rulyansyah Fajar Ramadhan | slide | 4, 4, 4, 4, 4 | 100 |
+| 18225041 | Azka Fathiyya Haryadi | project | 3, 3, 2, 2, 3 | 64,06 |
+| 18225065 | Sarah Christine R. Tambunan | slide | 4, 4, 4, 3, 4 | 95 |
+| 18225121 | Farrel Garuda Haryono | paper | 4, 4, 4, 3, 4 | 95 |
+| 18225121 | Farrel Garuda Haryono | slide | 4, 4, 4, 3, 3 | 90 |
+
+**Azka:** dialog/adaptasi proyek menjadi 2 karena respons review tersedia tetapi baru menerima masukan dan merencanakan evaluasi, belum menunjukkan revisi selesai. Empat kriteria lain dipertahankan. **Rulyansyah:** manfaat yang dipaparkan ditelusuri ke uji C-R01 UR4 dan PR74; keterbatasan uji tetap dicatat. **Sarah dan Farrel:** manfaat rancangan sendiri yang belum diuji langsung tidak dianggap sudah terbukti hanya karena ada hasil studi pendukung.
+
+## Penetapan dua kriteria UTS1 Winda — 17 Desember 2026
+
+Dosen menilai tujuan/konteks dan persepsi/validasi layak mendapat skor 4. Empat kriteria lain tetap. Vektor skor berubah dari **3, 3, 4, 3, 3, 3** menjadi **4, 4, 4, 3, 3, 3**. Ini keputusan penilai terhadap kriteria, bukan klaim penemuan bukti baru atau perubahan rumus.
+
+| NIM | Nama | Jumlah /24 | UTS1 /100 | CPMK2 /100 | Nilai akhir /100 | Huruf |
+|---|---|---|---|---|---|---|
+| 18225069 | Winda Naila Nur Aisyah | 21 | 87,50 | 87,50 | 92,01 | A |
+
+Nilai akhir sebelum pembulatan **92,0052083333**, sehingga menjadi A. Nilai mingguan terbaru, UAS, empat sesi UTS lainnya, makalah UTS 100, dan penetapan UTS3b Tirta 90 dipertahankan. [Versi UTS1 yang dinilai](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UTS/hasil_1.qmd>).

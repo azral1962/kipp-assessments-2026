@@ -15,12 +15,12 @@ Angka di sini adalah aspek UAS yang berkontribusi pada CPMK4. Skor rancangan pes
 | 18225015 | 3,80 | 3,80 | 3,80 | 3 | 3,40 | 85 |
 | 18225017 | 3,80 | 3,60 | 3,70 | 3,38 | 3,54 | 88,44 |
 | 18225021 | 3,60 | 3,60 | 3,60 | 3,12 | 3,36 | 84,06 |
-| 18225025 | BT | BT | BT | 3,38 | 3,38 | 84,38 |
+| 18225025 | 4 | 4 | 4 | 3,38 | 3,69 | 92,19 |
 | 18225029 | 4 | 3,60 | 3,80 | 3 | 3,40 | 85 |
 | 18225033 | 3,40 | 3,80 | 3,60 | 3,12 | 3,36 | 84,06 |
 | 18225035 | 3,80 | 3,60 | 3,70 | 3,62 | 3,66 | 91,56 |
 | 18225039 | 3,80 | 3,80 | 3,80 | 3 | 3,40 | 85 |
-| 18225041 | 2,40 | 2,40 | 2,40 | BT | 2,40 | 60 |
+| 18225041 | 2,40 | 2,40 | 2,40 | 2,56 | 2,48 | 62,03 |
 | 18225043 | 4 | 3,80 | 3,90 | 3,81 | 3,86 | 96,41 |
 | 18225047 | 4 | 4 | 4 | 3 | 3,50 | 87,50 |
 | 18225049 | 3,60 | 3,20 | 3,40 | 2,62 | 3,01 | 75,31 |
@@ -31,9 +31,9 @@ Angka di sini adalah aspek UAS yang berkontribusi pada CPMK4. Skor rancangan pes
 | 18225059 | 3,80 | 3,80 | 3,80 | 2,75 | 3,27 | 81,88 |
 | 18225061 | 3,80 | 3,60 | 3,70 | 3,38 | 3,54 | 88,44 |
 | 18225063 | 3,60 | 3,40 | 3,50 | 3,19 | 3,34 | 83,59 |
-| 18225065 | 3,40 | BT | 3,40 | 3 | 3,20 | 80 |
+| 18225065 | 3,40 | 3,80 | 3,60 | 3 | 3,30 | 82,50 |
 | 18225067 | 3,80 | 3,80 | 3,80 | 3,12 | 3,46 | 86,56 |
-| 18225069 | 3,60 | 3,60 | 3,60 | 3 | 3,30 | 82,50 |
+| 18225069 | 4 | 3,60 | 3,80 | 3 | 3,40 | 85 |
 | 18225071 | 3,20 | 3,60 | 3,40 | 3 | 3,20 | 80 |
 | 18225075 | 3,40 | 3,40 | 3,40 | 3,38 | 3,39 | 84,69 |
 | 18225077 | 4 | 3,80 | 3,90 | 3,62 | 3,76 | 94,06 |
@@ -67,7 +67,7 @@ Angka di sini adalah aspek UAS yang berkontribusi pada CPMK4. Skor rancangan pes
 | 18225115 | 3,80 | 3,80 | 3,80 | 3,38 | 3,59 | 89,69 |
 | 18225119 | 3,80 | 3,80 | 3,80 | 3 | 3,40 | 85 |
 | 18225123 | BT | BT | BT | BT | BT | BT |
-| 18225121 | BT | BT | BT | 3 | 3 | 75 |
+| 18225121 | 3,80 | 3,60 | 3,70 | 3 | 3,35 | 83,75 |
 | 18225111 | BT | BT | BT | BT | BT | BT |
 
 ## Kontribusi dan alasan individual
@@ -338,13 +338,13 @@ P1 audiens; P2 makna/bukti; P3 dialog tertulis; P4 tindak lanjut; P5 akuntabilit
 
 | Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
 |---|---|---|---|---|---|---|
-| paper | BT | BT | BT | BT | BT | BT |
-| slide | BT | BT | BT | BT | BT | BT |
+| paper | 4 | 4 | 4 | 4 | 4 | 4 |
+| slide | 4 | 4 | 4 | 4 | 4 | 4 |
 | Proyek | 3 | 4 | 3 | 3 | 4 | 3,38 |
 
-**paper:** BT. Belum cukup bukti artefak yang dapat dinilai.
+**paper:** [Bukti](<https://github.com/Rulyansyahfr/kipp-students/blob/5f17a917df92d7bf727f901beae45409e2995840/docs/portfolio/UAS/bukti/paper-taida-ruly.html>). Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Target operasional 35–45 menit, kontras referensi fiktif, mekanisme enam artefak, manfaat terbatas yang didukung uji C-R01 UR4 pada PR74, trade-off serta jalur audit 30 menit dan Issue. Klaim uji berasal dari dokumentasi penyusun, bukan replikasi penilai.
 
-**slide:** BT. Belum cukup bukti artefak yang dapat dinilai.
+**slide:** [Bukti](<https://github.com/Rulyansyahfr/kipp-students/blob/5f17a917df92d7bf727f901beae45409e2995840/docs/portfolio/UAS/bukti/slide-taida-ruly.html>). Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Kelima fungsi TAIDA ditampilkan mandiri: sasaran dan keluaran, masalah konkret, alur artefak, hasil UR4 beserta keterbatasan, langkah berwaktu dan umpan balik Issue.
 
 **K1 Kesesuaian audiens dan tujuan:** Uji UR4 dipakai menilai penggunaan matriks/sintesis oleh pembaca luar
 
@@ -480,7 +480,7 @@ P1 audiens; P2 makna/bukti; P3 dialog tertulis; P4 tindak lanjut; P5 akuntabilit
 |---|---|---|---|---|---|---|
 | paper | 2 | 3 | 3 | 2 | 2 | 2,40 |
 | slide | 2 | 3 | 3 | 2 | 2 | 2,40 |
-| Proyek | 3 | 3 | BT | 2 | 3 | BT |
+| Proyek | 3 | 3 | 2 | 2 | 3 | 2,56 |
 
 **paper:** [Bukti](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/paper-UAS.qmd>). Kajian echo chamber dan tabel TAIDA sebagai contoh; belum konsisten menjadi pesan persuasif spesifik; placeholder metode masih ada.
 
@@ -490,13 +490,13 @@ P1 audiens; P2 makna/bukti; P3 dialog tertulis; P4 tindak lanjut; P5 akuntabilit
 
 **K2 Makna, struktur dan bukti:** Heatmap/scatter menautkan r0.727 ke dataset dan kasus
 
-**K4 Mendengarkan, dialog dan adaptasi:** Belum ditemukan respons individual terhadap reviewer
+**K4 Mendengarkan, dialog dan adaptasi:** Komentar baru satepadanh 12 Desember menanggapi review Ariya tentang caption, aksesibilitas dan reproduksibilitas. P3=2: respons relevan tetapi hanya “akan saya jadikan bahan evaluasi”; belum menyatakan revisi selesai atau pemeriksaan pemahaman. Empat kriteria lain dipertahankan, bukan dinilai ulang tanpa perubahan.
 
 **K5 Partisipasi dan tindak lanjut:** Unggah aset terhubung kasus tetapi tindak lanjut individual belum lengkap
 
 **K6 Akuntabilitas komunikasi:** Atribusi pembuat dan data sintetis ada, rerun oleh reviewer belum dilakukan
 
-**Bukti kontribusi:** [DOC-15-01](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-15-02](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-15-03](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/03-showcase.qmd>); [DOC-15-04](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-15-05](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/index.qmd>); [PR-17](<https://github.com/azral1962/kipp-triune-academic-commons/pull/17/files>); [PR-16](<https://github.com/azral1962/kipp-triune-academic-commons/pull/16/files>).
+**Bukti kontribusi:** [DOC-15-01](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-15-02](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-15-03](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/03-showcase.qmd>); [DOC-15-04](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-15-05](<https://github.com/satepadanh/kipp-students/blob/3302eaaf009ddae824d33b9010c356751d5d0b8d/portfolio/UAS/index.qmd>); [PR-17](<https://github.com/azral1962/kipp-triune-academic-commons/pull/17/files>); [PR-16](<https://github.com/azral1962/kipp-triune-academic-commons/pull/16/files>); [BT-18225041-P3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/17#issuecomment-7641449682>).
 
 ### 18225043 — Muhammad Daffa Aprilianto {#uas-18225043}
 
@@ -789,12 +789,12 @@ P1 audiens; P2 makna/bukti; P3 dialog tertulis; P4 tindak lanjut; P5 akuntabilit
 | Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
 |---|---|---|---|---|---|---|
 | paper | 3 | 4 | 4 | 3 | 3 | 3,40 |
-| slide | BT | BT | BT | BT | BT | BT |
+| slide | 4 | 4 | 4 | 3 | 4 | 3,80 |
 | Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
 
 **paper:** [Bukti](<https://github.com/sarah-chreta/kipp-students/blob/f2a2f22f503b297b59204bb5267ac179a2c8a60b/portfolio/UAS/paper.qmd>). Paradoks efisiensi vs belajar, bukti risiko/manfaat seimbang; THINK konseptual belum diuji; coba tugas berikutnya tanpa waktu/kanal.
 
-**slide:** BT. Belum cukup bukti artefak yang dapat dinilai.
+**slide:** [Bukti](<https://github.com/sarah-chreta/kipp-students/blob/11186dd6adbef0f19ffdf679f9236ae49c5997d4/portfolio/UAS/deck.qmd>). Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Kontras 30 detik vs mampu menjelaskan, membedakan studi pekerja dan intervensi tutor, serta THINK Loop dan satu soal variasi pada tugas berikutnya. Manfaat THINK Loop masuk akal tetapi belum diuji langsung; tidak diisi dari studi produk lain.
 
 **K1 Kesesuaian audiens dan tujuan:** Tutorial ditujukan pemula memilih grafik dan sumbu jujur
 
@@ -844,23 +844,23 @@ P1 audiens; P2 makna/bukti; P3 dialog tertulis; P4 tindak lanjut; P5 akuntabilit
 
 | Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
 |---|---|---|---|---|---|---|
-| paper | 3 | 4 | 4 | 4 | 3 | 3,60 |
+| paper | 4 | 4 | 4 | 4 | 4 | 4 |
 | slide | 3 | 4 | 4 | 4 | 3 | 3,60 |
 | Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
 
-**paper:** [Bukti](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UAS/paper.qmd>). Target sumber belajar reusable; Bayes dan pre3→7,5, gain0,64; CTA coba/perbaiki belum seoperasional langkah berwaktu.
+**paper:** [Bukti](<https://github.com/ambreluee/kipp-students/blob/b6a30f593d2d24113a79b50b39ca7e8806f51996/portfolio/UAS/paper.qmd>). Pembaruan UAS dosen, 2026-12-16. Target4: dua kelompok sasaran dan luaran dijelaskan, yaitu pembelajar nonprobstat serta pengembang yang memperbaikiS4. Attention4: contoh tes positif memperlihatkan kondisi tertukar, base rate dan risiko menerima angkaAI tanpa penalaran. Interest4: tiga rute dibandingkan; ruteR3 memadukan materi, latihan manual, tutor dan pengujian tanpaAI. Desire4: hasil3→7,5/g0,64 diimbangi batas empat peserta, hanya dua memenuhi kriteria, kelemahanS4 serta form yang tidak identik. Action4: urutan30menit memiliki keluaran, pengembang diberi tugas revisiS4, batas sebelum20Desember dan kanal komentarPR61. Audiens3: C-L01/LP01 menghubungkan kebutuhan belajar mandiri dengan instrumen dan uji empat orang; adaptasi terhadap kelompok berbeda belum cukup untuk4. Makna/struktur3: instrumen, hasil parsial, rubrik dan batas sampel dapat ditelusuri; revisiS4 belum diuji ulang. Dialog/adaptasi3: komentarWinda padaPR61 dan perubahan refleksi terdokumentasi; latihan tambahan kritikAI masih rencana. Partisipasi/tindak lanjut3: C-L01 mengkreditkan penilai kedua/koordinasi; LP01 mengkreditkan Winda bersamaRosianna. Kelanjutan ujiS4 belum tersedia. Akuntabilitas3: bantuanAI, sampel kecil dan hasilS4 yang belum memuaskan diungkap. Keanggotaan tim tidak otomatis menjadi bukti semua kontribusi. Blob ba7a2ab0b6f6488afee3afded2882d577bc8569e
 
-**slide:** [Bukti](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UAS/slides.qmd>). AlurTAIDA dan hasil/batas jelas, notes ajak soal tanpaAI; langkah awal belum waktu/output sejelas target.
+**slide:** [Bukti](<https://github.com/ambreluee/kipp-students/blob/b6a30f593d2d24113a79b50b39ca7e8806f51996/portfolio/UAS/slides.qmd>). Pembaruan UAS dosen, 2026-12-16. Target3: catatan pembicara menyebut mahasiswa yang belum belajar probstat; targetnya jelas tetapi luaran dan kelompok pengembang tidak seoperasional paper terbaru. Attention4: diagram membedakan probabilitas tes dengan peluang sakit setelah hasil positif; risiko menerima jawabanAI konkret. Interest4: urutan K/S/P dan alasan memilihR3 dijelaskan, dengan kewajiban tabel manual serta post-test tanpaAI. Desire4: hasil skor, gain, transfer dan kelemahanS4 ditampilkan bersama batas sampel serta masalah pilot. Action3: mencoba alur, mengerjakan tes tanpaAI dan komentarPR61 jelas, tetapi belum memiliki waktu, batas revisi dan keluaran seoperasional paper. Blob a978aad59e23a1b28018b3a2b6f94e552132e71a
 
-**K1 Kesesuaian audiens dan tujuan:** Kebutuhan belajar mandiri tanpa paham semu terhubung uji
+**K1 Kesesuaian audiens dan tujuan:** Audiens3: C-L01/LP01 menghubungkan kebutuhan belajar mandiri dengan instrumen dan uji empat orang; adaptasi terhadap kelompok berbeda belum cukup untuk4. Makna/struktur3: instrumen, hasil parsial, rubrik dan batas sampel dapat ditelusuri; revisiS4 belum diuji ulang. Dialog/adaptasi3: komentarWinda padaPR61 dan perubahan refleksi terdokumentasi; latihan tambahan kritikAI masih rencana. Partisipasi/tindak lanjut3: C-L01 mengkreditkan penilai kedua/koordinasi; LP01 mengkreditkan Winda bersamaRosianna. Kelanjutan ujiS4 belum tersedia. Akuntabilitas3: bantuanAI, sampel kecil dan hasilS4 yang belum memuaskan diungkap. Keanggotaan tim tidak otomatis menjadi bukti semua kontribusi.
 
-**K2 Makna, struktur dan bukti:** Membedakan peningkatan skor dengan kemandirian peserta
+**K2 Makna, struktur dan bukti:** Audiens3: C-L01/LP01 menghubungkan kebutuhan belajar mandiri dengan instrumen dan uji empat orang; adaptasi terhadap kelompok berbeda belum cukup untuk4. Makna/struktur3: instrumen, hasil parsial, rubrik dan batas sampel dapat ditelusuri; revisiS4 belum diuji ulang. Dialog/adaptasi3: komentarWinda padaPR61 dan perubahan refleksi terdokumentasi; latihan tambahan kritikAI masih rencana. Partisipasi/tindak lanjut3: C-L01 mengkreditkan penilai kedua/koordinasi; LP01 mengkreditkan Winda bersamaRosianna. Kelanjutan ujiS4 belum tersedia. Akuntabilitas3: bantuanAI, sampel kecil dan hasilS4 yang belum memuaskan diungkap. Keanggotaan tim tidak otomatis menjadi bukti semua kontribusi.
 
-**K4 Mendengarkan, dialog dan adaptasi:** Tanggapan/revisi refleksi dan usulan latihan kritik AI tercatat
+**K4 Mendengarkan, dialog dan adaptasi:** Audiens3: C-L01/LP01 menghubungkan kebutuhan belajar mandiri dengan instrumen dan uji empat orang; adaptasi terhadap kelompok berbeda belum cukup untuk4. Makna/struktur3: instrumen, hasil parsial, rubrik dan batas sampel dapat ditelusuri; revisiS4 belum diuji ulang. Dialog/adaptasi3: komentarWinda padaPR61 dan perubahan refleksi terdokumentasi; latihan tambahan kritikAI masih rencana. Partisipasi/tindak lanjut3: C-L01 mengkreditkan penilai kedua/koordinasi; LP01 mengkreditkan Winda bersamaRosianna. Kelanjutan ujiS4 belum tersedia. Akuntabilitas3: bantuanAI, sampel kecil dan hasilS4 yang belum memuaskan diungkap. Keanggotaan tim tidak otomatis menjadi bukti semua kontribusi.
 
-**K5 Partisipasi dan tindak lanjut:** Mengoordinasikan review dan bahan showcase dengan tugas spesifik
+**K5 Partisipasi dan tindak lanjut:** Audiens3: C-L01/LP01 menghubungkan kebutuhan belajar mandiri dengan instrumen dan uji empat orang; adaptasi terhadap kelompok berbeda belum cukup untuk4. Makna/struktur3: instrumen, hasil parsial, rubrik dan batas sampel dapat ditelusuri; revisiS4 belum diuji ulang. Dialog/adaptasi3: komentarWinda padaPR61 dan perubahan refleksi terdokumentasi; latihan tambahan kritikAI masih rencana. Partisipasi/tindak lanjut3: C-L01 mengkreditkan penilai kedua/koordinasi; LP01 mengkreditkan Winda bersamaRosianna. Kelanjutan ujiS4 belum tersedia. Akuntabilitas3: bantuanAI, sampel kecil dan hasilS4 yang belum memuaskan diungkap. Keanggotaan tim tidak otomatis menjadi bukti semua kontribusi.
 
-**K6 Akuntabilitas komunikasi:** Mengakui S4 belum penuh dan keterbatasan empat peserta
+**K6 Akuntabilitas komunikasi:** Audiens3: C-L01/LP01 menghubungkan kebutuhan belajar mandiri dengan instrumen dan uji empat orang; adaptasi terhadap kelompok berbeda belum cukup untuk4. Makna/struktur3: instrumen, hasil parsial, rubrik dan batas sampel dapat ditelusuri; revisiS4 belum diuji ulang. Dialog/adaptasi3: komentarWinda padaPR61 dan perubahan refleksi terdokumentasi; latihan tambahan kritikAI masih rencana. Partisipasi/tindak lanjut3: C-L01 mengkreditkan penilai kedua/koordinasi; LP01 mengkreditkan Winda bersamaRosianna. Kelanjutan ujiS4 belum tersedia. Akuntabilitas3: bantuanAI, sampel kecil dan hasilS4 yang belum memuaskan diungkap. Keanggotaan tim tidak otomatis menjadi bukti semua kontribusi.
 
 **Bukti kontribusi:** [DOC-28-01](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UAS/01-penugasan-kontribusi.qmd>); [DOC-28-02](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UAS/02-review-dan-uji.qmd>); [DOC-28-03](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UAS/03-showcase.qmd>); [DOC-28-04](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UAS/04-refleksi-individual.qmd>); [DOC-28-05](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UAS/index.qmd>); [PR-61](<https://github.com/azral1962/kipp-triune-academic-commons/pull/61/files>); [PR-63](<https://github.com/azral1962/kipp-triune-academic-commons/pull/63/files>); [PR-71](<https://github.com/azral1962/kipp-triune-academic-commons/pull/71/files>); [PR-54](<https://github.com/azral1962/kipp-triune-academic-commons/pull/54/files>); [PR-53](<https://github.com/azral1962/kipp-triune-academic-commons/pull/53/files>); [PR-52](<https://github.com/azral1962/kipp-triune-academic-commons/pull/52/files>); [KOM-61-1](<https://github.com/azral1962/kipp-triune-academic-commons/pull/61#issuecomment-7469131490>).
 
@@ -1802,13 +1802,13 @@ P1 audiens; P2 makna/bukti; P3 dialog tertulis; P4 tindak lanjut; P5 akuntabilit
 
 | Aspek | T / P1 | At / P2 | I / P3 | D / P4 | Ac / P5 | Skor /4 |
 |---|---|---|---|---|---|---|
-| paper | BT | BT | BT | BT | BT | BT |
-| slide | BT | BT | BT | BT | BT | BT |
+| paper | 4 | 4 | 4 | 3 | 4 | 3,80 |
+| slide | 4 | 4 | 4 | 3 | 3 | 3,60 |
 | Proyek | 3 | 3 | 3 | 3 | 3 | 3 |
 
-**paper:** BT. Belum cukup bukti artefak yang dapat dinilai.
+**paper:** [Bukti](<https://github.com/Fargudd/kipp-students/blob/c2fb750f781fff7e20dfe763da34bb6f782804cc/portfolio/UAS/bukti/taida-paper-farrel.qmd>). Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Target kemampuan, kontras eksperimen, contoh Bayes dan batas populasi jelas. Manfaat K-L01 belum diuji pada mahasiswa; Desire=3. Langkah hari ini, jawaban/alasan sebelum kunci dan cek sumber mendukung Action=4.
 
-**slide:** BT. Belum cukup bukti artefak yang dapat dinilai.
+**slide:** [Bukti](<https://github.com/Fargudd/kipp-students/blob/c2fb750f781fff7e20dfe763da34bb6f782804cc/portfolio/UAS/bukti/taida-slides-farrel.qmd>). Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Target kemampuan dan contoh Bayes kuat; manfaat K-L01 dibatasi secara jujur dan belum diuji. Lima langkah dapat diikuti, tetapi ajakan akhir belum menyatakan pemicu/waktu dan keluaran awal sejelas paper.
 
 **K1 Kesesuaian audiens dan tujuan:** Materi paham semu menargetkan mahasiswa pemula
 

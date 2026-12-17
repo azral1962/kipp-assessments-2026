@@ -5,14 +5,15 @@ Tabel berikut memakai nilai semester terkini setelah pembaruan mingguan dan peni
 | NIM | Paper /100 | Slide /100 | Proyek /100 | UAS /100 | CPMK4 /100 | Akhir /100 | Huruf |
 |---|---|---|---|---|---|---|---|
 | 18225017 | 95 | 90 | 84,38 | 88,44 | 80,68 | 83,36 | AB |
-| 18225033 | 85 | 95 | 78,12 | 84,06 | 74,84 | 87,46 | AB |
-| 18225091 | 100 | 100 | 75 | 87,50 | 90,62 | 85,16 | AB |
-| 18225051 | 70 | 65 | 71,88 | 69,69 | 65,57 | 71,60 | B |
+| 18225033 | 85 | 95 | 78,12 | 84,06 | 84,74 | 96,18 | A |
+| 18225091 | 100 | 100 | 75 | 87,50 | 90,62 | 87,24 | AB |
+| 18225051 | 70 | 65 | 71,88 | 69,69 | 65,57 | 70,91 | B |
 | 18225097 | 100 | 100 | 95,31 | 97,66 | 92,06 | 96,97 | A |
 | 18225003 | 95 | 85 | 75 | 82,50 | 88,65 | 94,04 | A |
 | 18225095 | 75 | 70 | 75 | 73,75 | 81,46 | 82,17 | AB |
 | 18225023 | 100 | 100 | 82,81 | 91,41 | 85,29 | 88,68 | AB |
 | 18225107 | 100 | 100 | 92,19 | 96,09 | 93,88 | 92,22 | A |
+| 18225069 | 100 | 90 | 75 | 85 | 80,52 | 92,01 | A |
 
 ### 18225017 — Muhammad Aquilla Arizqy
 
@@ -105,3 +106,12 @@ Pemetaan R05→VKS/DECIDE/ACT/LEARN secara eksplisit menghubungkan kebutuhan aku
 **slide**: skor Target–Attention–Interest–Desire–Action 4, 4, 4, 4, 4. Sasaran mahasiswa S1 dan indikator kesesuaian angka/klaim, bentuk visual dan pencegahan informasi rekaan dinyatakan. Pembuka konkret satuan 0,47 dan risiko label persen menjadikan masalah langsung dapat diperiksa; paper halaman 1, slide 1–2. VKS, pilihan visual dan audit dua arah menjelaskan mekanisme manfaat dan keputusan manusia; paper bagian Design, slide 3–4. Bukti 30/35 beserta 3 sebagian, 2 belum terverifikasi; batas baseline dan retest sintetis mencegah janji berlebihan. Ajakan 30 menit, satu rancangan dan satu baris verifikasi; pemeriksaan teman, tahan publikasi bila ada selisih dan lapor Issue #49. Paper halaman 2, slide 5. [Bukti versi yang diperiksa](<https://github.com/Mkafkaa/repo/blob/8eaf25999d480a464d10c3e11a03a36280ec9028/portfolio/UAS/slide-taida-5-menit-kafka.pdf>).
 
 **Bukti kontribusi proyek:** [Bukti 1](<https://github.com/Mkafkaa/repo/blob/8eaf25999d480a464d10c3e11a03a36280ec9028/portfolio/UAS/02-review-dan-uji.qmd>); [Bukti 2](<https://github.com/azral1962/kipp-triune-academic-commons/pull/45#issuecomment-7470635248>); [Bukti 3](<https://github.com/azral1962/kipp-triune-academic-commons/pull/33#pullrequestreview-6212077196>).
+
+
+### 18225069 — Winda Naila Nur Aisyah
+
+Audiens3: C-L01/LP01 menghubungkan kebutuhan belajar mandiri dengan instrumen dan uji empat orang; adaptasi terhadap kelompok berbeda belum cukup untuk4. Makna/struktur3: instrumen, hasil parsial, rubrik dan batas sampel dapat ditelusuri; revisiS4 belum diuji ulang. Dialog/adaptasi3: komentarWinda padaPR61 dan perubahan refleksi terdokumentasi; latihan tambahan kritikAI masih rencana. Partisipasi/tindak lanjut3: C-L01 mengkreditkan penilai kedua/koordinasi; LP01 mengkreditkan Winda bersamaRosianna. Kelanjutan ujiS4 belum tersedia. Akuntabilitas3: bantuanAI, sampel kecil dan hasilS4 yang belum memuaskan diungkap. Keanggotaan tim tidak otomatis menjadi bukti semua kontribusi.
+
+**paper**: skor Target–Attention–Interest–Desire–Action 4, 4, 4, 4, 4. Target4: dua kelompok sasaran dan luaran dijelaskan, yaitu pembelajar nonprobstat serta pengembang yang memperbaikiS4. Attention4: contoh tes positif memperlihatkan kondisi tertukar, base rate dan risiko menerima angkaAI tanpa penalaran. Interest4: tiga rute dibandingkan; ruteR3 memadukan materi, latihan manual, tutor dan pengujian tanpaAI. Desire4: hasil3→7,5/g0,64 diimbangi batas empat peserta, hanya dua memenuhi kriteria, kelemahanS4 serta form yang tidak identik. Action4: urutan30menit memiliki keluaran, pengembang diberi tugas revisiS4, batas sebelum20Desember dan kanal komentarPR61. [Bukti versi yang diperiksa](<https://github.com/ambreluee/kipp-students/blob/b6a30f593d2d24113a79b50b39ca7e8806f51996/portfolio/UAS/paper.qmd>).
+
+**slide**: skor Target–Attention–Interest–Desire–Action 3, 4, 4, 4, 3. Target3: catatan pembicara menyebut mahasiswa yang belum belajar probstat; targetnya jelas tetapi luaran dan kelompok pengembang tidak seoperasional paper terbaru. Attention4: diagram membedakan probabilitas tes dengan peluang sakit setelah hasil positif; risiko menerima jawabanAI konkret. Interest4: urutan K/S/P dan alasan memilihR3 dijelaskan, dengan kewajiban tabel manual serta post-test tanpaAI. Desire4: hasil skor, gain, transfer dan kelemahanS4 ditampilkan bersama batas sampel serta masalah pilot. Action3: mencoba alur, mengerjakan tes tanpaAI dan komentarPR61 jelas, tetapi belum memiliki waktu, batas revisi dan keluaran seoperasional paper. [Bukti versi yang diperiksa](<https://github.com/ambreluee/kipp-students/blob/b6a30f593d2d24113a79b50b39ca7e8806f51996/portfolio/UAS/slides.qmd>).

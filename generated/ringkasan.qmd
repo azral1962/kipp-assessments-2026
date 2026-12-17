@@ -1,8 +1,8 @@
-Data dibekukan pada **16 Desember 2026 (Asia/Jakarta)**. Dari **63 mahasiswa**, **53** memiliki nilai akhir lengkap dan **10** masih BT pada sedikitnya satu CPMK. Daftar CSV berisi 65 baris, termasuk 2 baris nonmahasiswa yang dikecualikan dari statistik nilai.
+Data dibekukan pada **17 Desember 2026 (Asia/Jakarta)**. Dari **63 mahasiswa**, **56** memiliki nilai akhir lengkap dan **7** masih BT pada sedikitnya satu CPMK. Daftar CSV berisi 65 baris, termasuk 2 baris nonmahasiswa yang dikecualikan dari statistik nilai.
 
 | CPMK | Terukur | BT | Cakupan angka |
 |---|---|---|---|
-| 1 | 58 | 5 | Penjelasan prinsip interpersonal |
-| 2 | 56 | 7 | Demonstrasi diri melalui UTS1 |
-| 3 | 57 | 6 | Penjelasan prinsip publik |
+| 1 | 59 | 4 | Penjelasan prinsip interpersonal |
+| 2 | 58 | 5 | Demonstrasi diri melalui UTS1 |
+| 3 | 58 | 5 | Penjelasan prinsip publik |
 | 4 | 60 | 3 | Komunikasi profesional; bukti tertulis/simulasi |

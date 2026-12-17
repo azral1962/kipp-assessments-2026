@@ -8,6 +8,8 @@ Pemeriksaan juga memastikan tidak ada cache kesalahan formula Excel pada workboo
 
 Pada pembaruan spreadsheet sebelumnya, uji perubahan satu dimensi menjadi BT telah memastikan propagasi ke CPMK2 dan gerbang nilai akhir. Pemeriksaan batas konversi huruf dilakukan pada angka tepat dan di sekitar ambang. Buku mempertahankan aturan tersebut dan merekonsiliasi hasil akhirnya. @rekap2026
 
+{{< include generated/local-llm.qmd >}}
+
 ## Versi dan riwayat
 
 Salinan rubrik lama dalam `bahan` diarsipkan sebelum diselaraskan dengan rubrik yang berlaku di akar proyek. Perubahan pemeriksaan ulang UTS1 disimpan dengan URL versi commit, hash, skor per dimensi, alasan dan status. Dokumen historis tidak dihapus atau ditulis ulang seolah-olah sudah memuat pemeriksaan terbaru.

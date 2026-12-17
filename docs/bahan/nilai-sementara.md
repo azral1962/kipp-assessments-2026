@@ -1,10 +1,10 @@
 # Daftar Nilai Sementara Hasil Asesmen
 
-Diperbarui: 15-12-2026 22:08 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
+Diperbarui: 17-12-2026 06:04 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
 
 Nilai asesmen mingguan menggunakan skala 1–4. Tanda — berarti belum ada nilai tercatat, bukan nol. Total merupakan jumlah nilai mingguan yang tercatat, tidak termasuk A08. UTS W08 menggunakan penilaian terpisah pada skala 0–100 dan tidak ditampilkan dalam tabel mingguan ini. Kolom mingguan yang seluruhnya kosong tidak ditampilkan.
 
-Jumlah peserta: 65; sudah memiliki nilai mingguan: 59; belum memiliki nilai mingguan: 6.
+Jumlah peserta: 65; sudah memiliki nilai mingguan: 60; belum memiliki nilai mingguan: 5.
 
 | No. | NIM | Nama | A01 | A02 | A03 | A04 | A05 | A06 | A07 | A09 | A10 | A11 | A12 | A13 | A14 | A15 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14,7 +14,7 @@ Jumlah peserta: 65; sudah memiliki nilai mingguan: 59; belum memiliki nilai ming
 | 4 | 18223103 | Muhammad Dhafin Faidhulhaq | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
 | 5 | 18225001 | Kezia Josephine Manik | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 6 | 18225003 | Erin Cherryl Angela | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
-| 7 | 18225005 | Virdhi Yastana Buma | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| 7 | 18225005 | Virdhi Yastana Buma | — | 2 | 2 | 2 | 2 | 2 | 2 | — | — | — | — | — | — | — | 12 |
 | 8 | 18225007 | Ammar Zharif Fakhrudin | 4 | 4 | 4 | 4 | 4 | — | — | — | — | — | — | — | — | — | 20 |
 | 9 | 18225011 | Azka Atha'Us Salam | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 10 | 18225013 | Ahmad Ibrahim Alhakim | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
@@ -35,7 +35,7 @@ Jumlah peserta: 65; sudah memiliki nilai mingguan: 59; belum memiliki nilai ming
 | 25 | 18225045 | Tristan Anthony Wijaya | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 26 | 18225047 | Rijal Kholis Al-Ausath | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 27 | 18225049 | Cecilia Maura Ciptami P | 4 | 4 | 4 | 4 | 4 | 3 | 4 | 3 | 4 | 3 | 3 | 4 | 4 | 4 | 52 |
-| 28 | 18225051 | Jevon Cleverivello Aritonang | 4 | 4 | 3 | 3 | 3 | — | — | — | 3 | 3 | 3 | 3 | 3 | — | 32 |
+| 28 | 18225051 | Jevon Cleverivello Aritonang | 4 | 4 | 3 | 3 | 3 | 2 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | — | 40 |
 | 29 | 18225053 | Muhammad Razka Adhitya | 3 | 3 | 3 | 3 | — | — | — | — | — | — | — | — | — | — | 12 |
 | 30 | 18225055 | Dimas Nurizki Falah | 4 | 4 | 4 | 3 | 3 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 4 | 4 | 53 |
 | 31 | 18225057 | Tio Christian Doly Silitonga | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 4 | 4 | 4 | 4 | 3 | 4 | — | 49 |
@@ -44,7 +44,7 @@ Jumlah peserta: 65; sudah memiliki nilai mingguan: 59; belum memiliki nilai ming
 | 34 | 18225063 | Eka Suci Ramadhani | 4 | 4 | 4 | 4 | 4 | 3 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 55 |
 | 35 | 18225065 | Sarah Christine R. Tambunan | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 3 | 4 | 3 | 4 | 4 | 4 | 4 | 52 |
 | 36 | 18225067 | Davin Manuel Halim | 4 | 3 | 3 | 3 | 3 | 4 | 4 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 45 |
-| 37 | 18225069 | Winda Naila Nur Aisyah | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 4 | 54 |
+| 37 | 18225069 | Winda Naila Nur Aisyah | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 38 | 18225071 | Michelle Nataneilla | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 39 | 18225073 | Sabrina Aurelyn Sibarani | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 4 | 4 | 3 | 4 | 4 | 54 |
 | 40 | 18225075 | Davindra Rasya Nugroho | 3 | 3 | 3 | 4 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 43 |
@@ -55,7 +55,7 @@ Jumlah peserta: 65; sudah memiliki nilai mingguan: 59; belum memiliki nilai ming
 | 45 | 18225085 | Muhammad Faisal Ramadhan | 3 | 3 | 4 | 4 | 3 | 3 | 3 | 3 | 4 | 3 | 4 | 3 | 4 | — | 44 |
 | 46 | 18225087 | Muhammad Nabil Aizar Ramadhan | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 47 | 18225089 | Ariya Nanda Harimawan | 4 | 4 | 4 | 3 | 4 | 4 | 4 | 3 | 3 | 3 | 3 | 2 | 3 | — | 44 |
-| 48 | 18225091 | Muhammad Orkhan | 3 | 3 | 3 | 4 | 3 | 3 | 3 | 4 | 3 | 3 | 3 | 4 | 3 | 4 | 46 |
+| 48 | 18225091 | Muhammad Orkhan | 3 | 4 | 3 | 4 | 3 | 3 | 3 | 4 | 3 | 3 | 3 | 4 | 3 | 4 | 47 |
 | 49 | 18225093 | Agastya Tristan Dhaniswara | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 4 | 4 | 55 |
 | 50 | 18225095 | Tirta Wening Putri Harsono | 3 | 3 | 3 | 3 | 4 | 3 | 4 | 4 | 3 | 3 | 4 | 4 | 4 | 4 | 49 |
 | 51 | 18225097 | Fayza Kamilia | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
