@@ -90,7 +90,11 @@ RECENT_PATHS=[R/p for p in [
  'assessment-uts/adopt-18225061-18225007-20261217/decision.json',
  'assessment-uts/adopt-five-20261218/decision.json',
  'assessment-uts/adopt-virdhi-20261218/decision.json',
- 'assessment-uts/adopt-all-evidence-20261218/decision.json'] if (R/p).exists()]
+ 'assessment-uts/adopt-all-evidence-20261218/decision.json',
+ 'assessment-uts/adopt-aquilla-jevon-20261218/decision.json',
+ 'assessment-uts/adopt-farrel-20261218/decision.json',
+ 'assessment-uts/adopt-pending-20261218/decision.json',
+ 'assessment-uts/adopt-jevon-aquilla-uts-20261218-1920/decision.json'] if (R/p).exists()]
 RECENT={};RECENT_DECISIONS=list(map(read,RECENT_PATHS))
 for decision in RECENT_DECISIONS:
  assert decision['status']=='DIADOPSI DOSEN'
@@ -257,10 +261,28 @@ inputs.extend(BT_PATHS)
 inputs.extend(RECENT_PATHS)
 if (R/'assessment-uts/adopt-all-evidence-20261218/decision.json').exists():
  inputs.extend(R/'assessment-uts/all-evidence-sweep-20261218'/name for name in ['proposal.json','hasil-verifikasi.md','verification.json'])
+if (R/'assessment-uts/adopt-aquilla-jevon-20261218/decision.json').exists():
+ for nim in ['18225017','18225051']:
+  inputs.extend(R/f'assessment-uts/recheck-{nim}-20261218'/name for name in ['proposal.json','hasil-pemeriksaan.md','verification.json'])
+if (R/'assessment-uts/adopt-farrel-20261218/decision.json').exists():
+ inputs.extend(R/'assessment-uts/recheck-18225121-20261218'/name for name in ['proposal.json','hasil-pemeriksaan.md','verification.json'])
+if (R/'assessment-uts/adopt-pending-20261218/decision.json').exists():
+ for dirname in ['recheck-18225089-20261218','recheck-18225051-20261218-1807','recheck-18225017-20261218-1807']:
+  inputs.extend(R/'assessment-uts'/dirname/name for name in ['proposal.json','hasil-pemeriksaan.md','verification.json'])
+if (R/'assessment-uts/adopt-jevon-aquilla-uts-20261218-1920/decision.json').exists():
+ for nim in ['18225051','18225017','18225089']:
+  inputs.extend(R/'assessment-uts/recheck-three-20261218-1920'/nim/name for name in ['proposal.json','hasil-pemeriksaan.md','verification.json'])
 if WINDA_DECISION:inputs.append(WINDAPATH)
 inputs.extend(p for p in [R/'assessment-taida/update-uas-jfa-20261213/source-check.json',R/'assessment-taida/update-uas-jfa-20261213/verification.json']if p.exists())
 inputs.extend(SEVENPATHS)
 WEEKLY_AUDIT=max(p.parent for p in (R/'assessment-portal').glob('refresh-weekly-*/verification.json'))
+WEEKLY_SOURCE=B/'bahan/nilai-sementara.md'
+weekly_expected=read(WEEKLY_AUDIT/'input.json')['source_sha256']
+if sha(WEEKLY_SOURCE)!=weekly_expected and not any(read(p).get('weekly_markdown_sha256')==sha(WEEKLY_SOURCE) for p in LOCAL_WEEKLY_PATHS):
+ frozen=sorted(p for p in (B/'bahan').glob('nilai-mingguan-diadopsi-*.md') if sha(p)==weekly_expected)
+ assert len(frozen)==1,'Sumber mingguan berubah; diperlukan satu snapshot sumber yang sesuai keputusan terakhir'
+ WEEKLY_SOURCE=frozen[0]
+ inputs=[WEEKLY_SOURCE if p==B/'bahan/nilai-sementara.md' else p for p in inputs]
 inputs.extend(p for p in [WEEKLY_AUDIT/'input.json',WEEKLY_AUDIT/'verification.json']if p.exists())
 inputs.extend(p for p in [ERIN_UTS_PATH,ERIN_UTS_PATH.parent/'source-check.json',ERIN_UTS_PATH.parent/'verification.json',R/'assessment-taida/update-uas-18225003-20261214/source-check.json',R/'assessment-taida/update-uas-18225003-20261214/verification.json']if p.exists())
 inputs.extend(p for p in [TIRTA_UTS_PATH,TIRTA_UTS_PATH.parent/'sources.json',TIRTA_UTS_PATH.parent/'adoption-verification.json']if p.exists())
@@ -302,7 +324,7 @@ if WINDA_DECISION:
 if LOCAL_DECISIONS:manifest['status']+=' Pembaruan local LLM dimoderasi dosen; rincian pada register persetujuan.'
 if RECENT_DECISIONS:
  manifest['recent_adoptions']=[dict(path=str(p.relative_to(R)),sha256=sha(p)) for p in RECENT_PATHS]
- manifest['status']='Snapshot '+snapshot_date+': seluruh keputusan dosen yang tercatat pada recent_adoptions diterapkan sesuai lingkup unitnya. Adopsi terbaru mencakup 40 unit UTS/UAS pada 13 mahasiswa dari verifikasi seluruh 63 repo, termasuk usulan UTS Dimas yang sebelumnya belum diadopsi. Rekap mingguan 18 Desember pukul 15.00 WIB digunakan; BT bukan nol. UTS1 Virdhi, makalah UTS 100, UTS3b Tirta 90 dan override Winda/Sabrina dipertahankan; usulan UAS Virdhi yang belum diadopsi tidak diterapkan.'
+ manifest['status']='Snapshot '+snapshot_date+': seluruh keputusan dosen yang tercatat pada recent_adoptions diterapkan sesuai lingkup unitnya, termasuk hasil verifikasi seluruh 63 repo, pembaruan UAS Aquilla/Jevon dan UTS1 Farrel. CPMK2 serta nilai akhir Farrel kini numerik setelah transkrip dialog diri terbaru diadopsi. UTS1 Jevon tetap 62,50. '+read(WEEKLY_AUDIT/'input.json')['source_updated']+' BT bukan nol. UTS1 Virdhi, makalah UTS 100, UTS3b Tirta 90 dan override Winda/Sabrina dipertahankan; usulan UAS Virdhi yang belum diadopsi tidak diterapkan.'
 include('local-llm','## Penilaian LLM lokal\n\nPrompt UTS, TAIDA, dan proyek tertulis memakai paket kalibrasi Commons 20261216-v4. Model hanya mengusulkan skor; setiap perubahan resmi menyimpan persetujuan dosen, hash sumber, prompt, workbook sebelum/sesudah dan kutipan bukti. Formula workbook yang sama menghitung CPMK dan nilai akhir. BT tidak diubah menjadi nol; nilai dosen yang ditetapkan eksplisit dipertahankan kecuali diganti secara eksplisit.\n\n'+table(['NIM','Jenis','Penilai','Waktu UTC','Unit diterapkan'],[[d['nim'],d['assessment_type'],esc(d['assessor']),d['approved_at'][:16].replace('T',' '),', '.join(d['plan']['applied_units'])] for d in LOCAL_DECISIONS]))
 write(DATA/'snapshot.json',json.dumps({'manifest':manifest,'records':records,'project_sources':list(source_by.values()),'artifacts':PROJECT['artifacts']},ensure_ascii=False,indent=2))
 write(DATA/'formulas.json',json.dumps(formulas,ensure_ascii=False,indent=2));write(DATA/'manifest.json',json.dumps(manifest,ensure_ascii=False,indent=2))
@@ -461,12 +483,12 @@ if SEVEN:
 if (WEEKLY_AUDIT/'verification.json').exists():
  wa=read(WEEKLY_AUDIT/'verification.json');wi=read(WEEKLY_AUDIT/'input.json')
  local_weekly=[read(p) for p in LOCAL_WEEKLY_PATHS]
- assert wi['source_sha256']==sha(B/'bahan/nilai-sementara.md') or any(x.get('weekly_markdown_sha256')==sha(B/'bahan/nilai-sementara.md') for x in local_weekly)
- weekly_text='## Pembaruan nilai mingguan terbaru\n\n'+wi['source_updated']+'\n\nSumber: `assessments/bahan/nilai-sementara.md`. Sebanyak '+str(wa['changed_scores'])+' skor pada '+str(wa['students_changed'])+' peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. Tabel berikut mengisolasi dampak pembaruan mingguan dengan UTS/UAS yang telah diadopsi tetap; hasil akhir terkini seluruh mahasiswa ada pada lampiran rekap. Penurunan skor sumber diterapkan sebagaimana kenaikan; nilai tidak ditahan pada angka lama.\n\n'
+ assert wi['source_sha256']==sha(WEEKLY_SOURCE) or any(x.get('weekly_markdown_sha256')==sha(WEEKLY_SOURCE) for x in local_weekly)
+ weekly_text='## Pembaruan nilai mingguan terbaru\n\n'+wi['source_updated']+'\n\nSumber nilai yang telah diadopsi: `'+str(WEEKLY_SOURCE.relative_to(B))+'`. Sebanyak '+str(wa['changed_scores'])+' skor pada '+str(wa['students_changed'])+' peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02, A03, dan A04. CPMK3 memakai A04, A05, A06, A07, A09, A10, A11, A12, dan A13. Rata-rata hanya menggunakan skor numerik. Tabel berikut mengisolasi dampak pembaruan mingguan dengan UTS/UAS yang telah diadopsi tetap; hasil akhir terkini seluruh mahasiswa ada pada lampiran rekap. Penurunan skor sumber diterapkan sebagaimana kenaikan; nilai tidak ditahan pada angka lama.\n\n'
  weekly_text+=table(['NIM','Nama','Akhir sebelumnya','Akhir terkini','Huruf terkini'],[[x['nim'],esc(x['name']),fmt(x['before']),fmt(x['after']),x['grade']]for x in wa['final_changes']])
  include('ringkasan-mingguan',wi['source_updated']+' Sebanyak **'+str(wa['changed_scores'])+' skor pada '+str(wa['students_changed'])+' mahasiswa** diperbarui. CPMK1, CPMK3 dan nilai akhir dihitung ulang, sedangkan UTS/UAS yang sudah diadopsi tetap. Skor baru yang menggantikan BT dapat menurunkan rata-rata; BT tidak dihitung nol. Rincian perubahan tersedia pada lampiran audit.')
  include('pembaruan-mingguan-20261213-1936',weekly_text);t+='\n'+weekly_text
- matching_weekly=[x for x in local_weekly if x.get('weekly_markdown_sha256')==sha(B/'bahan/nilai-sementara.md')]
+ matching_weekly=[x for x in local_weekly if x.get('weekly_markdown_sha256')==sha(WEEKLY_SOURCE)]
  if matching_weekly:
   latest=max(matching_weekly,key=lambda x:x['approved_at'])
   note='Sinkronisasi mingguan layanan lokal '+latest['approved_at'][:16].replace('T',' ')+' UTC, disetujui '+latest['assessor']+'. Skor pada lampiran tugas dan workbook merupakan hasil sinkronisasi terbaru; uraian perubahan sebelumnya pada register adalah riwayat. CPMK1/CPMK3 dihitung dari skor numerik sesuai pemetaan; BT bukan nol.'
@@ -525,7 +547,11 @@ if BT_DECISIONS:
  uts_nims=sorted({u['nim'] for u in adopted_units if u['exam']=='UTS'})
  bt_text+=table(['NIM','Nama','UTS1','UTS2a','UTS2b','UTS3a','UTS3b'],[[n,esc(current[n]['nama'])]+[fmt(s['nilai100']) for s in current[n]['uts']['sessions']] for n in uts_nims])
  bt_text+='\n'+table(['NIM','CPMK2 /100','CPMK4 semester /100','Nilai akhir /100','Huruf'],[[n,fmt(current[n]['cpmk'][1]*25) if numeric(current[n]['cpmk'][1]) else 'BT',fmt(current[n]['cpmk'][3]*25),fmt(current[n]['final100']),current[n]['letter']] for n in uts_nims])
- bt_text+='\nRulyansyah kini memiliki nilai akhir karena UTS1/CPMK2 terukur meskipun dua sesi profesional masih BT. Farrel tetap BT pada nilai akhir karena UTS1/CPMK2 belum terukur. Pada saat adopsi BT, penambahan nilai UTS Virdhi yang lebih rendah daripada UAS menurunkan rata-rata semester menjadi 59,67 (C); ini bukan pengisian BT dengan nol. Rekap mingguan pukul 17.20 WIB kemudian menaikkan nilai akhirnya menjadi 74,26 (B), tanpa perubahan skor UTS/UAS. Rincian dimensi, URL versi bukti dan alasan ada pada lampiran UTS.\n'
+ farrel_note='Pada saat adopsi BT tanggal 17 Desember, Farrel masih BT pada nilai akhir karena UTS1/CPMK2 belum terukur.'
+ if recent_unit('18225121','UTS','1'):
+  fr=next(r for r in records if r['nim']=='18225121')
+  farrel_note+=' Transkrip dialog diri baru kemudian diadopsi 18 Desember: UTS1/CPMK2 menjadi '+fmt(fr['uts']['sessions'][0]['nilai100'])+' dan nilai akhir terkini '+fmt(fr['final100'])+' ('+fr['letter']+').'
+ bt_text+='\nRulyansyah kini memiliki nilai akhir karena UTS1/CPMK2 terukur meskipun dua sesi profesional masih BT. '+farrel_note+' Pada saat adopsi BT, penambahan nilai UTS Virdhi yang lebih rendah daripada UAS menurunkan rata-rata semester menjadi 59,67 (C); ini bukan pengisian BT dengan nol. Rekap mingguan pukul 17.20 WIB kemudian menaikkan nilai akhirnya menjadi 74,26 (B), tanpa perubahan skor UTS/UAS. Rincian dimensi, URL versi bukti dan alasan ada pada lampiran UTS.\n'
  include('adopsi-bt-20261217',bt_text);t+='\n'+bt_text
  uas_text='## Adopsi UAS dari pemeriksaan BT — 17 Desember 2026\n\nLima artefak TAIDA dan satu proyek tertulis yang sebelumnya BT kini dapat dinilai. Skor paper/slide tidak digunakan sebagai pengganti performa lisan.\n\n'
  uas_text+=table(['NIM','Nama','Unit','Skor kriteria /4','Nilai /100'],[[u['nim'],esc(u['name']),u['unit'],', '.join(map(str,u['proposed_scores'])),fmt(u['proposed_percent'])] for u in adopted_units if u['exam']=='UAS'])
@@ -540,7 +566,7 @@ if WINDA_DECISION:
 if RECENT_DECISIONS:
  current={r['nim']:r for r in students}
  updated_nims=sorted({k[0] for k in RECENT})
- rt='## Keputusan lanjutan 17–18 Desember 2026\n\nKeputusan berikut telah diadopsi dosen. Tabel memakai rekap mingguan 18 Desember pukul 15.00 WIB. Adopsi terbaru menerapkan 40 unit UTS/UAS pada 13 mahasiswa dari verifikasi seluruh 63 repo: Ahmad, Fakhri, Faiq, Akmal, Azka Fathiyya, Tristan, Jevon, Dimas, Tio, Sarah, Winda, Nabil dan Naufal. Ini termasuk usulan UTS Dimas dan refleksi UTS3a/3b Winda yang sebelumnya belum diterapkan. Dimas menjadi 91,04 (A) dan Naufal 71,91 (B). Lima puluh mahasiswa lainnya tetap. Sebelumnya UTS1 Virdhi diadopsi menjadi 4,4,4,3,4,4; empat sesi profesional serta UAS Virdhi tetap. Penilaian memakai ujaran mahasiswa dalam simulasi tertulis; solusi dari AI dibedakan dari demonstrasi mahasiswa. BT tetap bukan nol.\n\n'
+ rt='## Keputusan lanjutan 17–18 Desember 2026\n\nKeputusan berikut telah diadopsi dosen. Sumber mingguan terkini: '+esc(read(WEEKLY_AUDIT/'input.json')['source_updated'])+' Hasil verifikasi seluruh 63 repo sebelumnya menerapkan 40 unit UTS/UAS pada 13 mahasiswa. Adopsi berikutnya memperbarui paper/slide Aquilla (18225017) dan Jevon (18225051); UTS1 Jevon tetap 62,50 dengan sumber dan alasan terbaru. Dosen kemudian mengadopsi UTS1 Farrel (18225121): skor 4,4,4,3,4,3, nilai UTS1/CPMK2 sebesar 91,67 dan UTS administratif 79,00. Empat sesi profesional, UAS serta mingguan Farrel dipertahankan. Tabel di bawah memakai nilai semester terkini setelah penggabungan seluruh adopsi dan pembaruan mingguan. Sebelumnya UTS1 Virdhi diadopsi menjadi 4,4,4,3,4,4; empat sesi profesional serta UAS Virdhi tetap. Penilaian memakai ujaran mahasiswa dalam simulasi tertulis; solusi dari AI dibedakan dari demonstrasi mahasiswa. BT tetap bukan nol.\n\n'
  rt+=table(['NIM','Nama','UTS /100','UAS /100','CPMK2 /100','CPMK4 /100','Akhir /100','Huruf'],[[n,esc(current[n]['nama']),fmt(current[n]['uts']['admin100']),fmt(current[n]['uas']['nilai100']),fmt(current[n]['cpmk'][1]*25),fmt(current[n]['cpmk'][3]*25),fmt(current[n]['final100']),current[n]['letter']] for n in updated_nims])
  for (nim,exam,unit),u in RECENT.items():
   rt+='\n**'+nim+' — '+exam+' '+unit+'**: '+', '.join(map(str,u['scores']))+'. '+esc(u['reason'])+' '+link(u['source_url'],'Bukti versi yang dinilai')+'.\n'

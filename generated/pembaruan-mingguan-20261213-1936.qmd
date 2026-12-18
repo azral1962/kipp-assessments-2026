@@ -1,9 +1,9 @@
 ## Pembaruan nilai mingguan terbaru
 
-Diperbarui: 18-12-2026 15:00 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
+Diperbarui: 18-12-2026 19:20 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
 
-Sumber: `assessments/bahan/nilai-sementara.md`. Sebanyak 12 skor pada 3 peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02/A03/A04; CPMK3 memakai A04/A05/A06/A07/A09/A10/A11/A12/A13. Rata-rata hanya menggunakan skor numerik. Tabel berikut mengisolasi dampak pembaruan mingguan dengan UTS/UAS yang telah diadopsi tetap; hasil akhir terkini seluruh mahasiswa ada pada lampiran rekap. Penurunan skor sumber diterapkan sebagaimana kenaikan; nilai tidak ditahan pada angka lama.
+Sumber nilai yang telah diadopsi: `bahan\nilai-sementara.md`. Sebanyak 6 skor pada 2 peserta direvisi. Tidak ada BT yang diganti nol. CPMK1 memakai A02, A03, dan A04. CPMK3 memakai A04, A05, A06, A07, A09, A10, A11, A12, dan A13. Rata-rata hanya menggunakan skor numerik. Tabel berikut mengisolasi dampak pembaruan mingguan dengan UTS/UAS yang telah diadopsi tetap; hasil akhir terkini seluruh mahasiswa ada pada lampiran rekap. Penurunan skor sumber diterapkan sebagaimana kenaikan; nilai tidak ditahan pada angka lama.
 
 | NIM | Nama | Akhir sebelumnya | Akhir terkini | Huruf terkini |
 |---|---|---|---|---|
-| 18225051 | Jevon Cleverivello Aritonang | 70,91 | 71,60 | B |
+| 18225017 | Muhammad Aquilla Arizqy | 89,30 | 94,16 | A |

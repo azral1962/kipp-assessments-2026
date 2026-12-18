@@ -17,32 +17,32 @@
     "peserta_csv": 65,
     "mahasiswa": 63,
     "nonmahasiswa": 2,
-    "nilai_akhir_lengkap": 57,
-    "BT_nilai_akhir": 6,
+    "nilai_akhir_lengkap": 58,
+    "BT_nilai_akhir": 5,
     "huruf": {
       "AB": 11,
-      "A": 42,
+      "A": 43,
       "B": 4,
-      "BT": 6
+      "BT": 5
     },
     "CPMK_numerik": [
       59,
-      59,
+      60,
       58,
       60
     ],
     "CPMK_BT": [
       4,
-      4,
+      3,
       5,
       3
     ],
     "pages_tercantum": 60,
-    "UTS_admin_terukur": 51,
+    "UTS_admin_terukur": 53,
     "UTS_sesi_terukur": [
+      60,
       59,
-      59,
-      56,
+      57,
       57,
       54
     ],
@@ -51,9 +51,9 @@
     "UAS_aspek_terukur": 57
   },
   "pdf": {
-    "pages": 302,
+    "pages": 312,
     "all_63_NIM_present": true,
-    "bytes": 1244811,
+    "bytes": 1294050,
     "horizontal_page_overflows": 0
   }
 }

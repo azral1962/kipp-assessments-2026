@@ -8,6 +8,7 @@ project:
     - bahan/assessment-local-llm/**
     - bahan/peserta.csv
     - bahan/nilai-sementara.md
+    - bahan/nilai-mingguan-diadopsi-*.md
 
 book:
   title: "Asesmen CPMK 2026"

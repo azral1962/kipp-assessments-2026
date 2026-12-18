@@ -1,6 +1,6 @@
 # Daftar Nilai Sementara Hasil Asesmen
 
-Diperbarui: 18-12-2026 16:10 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
+Diperbarui: 18-12-2026 19:20 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv.
 
 Nilai asesmen mingguan menggunakan skala 1–4. Tanda — berarti belum ada nilai tercatat, bukan nol. Total merupakan jumlah nilai mingguan yang tercatat, tidak termasuk A08. UTS W08 menggunakan penilaian terpisah pada skala 0–100 dan tidak ditampilkan dalam tabel mingguan ini. Kolom mingguan yang seluruhnya kosong tidak ditampilkan.
 
@@ -19,7 +19,7 @@ Jumlah peserta: 65; sudah memiliki nilai mingguan: 60; belum memiliki nilai ming
 | 9 | 18225011 | Azka Atha'Us Salam | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 10 | 18225013 | Ahmad Ibrahim Alhakim | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 11 | 18225015 | Nathanael Louis Cahyono | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
-| 12 | 18225017 | Muhammad Aquilla Arizqy | 3 | 3 | 3 | 4 | 4 | 3 | 3 | 4 | 4 | 4 | 4 | 4 | 3 | 3 | 49 |
+| 12 | 18225017 | Muhammad Aquilla Arizqy | 4 | 4 | 4 | 4 | 4 | 3 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 54 |
 | 13 | 18225019 | Fathir Mulya Gibran | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 4 | 4 | 4 | 4 | 55 |
 | 14 | 18225021 | Ihsan Fadhlih Akbar | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 15 | 18225023 | Maximillian Jose Andreas A | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 4 | 4 | 4 | 3 | 4 | 4 | 4 | 54 |
@@ -47,7 +47,7 @@ Jumlah peserta: 65; sudah memiliki nilai mingguan: 60; belum memiliki nilai ming
 | 37 | 18225069 | Winda Naila Nur Aisyah | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 38 | 18225071 | Michelle Nataneilla | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 39 | 18225073 | Sabrina Aurelyn Sibarani | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 3 | 4 | 4 | 3 | 4 | 4 | 54 |
-| 40 | 18225075 | Davindra Rasya Nugroho | 4 | 3 | 4 | 4 | 3 | 3 | 3 | 3 | 3 | 4 | 4 | 3 | 3 | 3 | 47 |
+| 40 | 18225075 | Davindra Rasya Nugroho | 4 | 3 | 4 | 4 | 3 | 3 | 3 | 3 | 3 | 4 | 4 | 3 | 3 | 4 | 48 |
 | 41 | 18225077 | Aqila Zahra Athaya | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 42 | 18225079 | Grasella | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 56 |
 | 43 | 18225081 | Owen Reyhan Martua Pasaribu | 4 | 4 | 4 | 4 | 4 | — | — | — | — | — | 4 | 4 | 4 | 4 | 36 |

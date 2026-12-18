@@ -11,7 +11,7 @@ Dosen mengadopsi hasil pemeriksaan sumber: **28 sesi UTS pada 8 mahasiswa menjad
 | 18225041 | Azka Fathiyya Haryadi | 75 | 87,50 | 95,83 | 95,83 | 95,83 |
 | 18225085 | Muhammad Faisal Ramadhan | 83,33 | 87,50 | 87,50 | 75 | 83,33 |
 | 18225119 | Mouristio R. A. K. L. Praing | 83,33 | 95,83 | 95,83 | 91,67 | 91,67 |
-| 18225121 | Farrel Garuda Haryono | BT | 70,83 | 75 | 70,83 | 75 |
+| 18225121 | Farrel Garuda Haryono | 91,67 | 70,83 | 75 | 70,83 | 75 |
 
 | NIM | CPMK2 /100 | CPMK4 semester /100 | Nilai akhir /100 | Huruf |
 |---|---|---|---|---|
@@ -22,6 +22,6 @@ Dosen mengadopsi hasil pemeriksaan sumber: **28 sesi UTS pada 8 mahasiswa menjad
 | 18225041 | 75 | 86,64 | 77,91 | B |
 | 18225085 | 83,33 | 82,29 | 85,16 | AB |
 | 18225119 | 83,33 | 89,38 | 84,15 | AB |
-| 18225121 | BT | 78,33 | BT | BT |
+| 18225121 | 91,67 | 78,33 | 80,69 | AB |
 
-Rulyansyah kini memiliki nilai akhir karena UTS1/CPMK2 terukur meskipun dua sesi profesional masih BT. Farrel tetap BT pada nilai akhir karena UTS1/CPMK2 belum terukur. Pada saat adopsi BT, penambahan nilai UTS Virdhi yang lebih rendah daripada UAS menurunkan rata-rata semester menjadi 59,67 (C); ini bukan pengisian BT dengan nol. Rekap mingguan pukul 17.20 WIB kemudian menaikkan nilai akhirnya menjadi 74,26 (B), tanpa perubahan skor UTS/UAS. Rincian dimensi, URL versi bukti dan alasan ada pada lampiran UTS.
+Rulyansyah kini memiliki nilai akhir karena UTS1/CPMK2 terukur meskipun dua sesi profesional masih BT. Pada saat adopsi BT tanggal 17 Desember, Farrel masih BT pada nilai akhir karena UTS1/CPMK2 belum terukur. Transkrip dialog diri baru kemudian diadopsi 18 Desember: UTS1/CPMK2 menjadi 91,67 dan nilai akhir terkini 80,69 (AB). Pada saat adopsi BT, penambahan nilai UTS Virdhi yang lebih rendah daripada UAS menurunkan rata-rata semester menjadi 59,67 (C); ini bukan pengisian BT dengan nol. Rekap mingguan pukul 17.20 WIB kemudian menaikkan nilai akhirnya menjadi 74,26 (B), tanpa perubahan skor UTS/UAS. Rincian dimensi, URL versi bukti dan alasan ada pada lampiran UTS.

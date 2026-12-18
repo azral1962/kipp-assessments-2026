@@ -1,11 +1,11 @@
 | Sumber | Awal SHA256 (16 karakter) |
 |---|---|
-| outputs/ rekap-nilai-kipp-20261211/ rekap-nilai-akhir-kipp.xlsx | `0f1a7b69d15541c0` |
+| outputs/ rekap-nilai-kipp-20261211/ rekap-nilai-akhir-kipp.xlsx | `0cbd4bfcab9c1c6e` |
 | outputs/ penilaian-portal-cpmk4-20261211/ penilaian-kontribusi-cpmk4.xlsx | `6ed4da5f4411843d` |
 | rubrik.md | `79348aabee6aae40` |
 | peserta.csv | `17cf7e81826b9ec9` |
 | assessments/ bahan/ Mata Kuliah _ SIX.pdf | `b8d7dcd96963be73` |
-| assessments/ bahan/ nilai-sementara.md | `2eae56078226e0fb` |
+| assessments/ bahan/ nilai-sementara.md | `5d228b4cb7bb4c76` |
 | assessment-uts/ recheck-cpmk2/ decisions.json | `b5330df22b58c205` |
 | assessment-uts/ recheck-cpmk2/ verification.json | `8e42f1c5bd75cf50` |
 | assessment-portal/ final-data.json | `fdfad6ec168b811d` |
@@ -53,9 +53,40 @@
 | assessment-uts/ adopt-five-20261218/ decision.json | `621eff46dc5122ef` |
 | assessment-uts/ adopt-virdhi-20261218/ decision.json | `5052d449dec5fc23` |
 | assessment-uts/ adopt-all-evidence-20261218/ decision.json | `4ffb58309e8d8987` |
+| assessment-uts/ adopt-aquilla-jevon-20261218/ decision.json | `e20efd7a2f4e0a3d` |
+| assessment-uts/ adopt-farrel-20261218/ decision.json | `2b5cb6e975108839` |
+| assessment-uts/ adopt-pending-20261218/ decision.json | `ad1e1bed7e13af2d` |
+| assessment-uts/ adopt-jevon-aquilla-uts-20261218-1920/ decision.json | `663bd1cee6e567d3` |
 | assessment-uts/ all-evidence-sweep-20261218/ proposal.json | `8b4b805751447f13` |
 | assessment-uts/ all-evidence-sweep-20261218/ hasil-verifikasi.md | `b7e68abfa1b2fd0c` |
 | assessment-uts/ all-evidence-sweep-20261218/ verification.json | `246d1673613bfd81` |
+| assessment-uts/ recheck-18225017-20261218/ proposal.json | `6f9b99882e23fd17` |
+| assessment-uts/ recheck-18225017-20261218/ hasil-pemeriksaan.md | `e2c34b690560b845` |
+| assessment-uts/ recheck-18225017-20261218/ verification.json | `6195d397b3464937` |
+| assessment-uts/ recheck-18225051-20261218/ proposal.json | `fdd595a2bf065cd4` |
+| assessment-uts/ recheck-18225051-20261218/ hasil-pemeriksaan.md | `56731c245f5f8553` |
+| assessment-uts/ recheck-18225051-20261218/ verification.json | `6195d397b3464937` |
+| assessment-uts/ recheck-18225121-20261218/ proposal.json | `62d0f4282216eb72` |
+| assessment-uts/ recheck-18225121-20261218/ hasil-pemeriksaan.md | `281cfe1d86ff1fe7` |
+| assessment-uts/ recheck-18225121-20261218/ verification.json | `da05520b54ef323d` |
+| assessment-uts/ recheck-18225089-20261218/ proposal.json | `067de5ac1b9d466a` |
+| assessment-uts/ recheck-18225089-20261218/ hasil-pemeriksaan.md | `10ef8cfb5c7f86a1` |
+| assessment-uts/ recheck-18225089-20261218/ verification.json | `e602450e92710634` |
+| assessment-uts/ recheck-18225051-20261218-1807/ proposal.json | `f32a68aa1b528b19` |
+| assessment-uts/ recheck-18225051-20261218-1807/ hasil-pemeriksaan.md | `602fd5db9711013b` |
+| assessment-uts/ recheck-18225051-20261218-1807/ verification.json | `8e960c66d4597fbd` |
+| assessment-uts/ recheck-18225017-20261218-1807/ proposal.json | `1edb944dceee6c7d` |
+| assessment-uts/ recheck-18225017-20261218-1807/ hasil-pemeriksaan.md | `1cab8c0020ed66d0` |
+| assessment-uts/ recheck-18225017-20261218-1807/ verification.json | `50e582a63afd9a64` |
+| assessment-uts/ recheck-three-20261218-1920/ 18225051/ proposal.json | `f5bd5f9cfe8553fd` |
+| assessment-uts/ recheck-three-20261218-1920/ 18225051/ hasil-pemeriksaan.md | `3c6f0d444047db3c` |
+| assessment-uts/ recheck-three-20261218-1920/ 18225051/ verification.json | `ec383ca411bd554c` |
+| assessment-uts/ recheck-three-20261218-1920/ 18225017/ proposal.json | `7d526497cc4f7559` |
+| assessment-uts/ recheck-three-20261218-1920/ 18225017/ hasil-pemeriksaan.md | `375d6931360591da` |
+| assessment-uts/ recheck-three-20261218-1920/ 18225017/ verification.json | `ec383ca411bd554c` |
+| assessment-uts/ recheck-three-20261218-1920/ 18225089/ proposal.json | `d4714cc088340beb` |
+| assessment-uts/ recheck-three-20261218-1920/ 18225089/ hasil-pemeriksaan.md | `390b0e92c4faed43` |
+| assessment-uts/ recheck-three-20261218-1920/ 18225089/ verification.json | `ffc1f9d957c300e1` |
 | assessment-uts/ override-winda-uts1-20261217/ decision.json | `96bfcdf61154eb3d` |
 | assessment-taida/ update-uas-jfa-20261213/ source-check.json | `51e8acb2dea2cb91` |
 | assessment-taida/ update-uas-jfa-20261213/ verification.json | `a691d924b853ca10` |
@@ -66,8 +97,8 @@
 | assessment-uts/ adopt-seven-20261213/ 18225063.json | `928ac2735a2fd18c` |
 | assessment-uts/ adopt-seven-20261213/ 18225077.json | `8705c608a75e9fcf` |
 | assessment-uts/ adopt-seven-20261213/ 18225091.json | `c7c9014f4aafa92b` |
-| assessment-portal/ refresh-weekly-20261218-1500/ input.json | `d3100e1d49526a97` |
-| assessment-portal/ refresh-weekly-20261218-1500/ verification.json | `b2d25f83e0df5cc2` |
+| assessment-portal/ refresh-weekly-20261218-1920/ input.json | `e74404e1d1df9639` |
+| assessment-portal/ refresh-weekly-20261218-1920/ verification.json | `5c3c4a3b77930d6f` |
 | assessment-uts/ recheck-18225003-20261214/ 18225003.json | `b824f7e304ab0f3e` |
 | assessment-uts/ recheck-18225003-20261214/ source-check.json | `1b46e68b61410063` |
 | assessment-uts/ recheck-18225003-20261214/ verification.json | `c1ade79f56b96f4d` |

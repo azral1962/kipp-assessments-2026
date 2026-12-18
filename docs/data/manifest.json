@@ -1,13 +1,13 @@
 {
   "snapshot_date": "2026-12-18",
   "timezone": "Asia/Jakarta",
-  "status": "Snapshot 2026-12-18: seluruh keputusan dosen yang tercatat pada recent_adoptions diterapkan sesuai lingkup unitnya. Adopsi terbaru mencakup 40 unit UTS/UAS pada 13 mahasiswa dari verifikasi seluruh 63 repo, termasuk usulan UTS Dimas yang sebelumnya belum diadopsi. Rekap mingguan 18 Desember pukul 15.00 WIB digunakan; BT bukan nol. UTS1 Virdhi, makalah UTS 100, UTS3b Tirta 90 dan override Winda/Sabrina dipertahankan; usulan UAS Virdhi yang belum diadopsi tidak diterapkan.",
+  "status": "Snapshot 2026-12-18: seluruh keputusan dosen yang tercatat pada recent_adoptions diterapkan sesuai lingkup unitnya, termasuk hasil verifikasi seluruh 63 repo, pembaruan UAS Aquilla/Jevon dan UTS1 Farrel. CPMK2 serta nilai akhir Farrel kini numerik setelah transkrip dialog diri terbaru diadopsi. UTS1 Jevon tetap 62,50. Diperbarui: 18-12-2026 19:20 WIB. Sumber nilai: assessment.csv; daftar peserta: peserta.csv. BT bukan nol. UTS1 Virdhi, makalah UTS 100, UTS3b Tirta 90 dan override Winda/Sabrina dipertahankan; usulan UAS Virdhi yang belum diadopsi tidak diterapkan.",
   "workbook": "rekap-nilai-akhir-kipp.xlsx",
   "source_files": [
     {
       "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
-      "sha256": "0f1a7b69d15541c0f03090591b0debb261f97a7ac43d4b09c687a1332028ba24",
-      "bytes": 228965
+      "sha256": "0cbd4bfcab9c1c6ead215a400b0479019282850cc8ea3f92d79cd8f8155f139c",
+      "bytes": 227969
     },
     {
       "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
@@ -31,7 +31,7 @@
     },
     {
       "path": "assessments/bahan/nilai-sementara.md",
-      "sha256": "2eae56078226e0fb12897be06f572dcc21f84792665d61a287d3ce67092ebd34",
+      "sha256": "5d228b4cb7bb4c7621612ecdd635619d7336fd6cde9cb42beb9e7dc2def6f2d3",
       "bytes": 7754
     },
     {
@@ -270,6 +270,26 @@
       "bytes": 97575
     },
     {
+      "path": "assessment-uts/adopt-aquilla-jevon-20261218/decision.json",
+      "sha256": "e20efd7a2f4e0a3d14be6bff21baaed3c8e298258a734b38963a00cec35dcef0",
+      "bytes": 13823
+    },
+    {
+      "path": "assessment-uts/adopt-farrel-20261218/decision.json",
+      "sha256": "2b5cb6e975108839c5c0d1acfea509daf5aca596c8e3e61fb0733c058fa324df",
+      "bytes": 5756
+    },
+    {
+      "path": "assessment-uts/adopt-pending-20261218/decision.json",
+      "sha256": "ad1e1bed7e13af2d2338ff0be66e4d7d352426f5cd0f40b6aafaa1b4253663e0",
+      "bytes": 28287
+    },
+    {
+      "path": "assessment-uts/adopt-jevon-aquilla-uts-20261218-1920/decision.json",
+      "sha256": "663bd1cee6e567d363ca0d48982e95a35558ee5ada07941b9519022b5a55f887",
+      "bytes": 9171
+    },
+    {
       "path": "assessment-uts/all-evidence-sweep-20261218/proposal.json",
       "sha256": "8b4b805751447f1310e69d134616feb5b2ed24f1f6ee15274b3be7480c58ba93",
       "bytes": 181016
@@ -283,6 +303,141 @@
       "path": "assessment-uts/all-evidence-sweep-20261218/verification.json",
       "sha256": "246d1673613bfd81fe2eac58f6bf8da4993f13f0f00e1fb8f90c4602e49e82ce",
       "bytes": 1095
+    },
+    {
+      "path": "assessment-uts/recheck-18225017-20261218/proposal.json",
+      "sha256": "6f9b99882e23fd17e0494582d7124ffe9e655d027d4e3c9c557774d4cb74a90d",
+      "bytes": 5611
+    },
+    {
+      "path": "assessment-uts/recheck-18225017-20261218/hasil-pemeriksaan.md",
+      "sha256": "e2c34b690560b8455ef5948c25e9912c957b79e3fe26d016dca6a30ada94657c",
+      "bytes": 3754
+    },
+    {
+      "path": "assessment-uts/recheck-18225017-20261218/verification.json",
+      "sha256": "6195d397b346493737d50ac3cefc81ce4598bdf9501b252d90fac20a3c830b27",
+      "bytes": 210
+    },
+    {
+      "path": "assessment-uts/recheck-18225051-20261218/proposal.json",
+      "sha256": "fdd595a2bf065cd44a3c4fdb987e087f2a26c00925a70fb435467c0245f67e50",
+      "bytes": 8748
+    },
+    {
+      "path": "assessment-uts/recheck-18225051-20261218/hasil-pemeriksaan.md",
+      "sha256": "56731c245f5f85538194822ddeeee31021b295591aa795f2c23435e3fba12146",
+      "bytes": 5207
+    },
+    {
+      "path": "assessment-uts/recheck-18225051-20261218/verification.json",
+      "sha256": "6195d397b346493737d50ac3cefc81ce4598bdf9501b252d90fac20a3c830b27",
+      "bytes": 210
+    },
+    {
+      "path": "assessment-uts/recheck-18225121-20261218/proposal.json",
+      "sha256": "62d0f4282216eb724abcfdc2f7b72002393419ac86fe5b03872c51f2d2df2bbb",
+      "bytes": 5812
+    },
+    {
+      "path": "assessment-uts/recheck-18225121-20261218/hasil-pemeriksaan.md",
+      "sha256": "281cfe1d86ff1fe73213ac9684bf0f77399e2b3b814188433b5e0e2f9a8c65c3",
+      "bytes": 3665
+    },
+    {
+      "path": "assessment-uts/recheck-18225121-20261218/verification.json",
+      "sha256": "da05520b54ef323dc70925f24ab9a15024e8998861cb54ecdd7d65e0f1547291",
+      "bytes": 226
+    },
+    {
+      "path": "assessment-uts/recheck-18225089-20261218/proposal.json",
+      "sha256": "067de5ac1b9d466a29a69f5618815c4eace72d8c574d5e395b80fa6e2a5394d8",
+      "bytes": 6758
+    },
+    {
+      "path": "assessment-uts/recheck-18225089-20261218/hasil-pemeriksaan.md",
+      "sha256": "10ef8cfb5c7f86a144144b1e46de6f8087fa93dba07819976479a7668af03695",
+      "bytes": 3865
+    },
+    {
+      "path": "assessment-uts/recheck-18225089-20261218/verification.json",
+      "sha256": "e602450e92710634b442b8aa6ee424d430961b9dbf3efce2851d172ab7ebca85",
+      "bytes": 214
+    },
+    {
+      "path": "assessment-uts/recheck-18225051-20261218-1807/proposal.json",
+      "sha256": "f32a68aa1b528b1959a1484868dbf78e42f7ad56f174c563df1a7c115fffefe7",
+      "bytes": 13656
+    },
+    {
+      "path": "assessment-uts/recheck-18225051-20261218-1807/hasil-pemeriksaan.md",
+      "sha256": "602fd5db9711013b5251c7036dd6b94f301bc54dfe05811b268f886ebbdad672",
+      "bytes": 7649
+    },
+    {
+      "path": "assessment-uts/recheck-18225051-20261218-1807/verification.json",
+      "sha256": "8e960c66d4597fbd6165c7d302abb13c5e1dfffcc18364dc48326f686699a397",
+      "bytes": 215
+    },
+    {
+      "path": "assessment-uts/recheck-18225017-20261218-1807/proposal.json",
+      "sha256": "1edb944dceee6c7d8792a6f9481754a29b341068cf060f8da514524614d1adde",
+      "bytes": 11319
+    },
+    {
+      "path": "assessment-uts/recheck-18225017-20261218-1807/hasil-pemeriksaan.md",
+      "sha256": "1cab8c0020ed66d0b490afe571941b3613fb302a400f8b1beb786ac54f2762b8",
+      "bytes": 6764
+    },
+    {
+      "path": "assessment-uts/recheck-18225017-20261218-1807/verification.json",
+      "sha256": "50e582a63afd9a641ac23a8cc6fbcd75f3f4147a01ac039745c701636ea96540",
+      "bytes": 215
+    },
+    {
+      "path": "assessment-uts/recheck-three-20261218-1920/18225051/proposal.json",
+      "sha256": "f5bd5f9cfe8553fdb2b97b28f050956a548eb541bbda2fa8f173e9fb0d00d26a",
+      "bytes": 14255
+    },
+    {
+      "path": "assessment-uts/recheck-three-20261218-1920/18225051/hasil-pemeriksaan.md",
+      "sha256": "3c6f0d444047db3c8eaaec0bf37de3abcd2189fadc7af684a8a4024bdacf454b",
+      "bytes": 3021
+    },
+    {
+      "path": "assessment-uts/recheck-three-20261218-1920/18225051/verification.json",
+      "sha256": "ec383ca411bd554cefb74b43d7e8dad763e95323605300d343ec61f4d48ea112",
+      "bytes": 157
+    },
+    {
+      "path": "assessment-uts/recheck-three-20261218-1920/18225017/proposal.json",
+      "sha256": "7d526497cc4f75599561ab803b6ad6c6c74f072c35bdb411034f0a2e51347b53",
+      "bytes": 13761
+    },
+    {
+      "path": "assessment-uts/recheck-three-20261218-1920/18225017/hasil-pemeriksaan.md",
+      "sha256": "375d6931360591da2053d499f4ea4c4323ceef681c3dd4490c96d2190e7d26a9",
+      "bytes": 2983
+    },
+    {
+      "path": "assessment-uts/recheck-three-20261218-1920/18225017/verification.json",
+      "sha256": "ec383ca411bd554cefb74b43d7e8dad763e95323605300d343ec61f4d48ea112",
+      "bytes": 157
+    },
+    {
+      "path": "assessment-uts/recheck-three-20261218-1920/18225089/proposal.json",
+      "sha256": "d4714cc088340bebff927cdc782f0e7de787d0e5e74df02cd7dbf477fb3e8f88",
+      "bytes": 8856
+    },
+    {
+      "path": "assessment-uts/recheck-three-20261218-1920/18225089/hasil-pemeriksaan.md",
+      "sha256": "390b0e92c4faed43b0f810ddf5d1fac54ec39756cee05dfa8d0a7a70c9dd8906",
+      "bytes": 1346
+    },
+    {
+      "path": "assessment-uts/recheck-three-20261218-1920/18225089/verification.json",
+      "sha256": "ffc1f9d957c300e1c2539d5910076976db86fc140d93c0dddc01068e3cba4a3b",
+      "bytes": 157
     },
     {
       "path": "assessment-uts/override-winda-uts1-20261217/decision.json",
@@ -335,14 +490,14 @@
       "bytes": 188077
     },
     {
-      "path": "assessment-portal/refresh-weekly-20261218-1500/input.json",
-      "sha256": "d3100e1d49526a97b5290951d4031751740030e0c8f349ab1206515d878f3eb5",
-      "bytes": 22786
+      "path": "assessment-portal/refresh-weekly-20261218-1920/input.json",
+      "sha256": "e74404e1d1df9639d947b7bdc17e187fcd50a387eedc184e84ab7e90f94645da",
+      "bytes": 21919
     },
     {
-      "path": "assessment-portal/refresh-weekly-20261218-1500/verification.json",
-      "sha256": "b2d25f83e0df5cc270e45dc72e3f827dc78a3f9588a7acb370d53ac89b64e5e5",
-      "bytes": 495
+      "path": "assessment-portal/refresh-weekly-20261218-1920/verification.json",
+      "sha256": "5c3c4a3b77930d6f66fbfb48b35e4de82af711ba6bfb6ce95d5c1e9f610a27b1",
+      "bytes": 482
     },
     {
       "path": "assessment-uts/recheck-18225003-20261214/18225003.json",
@@ -497,32 +652,32 @@
     "peserta_csv": 65,
     "mahasiswa": 63,
     "nonmahasiswa": 2,
-    "nilai_akhir_lengkap": 57,
-    "BT_nilai_akhir": 6,
+    "nilai_akhir_lengkap": 58,
+    "BT_nilai_akhir": 5,
     "huruf": {
       "AB": 11,
-      "A": 42,
+      "A": 43,
       "B": 4,
-      "BT": 6
+      "BT": 5
     },
     "CPMK_numerik": [
       59,
-      59,
+      60,
       58,
       60
     ],
     "CPMK_BT": [
       4,
-      4,
+      3,
       5,
       3
     ],
     "pages_tercantum": 60,
-    "UTS_admin_terukur": 51,
+    "UTS_admin_terukur": 53,
     "UTS_sesi_terukur": [
+      60,
       59,
-      59,
-      56,
+      57,
       57,
       54
     ],
@@ -608,6 +763,22 @@
     {
       "path": "assessment-uts\\adopt-all-evidence-20261218\\decision.json",
       "sha256": "4ffb58309e8d898759697d2ea7b7f23d4242925181cda00996269e9f813916a5"
+    },
+    {
+      "path": "assessment-uts\\adopt-aquilla-jevon-20261218\\decision.json",
+      "sha256": "e20efd7a2f4e0a3d14be6bff21baaed3c8e298258a734b38963a00cec35dcef0"
+    },
+    {
+      "path": "assessment-uts\\adopt-farrel-20261218\\decision.json",
+      "sha256": "2b5cb6e975108839c5c0d1acfea509daf5aca596c8e3e61fb0733c058fa324df"
+    },
+    {
+      "path": "assessment-uts\\adopt-pending-20261218\\decision.json",
+      "sha256": "ad1e1bed7e13af2d2338ff0be66e4d7d352426f5cd0f40b6aafaa1b4253663e0"
+    },
+    {
+      "path": "assessment-uts\\adopt-jevon-aquilla-uts-20261218-1920\\decision.json",
+      "sha256": "663bd1cee6e567d363ca0d48982e95a35558ee5ada07941b9519022b5a55f887"
     }
   ]
 }

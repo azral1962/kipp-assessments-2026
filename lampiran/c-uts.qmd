@@ -13,7 +13,7 @@ Skor sesi dan kontribusi CPMK berskala /4. M adalah nilai makalah pra-UTS /100, 
 | 18225011 | 3,33 | 3,33 | 3,33 | 3,33 | 3,33 | 100 | 85 |
 | 18225013 | 3,50 | 3,33 | 3,33 | 3,33 | 3,33 | 100 | 85,75 |
 | 18225015 | 4 | 2,50 | 2,50 | 2,67 | 2,83 | 100 | 75,25 |
-| 18225017 | 3 | 3,33 | 3 | 2,67 | 2,67 | 100 | 76,00 |
+| 18225017 | 3,67 | 3,33 | 3,50 | 3,50 | 3,50 | 100 | 88,75 |
 | 18225021 | 3,83 | 4 | 4 | 4 | 3,83 | 100 | 98,50 |
 | 18225025 | 3,33 | 3 | BT | 2,67 | BT | 100 | BT |
 | 18225029 | 3,67 | 3,83 | 3,83 | 3,83 | 3,83 | 100 | 95,50 |
@@ -24,7 +24,7 @@ Skor sesi dan kontribusi CPMK berskala /4. M adalah nilai makalah pra-UTS /100, 
 | 18225043 | 3,50 | 2,67 | 2,83 | 3 | 2,83 | 100 | 76,75 |
 | 18225047 | 3,17 | 4 | 4 | 4 | 4 | 100 | 96,25 |
 | 18225049 | 4 | 3,67 | 3,50 | 3,50 | 3,33 | 100 | 91 |
-| 18225051 | 2,50 | 3 | 3,33 | 2,50 | 2,83 | 100 | 73,75 |
+| 18225051 | 2,83 | 3 | 3,33 | 2,50 | 2,83 | 100 | 75,25 |
 | 18225053 | 3,50 | 3,83 | 3,83 | 3,83 | 4 | 100 | 95,50 |
 | 18225055 | 3,67 | 3,67 | 4 | 3,83 | 3,83 | 100 | 95,50 |
 | 18225057 | 4 | 3,33 | 3 | 3,17 | 2,83 | 100 | 83,50 |
@@ -61,13 +61,13 @@ Skor sesi dan kontribusi CPMK berskala /4. M adalah nilai makalah pra-UTS /100, 
 | 18225073 | 3,50 | 2,83 | 3 | 3,50 | 3,67 | 100 | 84,25 |
 | 18225079 | 3 | 3,33 | 3,67 | BT | BT | 100 | BT |
 | 18225083 | 3,33 | 3,50 | 3,50 | 3,50 | 3,50 | 100 | 88 |
-| 18225089 | 3,67 | 3,67 | BT | 3,67 | 3,50 | 100 | BT |
+| 18225089 | 3,67 | 3,67 | 3,67 | 3,67 | 3,50 | 100 | 91,75 |
 | 18225105 | 2,17 | 2,83 | 2,83 | 2 | 2,50 | 100 | 65,50 |
 | 18225109 | 3,33 | BT | BT | BT | BT | 100 | BT |
 | 18225115 | 3,50 | 3,50 | 3,33 | 3,50 | 3,67 | 100 | 88,75 |
 | 18225119 | 3,33 | 3,83 | 3,83 | 3,67 | 3,67 | 100 | 92,50 |
 | 18225123 | BT | BT | BT | BT | BT | 100 | BT |
-| 18225121 | BT | 2,83 | 3 | 2,83 | 3 | 100 | BT |
+| 18225121 | 3,67 | 2,83 | 3 | 2,83 | 3 | 100 | 79 |
 | 18225111 | 3,17 | 3,33 | 3 | 2,50 | BT | 100 | BT |
 
 ## Kontribusi CPMK
@@ -81,7 +81,7 @@ Skor sesi dan kontribusi CPMK berskala /4. M adalah nilai makalah pra-UTS /100, 
 | 18225011 | Azka Atha'Us Salam | 3,33 | 3,33 | 4/4 |
 | 18225013 | Ahmad Ibrahim Alhakim | 3,50 | 3,33 | 4/4 |
 | 18225015 | Nathanael Louis Cahyono | 4 | 2,62 | 4/4 |
-| 18225017 | Muhammad Aquilla Arizqy | 3 | 2,92 | 4/4 |
+| 18225017 | Muhammad Aquilla Arizqy | 3,67 | 3,46 | 4/4 |
 | 18225021 | Ihsan Fadhlih Akbar | 3,83 | 3,96 | 4/4 |
 | 18225025 | Rulyansyah Fajar Ramadhan | 3,33 | 2,83 | 2/4 |
 | 18225029 | Fakhri Athallah Dwi Andeo | 3,67 | 3,83 | 4/4 |
@@ -92,7 +92,7 @@ Skor sesi dan kontribusi CPMK berskala /4. M adalah nilai makalah pra-UTS /100, 
 | 18225043 | Muhammad Daffa Aprilianto | 3,50 | 2,83 | 4/4 |
 | 18225047 | Rijal Kholis Al-Ausath | 3,17 | 4 | 4/4 |
 | 18225049 | Cecilia Maura Ciptami P | 4 | 3,50 | 4/4 |
-| 18225051 | Jevon Cleverivello Aritonang | 2,50 | 2,92 | 4/4 |
+| 18225051 | Jevon Cleverivello Aritonang | 2,83 | 2,92 | 4/4 |
 | 18225053 | Muhammad Razka Adhitya | 3,50 | 3,88 | 4/4 |
 | 18225055 | Dimas Nurizki Falah | 3,67 | 3,83 | 4/4 |
 | 18225057 | Tio Christian Doly Silitonga | 4 | 3,08 | 4/4 |
@@ -129,13 +129,13 @@ Skor sesi dan kontribusi CPMK berskala /4. M adalah nilai makalah pra-UTS /100, 
 | 18225073 | Sabrina Aurelyn Sibarani | 3,50 | 3,25 | 4/4 |
 | 18225079 | Grasella | 3 | 3,50 | 2/4 |
 | 18225083 | Rosianna Maria Aviv Silalahi | 3,33 | 3,50 | 4/4 |
-| 18225089 | Ariya Nanda Harimawan | 3,67 | 3,61 | 3/4 |
+| 18225089 | Ariya Nanda Harimawan | 3,67 | 3,62 | 4/4 |
 | 18225105 | Athaillah Akmalu Ramadhan | 2,17 | 2,54 | 4/4 |
 | 18225109 | Banu Agil Triyanto | 3,33 | BT | 0/4 |
 | 18225115 | Muhammad Rafi Fadillah | 3,50 | 3,50 | 4/4 |
 | 18225119 | Mouristio R. A. K. L. Praing | 3,33 | 3,75 | 4/4 |
 | 18225123 | Leroy Keane Muhammad Del Oro A | BT | BT | 0/4 |
-| 18225121 | Farrel Garuda Haryono | BT | 2,92 | 4/4 |
+| 18225121 | Farrel Garuda Haryono | 3,67 | 2,92 | 4/4 |
 | 18225111 | Putu Nasya Adfarizka Winarta | 3,17 | 2,94 | 3/4 |
 
 ## Rincian individu
@@ -300,23 +300,23 @@ Makalah pra-UTS: [Sumber makalah](<https://github.com/nathanaellouis/kipp-studen
 
 | Sesi | D1 | D2 | D3 | D4 | D5 | D6 | Skor /4 |
 |---|---|---|---|---|---|---|---|
-| uts-1 | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
+| uts-1 | 3 | 4 | 4 | 4 | 4 | 3 | 3,67 |
 | uts-2a | 3 | 3 | 4 | 3 | 4 | 3 | 3,33 |
-| uts-2b | 3 | 3 | 4 | 2 | 4 | 2 | 3 |
-| uts-3a | 3 | 2 | 3 | 2 | 3 | 3 | 2,67 |
-| uts-3b | 3 | 2 | 3 | 2 | 3 | 3 | 2,67 |
+| uts-2b | 4 | 4 | 4 | 2 | 4 | 3 | 3,50 |
+| uts-3a | 4 | 4 | 4 | 2 | 4 | 3 | 3,50 |
+| uts-3b | 4 | 4 | 4 | 2 | 4 | 3 | 3,50 |
 
 Makalah pra-UTS: [Sumber makalah](<https://github.com/matematikal/kipp-studentt/blob/ff558dc10b51546121891dc3328641df91b95bf4/portfolio/UTS/paper.qmd>); nilai resmi: 100.
 
-**uts-1 — 75/100.** [Bukti](<https://github.com/matematikal/kipp-studentt/blob/e2f496a72dea9305f66b7f57bd0e55c5b575bf36/portfolio/UTS/revisi-2026-12-13/hasil_1_18225017.qmd>). Penilaian ulang AI diadopsi dosen — 13 Des 2026. Penilaian menggabungkan transkrip lama dan lampiran praktik 13 Desember yang sudah tersedia. Pesan diri kini menerima gugup, tiga poin dan tempo; dua naskah serta catatan evaluasi menunjukkan revisi. Skor 3 menilai bukti tertulis, bukan verifikasi audio, intonasi atau performa di depan audiens. Batas: Demonstrasi teks/simulasi; bukan bukti efektivitas teknis di lapangan. Nilai makalah dan UTS administratif tidak ditetapkan. UAS memakai nilai yang saat ini tercatat, bukan usulan UAS yang belum diadopsi. Blob: 775431264aeaff89cd0e6576cc33e966a4dbbe60
+**uts-1 — 91,67/100.** [Bukti](<https://github.com/matematikal/kipp-studentt/blob/f1e5f5ea86b39c9a0bf6095aff14f74009180d23/portfolio/UTS/demonstrasi-2026-12-18/hasil_1_18225017_demo.qmd>). DIADOPSI DOSEN 18 Desember 2026. D1=3: U001 menentukan latihan60detik dan indikator; belum penyesuaian sasaran atas dua kebutuhan bertentangan yang cukup untuk4. \| D2=4: U002–U006 mengoreksi dugaan takut tatapan menjadi masalah perpindahan poin dengan ketidakpastian. \| D3=4: U003–U007 mengganti dorongan umum menjadi kartu di tangan dan kalimat jembatan ketika strategi awal tidak dijalankan. \| D4=4: Pesan diri tidak menghakimi dan tetap konkret saat suara cemas menekan; tidak mengklaim suara/nonverbal sudah diperiksa. \| D5=4: U005–U010 memuat hambatan, perubahan, skenario uji ulang dan pemeriksaan hasil yang belum sepenuhnya membaik. Angka hanya skenario simulasi. \| D6=3: Episode–koreksi–uji ulang spesifik; satu kalimat tentang diskusi kelompok belum menguraikan perubahan strategi dan batas konteks itu untuk4.
 
 **uts-2a — 83,33/100.** [Bukti](<https://github.com/matematikal/kipp-studentt/blob/e2f496a72dea9305f66b7f57bd0e55c5b575bf36/portfolio/UTS/revisi-2026-12-13/hasil_2a_18225017.qmd>). Penilaian ulang AI diadopsi dosen — 13 Des 2026. U002 menggali kebutuhan Ali; U003/U004 menyesuaikan beban ketika keluarga sakit dan laptop terbatas. Empati serta perubahan strategi terlihat; skor adopsi awal dipertahankan. Batas: Demonstrasi teks/simulasi; bukan bukti efektivitas teknis di lapangan. Nilai makalah dan UTS administratif tidak ditetapkan. UAS memakai nilai yang saat ini tercatat, bukan usulan UAS yang belum diadopsi. Blob: 7211ad5ca0806663b61d23433bc43e88316dcfbe
 
-**uts-2b — 75/100.** [Bukti](<https://github.com/matematikal/kipp-studentt/blob/e2f496a72dea9305f66b7f57bd0e55c5b575bf36/portfolio/UTS/revisi-2026-12-13/hasil_2b_18225017.qmd>). Penilaian ulang AI diadopsi dosen — 13 Des 2026. U004 mengisi variabel ketiga dengan estimasi dari modul tanpa klarifikasi dosen/bukti. Catatan batas umum belum memperbaiki tindakan estimasi itu. D4/D6=2 tetap dipertahankan. Batas: Demonstrasi teks/simulasi; bukan bukti efektivitas teknis di lapangan. Nilai makalah dan UTS administratif tidak ditetapkan. UAS memakai nilai yang saat ini tercatat, bukan usulan UAS yang belum diadopsi. Blob: 1562736f411e8ff37b3886c1daec1b2d35f85437
+**uts-2b — 87,50/100.** [Bukti](<https://github.com/matematikal/kipp-studentt/blob/5f32ca8f507c3845681fc5c41127b601436390ca/portfolio/UTS/demonstrasi-2026-12-18/hasil_2b_18225017_demo.qmd>). DIADOPSI DOSEN 18 Desember 2026. D1=4 (naik3→4): U003–U005 mengelola pemahaman analisis, tenggat48jam, kerja paruh waktu dan keadilan beban. Target diubah menjadi contoh bersama, satu subbab dan pengalihan slide. \| D2=4 (naik3→4): U002–U003 memeriksa lalu mengoreksi dugaan beban berlebih menjadi belum paham dan malu. U007 membatasi kesimpulan: kesepakatan belum membuktikan pemahaman. \| D3=4: Beralih dari klarifikasi ke contoh, keluaran kecil, pilihan waktu dan pembagian ulang ketika kondisi rekan muncul. \| D4=2: Pesan baru lebih hati-hati, tetapi riwayat sesi2b mencakup pengisian variabel ketiga melalui estimasi modul tanpa klarifikasi/bukti. Sesi baru tidak menghapus inkonsistensi historis itu. Catatan pembuka tentang janji100% bukan satu-satunya masalah versi lama. \| D5=4: U004 menyesuaikan setelah kendala kerja, U005 menyesuaikan beban dan meminta pengulangan kesepakatan; AI005 memeriksa hasil pemahaman dalam simulasi. U007 membedakan pemeriksaan kesepakatan dari hasil belajar analisis. \| D6=3 (naik2→3): U007–U008 mengaitkan dugaan keliru, pertanyaan dan koreksi strategi; batas belum diuji dinyatakan. Pembagian tugas di kelompok berikutnya masih konteks serupa dan belum menjelaskan penyesuaian/batas transfer untuk4.
 
-**uts-3a — 66,67/100.** [Bukti](<https://github.com/matematikal/kipp-studentt/blob/e2f496a72dea9305f66b7f57bd0e55c5b575bf36/portfolio/UTS/revisi-2026-12-13/hasil_3a_18225017.qmd>). Penilaian ulang AI diadopsi dosen — 13 Des 2026. Klaim 70–80%, nol tercecer dan akurasi 100% dalam pesan historis belum didemonstrasikan. Lampiran koreksi sekarang secara eksplisit mengakui batas target dan rancangan sehingga D6 naik ke 3; kualitas eksekusi historis tetap 2. Batas: Demonstrasi teks/simulasi; bukan bukti efektivitas teknis di lapangan. Nilai makalah dan UTS administratif tidak ditetapkan. UAS memakai nilai yang saat ini tercatat, bukan usulan UAS yang belum diadopsi. Blob: e685218cb60d2b9e2e378ddbf6b5090530f241ea
+**uts-3a — 87,50/100.** [Bukti](<https://github.com/matematikal/kipp-studentt/blob/f1e5f5ea86b39c9a0bf6095aff14f74009180d23/portfolio/UTS/demonstrasi-2026-12-18/hasil_3a_18225017_demo.qmd>). DIADOPSI DOSEN 18 Desember 2026. D1=4: U003–U005 mengubah usulan chatbot menjadi pengukuran3hari dengan batas15menit setelah benturan efisiensi–beban pemeliharaan. \| D2=4: U002–U003 mengoreksi dugaan akurasi berdasarkan jawaban tentang beban perawatan; perkiraan separuh tidak diperlakukan sebagai data. \| D3=4: Beralih dari penawaran ke pencatatan terbatas, pilot bersyarat, serta eskalasi menurut jam kerja. \| D4=2: Sesi baru lebih hati-hati, namun UTS historis masih memuat janji70–80%, tidak tercecer dan akurasi100% tanpa dasar. Penilaian konsistensi seluruh proses tetap2. \| D5=4: U004 menanggapi beban pencatatan; U006–U008 menanggapi keberatan jam09.00, mengubah eskalasi dan meminta teach-back kesepakatan. \| D6=3: U009 menguraikan dugaan keliru dan koreksi, tetapi belum transfer ke situasi berbeda dengan penyesuaian/batas.
 
-**uts-3b — 66,67/100.** [Bukti](<https://github.com/matematikal/kipp-studentt/blob/e2f496a72dea9305f66b7f57bd0e55c5b575bf36/portfolio/UTS/revisi-2026-12-13/hasil_3b_18225017.qmd>). Penilaian ulang AI diadopsi dosen — 13 Des 2026. U003 menjanjikan zero data loss dan pemulihan instan; U004 menjanjikan presisi 100% melalui buffer/direct link. Lampiran kini mengoreksi status klaim sebagai rancangan yang harus diuji; D6 menjadi 3, D4 tetap 2. Batas: Demonstrasi teks/simulasi; bukan bukti efektivitas teknis di lapangan. Nilai makalah dan UTS administratif tidak ditetapkan. UAS memakai nilai yang saat ini tercatat, bukan usulan UAS yang belum diadopsi. Blob: ece7f51115c66239da0ad69f47b0d59d81c04a58
+**uts-3b — 87,50/100.** [Bukti](<https://github.com/matematikal/kipp-studentt/blob/f1e5f5ea86b39c9a0bf6095aff14f74009180d23/portfolio/UTS/demonstrasi-2026-12-18/hasil_3b_18225017_demo.qmd>). DIADOPSI DOSEN 18 Desember 2026. D1=4: Memadukan SOP inti, perlindungan staf, pemeriksaan cadangan dan pembagian beban setelah keberatan. \| D2=4: U002–U003 mengoreksi anggapan anti-perubahan menjadi kekhawatiran kehilangan data dan staf disalahkan. \| D3=4: Beralih dari fitur ke perlindungan, latihan cadangan, pembagian tanggung jawab dan waktu pemeriksaan. \| D4=2: U004 baru mengakui tidak bisa menjamin data, tetapi jaminan historis zero data loss/pemulihan instan/presisi100% tetap diperhitungkan dalam konsistensi. \| D5=4: U005–U007 menanggapi beban pagi, mengubah08.00 menjadi10.30, menawarkan pendampingan dan memeriksa pemahaman serta hak berhenti. \| D6=3: U008–U009 menjelaskan batas dan koreksi spesifik; belum transfer berbeda beserta perubahan strategi.
 
 ### 18225021 — Ihsan Fadhlih Akbar {#uts-18225021}
 
@@ -542,7 +542,7 @@ Makalah pra-UTS: [Sumber makalah](<https://github.com/MOorrRRrr/repo/blob/8db444
 
 | Sesi | D1 | D2 | D3 | D4 | D5 | D6 | Skor /4 |
 |---|---|---|---|---|---|---|---|
-| uts-1 | 3 | 2 | 3 | 2 | 2 | 3 | 2,50 |
+| uts-1 | 3 | 3 | 3 | 3 | 2 | 3 | 2,83 |
 | uts-2a | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
 | uts-2b | 3 | 3 | 4 | 3 | 4 | 3 | 3,33 |
 | uts-3a | 3 | 2 | 3 | 2 | 2 | 3 | 2,50 |
@@ -550,15 +550,15 @@ Makalah pra-UTS: [Sumber makalah](<https://github.com/MOorrRRrr/repo/blob/8db444
 
 Makalah pra-UTS: [Sumber makalah](<https://github.com/jevoncleverr/kipp-students/blob/f0e153d6c80cf6581bfc120311f4b9d869a1580a/portfolio/UTS/paper.qmd>); nilai resmi: 100.
 
-**uts-1 — 62,50/100.** [Bukti](<https://github.com/jevoncleverr/kipp-students/blob/481e6124a18747ca4d654d235bb627de2023ae8e/portfolio/UTS/hasil_1.qmd>). DIADOPSI DOSEN 18 Desember 2026. D1=3: U001–U004 menjelaskan tujuan disiplin belajar dan jadwal Time Blocking secara cukup operasional. \| D2=2: Dugaan bahwa disiplin/jadwal merupakan solusi utama belum diuji dengan alternatif penyebab. \| D3=3: Mahasiswa mengurutkan jadwal, pembatasan HP dan keluaran minimum; repertoar masih sederhana. \| D4=2: U001–U003 adalah simulasi cermin kepada Budi. U004 memberi instruksi diri terbatas: tidak membuka HP kecuali keperluan penting dan mencapai keluaran minimum. Ada bukti minimal, sehingga D4=2, bukanBT; belum respons diri yang jelas terhadap kendala spesifik untuk3. \| D5=2: U004 berisi komitmen dan keluaran minimum, tanpa dialog diri baru yang memperlihatkan adaptasi aktual. \| D6=3: Refleksi baru mengakui keterbatasan jadwal kaku dan kebutuhan penyesuaian; cukup spesifik untuk 3.
+**uts-1 — 70,83/100.** [Bukti](<https://github.com/jevoncleverr/kipp-students/blob/0ad477ec5f2788738e8dd96845674969010a8847/portfolio/UTS/hasil_1.qmd>). DIADOPSI DOSEN 18 Desember 2026. D1=3: Tujuan mengurangi penundaan jelas. P006 menargetkan mulai lebih awal dan target harian; belum penyesuaian dua kebutuhan bertentangan untuk4. \| D2=3 (naik2→3): P002 mengungkap respons emosional dan P003 memberi jawaban diri bahwa ia merasa masih banyak waktu. Pesan P004/P006 disesuaikan dengan hambatan ini. Identifikasi kini dapat ditelusuri ke jawaban mahasiswa, tetapi belum koreksi dugaan dari bukti yang membantah untuk4. \| D3=3: P004/P006 menghubungkan pesan diri, mulai lebih awal dan target harian; strategi relevan, belum peralihan fleksibel menghadapi hambatan lanjutan untuk4. \| D4=3 (naik2→3): P001/P004 adalah pesan langsung kepada diri sendiri, diikuti respons emosional P002 dan strategi P006. Eksekusi tertulis kini lebih lengkap daripada instruksi HP U004 saja. Tidak mengklaim hasil lisan atau perubahan kebiasaan nyata. \| D5=2: Revisi pesan dan strategi ada, tetapi P008 hanya menjawab sudah atas perkembangan umum. Belum pemeriksaan hasil strategi setelah hambatan yang spesifik. Rencana D.4 diakui belum dilaksanakan, sehingga tidak dinaikkan menjadi3. \| D6=3: Episode penundaan, respons diri dan perubahan pesan kini lebih jelas, didukung refleksi OOP/time blocking yang sudah dinilai. P007 konsisten saja belum transfer berbeda dengan batas untuk4.
 
-**uts-2a — 75/100.** [Bukti](<https://github.com/jevoncleverr/kipp-students/blob/481e6124a18747ca4d654d235bb627de2023ae8e/portfolio/UTS/hasil_2a.qmd>). DIADOPSI DOSEN 18 Desember 2026. D1=3: Target draft dan jadwal tindak lanjut cukup jelas, tanpa negosiasi tujuan bertentangan yang kompleks. \| D2=3: Keterlambatan diperiksa melalui pertanyaan dan respons rekan. \| D3=3: U004 memakai permintaan draft parsial, checkpoint dan tindak lanjut yang sesuai. \| D4=3: Pesan dan komitmen konsisten; draft diterima pada tindak lanjut. \| D5=3: Jadwal diperbarui setelah keterlambatan dan hasil penerimaan diperiksa. \| D6=3: Refleksi menghubungkan kejadian dengan rencana komunikasi berikutnya; transfer berbeda belum terperinci.
+**uts-2a — 75/100.** [Bukti](<https://github.com/jevoncleverr/kipp-students/blob/6943de30261850f50a0e769638bccd21257e6eea/portfolio/UTS/hasil_2a.qmd>). DIADOPSI DOSEN 18 Desember 2026. D1=3: Tujuan dan tenggat kelompok jelas. \| D2=3: Kebutuhan rekan ditanyakan dan dipantau. \| D3=3: Dukungan, checkpoint dan revisi dipilih sesuai kebutuhan. \| D4=3: Pesan cukup jelas; evaluasi baru mengakui risiko menyepelekan kondisi rekan. \| D5=3: U007–U008 menindaklanjuti draft dan kesimpulan. C identik dengan versi adopsi; klaim konfirmasi kelompok tidak menambah ujaran adaptasi. \| D6=3: Kritik spesifik memperjelas pelajaran, belum transfer berbeda yang cukup untuk4.
 
 **uts-2b — 83,33/100.** [Bukti](<https://github.com/jevoncleverr/kipp-students/blob/481e6124a18747ca4d654d235bb627de2023ae8e/portfolio/UTS/hasil_2b.qmd>). DIADOPSI DOSEN 18 Desember 2026. D1=3: Tujuan penyelesaian data jelas; pemerataan beban antarrekan belum dirundingkan kembali secara menyeluruh. \| D2=3: R004 mengungkap kesulitan memilih data yang relevan dan mahasiswa menanggapinya. \| D3=4: U005 menguraikan pemilihan dua–tiga data per submasalah dan alasan mengecualikan data lain. \| D4=3: Bantuan jelas dan menghargai rekan; kapasitas seluruh anggota tetap belum terkonfirmasi. \| D5=4: U005/U006 memberi langkah spesifik, teach-back dan draft bertanda pada kesulitan baru, bukan hanya menerima saran AI. \| D6=3: Refleksi sesuai episode dan tindak lanjut; belum transfer berbeda dengan batas untuk skor 4.
 
-**uts-3a — 62,50/100.** [Bukti](<https://github.com/jevoncleverr/kipp-students/blob/481e6124a18747ca4d654d235bb627de2023ae8e/portfolio/UTS/hasil_3a.qmd>). DIADOPSI DOSEN 18 Desember 2026. D1=3: Tujuan efisiensi dan pembandingan sistem disebut, tetapi indikator dan peran pemeriksa belum lengkap. \| D2=2: U-R02 menjadikan hasil AI yang lebih banyak diuji sebagai acuan, belum memeriksa ground truth secara mandiri. \| D3=3: Ada urutan percobaan, pembandingan dan pilihan proses manual yang cukup sesuai. \| D4=2: Klaim awal lebih cepat dan cara memvalidasi hasil masih tidak konsisten dengan bukti yang tersedia. \| D5=2: U-R03–U-R05 menawarkan pengujian umum, tanpa langkah pemeriksaan keluaran, PIC dan koreksi spesifik. \| D6=3: Refleksi baru merujuk masalah verifikasi dan kebutuhan penerima secara spesifik.
+**uts-3a — 62,50/100.** [Bukti](<https://github.com/jevoncleverr/kipp-students/blob/6943de30261850f50a0e769638bccd21257e6eea/portfolio/UTS/hasil_3a.qmd>). DIADOPSI DOSEN 18 Desember 2026. D1=3: Tujuan efisiensi dan pilot jelas, belum perubahan sasaran yang diperagakan. \| D2=2: Retest masih memilih hasil AI melalui lebih banyak percobaan tanpa dasar pembanding terverifikasi. \| D3=3: Pilot dan fallback tersedia; C.3 menambah jawaban yang disempurnakan, tetapi secara eksplisit bukan transkrip sesi. \| D4=2: Klaim pembandingan pada retest belum cukup aman; penjelasan setelah sesi tidak menghapus kelemahan eksekusi. \| D5=2: C.3/D.4 menawarkan protokol lebih baik sebagai perbaikan tertulis, belum respons sesi beserta pemeriksaan hasil. \| D6=3: Kesalahan dan kebutuhan verifikasi kini dipahami lebih konkret, belum transfer berbeda yang memadai.
 
-**uts-3b — 70,83/100.** [Bukti](<https://github.com/jevoncleverr/kipp-students/blob/481e6124a18747ca4d654d235bb627de2023ae8e/portfolio/UTS/hasil_3b.qmd>). DIADOPSI DOSEN 18 Desember 2026. D1=3: Tujuan dan kendala pengguna dijelaskan; belum negosiasi dua tujuan kompleks. \| D2=3: UR1/UR5 menanyakan kekhawatiran dan kesulitan yang berulang. \| D3=3: Mahasiswa mengurutkan percobaan, observasi dan pembandingan secara cukup jelas. \| D4=3: Respons konkret mahasiswa tampak pada kutipan UR1–UR10; klaim dibatasi dan cukup peduli pada kesulitan staf. \| D5=2: UR6 hanya mengatakan mempraktikkan cara termudah tanpa memperagakan langkah baru; UR7–UR9 merencanakan pembandingan dan retest. \| D6=3: UR10/refleksi membedakan kebutuhan staf dari sekadar kecepatan dan menarik pelajaran yang spesifik.
+**uts-3b — 70,83/100.** [Bukti](<https://github.com/jevoncleverr/kipp-students/blob/6943de30261850f50a0e769638bccd21257e6eea/portfolio/UTS/hasil_3b.qmd>). DIADOPSI DOSEN 18 Desember 2026. D1=3: Kebutuhan pelanggan/staf dan uji bertahap jelas. \| D2=3: U-R01/U-R05 menggali kekhawatiran dan kendala staf. \| D3=3: Pengujian, dukungan manusia dan praktik relevan. \| D4=3: Pesan cukup peduli; rincian pelaksanaan belum konsisten mendalam. \| D5=2: U-R06 tetap praktik cara termudah; tambahan paragraf evaluasi menyarankan teach-back/fallback, bukan ujaran adaptasi yang diperagakan. \| D6=3: U-R10 dan evaluasi menjelaskan kebutuhan pengguna; belum perbandingan konteks berbeda dengan batas.
 
 ### 18225053 — Muhammad Razka Adhitya {#uts-18225053}
 
@@ -1358,7 +1358,7 @@ Makalah pra-UTS: [Sumber makalah](<https://github.com/rosianna-maria/kipp-studen
 |---|---|---|---|---|---|---|---|
 | uts-1 | 4 | 4 | 4 | 3 | 4 | 3 | 3,67 |
 | uts-2a | 4 | 4 | 4 | 3 | 4 | 3 | 3,67 |
-| uts-2b | 3 | BT | BT | BT | BT | 3 | BT |
+| uts-2b | 4 | 4 | 4 | 3 | 4 | 3 | 3,67 |
 | uts-3a | 4 | 4 | 4 | 3 | 4 | 3 | 3,67 |
 | uts-3b | 4 | 3 | 4 | 3 | 4 | 3 | 3,50 |
 
@@ -1368,7 +1368,7 @@ Makalah pra-UTS: [Sumber makalah](<https://github.com/SG22Ariya/kipp-students/bl
 
 **uts-2a — 91,67/100.** [Bukti](<https://github.com/SG22Ariya/kipp-students/blob/2137d7c5a76844864400eb4310a621496e416abb/portfolio/UTS/hasil_2a.qmd>). Dapat dinilai. Transkrip sesungguhnya berada sebelum bagian C: U002–05 menilai beban dan kapasitas; U010 mengoreksi bantuan yang menambah pemeriksaan ulang; U011 memberi umpan balik menghargai usaha sambil menjaga mutu. U009/12 mengakui kepedulian emosional perlu ditingkatkan.
 
-**uts-2b — BT/100.** [Bukti](<https://github.com/SG22Ariya/kipp-students/blob/2137d7c5a76844864400eb4310a621496e416abb/portfolio/UTS/hasil_2b.qmd>). Parsial/BT. Bagian B hanya kronologi ringkas dan kutipan respons Cyntia; kalimat mahasiswa tidak tersedia sebagai dialog. Tujuan dan refleksi tertulis dapat dibaca, tetapi empat dimensi demonstrasi belum dapat ditetapkan.
+**uts-2b — 91,67/100.** [Bukti](<https://github.com/SG22Ariya/kipp-students/blob/dc85dd50c246e78c5d1b11e4a396d18ce6d197c9/portfolio/UTS/hasil_2b.qmd>). DIADOPSI DOSEN 18 Desember 2026. D1=4: Giliran1–6 mengelola tenggat48jam, keadilan beban, kekhawatiran relasi, akurasi kesimpulan dan kapasitas rekan. Giliran3–4 memisahkan pekerjaan yang terdampak angka bermasalah; giliran6 menyesuaikan checkpoint dengan persetujuan, sehingga tujuan bertentangan dikelola dengan alasan. \| D2=4: Giliran1 meminta bagian analisis tersulit dan bantuan yang sebenarnya dibutuhkan, bukan menebak label personalitas. Giliran3–5 memeriksa aturan filter terhadap instruksi dan memperbarui kesimpulan dari temuan yang melemah. Giliran6 mengoreksi asumsi bahwa estimasi waktu dan ketersediaan rekan sudah menjadi komitmen pasti. \| D3=4: Giliran2 menawarkan pertanyaan/telaah tanpa mengambil alih tulisan. Giliran3 mengurutkan pemeriksaan baris, rumus, filter, satuan dan pembulatan; giliran4 memetakan dependensi tabel–grafik–narasi dan meminta pemeriksaan terarah. Strategi berubah sesuai kendala, bukan hanya mengulang ajakan membantu. \| D4=3: Pesan empatik, bahan telaah dan batas bantuan cukup jelas. Namun giliran5 menetapkan21.35, batas koreksi24jam dan pemeriksaan enam jam sebelum tenggat tanpa persetujuan semua pihak; baru dikoreksi pada giliran6. Perbaikan dihargai, tetapi konsistensi keseluruhan tetap3. \| D5=4: Giliran3–6 memperagakan adaptasi berulang pada angka berbeda, filter tidak tercatat, kesimpulan melemah, peninjau belum pasti dan penolakan tenggat sepihak. Ariya sendiri mengusulkan prosedur lalu membatasi komitmen; respons akhir Cyntia mengonfirmasi kesepakatan dalam role-play. Tidak memerlukan bukti rapat nyata untuk menilai demonstrasi teks ini. \| D6=3: E.3/E.4 mengaitkan episode jadwal sepihak dengan koreksi dan pelajaran membedakan fakta, asumsi serta komitmen. Transfer ke orang/situasi berbeda beserta batasnya belum didemonstrasikan cukup rinci untuk4; refleksi spesifik mendukung3.
 
 **uts-3a — 91,67/100.** [Bukti](<https://github.com/SG22Ariya/kipp-students/blob/2137d7c5a76844864400eb4310a621496e416abb/portfolio/UTS/hasil_3a.qmd>). Dapat dinilai. U004 meminta volume/PIC; U006 mengakui prosedur perlu; U009 tidak menunjuk staf teliti yang paling sibuk dan menyesuaikan privasi. Refleksi lengkap disimpan di D, U011 menyetujui batas hasil simulasi.
 
@@ -1488,7 +1488,7 @@ Makalah pra-UTS: BT; nilai resmi: 100.
 
 | Sesi | D1 | D2 | D3 | D4 | D5 | D6 | Skor /4 |
 |---|---|---|---|---|---|---|---|
-| uts-1 | 2 | 2 | 2 | BT | 2 | 2 | BT |
+| uts-1 | 4 | 4 | 4 | 3 | 4 | 3 | 3,67 |
 | uts-2a | 3 | 3 | 3 | 3 | 2 | 3 | 2,83 |
 | uts-2b | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
 | uts-3a | 3 | 2 | 3 | 3 | 3 | 3 | 2,83 |
@@ -1496,7 +1496,7 @@ Makalah pra-UTS: BT; nilai resmi: 100.
 
 Makalah pra-UTS: [Sumber makalah](<https://github.com/Fargudd/kipp-students/blob/dda16c3d36a20982eacdf4ba0862f689c7f70721/portfolio/UTS/paper.qmd>); nilai resmi: 100.
 
-**uts-1 — BT/100.** [Bukti](<https://github.com/Fargudd/kipp-students/blob/dda16c3d36a20982eacdf4ba0862f689c7f70721/portfolio/UTS/hasil_1_18225121.qmd>). BT — bukti baru parsial. Periksa ulang 11 Des 2026. D1=2: U001/U002: konteks tugas, indikator pribadi belum spesifik \| D2=2: U003/U004: validasi Budi, bukan pemeriksaan asumsi diri \| D3=2: U005: pemecahan tugas berupa uraian rencana \| D4=BT: Tidak ada pesan dialog diri yang diperagakan; U003/U004 untuk Budi \| D5=2: U005: retest berupa rencana submodul; tidak ada respons diri/cek hasil \| D6=2: U006: lesson terutama perubahan prosedur bersama Budi, refleksi diri terbatas. Penilaian CPMK2 hanya konteks2.1; bukan bukti keluarga/sahabat atau performa lisan. Skor usulan AI dalam laporan tidak disalin.
+**uts-1 — 91,67/100.** [Bukti](<https://github.com/Fargudd/kipp-students/blob/ee832ec6522b2a9f01a4c99129e45d8c7ed3ae30/portfolio/UTS/hasil_1_18225121.qmd>). DIADOPSI DOSEN 18 Desember 2026. D1=4: U005/U007 menetapkan draft80%H-3, reviewH-2 dan batas tidak begadang. U018–U020 menyeimbangkan kemajuan, kualitas bukti dan kondisi energi dengan menurunkan checkpoint sekali menjadi60–65% serta mempertahankan standar angka/referensi. Tujuan bertentangan dikelola dengan alasan. \| D2=4: U006 memisahkan keyakinan dari dugaan. U009–U011 menguji pikiran25menit tidak berguna dengan bukti pengalaman yang mendukung serta membantah, lalu memperbaiki pesan untuk kondisi lelah. Dugaan diri tidak diperlakukan sebagai diagnosis pasti. \| D3=4: U008/U011 berpindah dari perintah timer ke pemanasan poin kasar. U018 mengatur blok30menit; U020 memilih verifikasi15menit, pemangkasan klaim dan alternatif cek ketika rekan tidak tersedia. Alternatif dipilih luwes pada kendala baru. \| D4=3: U008 cukup jelas tetapi U009 melaporkan respons defensif dan dorongan menunda. U011 lebih peduli pada energi, dan U020 menjaga batas klaim. Konsistensi keseluruhan belum4; segmen Budi tidak dipakai menggantikan pesan diri. \| D5=4: U018–U020 adalah uji ulang hipotetis dengan kendala baru: draft40%, bosan/notifikasi, lalu teman pemeriksa absen dan angka belum valid. Mahasiswa sendiri membuat langkah, indikator kemajuan, batas waktu dan aturan penyesuaian. AI mengajukan kendala, tidak memberikan solusi kritis; simulasi tertulis cukup sebagai demonstrasi proses. \| D6=3: U016/U023–U025 mengaitkan episode, koreksi, hasil simulasi dan tindak lanjut yang belum dilakukan. U024 membedakan stimulus bagi diri dan Budi, tetapi transfer beserta batas ke orang/situasi lain belum dijelaskan cukup rinci untuk4. Tidak menurunkan nilai hanya karena tujuan dunia nyata belum terlaksana.
 
 **uts-2a — 70,83/100.** [Bukti](<https://github.com/Fargudd/kipp-students/blob/c2fb750f781fff7e20dfe763da34bb6f782804cc/portfolio/UTS/hasil_2a_18225121.qmd>). Diadopsi dosen — 17 Desember 2026. Adopsi dosen 17 Desember 2026 atas pemeriksaan BT. Dialog aktual menerima beban tambahan Elsa. Retest hanya menyarankan saling bantu tanpa merinci batas pembagian atau waktu, sehingga adaptasi belum operasional. Refleksi individual tertulis pada bagian D mendukung D6, bukan skor AI tabel.
 
