@@ -1,13 +1,13 @@
 {
   "snapshot_date": "2026-12-18",
   "timezone": "Asia/Jakarta",
-  "status": "Snapshot 2026-12-18: seluruh keputusan dosen yang tercatat pada recent_adoptions diterapkan sesuai lingkup unitnya, termasuk Sarah, Olsen, Ammar dan pemeriksaan lima mahasiswa 18 Desember. Rekap mingguan terbaru digunakan; BT bukan nol. Usulan yang belum diadopsi, termasuk Dimas dan UTS/UAS Virdhi, tidak diterapkan.",
+  "status": "Snapshot 2026-12-18: seluruh keputusan dosen yang tercatat pada recent_adoptions diterapkan sesuai lingkup unitnya. Adopsi terbaru mencakup 40 unit UTS/UAS pada 13 mahasiswa dari verifikasi seluruh 63 repo, termasuk usulan UTS Dimas yang sebelumnya belum diadopsi. Rekap mingguan 18 Desember pukul 15.00 WIB digunakan; BT bukan nol. UTS1 Virdhi, makalah UTS 100, UTS3b Tirta 90 dan override Winda/Sabrina dipertahankan; usulan UAS Virdhi yang belum diadopsi tidak diterapkan.",
   "workbook": "rekap-nilai-akhir-kipp.xlsx",
   "source_files": [
     {
       "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
-      "sha256": "212147d826f827b3b0ec1bcc4e85e4c95b351ad31c77693c80991500cf36e516",
-      "bytes": 223554
+      "sha256": "0f1a7b69d15541c0f03090591b0debb261f97a7ac43d4b09c687a1332028ba24",
+      "bytes": 228965
     },
     {
       "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
@@ -31,8 +31,8 @@
     },
     {
       "path": "assessments/bahan/nilai-sementara.md",
-      "sha256": "c2678584a4f1544ce052548468ed36da10c1134e9f07a4433176f3a324a094f1",
-      "bytes": 7768
+      "sha256": "2eae56078226e0fb12897be06f572dcc21f84792665d61a287d3ce67092ebd34",
+      "bytes": 7754
     },
     {
       "path": "assessment-uts/recheck-cpmk2/decisions.json",
@@ -260,6 +260,31 @@
       "bytes": 101719
     },
     {
+      "path": "assessment-uts/adopt-virdhi-20261218/decision.json",
+      "sha256": "5052d449dec5fc238d355d129545119cd67a6836c2193f4f0ea671c0f839da64",
+      "bytes": 3524
+    },
+    {
+      "path": "assessment-uts/adopt-all-evidence-20261218/decision.json",
+      "sha256": "4ffb58309e8d898759697d2ea7b7f23d4242925181cda00996269e9f813916a5",
+      "bytes": 97575
+    },
+    {
+      "path": "assessment-uts/all-evidence-sweep-20261218/proposal.json",
+      "sha256": "8b4b805751447f1310e69d134616feb5b2ed24f1f6ee15274b3be7480c58ba93",
+      "bytes": 181016
+    },
+    {
+      "path": "assessment-uts/all-evidence-sweep-20261218/hasil-verifikasi.md",
+      "sha256": "b7e68abfa1b2fd0c7c0480adc4fe3552b74fb0d4285c18c59b1c4558efd5bb81",
+      "bytes": 67006
+    },
+    {
+      "path": "assessment-uts/all-evidence-sweep-20261218/verification.json",
+      "sha256": "246d1673613bfd81fe2eac58f6bf8da4993f13f0f00e1fb8f90c4602e49e82ce",
+      "bytes": 1095
+    },
+    {
       "path": "assessment-uts/override-winda-uts1-20261217/decision.json",
       "sha256": "96bfcdf61154eb3d74f2f82ce1c8c162030e148303e26cf0aad2af951c6d56d7",
       "bytes": 1003
@@ -310,14 +335,14 @@
       "bytes": 188077
     },
     {
-      "path": "assessment-portal/refresh-weekly-20261218-0746/input.json",
-      "sha256": "bf2b0360f0e1952653449d8cbc17bc4dfd293470c2fdcb30557a4aaceaba3422",
-      "bytes": 24175
+      "path": "assessment-portal/refresh-weekly-20261218-1500/input.json",
+      "sha256": "d3100e1d49526a97b5290951d4031751740030e0c8f349ab1206515d878f3eb5",
+      "bytes": 22786
     },
     {
-      "path": "assessment-portal/refresh-weekly-20261218-0746/verification.json",
-      "sha256": "5b68912ab629216c1666610b5aa7e9fa1389791011b5dc6cc90809c8c3eec224",
-      "bytes": 1139
+      "path": "assessment-portal/refresh-weekly-20261218-1500/verification.json",
+      "sha256": "b2d25f83e0df5cc270e45dc72e3f827dc78a3f9588a7acb370d53ac89b64e5e5",
+      "bytes": 495
     },
     {
       "path": "assessment-uts/recheck-18225003-20261214/18225003.json",
@@ -476,10 +501,9 @@
     "BT_nilai_akhir": 6,
     "huruf": {
       "AB": 11,
-      "A": 41,
+      "A": 42,
       "B": 4,
-      "BT": 6,
-      "BC": 1
+      "BT": 6
     },
     "CPMK_numerik": [
       59,
@@ -576,6 +600,14 @@
     {
       "path": "assessment-uts\\adopt-five-20261218\\decision.json",
       "sha256": "621eff46dc5122ef70460fb3ce75cf62f3dc1b0be4b25b4cbad2d2c0dfc93f24"
+    },
+    {
+      "path": "assessment-uts\\adopt-virdhi-20261218\\decision.json",
+      "sha256": "5052d449dec5fc238d355d129545119cd67a6836c2193f4f0ea671c0f839da64"
+    },
+    {
+      "path": "assessment-uts\\adopt-all-evidence-20261218\\decision.json",
+      "sha256": "4ffb58309e8d898759697d2ea7b7f23d4242925181cda00996269e9f813916a5"
     }
   ]
 }

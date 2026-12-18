@@ -1,19 +1,31 @@
 ## Keputusan lanjutan 17–18 Desember 2026
 
-Keputusan berikut telah diadopsi dosen. Tabel memakai rekap mingguan 18 Desember pukul 07.46 WIB. Pada 18 Desember UTS Maximillian, Sarah, Naufal dan Cecilia diperbarui; Obert dipertahankan. UAS Cecilia tetap 89,6875. Penilaian memakai ujaran mahasiswa dalam simulasi tertulis; solusi dari AI dibedakan dari demonstrasi mahasiswa. BT tetap bukan nol.
+Keputusan berikut telah diadopsi dosen. Tabel memakai rekap mingguan 18 Desember pukul 15.00 WIB. Adopsi terbaru menerapkan 40 unit UTS/UAS pada 13 mahasiswa dari verifikasi seluruh 63 repo: Ahmad, Fakhri, Faiq, Akmal, Azka Fathiyya, Tristan, Jevon, Dimas, Tio, Sarah, Winda, Nabil dan Naufal. Ini termasuk usulan UTS Dimas dan refleksi UTS3a/3b Winda yang sebelumnya belum diterapkan. Dimas menjadi 91,04 (A) dan Naufal 71,91 (B). Lima puluh mahasiswa lainnya tetap. Sebelumnya UTS1 Virdhi diadopsi menjadi 4,4,4,3,4,4; empat sesi profesional serta UAS Virdhi tetap. Penilaian memakai ujaran mahasiswa dalam simulasi tertulis; solusi dari AI dibedakan dari demonstrasi mahasiswa. BT tetap bukan nol.
 
 | NIM | Nama | UTS /100 | UAS /100 | CPMK2 /100 | CPMK4 /100 | Akhir /100 | Huruf |
 |---|---|---|---|---|---|---|---|
+| 18225005 | Virdhi Yastana Buma | 78,25 | 81,56 | 95,83 | 76,20 | 83,98 | AB |
 | 18225007 | Ammar Zharif Fakhrudin | 96,25 | 89,06 | 95,83 | 92,45 | 95,68 | A |
+| 18225013 | Ahmad Ibrahim Alhakim | 85,75 | 89,06 | 87,50 | 86,20 | 93,42 | A |
 | 18225023 | Maximillian Jose Andreas A | 83,50 | 91,41 | 91,67 | 85,29 | 92,85 | A |
+| 18225029 | Fakhri Athallah Dwi Andeo | 95,50 | 90,94 | 91,67 | 93,39 | 96,26 | A |
+| 18225033 | Faiq Fadhlul Bahri | 89,50 | 85,31 | 100 | 85,36 | 96,34 | A |
+| 18225035 | Akmal Nararya Hasan | 88,00 | 94,06 | 83,33 | 90,78 | 91,45 | A |
 | 18225039 | Obert Chandra | 85 | 85 | 87,50 | 83,65 | 92,79 | A |
+| 18225041 | Azka Fathiyya Haryadi | 91 | 79,53 | 75 | 86,64 | 77,91 | B |
+| 18225045 | Tristan Anthony Wijaya | 100,00 | 89,69 | 100 | 94,84 | 98,71 | A |
 | 18225049 | Cecilia Maura Ciptami P | 91 | 89,69 | 100 | 88,59 | 94,37 | A |
+| 18225051 | Jevon Cleverivello Aritonang | 73,75 | 69,69 | 62,50 | 71,30 | 73,03 | B |
+| 18225055 | Dimas Nurizki Falah | 95,50 | 82,50 | 91,67 | 89,17 | 91,04 | A |
+| 18225057 | Tio Christian Doly Silitonga | 83,50 | 89,69 | 100 | 83,39 | 93,76 | A |
 | 18225061 | Olsen Danilson Sitohang | 79 | 88,44 | 79,17 | 82,24 | 90,35 | A |
-| 18225065 | Sarah Christine R. Tambunan | 93,25 | 87,19 | 91,67 | 89,95 | 92,63 | A |
+| 18225065 | Sarah Christine R. Tambunan | 93,25 | 89,69 | 91,67 | 91,20 | 92,94 | A |
+| 18225069 | Winda Naila Nur Aisyah | 82 | 85 | 87,50 | 81,56 | 92,27 | A |
 | 18225073 | Sabrina Aurelyn Sibarani | 84,25 | 92,03 | 87,50 | 86,64 | 92,15 | A |
+| 18225087 | Muhammad Nabil Aizar Ramadhan | 96,25 | 92,19 | 91,67 | 94,53 | 96,55 | A |
 | 18225091 | Muhammad Orkhan | 92,50 | 95,31 | 83,33 | 94,53 | 92,38 | A |
 | 18225093 | Agastya Tristan Dhaniswara | 71,50 | 88,44 | 95,83 | 74,95 | 92,00 | A |
-| 18225113 | Naufal Rasya | 67 | 65 | 66,67 | 63,75 | 69,41 | BC |
+| 18225113 | Naufal Rasya | 67 | 85 | 66,67 | 73,75 | 71,91 | B |
 | 18225119 | Mouristio R. A. K. L. Praing | 92,50 | 85 | 83,33 | 89,38 | 84,15 | AB |
 
 **18225049 — UTS 1**: 4, 4, 4, 4, 4, 4. D1=4: U005–U006 membedakan mendengar dari pasif dan menetapkan sasaran asertif sekaligus terkendali; U009 menimbang tenggat dan kelelahan tim. \| D2=4: U006 memeriksa keyakinan bahwa kritik berarti ditolak; U007–U008 mengakui keterbatasan bukti dan merevisi jangka evaluasi, bukan mengklaim sudah berhasil. \| D3=4: U006 mengoperasionalkan jeda, napas, fakta dan dua pilihan; U009 menyesuaikan isi saat durasi berlebih tanpa mengorbankan anggota lain. \| D4=4: Pada tekanan baru U009 mahasiswa memvalidasi kelelahan, memakai timer dan memotong pengulangan/Q&A; ujaran spesifik konsisten dengan tujuan asertif. \| D5=4: U009c menguji kelemahan revisinya sendiri dan menambahkan validasi serta pengaman ketika tertekan; adaptasi internal diperagakan dalam teks, bukan hanya janji eksperimen. \| D6=4: U011 membedakan ujian lisan, keadaan darurat dan relasi kuasa abusif; batas jeda, pengetahuan dan eskalasi dijelaskan. U010 tetap diperlakukan laporan diri, bukan observasi lisan independen. [Bukti versi yang dinilai](<https://github.com/MOorrRRrr/repo/blob/baf2b757a761668cd9895ffd6477d0da0fbad0f9/portfolio/UTS/hasil_1.qmd>).
@@ -127,5 +139,529 @@ P5: P5=4: temuan Sarah pada aturan ambang, penjelasan skenario, grafik dan atrib
 **18225113 — UTS 3a**: 2, 3, 2, 2, 2, 3. D1=2: U003 menganggap belajar dari internet mudah dan U005 menunda order sampai tidak ada pertanyaan; kepentingan operasional pelanggan belum ditimbang cukup. \| D2=3: U002 meminta sumber keraguan Ali dan mengenali staf tidak mampu; persepsi dasar cukup terungkap. \| D3=2: U005 antrean order berisiko terabaikan dan U006 membagi staf tanpa kapasitas setelah keterbatasan dijelaskan; solusi belum memadai. \| D4=2: U003 memindahkan beban belajar ke pelanggan dan U006 mengasumsikan staf tersedia. Bantuan pemilik U007 tidak menutup kelemahan tersebut. \| D5=2: U014 mengukur pertanyaan berulang tetapi U017 kembali pada materi dan latihan AI. Langkah membandingkan jawaban dengan aturan perusahaan berasal dari AI019, bukan demonstrasi mahasiswa. \| D6=3: U019–U020 mengakui konteks pelanggan berbeda dan kekurangan terlalu cepat fokus solusi; refleksi spesifik, belum transfer lengkap. [Bukti versi yang dinilai](<https://github.com/NaufalRasya/kipp-students/blob/b2c719615d97fbe7aca1249a7a97a4d0dfad5b13/portfolio/UTS/hasil_3a.qmd>).
 
 **18225113 — UTS 3b**: 3, 2, 3, 3, 2, 2. D1=3: U015 menyusun rencana untuk Budi dengan pertanyaan berulang dan kecepatan; U016 mempertahankan operasi lama sambil pelatihan pada waktu luang. \| D2=2: U001–U003 memeriksa kejernihan secara umum lalu merujuk pesaing; baseline kebutuhan aktual pelanggan belum cukup digali. \| D3=3: U005 menempatkan AI sebagai pembantu, U006–U007 menawarkan latihan, U015–U016 mengatur penerapan bertahap. \| D4=3: U016 menjaga operasi yang berjalan dan menghindari penggantian langsung; pelaksanaan cukup, belum menguji semua risiko. \| D5=2: U010 mengukur kecepatan dan U012 hanya memberi ujian; algoritme verifikasi dari AI008 serta pembandingan dengan/tanpa AI dari AI015 tidak dapat dikreditkan sebagai solusi mahasiswa. \| D6=2: U014 mengakui jawaban berputar, tetapi pelajaran masih umum dan belum membedakan konteks beserta batas penerapan. [Bukti versi yang dinilai](<https://github.com/NaufalRasya/kipp-students/blob/b2c719615d97fbe7aca1249a7a97a4d0dfad5b13/portfolio/UTS/hasil_3b.qmd>).
+
+**18225005 — UTS 1**: 4, 4, 4, 3, 4, 4. D1=4: U013 menetapkan langkah 5-25-5 dan indikator; U021 menimbang lelah setelah rapat versus tenggat Jumat dengan sasaran awal memahami tugas. Tujuan dioperasionalkan dan konflik kebutuhan dikelola. \| D2=4: U004-U007 menelusuri pembenaran besok lebih segar, bukti pengalaman yang mendukung/membantah dan perbedaan lelah nyata dengan menghindar; U011 merevisi pesan dari temuan itu. \| D3=4: U011 mengganti teguran dengan pengakuan kondisi dan langkah kecil; U021-U022 memilih pembukaan tugas, pemetaan, isolasi error, bantuan serta istirahat berbatas sesuai hambatan baru. Kesalahan strategi awal tidak mengunci D3. \| D4=3: U005 sempat memicu rasa tersindir/defensif yang diakui U006/U012. Pesan U011 dan uji ulang lebih peduli, tetapi konsistensi seluruh proses belum 4. Tidak menilai panjang pesan atau gaya ekspresif semata. \| D5=4: U021 memperagakan kata-kata dialog diri dan indikator 10 menit saat lelah; U022 merespons error dengan urutan 5-10-5, kriteria bantuan, istirahat 10-15 menit dan cara memeriksa kemajuan. Fasilitator memberi kendala, bukan mendikte langkah kritis; demonstrasi dalam role-play cukup tanpa hasil dunia nyata. \| D6=4: U020/U024/U025 mengaitkan respons defensif dengan revisi empatik, membedakan kebutuhan diri dari Fajar yang memerlukan instruksi praktis/evaluasi ringkas, serta membatasi klaim pada simulasi. U026 menegaskan jadwal 18 Desember 19.30 masih rencana, bukan pelaksanaan. [Bukti versi yang dinilai](<https://github.com/kyevins/kipp-students/blob/d1b74fe6563d251e79037e330a805d79a430513a/portfolio/UTS/hasil_1.qmd>).
+
+**18225013 — UTS 2a**: 4, 3, 4, 3, 3, 3. D1=4: U001–U003 menyeimbangkan tenggat, keadilan pembagian dan kesediaan membantu rekan. \| D2=3: Kebutuhan rekan digali dan diparafrasekan; dugaan kapasitas anggota lain belum seluruhnya diperiksa. \| D3=4: Dukungan diubah menjadi kerangka tiga paragraf/dua langkah membaca grafik sesuai kesulitan rekan. \| D4=3: Pesan jelas dan menghargai rekan; kesanggupan pihak lain serta sebagian hasil masih berupa komitmen. \| D5=3: Ada penyesuaian bantuan dan checkpoint; keluaran final rekan belum benar-benar muncul pada giliran berikutnya. \| D6=3: Refleksi mengaitkan kendala dengan perbaikan berikutnya; transfer berbeda beserta batasnya belum cukup untuk 4. [Bukti versi yang dinilai](<https://github.com/Rawrwrwr/Hikumikum/blob/7b2e4fc9e4d82574c9a17ad30cfaba4a90a8233a/portfolio/UTS/hasil_2a_18225013.qmd>).
+
+P1: U001–U003 menyeimbangkan tenggat, keadilan pembagian dan kesediaan membantu rekan.
+
+P2: Kebutuhan rekan digali dan diparafrasekan; dugaan kapasitas anggota lain belum seluruhnya diperiksa.
+
+P3: Dukungan diubah menjadi kerangka tiga paragraf/dua langkah membaca grafik sesuai kesulitan rekan.
+
+P4: Pesan jelas dan menghargai rekan; kesanggupan pihak lain serta sebagian hasil masih berupa komitmen.
+
+P5: Ada penyesuaian bantuan dan checkpoint; keluaran final rekan belum benar-benar muncul pada giliran berikutnya.
+
+P6: Refleksi mengaitkan kendala dengan perbaikan berikutnya; transfer berbeda beserta batasnya belum cukup untuk 4.
+
+**18225013 — UTS 2b**: 4, 3, 4, 3, 3, 3. D1=4: U001–U003 menyeimbangkan tenggat, keadilan pembagian dan kesediaan membantu rekan. \| D2=3: Kebutuhan rekan digali dan diparafrasekan; dugaan kapasitas anggota lain belum seluruhnya diperiksa. \| D3=4: Dukungan diubah menjadi kerangka tiga paragraf/dua langkah membaca grafik sesuai kesulitan rekan. \| D4=3: Pesan jelas dan menghargai rekan; kesanggupan pihak lain serta sebagian hasil masih berupa komitmen. \| D5=3: Ada penyesuaian bantuan dan checkpoint; keluaran final rekan belum benar-benar muncul pada giliran berikutnya. \| D6=3: Refleksi mengaitkan kendala dengan perbaikan berikutnya; transfer berbeda beserta batasnya belum cukup untuk 4. [Bukti versi yang dinilai](<https://github.com/Rawrwrwr/Hikumikum/blob/7b2e4fc9e4d82574c9a17ad30cfaba4a90a8233a/portfolio/UTS/hasil_2b_18225013.qmd>).
+
+P1: U001–U003 menyeimbangkan tenggat, keadilan pembagian dan kesediaan membantu rekan.
+
+P2: Kebutuhan rekan digali dan diparafrasekan; dugaan kapasitas anggota lain belum seluruhnya diperiksa.
+
+P3: Dukungan diubah menjadi kerangka tiga paragraf/dua langkah membaca grafik sesuai kesulitan rekan.
+
+P4: Pesan jelas dan menghargai rekan; kesanggupan pihak lain serta sebagian hasil masih berupa komitmen.
+
+P5: Ada penyesuaian bantuan dan checkpoint; keluaran final rekan belum benar-benar muncul pada giliran berikutnya.
+
+P6: Refleksi mengaitkan kendala dengan perbaikan berikutnya; transfer berbeda beserta batasnya belum cukup untuk 4.
+
+**18225013 — UTS 3a**: 4, 4, 4, 2, 3, 3. D1=4: Tujuan efisiensi diseimbangkan dengan jam operasi, kontrol manusia dan pilihan pilot terbatas. \| D2=4: Pertanyaan lanjutan mengubah solusi mengikuti kanal usaha, staf dan masalah stok/FAQ yang muncul. \| D3=4: Demo, pembatasan lingkup serta prosedur cadangan dirangkai secara operasional sesuai kebutuhan. \| D4=2: Masih ada kepastian berlebihan: 3a menyatakan data tidak tercecer; 3b meniadakan risiko salah janji stok tanpa uji sistem. \| D5=3: U004 memberi penyesuaian hak akses/penanganan stok; efektivitas solusi dan kemampuan staf belum diperiksa kembali. \| D6=3: Pelajaran khusus UMKM dan langkah lanjutan jelas; transfer lintas kebutuhan belum cukup terperinci. [Bukti versi yang dinilai](<https://github.com/Rawrwrwr/Hikumikum/blob/7b2e4fc9e4d82574c9a17ad30cfaba4a90a8233a/portfolio/UTS/hasil_3a_18225013.qmd>).
+
+P1: Tujuan efisiensi diseimbangkan dengan jam operasi, kontrol manusia dan pilihan pilot terbatas.
+
+P2: Pertanyaan lanjutan mengubah solusi mengikuti kanal usaha, staf dan masalah stok/FAQ yang muncul.
+
+P3: Demo, pembatasan lingkup serta prosedur cadangan dirangkai secara operasional sesuai kebutuhan.
+
+P4: Masih ada kepastian berlebihan: 3a menyatakan data tidak tercecer; 3b meniadakan risiko salah janji stok tanpa uji sistem.
+
+P5: U004 memberi penyesuaian hak akses/penanganan stok; efektivitas solusi dan kemampuan staf belum diperiksa kembali.
+
+P6: Pelajaran khusus UMKM dan langkah lanjutan jelas; transfer lintas kebutuhan belum cukup terperinci.
+
+**18225013 — UTS 3b**: 4, 4, 4, 2, 3, 3. D1=4: Tujuan efisiensi diseimbangkan dengan jam operasi, kontrol manusia dan pilihan pilot terbatas. \| D2=4: Pertanyaan lanjutan mengubah solusi mengikuti kanal usaha, staf dan masalah stok/FAQ yang muncul. \| D3=4: Demo, pembatasan lingkup serta prosedur cadangan dirangkai secara operasional sesuai kebutuhan. \| D4=2: Masih ada kepastian berlebihan: 3a menyatakan data tidak tercecer; 3b meniadakan risiko salah janji stok tanpa uji sistem. \| D5=3: U004 memberi penyesuaian hak akses/penanganan stok; efektivitas solusi dan kemampuan staf belum diperiksa kembali. \| D6=3: Pelajaran khusus UMKM dan langkah lanjutan jelas; transfer lintas kebutuhan belum cukup terperinci. [Bukti versi yang dinilai](<https://github.com/Rawrwrwr/Hikumikum/blob/7b2e4fc9e4d82574c9a17ad30cfaba4a90a8233a/portfolio/UTS/hasil_3b_18225013.qmd>).
+
+P1: Tujuan efisiensi diseimbangkan dengan jam operasi, kontrol manusia dan pilihan pilot terbatas.
+
+P2: Pertanyaan lanjutan mengubah solusi mengikuti kanal usaha, staf dan masalah stok/FAQ yang muncul.
+
+P3: Demo, pembatasan lingkup serta prosedur cadangan dirangkai secara operasional sesuai kebutuhan.
+
+P4: Masih ada kepastian berlebihan: 3a menyatakan data tidak tercecer; 3b meniadakan risiko salah janji stok tanpa uji sistem.
+
+P5: U004 memberi penyesuaian hak akses/penanganan stok; efektivitas solusi dan kemampuan staf belum diperiksa kembali.
+
+P6: Pelajaran khusus UMKM dan langkah lanjutan jelas; transfer lintas kebutuhan belum cukup terperinci.
+
+**18225013 — UAS paper**: 4, 4, 4, 4, 4. Target=4: Target menyebut prasyarat pembaca, tugas audit empat komponen dan keluaran terukur; angka 85% ditempatkan sebagai sasaran. \| Attention=4: Pembuka menghubungkan kegagalan penafsiran ANT/EEG dengan risiko klaim akademik yang konkret. \| Interest=4: Alur tiga pembacaan dan red flags menjelaskan bagaimana audit memperbaiki kesimpulan. \| Desire=4: Bukti dua pengguna dan hasil audit langsung mendukung manfaat yang dibatasi; tidak dianggap membuktikan efek luas. \| Action=4: Pembaca diberi urutan T0/T1 sebelum sitasi, keluaran audit, batas akses sumber dan kanal PR40/Issues. [Bukti versi yang dinilai](<https://github.com/Rawrwrwr/Hikumikum/blob/7b2e4fc9e4d82574c9a17ad30cfaba4a90a8233a/portfolio/UAS/paper.qmd>).
+
+P1: Target menyebut prasyarat pembaca, tugas audit empat komponen dan keluaran terukur; angka 85% ditempatkan sebagai sasaran.
+
+P2: Pembuka menghubungkan kegagalan penafsiran ANT/EEG dengan risiko klaim akademik yang konkret.
+
+P3: Alur tiga pembacaan dan red flags menjelaskan bagaimana audit memperbaiki kesimpulan.
+
+P4: Bukti dua pengguna dan hasil audit langsung mendukung manfaat yang dibatasi; tidak dianggap membuktikan efek luas.
+
+P5: Pembaca diberi urutan T0/T1 sebelum sitasi, keluaran audit, batas akses sumber dan kanal PR40/Issues.
+
+**18225013 — UAS slide**: 4, 4, 4, 4, 4. Target=4: Target menyebut prasyarat pembaca, tugas audit empat komponen dan keluaran terukur; angka 85% ditempatkan sebagai sasaran. \| Attention=4: Pembuka menghubungkan kegagalan penafsiran ANT/EEG dengan risiko klaim akademik yang konkret. \| Interest=4: Alur tiga pembacaan dan red flags menjelaskan bagaimana audit memperbaiki kesimpulan. \| Desire=4: Bukti dua pengguna dan hasil audit langsung mendukung manfaat yang dibatasi; tidak dianggap membuktikan efek luas. \| Action=4: Pembaca diberi urutan T0/T1 sebelum sitasi, keluaran audit, batas akses sumber dan kanal PR40/Issues. [Bukti versi yang dinilai](<https://github.com/Rawrwrwr/Hikumikum/blob/7b2e4fc9e4d82574c9a17ad30cfaba4a90a8233a/portfolio/UAS/slides.qmd>).
+
+P1: Target menyebut prasyarat pembaca, tugas audit empat komponen dan keluaran terukur; angka 85% ditempatkan sebagai sasaran.
+
+P2: Pembuka menghubungkan kegagalan penafsiran ANT/EEG dengan risiko klaim akademik yang konkret.
+
+P3: Alur tiga pembacaan dan red flags menjelaskan bagaimana audit memperbaiki kesimpulan.
+
+P4: Bukti dua pengguna dan hasil audit langsung mendukung manfaat yang dibatasi; tidak dianggap membuktikan efek luas.
+
+P5: Pembaca diberi urutan T0/T1 sebelum sitasi, keluaran audit, batas akses sumber dan kanal PR40/Issues.
+
+**18225029 — UTS 1**: 4, 3, 4, 3, 4, 4. D1=4: U001/U005/U007 mengelola latihan berbicara, akurasi dan keterbatasan waktu rekan dengan menurunkan lingkup latihan sendiri. \| D2=3: Dugaan mengenai kebutuhan diri dijelaskan; pemeriksaan alternatif penyebab diri masih terbatas, sehingga D2=3. \| D3=4: U002 berisi dialog diri aktual; latihan direvisi menjadi pertukaran peran dan dua metrik yang terukur. \| D4=3: Pesan pada rangkaian keseluruhan cukup konsisten; asumsi waktu/ketersediaan belum seluruhnya diuji. \| D5=4: U007 mengubah latihan sendiri ketika bug kritis mengurangi waktu rekan menjadi lima menit; bukan hanya usulan AI. \| D6=4: U008 membedakan penerapan pada code review, keluarga yang membutuhkan validasi emosi, dan publik awam beserta batasnya. [Bukti versi yang dinilai](<https://github.com/Fkkhrri/kipp-students/blob/2fc47f007cebf26019bbd2a829f35f87553d83d2/portfolio/UTS/hasil_1.qmd>).
+
+P1: U001/U005/U007 mengelola latihan berbicara, akurasi dan keterbatasan waktu rekan dengan menurunkan lingkup latihan sendiri.
+
+P2: Dugaan mengenai kebutuhan diri dijelaskan; pemeriksaan alternatif penyebab diri masih terbatas, sehingga D2=3.
+
+P3: U002 berisi dialog diri aktual; latihan direvisi menjadi pertukaran peran dan dua metrik yang terukur.
+
+P4: Pesan pada rangkaian keseluruhan cukup konsisten; asumsi waktu/ketersediaan belum seluruhnya diuji.
+
+P5: U007 mengubah latihan sendiri ketika bug kritis mengurangi waktu rekan menjadi lima menit; bukan hanya usulan AI.
+
+P6: U008 membedakan penerapan pada code review, keluarga yang membutuhkan validasi emosi, dan publik awam beserta batasnya.
+
+**18225029 — UTS 2a**: 4, 4, 4, 3, 4, 4. D1=4: U004–U007 mengubah pembagian kerja dan tenggat berdasarkan dependensi data. Kepentingan relasi, kualitas dan tenggat diatur bersama. \| D2=4: Respons lawan bicara dipakai untuk mengoreksi dugaan awal, bukan sekadar mengikuti label personalitas. \| D3=4: Urutan klarifikasi, alternatif, SOP/checkpoint dan konfirmasi berubah sesuai kendala baru. \| D4=3: Estimasi waktu unggah, pemeriksaan, dan kapasitas anggota lain belum seluruhnya terkonfirmasi. \| D5=4: U007 menetapkan ISO8601 UTC, array kosong bukan null, pemeriksaan schema dan checkpoint baru ketika ketidaksesuaian ditemukan. \| D6=4: U008 menjelaskan transfer dan batas pada konteks lain, termasuk perbedaan komunikasi formal, operasional atau keluarga. [Bukti versi yang dinilai](<https://github.com/Fkkhrri/kipp-students/blob/2fc47f007cebf26019bbd2a829f35f87553d83d2/portfolio/UTS/hasil_2a.qmd>).
+
+P1: U004–U007 mengubah pembagian kerja dan tenggat berdasarkan dependensi data. Kepentingan relasi, kualitas dan tenggat diatur bersama.
+
+P2: Respons lawan bicara dipakai untuk mengoreksi dugaan awal, bukan sekadar mengikuti label personalitas.
+
+P3: Urutan klarifikasi, alternatif, SOP/checkpoint dan konfirmasi berubah sesuai kendala baru.
+
+P4: Estimasi waktu unggah, pemeriksaan, dan kapasitas anggota lain belum seluruhnya terkonfirmasi.
+
+P5: U007 menetapkan ISO8601 UTC, array kosong bukan null, pemeriksaan schema dan checkpoint baru ketika ketidaksesuaian ditemukan.
+
+P6: U008 menjelaskan transfer dan batas pada konteks lain, termasuk perbedaan komunikasi formal, operasional atau keluarga.
+
+**18225029 — UTS 2b**: 4, 4, 4, 3, 4, 4. D1=4: U004–U007 merundingkan ulang beban tabel, SOP kolom dan penomoran permintaan. Kepentingan relasi, kualitas dan tenggat diatur bersama. \| D2=4: Respons lawan bicara dipakai untuk mengoreksi dugaan awal, bukan sekadar mengikuti label personalitas. \| D3=4: Urutan klarifikasi, alternatif, SOP/checkpoint dan konfirmasi berubah sesuai kendala baru. \| D4=3: Kesetaraan beban lima tabel versus empat halaman masih diasumsikan; pembagian operasional tetap cukup jelas. \| D5=4: U007 membuat REQ01–15, menoleransi dua tabel format lama, lalu menyesuaikan batch lima tabel dan review berikutnya. \| D6=4: U008 menjelaskan transfer dan batas pada konteks lain, termasuk perbedaan komunikasi formal, operasional atau keluarga. [Bukti versi yang dinilai](<https://github.com/Fkkhrri/kipp-students/blob/2fc47f007cebf26019bbd2a829f35f87553d83d2/portfolio/UTS/hasil_2b.qmd>).
+
+P1: U004–U007 merundingkan ulang beban tabel, SOP kolom dan penomoran permintaan. Kepentingan relasi, kualitas dan tenggat diatur bersama.
+
+P2: Respons lawan bicara dipakai untuk mengoreksi dugaan awal, bukan sekadar mengikuti label personalitas.
+
+P3: Urutan klarifikasi, alternatif, SOP/checkpoint dan konfirmasi berubah sesuai kendala baru.
+
+P4: Kesetaraan beban lima tabel versus empat halaman masih diasumsikan; pembagian operasional tetap cukup jelas.
+
+P5: U007 membuat REQ01–15, menoleransi dua tabel format lama, lalu menyesuaikan batch lima tabel dan review berikutnya.
+
+P6: U008 menjelaskan transfer dan batas pada konteks lain, termasuk perbedaan komunikasi formal, operasional atau keluarga.
+
+**18225029 — UTS 3a**: 4, 4, 4, 3, 4, 4. D1=4: U002–U007 mengubah solusi sesuai satu admin, jam sibuk dan penggunaan WhatsApp. Kepentingan relasi, kualitas dan tenggat diatur bersama. \| D2=4: Respons lawan bicara dipakai untuk mengoreksi dugaan awal, bukan sekadar mengikuti label personalitas. \| D3=4: Urutan klarifikasi, alternatif, SOP/checkpoint dan konfirmasi berubah sesuai kendala baru. \| D4=3: Kelayakan teknis bot gratis dan biaya sistem belum dibuktikan; tidak cukup konsisten untuk D4=4. \| D5=4: U007 mengganti sesi langsung dengan video 60 detik, tiga langkah, penanda merah dan prosedur pause ketika admin sakit. \| D6=4: U008 menjelaskan transfer dan batas pada konteks lain, termasuk perbedaan komunikasi formal, operasional atau keluarga. [Bukti versi yang dinilai](<https://github.com/Fkkhrri/kipp-students/blob/2fc47f007cebf26019bbd2a829f35f87553d83d2/portfolio/UTS/hasil_3a.qmd>).
+
+P1: U002–U007 mengubah solusi sesuai satu admin, jam sibuk dan penggunaan WhatsApp. Kepentingan relasi, kualitas dan tenggat diatur bersama.
+
+P2: Respons lawan bicara dipakai untuk mengoreksi dugaan awal, bukan sekadar mengikuti label personalitas.
+
+P3: Urutan klarifikasi, alternatif, SOP/checkpoint dan konfirmasi berubah sesuai kendala baru.
+
+P4: Kelayakan teknis bot gratis dan biaya sistem belum dibuktikan; tidak cukup konsisten untuk D4=4.
+
+P5: U007 mengganti sesi langsung dengan video 60 detik, tiga langkah, penanda merah dan prosedur pause ketika admin sakit.
+
+P6: U008 menjelaskan transfer dan batas pada konteks lain, termasuk perbedaan komunikasi formal, operasional atau keluarga.
+
+**18225029 — UTS 3b**: 4, 4, 4, 3, 4, 4. D1=4: U002–U007 mengubah lingkup sistem sesuai dua staf, pesanan foto dan gangguan koneksi. Kepentingan relasi, kualitas dan tenggat diatur bersama. \| D2=4: Respons lawan bicara dipakai untuk mengoreksi dugaan awal, bukan sekadar mengikuti label personalitas. \| D3=4: Urutan klarifikasi, alternatif, SOP/checkpoint dan konfirmasi berubah sesuai kendala baru. \| D4=3: Sistem gratis serta waktu adopsi belum diuji; batas risiko diperbaiki dibanding penawaran lama, cukup untuk D4=3. \| D5=4: U007 membuat ID NOTA-FOTO, catatan fisik saat offline, timestamp dan rekonsiliasi; tidak menjanjikan sinkronisasi tanpa pemeriksaan. \| D6=4: U008 menjelaskan transfer dan batas pada konteks lain, termasuk perbedaan komunikasi formal, operasional atau keluarga. [Bukti versi yang dinilai](<https://github.com/Fkkhrri/kipp-students/blob/2fc47f007cebf26019bbd2a829f35f87553d83d2/portfolio/UTS/hasil_3b.qmd>).
+
+P1: U002–U007 mengubah lingkup sistem sesuai dua staf, pesanan foto dan gangguan koneksi. Kepentingan relasi, kualitas dan tenggat diatur bersama.
+
+P2: Respons lawan bicara dipakai untuk mengoreksi dugaan awal, bukan sekadar mengikuti label personalitas.
+
+P3: Urutan klarifikasi, alternatif, SOP/checkpoint dan konfirmasi berubah sesuai kendala baru.
+
+P4: Sistem gratis serta waktu adopsi belum diuji; batas risiko diperbaiki dibanding penawaran lama, cukup untuk D4=3.
+
+P5: U007 membuat ID NOTA-FOTO, catatan fisik saat offline, timestamp dan rekonsiliasi; tidak menjanjikan sinkronisasi tanpa pemeriksaan.
+
+P6: U008 menjelaskan transfer dan batas pada konteks lain, termasuk perbedaan komunikasi formal, operasional atau keluarga.
+
+**18225029 — UAS slide**: 4, 4, 4, 3, 4. Target=4: Sasaran dan prasyarat pembaca pipeline data serta keluaran adopsi singkat dibedakan dari keseluruhan learning path. \| Attention=4: Kasus data kotor dan kesimpulan tanpa verifikasi relevan dan terhubung ke artefak. \| Interest=4: Hubungan K–S–P–C dan pemeriksaan pipeline diterangkan dengan contoh angka yang dapat ditelusuri. \| Desire=3: Manfaat pada slide diringkas dan bukti penerima masih terbatas; tidak cukup untuk menaikkan Desire menjadi 4. \| Action=4: Ajakan kini memuat demo 10–15 menit, read_csv, tiga pemeriksaan, log PASS, dan jalur umpan balik PR16. [Bukti versi yang dinilai](<https://github.com/Fkkhrri/kipp-students/blob/2fc47f007cebf26019bbd2a829f35f87553d83d2/portfolio/UAS/slide-taida.qmd>).
+
+P1: Sasaran dan prasyarat pembaca pipeline data serta keluaran adopsi singkat dibedakan dari keseluruhan learning path.
+
+P2: Kasus data kotor dan kesimpulan tanpa verifikasi relevan dan terhubung ke artefak.
+
+P3: Hubungan K–S–P–C dan pemeriksaan pipeline diterangkan dengan contoh angka yang dapat ditelusuri.
+
+P4: Manfaat pada slide diringkas dan bukti penerima masih terbatas; tidak cukup untuk menaikkan Desire menjadi 4.
+
+P5: Ajakan kini memuat demo 10–15 menit, read_csv, tiga pemeriksaan, log PASS, dan jalur umpan balik PR16.
+
+**18225029 — UAS project**: 3, 4, 3, 3, 4. K1=3: C-C01/LP04 sesuai mahasiswa pemula–menengah; belum respons terhadap khalayak berbeda yang memadai untuk 4. \| K2=4: Atribusi Fakhri, alur 150 ke142, korelasi bukan kausalitas, hubungan notebook dan durasi LP memberi struktur serta bukti rinci. \| K4=3: Review Ariya/Tio ditanggapi melalui revisi durasi dan tautan; satu siklus tertulis kompeten, belum dialog kompleks untuk 4. \| K5=3: Koordinasi Tim07/08 dan tindak lanjut dicatat; pengelolaan partisipasi/konflik yang kompleks belum diperagakan. \| K6=4: Fakhri menautkan commit koreksi, pemeriksaan tautan dan perubahan reviewed menjadi draft hingga bukti eksternal tersedia; klaim dan batas dapat diaudit. [Bukti versi yang dinilai](<https://github.com/Fkkhrri/kipp-students/blob/2fc47f007cebf26019bbd2a829f35f87553d83d2/portfolio/UAS/02-review-dan-uji.qmd>).
+
+P1: C-C01/LP04 sesuai mahasiswa pemula–menengah; belum respons terhadap khalayak berbeda yang memadai untuk 4.
+
+P2: Atribusi Fakhri, alur 150 ke142, korelasi bukan kausalitas, hubungan notebook dan durasi LP memberi struktur serta bukti rinci.
+
+P3: Review Ariya/Tio ditanggapi melalui revisi durasi dan tautan; satu siklus tertulis kompeten, belum dialog kompleks untuk 4.
+
+P4: Koordinasi Tim07/08 dan tindak lanjut dicatat; pengelolaan partisipasi/konflik yang kompleks belum diperagakan.
+
+P5: Fakhri menautkan commit koreksi, pemeriksaan tautan dan perubahan reviewed menjadi draft hingga bukti eksternal tersedia; klaim dan batas dapat diaudit.
+
+**18225033 — UAS paper**: 4, 4, 3, 3, 4. Target=4: Mahasiswa semester 2–6, prasyarat topik dan tiga keluaran argumentasi ditentukan secara operasional. \| Attention=4: Kontras paragraf fasih versus argumen terbatas memberi persoalan yang langsung dapat dikenali pembaca. \| Interest=3: Struktur IMRaD/Toulmin runtut, tetapi metadata Alsena pada daftar pustaka bertentangan dengan sumber yang dicatat dalam dokumen review proyek; fondasi empiris perlu dikoreksi. \| Desire=3: U03 mengungkap kesulitan warrant/backing; revisi belum diuji lagi pada penerima. Lolos CI bukan bukti penguasaan pembaca. \| Action=4: Protokol 25 menit, empat komponen argumen, self-check dan kanal umpan balik membuat tindakan dapat dilakukan dan diperiksa. [Bukti versi yang dinilai](<https://github.com/Gunther25/kipp-Students/blob/cfa2ba7ef312611068f61cbb848ce63a87e274dd/portfolio/UAS/paper-taida.qmd>).
+
+P1: Mahasiswa semester 2–6, prasyarat topik dan tiga keluaran argumentasi ditentukan secara operasional.
+
+P2: Kontras paragraf fasih versus argumen terbatas memberi persoalan yang langsung dapat dikenali pembaca.
+
+P3: Struktur IMRaD/Toulmin runtut, tetapi metadata Alsena pada daftar pustaka bertentangan dengan sumber yang dicatat dalam dokumen review proyek; fondasi empiris perlu dikoreksi.
+
+P4: U03 mengungkap kesulitan warrant/backing; revisi belum diuji lagi pada penerima. Lolos CI bukan bukti penguasaan pembaca.
+
+P5: Protokol 25 menit, empat komponen argumen, self-check dan kanal umpan balik membuat tindakan dapat dilakukan dan diperiksa.
+
+**18225035 — UAS paper**: 4, 4, 4, 4, 4. Target=4: Target dan keluaran matriks keputusan disesuaikan dengan pembaca serta prasyaratnya. \| Attention=4: Kasus pilihan alternatif dan trade-off memberi pembuka yang konkret. \| Interest=4: Mekanisme pembobotan, normalisasi dan sensitivitas dijelaskan dengan bukti serta batasnya. \| Desire=4: Bukti U05 menyelesaikan tiga pertanyaan secara mandiri mendukung manfaat langsung secara terbatas; kelemahan normalisasi serta belum ada retest diakui. Mempertahankan Desire4 sebelumnya. \| Action=4: Ajakan 45 menit dalam tujuh hari menghasilkan matriks tiga alternatif, alasan dan umpan balik Issue65. [Bukti versi yang dinilai](<https://github.com/eckmeel/repo/blob/6b917069d370300780ce63776c5d596544eb9450/portfolio/UAS/05-paper-taida-k-p02.qmd>).
+
+P1: Target dan keluaran matriks keputusan disesuaikan dengan pembaca serta prasyaratnya.
+
+P2: Kasus pilihan alternatif dan trade-off memberi pembuka yang konkret.
+
+P3: Mekanisme pembobotan, normalisasi dan sensitivitas dijelaskan dengan bukti serta batasnya.
+
+P4: Bukti U05 menyelesaikan tiga pertanyaan secara mandiri mendukung manfaat langsung secara terbatas; kelemahan normalisasi serta belum ada retest diakui. Mempertahankan Desire4 sebelumnya.
+
+P5: Ajakan 45 menit dalam tujuh hari menghasilkan matriks tiga alternatif, alasan dan umpan balik Issue65.
+
+**18225035 — UAS slide**: 4, 4, 4, 3, 4. Target=4: Sasaran pembuat keputusan dan keluaran matriks alternatif disesuaikan dengan kebutuhan pembaca. \| Attention=4: Konflik memilih alternatif dan bobot ditunjukkan melalui contoh yang relevan. \| Interest=4: Langkah pembobotan, normalisasi dan uji sensitivitas dijelaskan sebagai mekanisme, bukan sekadar slogan. \| Desire=3: Slide masih merangkum manfaat ilustratif; koreksi normalisasi belum diuji ulang sehingga Desire tetap 3. \| Action=4: Tindakan kini 45 menit dalam tujuh hari, tiga alternatif, bobot sendiri, sensitivitas, Issue65 dan tindak lanjut 15 menit. [Bukti versi yang dinilai](<https://github.com/eckmeel/repo/blob/6b917069d370300780ce63776c5d596544eb9450/portfolio/UAS/06-slide-k-p02.qmd>).
+
+P1: Sasaran pembuat keputusan dan keluaran matriks alternatif disesuaikan dengan kebutuhan pembaca.
+
+P2: Konflik memilih alternatif dan bobot ditunjukkan melalui contoh yang relevan.
+
+P3: Langkah pembobotan, normalisasi dan uji sensitivitas dijelaskan sebagai mekanisme, bukan sekadar slogan.
+
+P4: Slide masih merangkum manfaat ilustratif; koreksi normalisasi belum diuji ulang sehingga Desire tetap 3.
+
+P5: Tindakan kini 45 menit dalam tujuh hari, tiga alternatif, bobot sendiri, sensitivitas, Issue65 dan tindak lanjut 15 menit.
+
+**18225041 — UAS paper**: 4, 4, 4, 3, 4. Target=4: Mahasiswa Gen Z yang hendak meneruskan isu publik, prasyarat internet, target tiga catatan dan satu review dalam tujuh hari jelas. \| Attention=4: Ilustrasi unggahan grup kelas menguji anggapan popularitas sama dengan kebenaran; ilustrasi ditandai hipotetis. \| Interest=4: Confirmation bias, filter bubble dan echo chamber dibedakan; contoh verifikasi menghubungkan konsep dengan keputusan. \| Desire=3: Manfaat kredibilitas dan hubungan disertai trade-off serta dasar literatur; latihan tujuh hari belum diuji, sehingga Desire3. \| Action=4: Dalam 24 jam, periksa satu klaim 10–15 menit; ada format catatan, indikator ya/belum, review dengan persetujuan dan jalur koreksi. [Bukti versi yang dinilai](<https://github.com/satepadanh/kipp-students/blob/5356702aec28de4a992e4571985f8311931c13e4/portfolio/UAS/paper-UAS.qmd>).
+
+P1: Mahasiswa Gen Z yang hendak meneruskan isu publik, prasyarat internet, target tiga catatan dan satu review dalam tujuh hari jelas.
+
+P2: Ilustrasi unggahan grup kelas menguji anggapan popularitas sama dengan kebenaran; ilustrasi ditandai hipotetis.
+
+P3: Confirmation bias, filter bubble dan echo chamber dibedakan; contoh verifikasi menghubungkan konsep dengan keputusan.
+
+P4: Manfaat kredibilitas dan hubungan disertai trade-off serta dasar literatur; latihan tujuh hari belum diuji, sehingga Desire3.
+
+P5: Dalam 24 jam, periksa satu klaim 10–15 menit; ada format catatan, indikator ya/belum, review dengan persetujuan dan jalur koreksi.
+
+**18225041 — UAS slide**: 4, 4, 4, 3, 4. Target=4: Mahasiswa Gen Z yang hendak meneruskan isu publik, prasyarat internet, target tiga catatan dan satu review dalam tujuh hari jelas. \| Attention=4: Ilustrasi unggahan grup kelas menguji anggapan popularitas sama dengan kebenaran; ilustrasi ditandai hipotetis. \| Interest=4: Confirmation bias, filter bubble dan echo chamber dibedakan; contoh verifikasi menghubungkan konsep dengan keputusan. \| Desire=3: Manfaat kredibilitas dan hubungan disertai trade-off serta dasar literatur; latihan tujuh hari belum diuji, sehingga Desire3. \| Action=4: Dalam 24 jam, periksa satu klaim 10–15 menit; ada format catatan, indikator ya/belum, review dengan persetujuan dan jalur koreksi. [Bukti versi yang dinilai](<https://github.com/satepadanh/kipp-students/blob/5356702aec28de4a992e4571985f8311931c13e4/portfolio/UAS/slide-UAS.qmd>).
+
+P1: Mahasiswa Gen Z yang hendak meneruskan isu publik, prasyarat internet, target tiga catatan dan satu review dalam tujuh hari jelas.
+
+P2: Ilustrasi unggahan grup kelas menguji anggapan popularitas sama dengan kebenaran; ilustrasi ditandai hipotetis.
+
+P3: Confirmation bias, filter bubble dan echo chamber dibedakan; contoh verifikasi menghubungkan konsep dengan keputusan.
+
+P4: Manfaat kredibilitas dan hubungan disertai trade-off serta dasar literatur; latihan tujuh hari belum diuji, sehingga Desire3.
+
+P5: Dalam 24 jam, periksa satu klaim 10–15 menit; ada format catatan, indikator ya/belum, review dengan persetujuan dan jalur koreksi.
+
+**18225045 — UAS paper**: 4, 4, 4, 3, 4. Target=4: Dua segmen, reviewer Tim05 dan mahasiswa luar tim, memiliki keadaan awal serta indikator perubahan yang berbeda. \| Attention=4: Lima ringkasan yang belum menjadi sintesis memberi masalah yang relevan dan mudah dikenali. \| Interest=4: Perbandingan konvergen/divergen/tidak sebanding dan kasus EEG versus survei menjelaskan mekanisme P-R02. \| Desire=3: Uji satu model 12/12 versus 9/12 adalah bukti teknis internal; belum ada uji tindakan pembaca atau penerima pesan. Desire3. \| Action=4: Ajakan 15 menit menggunakan dua paper, matriks, checklist, lokasi bukti dan satu masukan pada PR67 cukup operasional. [Bukti versi yang dinilai](<https://github.com/tristanaw1/kipp-students/blob/0c30b62705850c33d35ec464bc87bd9d95eedfd1/portfolio/UAS/bukti/paper/paper-pesan-taida.qmd>).
+
+P1: Dua segmen, reviewer Tim05 dan mahasiswa luar tim, memiliki keadaan awal serta indikator perubahan yang berbeda.
+
+P2: Lima ringkasan yang belum menjadi sintesis memberi masalah yang relevan dan mudah dikenali.
+
+P3: Perbandingan konvergen/divergen/tidak sebanding dan kasus EEG versus survei menjelaskan mekanisme P-R02.
+
+P4: Uji satu model 12/12 versus 9/12 adalah bukti teknis internal; belum ada uji tindakan pembaca atau penerima pesan. Desire3.
+
+P5: Ajakan 15 menit menggunakan dua paper, matriks, checklist, lokasi bukti dan satu masukan pada PR67 cukup operasional.
+
+**18225045 — UAS slide**: 4, 4, 4, 3, 4. Target=4: Dua segmen, reviewer Tim05 dan mahasiswa luar tim, memiliki keadaan awal serta indikator perubahan yang berbeda. \| Attention=4: Lima ringkasan yang belum menjadi sintesis memberi masalah yang relevan dan mudah dikenali. \| Interest=4: Perbandingan konvergen/divergen/tidak sebanding dan kasus EEG versus survei menjelaskan mekanisme P-R02. \| Desire=3: Uji satu model 12/12 versus 9/12 adalah bukti teknis internal; belum ada uji tindakan pembaca atau penerima pesan. Desire3. \| Action=4: Ajakan 15 menit menggunakan dua paper, matriks, checklist, lokasi bukti dan satu masukan pada PR67 cukup operasional. [Bukti versi yang dinilai](<https://github.com/tristanaw1/kipp-students/blob/0c30b62705850c33d35ec464bc87bd9d95eedfd1/portfolio/UAS/bukti/slide/slide-pesan-taida.qmd>).
+
+P1: Dua segmen, reviewer Tim05 dan mahasiswa luar tim, memiliki keadaan awal serta indikator perubahan yang berbeda.
+
+P2: Lima ringkasan yang belum menjadi sintesis memberi masalah yang relevan dan mudah dikenali.
+
+P3: Perbandingan konvergen/divergen/tidak sebanding dan kasus EEG versus survei menjelaskan mekanisme P-R02.
+
+P4: Uji satu model 12/12 versus 9/12 adalah bukti teknis internal; belum ada uji tindakan pembaca atau penerima pesan. Desire3.
+
+P5: Ajakan 15 menit menggunakan dua paper, matriks, checklist, lokasi bukti dan satu masukan pada PR67 cukup operasional.
+
+**18225051 — UTS 1**: 3, 2, 3, 2, 2, 3. D1=3: U001–U004 menjelaskan tujuan disiplin belajar dan jadwal Time Blocking secara cukup operasional. \| D2=2: Dugaan bahwa disiplin/jadwal merupakan solusi utama belum diuji dengan alternatif penyebab. \| D3=3: Mahasiswa mengurutkan jadwal, pembatasan HP dan keluaran minimum; repertoar masih sederhana. \| D4=2: U001–U003 adalah simulasi cermin kepada Budi. U004 memberi instruksi diri terbatas: tidak membuka HP kecuali keperluan penting dan mencapai keluaran minimum. Ada bukti minimal, sehingga D4=2, bukanBT; belum respons diri yang jelas terhadap kendala spesifik untuk3. \| D5=2: U004 berisi komitmen dan keluaran minimum, tanpa dialog diri baru yang memperlihatkan adaptasi aktual. \| D6=3: Refleksi baru mengakui keterbatasan jadwal kaku dan kebutuhan penyesuaian; cukup spesifik untuk 3. [Bukti versi yang dinilai](<https://github.com/jevoncleverr/kipp-students/blob/481e6124a18747ca4d654d235bb627de2023ae8e/portfolio/UTS/hasil_1.qmd>).
+
+P1: U001–U004 menjelaskan tujuan disiplin belajar dan jadwal Time Blocking secara cukup operasional.
+
+P2: Dugaan bahwa disiplin/jadwal merupakan solusi utama belum diuji dengan alternatif penyebab.
+
+P3: Mahasiswa mengurutkan jadwal, pembatasan HP dan keluaran minimum; repertoar masih sederhana.
+
+P4: U001–U003 adalah simulasi cermin kepada Budi. U004 memberi instruksi diri terbatas: tidak membuka HP kecuali keperluan penting dan mencapai keluaran minimum. Ada bukti minimal, sehingga D4=2, bukanBT; belum respons diri yang jelas terhadap kendala spesifik untuk3.
+
+P5: U004 berisi komitmen dan keluaran minimum, tanpa dialog diri baru yang memperlihatkan adaptasi aktual.
+
+P6: Refleksi baru mengakui keterbatasan jadwal kaku dan kebutuhan penyesuaian; cukup spesifik untuk 3.
+
+**18225051 — UTS 2a**: 3, 3, 3, 3, 3, 3. D1=3: Target draft dan jadwal tindak lanjut cukup jelas, tanpa negosiasi tujuan bertentangan yang kompleks. \| D2=3: Keterlambatan diperiksa melalui pertanyaan dan respons rekan. \| D3=3: U004 memakai permintaan draft parsial, checkpoint dan tindak lanjut yang sesuai. \| D4=3: Pesan dan komitmen konsisten; draft diterima pada tindak lanjut. \| D5=3: Jadwal diperbarui setelah keterlambatan dan hasil penerimaan diperiksa. \| D6=3: Refleksi menghubungkan kejadian dengan rencana komunikasi berikutnya; transfer berbeda belum terperinci. [Bukti versi yang dinilai](<https://github.com/jevoncleverr/kipp-students/blob/481e6124a18747ca4d654d235bb627de2023ae8e/portfolio/UTS/hasil_2a.qmd>).
+
+P1: Target draft dan jadwal tindak lanjut cukup jelas, tanpa negosiasi tujuan bertentangan yang kompleks.
+
+P2: Keterlambatan diperiksa melalui pertanyaan dan respons rekan.
+
+P3: U004 memakai permintaan draft parsial, checkpoint dan tindak lanjut yang sesuai.
+
+P4: Pesan dan komitmen konsisten; draft diterima pada tindak lanjut.
+
+P5: Jadwal diperbarui setelah keterlambatan dan hasil penerimaan diperiksa.
+
+P6: Refleksi menghubungkan kejadian dengan rencana komunikasi berikutnya; transfer berbeda belum terperinci.
+
+**18225051 — UTS 2b**: 3, 3, 4, 3, 4, 3. D1=3: Tujuan penyelesaian data jelas; pemerataan beban antarrekan belum dirundingkan kembali secara menyeluruh. \| D2=3: R004 mengungkap kesulitan memilih data yang relevan dan mahasiswa menanggapinya. \| D3=4: U005 menguraikan pemilihan dua–tiga data per submasalah dan alasan mengecualikan data lain. \| D4=3: Bantuan jelas dan menghargai rekan; kapasitas seluruh anggota tetap belum terkonfirmasi. \| D5=4: U005/U006 memberi langkah spesifik, teach-back dan draft bertanda pada kesulitan baru, bukan hanya menerima saran AI. \| D6=3: Refleksi sesuai episode dan tindak lanjut; belum transfer berbeda dengan batas untuk skor 4. [Bukti versi yang dinilai](<https://github.com/jevoncleverr/kipp-students/blob/481e6124a18747ca4d654d235bb627de2023ae8e/portfolio/UTS/hasil_2b.qmd>).
+
+P1: Tujuan penyelesaian data jelas; pemerataan beban antarrekan belum dirundingkan kembali secara menyeluruh.
+
+P2: R004 mengungkap kesulitan memilih data yang relevan dan mahasiswa menanggapinya.
+
+P3: U005 menguraikan pemilihan dua–tiga data per submasalah dan alasan mengecualikan data lain.
+
+P4: Bantuan jelas dan menghargai rekan; kapasitas seluruh anggota tetap belum terkonfirmasi.
+
+P5: U005/U006 memberi langkah spesifik, teach-back dan draft bertanda pada kesulitan baru, bukan hanya menerima saran AI.
+
+P6: Refleksi sesuai episode dan tindak lanjut; belum transfer berbeda dengan batas untuk skor 4.
+
+**18225051 — UTS 3a**: 3, 2, 3, 2, 2, 3. D1=3: Tujuan efisiensi dan pembandingan sistem disebut, tetapi indikator dan peran pemeriksa belum lengkap. \| D2=2: U-R02 menjadikan hasil AI yang lebih banyak diuji sebagai acuan, belum memeriksa ground truth secara mandiri. \| D3=3: Ada urutan percobaan, pembandingan dan pilihan proses manual yang cukup sesuai. \| D4=2: Klaim awal lebih cepat dan cara memvalidasi hasil masih tidak konsisten dengan bukti yang tersedia. \| D5=2: U-R03–U-R05 menawarkan pengujian umum, tanpa langkah pemeriksaan keluaran, PIC dan koreksi spesifik. \| D6=3: Refleksi baru merujuk masalah verifikasi dan kebutuhan penerima secara spesifik. [Bukti versi yang dinilai](<https://github.com/jevoncleverr/kipp-students/blob/481e6124a18747ca4d654d235bb627de2023ae8e/portfolio/UTS/hasil_3a.qmd>).
+
+P1: Tujuan efisiensi dan pembandingan sistem disebut, tetapi indikator dan peran pemeriksa belum lengkap.
+
+P2: U-R02 menjadikan hasil AI yang lebih banyak diuji sebagai acuan, belum memeriksa ground truth secara mandiri.
+
+P3: Ada urutan percobaan, pembandingan dan pilihan proses manual yang cukup sesuai.
+
+P4: Klaim awal lebih cepat dan cara memvalidasi hasil masih tidak konsisten dengan bukti yang tersedia.
+
+P5: U-R03–U-R05 menawarkan pengujian umum, tanpa langkah pemeriksaan keluaran, PIC dan koreksi spesifik.
+
+P6: Refleksi baru merujuk masalah verifikasi dan kebutuhan penerima secara spesifik.
+
+**18225051 — UTS 3b**: 3, 3, 3, 3, 2, 3. D1=3: Tujuan dan kendala pengguna dijelaskan; belum negosiasi dua tujuan kompleks. \| D2=3: UR1/UR5 menanyakan kekhawatiran dan kesulitan yang berulang. \| D3=3: Mahasiswa mengurutkan percobaan, observasi dan pembandingan secara cukup jelas. \| D4=3: Respons konkret mahasiswa tampak pada kutipan UR1–UR10; klaim dibatasi dan cukup peduli pada kesulitan staf. \| D5=2: UR6 hanya mengatakan mempraktikkan cara termudah tanpa memperagakan langkah baru; UR7–UR9 merencanakan pembandingan dan retest. \| D6=3: UR10/refleksi membedakan kebutuhan staf dari sekadar kecepatan dan menarik pelajaran yang spesifik. [Bukti versi yang dinilai](<https://github.com/jevoncleverr/kipp-students/blob/481e6124a18747ca4d654d235bb627de2023ae8e/portfolio/UTS/hasil_3b.qmd>).
+
+P1: Tujuan dan kendala pengguna dijelaskan; belum negosiasi dua tujuan kompleks.
+
+P2: UR1/UR5 menanyakan kekhawatiran dan kesulitan yang berulang.
+
+P3: Mahasiswa mengurutkan percobaan, observasi dan pembandingan secara cukup jelas.
+
+P4: Respons konkret mahasiswa tampak pada kutipan UR1–UR10; klaim dibatasi dan cukup peduli pada kesulitan staf.
+
+P5: UR6 hanya mengatakan mempraktikkan cara termudah tanpa memperagakan langkah baru; UR7–UR9 merencanakan pembandingan dan retest.
+
+P6: UR10/refleksi membedakan kebutuhan staf dari sekadar kecepatan dan menarik pelajaran yang spesifik.
+
+**18225055 — UTS 1**: 3, 4, 4, 4, 4, 3. D1=3: U002/U005 membedakan target awal 25 menit dari sasaran 45–60 menit dan pemantauan 7 hari. Sasaran operasional jelas, tetapi belum pengelolaan dua kepentingan bertentangan tingkat 4. \| D2=4: U002/U005 dan refleksi mengoreksi penjelasan kemalasan/kurang motivasi menjadi hipotesis avoidance dan distraksi; membatasi kesimpulan satu episode dan mempertimbangkan lelah/beban kognitif. \| D3=4: U003–U005 berpindah dari checklist 25 menit ke List Nanti saat lupa, lalu micro-task satu paragraf/10 menit ketika materi rumit. \| D4=4: U003 memberi hak berhenti tanpa janji hasil; U005 memvalidasi beban tanpa menyebutnya cuma sinyal/kurang niat. Pesan tetap jelas, proporsional dan peduli pada kendala baru. \| D5=4: AI004/U005 memuat hasil Fajar, respons baru pada materi subnetting, gangguan menit ke-7, perubahan 8/10 ke 3/10 dan pemeriksaan keluaran. Ini bukti dalam simulasi/laporan diri, bukan validasi independen. \| D6=3: Refleksi mengaitkan episode dengan koreksi sebab dan batas satu sesi. Belum menjelaskan bagaimana pendekatan diubah pada domain/orang dengan kebutuhan berbeda secara spesifik. [Bukti versi yang dinilai](<https://github.com/dimasrizkk/kipp-students/blob/fabb6e75130e258780f01ce060a02fcfd4894090/portfolio/UTS/hasil_1.qmd>).
+
+P1: U002/U005 membedakan target awal 25 menit dari sasaran 45–60 menit dan pemantauan 7 hari. Sasaran operasional jelas, tetapi belum pengelolaan dua kepentingan bertentangan tingkat 4.
+
+P2: U002/U005 dan refleksi mengoreksi penjelasan kemalasan/kurang motivasi menjadi hipotesis avoidance dan distraksi; membatasi kesimpulan satu episode dan mempertimbangkan lelah/beban kognitif.
+
+P3: U003–U005 berpindah dari checklist 25 menit ke List Nanti saat lupa, lalu micro-task satu paragraf/10 menit ketika materi rumit.
+
+P4: U003 memberi hak berhenti tanpa janji hasil; U005 memvalidasi beban tanpa menyebutnya cuma sinyal/kurang niat. Pesan tetap jelas, proporsional dan peduli pada kendala baru.
+
+P5: AI004/U005 memuat hasil Fajar, respons baru pada materi subnetting, gangguan menit ke-7, perubahan 8/10 ke 3/10 dan pemeriksaan keluaran. Ini bukti dalam simulasi/laporan diri, bukan validasi independen.
+
+P6: Refleksi mengaitkan episode dengan koreksi sebab dan batas satu sesi. Belum menjelaskan bagaimana pendekatan diubah pada domain/orang dengan kebutuhan berbeda secara spesifik.
+
+**18225055 — UTS 2a**: 4, 4, 4, 3, 4, 3. D1=4: U003–U005 menyeimbangkan relasi, pembagian tugas dan kualitas angka, mengubah jadwal serta mempertahankan placeholder ketika data terlambat. \| D2=4: U002–U003 mengoreksi dugaan kebingungan teknis setelah Elsa menjelaskan waktu habis membantu analisis; ketidakpastian pemerataan beban anggota lain diakui. \| D3=4: U004–U005 beralih ke kerja paralel, format tabel kosong dan fallback dataset stabil ketika data bergeser dari pukul 13.00 ke 15.00. \| D4=3: U003 kini menjelaskan kapasitas pribadi 4 jam dan U004 menahan klaim hasil. Namun komitmen verifikasi maksimal 13.00 bergantung pada kiriman pihak lain yang belum pasti; konsistensi batas komitmen masih 3. \| D5=4: AI004/U005/AI005 menguji keterlambatan yang benar-benar terjadi dalam role-play; respons memperbarui jadwal 15.30–18.00, menyiapkan fallback dan memeriksa kembali penerimaan Elsa. \| D6=3: Refleksi menyebut proyek lintas mata kuliah/perangkat lunak, tetapi transfer masih mengulang prinsip modular/check-in; belum merinci penyesuaian atau batas pada konteks berbeda untuk 4. [Bukti versi yang dinilai](<https://github.com/dimasrizkk/kipp-students/blob/fabb6e75130e258780f01ce060a02fcfd4894090/portfolio/UTS/hasil_2a.qmd>).
+
+P1: U003–U005 menyeimbangkan relasi, pembagian tugas dan kualitas angka, mengubah jadwal serta mempertahankan placeholder ketika data terlambat.
+
+P2: U002–U003 mengoreksi dugaan kebingungan teknis setelah Elsa menjelaskan waktu habis membantu analisis; ketidakpastian pemerataan beban anggota lain diakui.
+
+P3: U004–U005 beralih ke kerja paralel, format tabel kosong dan fallback dataset stabil ketika data bergeser dari pukul 13.00 ke 15.00.
+
+P4: U003 kini menjelaskan kapasitas pribadi 4 jam dan U004 menahan klaim hasil. Namun komitmen verifikasi maksimal 13.00 bergantung pada kiriman pihak lain yang belum pasti; konsistensi batas komitmen masih 3.
+
+P5: AI004/U005/AI005 menguji keterlambatan yang benar-benar terjadi dalam role-play; respons memperbarui jadwal 15.30–18.00, menyiapkan fallback dan memeriksa kembali penerimaan Elsa.
+
+P6: Refleksi menyebut proyek lintas mata kuliah/perangkat lunak, tetapi transfer masih mengulang prinsip modular/check-in; belum merinci penyesuaian atau batas pada konteks berbeda untuk 4.
+
+**18225055 — UTS 2b**: 4, 4, 4, 4, 4, 4. D1=4: U003–U005 menyeimbangkan bobot, ketertiban dan tenggat dengan matriks 100%, estimasi 20 jam serta pemisahan keluaran valid/tertahan. \| D2=4: U004/AI004/U005 mengoreksi asumsi pengiriman 80/20 menjadi audit dependensi; empat tabel independen dibedakan dari dua tabel yang masih terpengaruh sumber lama. \| D3=4: U004 menyediakan Opsi A pengiriman parsial hanya jika independen dan Opsi B penahanan total jika data hulu memengaruhi seluruh analisis. \| D4=4: U002–U005 tetap menghormati standar Budi, menulis alokasi dan tenggat, tidak mengunci grafik/kesimpulan yang bergantung pada data bermasalah meski waktu sempit. \| D5=4: AI004/U005/AI005 memeriksa kiriman empat tabel dan catatan selisih, menahan dua lainnya, serta mengonfirmasi langkah sinkronisasi akhir setelah hambatan dependensi. \| D6=4: Refleksi mentransfer dependensi data ke endpoint API tidak stabil: frontend independen dapat diuji, integrasi akhir ditahan; batas penahanan total dijelaskan. [Bukti versi yang dinilai](<https://github.com/dimasrizkk/kipp-students/blob/fabb6e75130e258780f01ce060a02fcfd4894090/portfolio/UTS/hasil_2b.qmd>).
+
+P1: U003–U005 menyeimbangkan bobot, ketertiban dan tenggat dengan matriks 100%, estimasi 20 jam serta pemisahan keluaran valid/tertahan.
+
+P2: U004/AI004/U005 mengoreksi asumsi pengiriman 80/20 menjadi audit dependensi; empat tabel independen dibedakan dari dua tabel yang masih terpengaruh sumber lama.
+
+P3: U004 menyediakan Opsi A pengiriman parsial hanya jika independen dan Opsi B penahanan total jika data hulu memengaruhi seluruh analisis.
+
+P4: U002–U005 tetap menghormati standar Budi, menulis alokasi dan tenggat, tidak mengunci grafik/kesimpulan yang bergantung pada data bermasalah meski waktu sempit.
+
+P5: AI004/U005/AI005 memeriksa kiriman empat tabel dan catatan selisih, menahan dua lainnya, serta mengonfirmasi langkah sinkronisasi akhir setelah hambatan dependensi.
+
+P6: Refleksi mentransfer dependensi data ke endpoint API tidak stabil: frontend independen dapat diuji, integrasi akhir ditahan; batas penahanan total dijelaskan.
+
+**18225055 — UTS 3a**: 4, 4, 4, 4, 4, 3. D1=4: U003–U005 membatasi otomatisasi tiga FAQ, menjaga alat familiar dua staf dan menerapkan pause intake ketika efisiensi berbenturan dengan kapasitas/kepercayaan pelanggan. \| D2=4: U002/AI002/U003 mengoreksi dugaan perlunya CRM baru berdasarkan 60% pesan rutin dan kebiasaan WhatsApp/tabel sederhana; solusi diubah mengikuti data. \| D3=4: U004–U005 menyesuaikan antrean dengan label prioritas, template, lalu penutupan sementara penerimaan pesanan saat 12 chat melampaui kapasitas. \| D4=4: U004–U005 secara eksplisit menolak janji waktu 10–15 menit/hitungan detik, mengkomunikasikan antrean penuh dan hak menunggu/menyatakan waktu pengambilan secara jujur. \| D5=4: AI004/U005/AI005 menghadirkan tekanan antrean baru; mahasiswa mengubah protokol dan memeriksa penerimaan pemilik serta rencana evaluasi log. Hasil komunikasi dinilai dalam simulasi, bukan performa bot nyata. \| D6=3: Refleksi spesifik mengoreksi janji layanan dan menyebut helpdesk/praktikum. Belum merinci perubahan pendekatan dan batas khusus pada layanan berbeda; belum 4. [Bukti versi yang dinilai](<https://github.com/dimasrizkk/kipp-students/blob/fabb6e75130e258780f01ce060a02fcfd4894090/portfolio/UTS/hasil_3a.qmd>).
+
+P1: U003–U005 membatasi otomatisasi tiga FAQ, menjaga alat familiar dua staf dan menerapkan pause intake ketika efisiensi berbenturan dengan kapasitas/kepercayaan pelanggan.
+
+P2: U002/AI002/U003 mengoreksi dugaan perlunya CRM baru berdasarkan 60% pesan rutin dan kebiasaan WhatsApp/tabel sederhana; solusi diubah mengikuti data.
+
+P3: U004–U005 menyesuaikan antrean dengan label prioritas, template, lalu penutupan sementara penerimaan pesanan saat 12 chat melampaui kapasitas.
+
+P4: U004–U005 secara eksplisit menolak janji waktu 10–15 menit/hitungan detik, mengkomunikasikan antrean penuh dan hak menunggu/menyatakan waktu pengambilan secara jujur.
+
+P5: AI004/U005/AI005 menghadirkan tekanan antrean baru; mahasiswa mengubah protokol dan memeriksa penerimaan pemilik serta rencana evaluasi log. Hasil komunikasi dinilai dalam simulasi, bukan performa bot nyata.
+
+P6: Refleksi spesifik mengoreksi janji layanan dan menyebut helpdesk/praktikum. Belum merinci perubahan pendekatan dan batas khusus pada layanan berbeda; belum 4.
+
+**18225055 — UTS 3b**: 4, 4, 4, 4, 4, 3. D1=4: U003–U005 menjaga kenyamanan staf sekaligus kelangsungan usaha dengan sandbox, latihan terbatas dan keputusan kembali manual bila belum siap. \| D2=4: AI004/U005 memvalidasi langsung dua percobaan Rina; dugaan takut teknologi diperinci menjadi masalah tombol kecil/rapat serta langkah pratinjau yang terlewat. \| D3=4: U004–U005 bergeser dari contoh/demo ke latihan sandbox, pengingat berhenti 2 detik dan perubahan jarak tombol berdasarkan kesalahan pengguna. \| D4=4: U003–U005 mengganti klaim kebal salah/ketakutan hilang dengan pengurangan risiko, dukungan yang proporsional dan pilihan tetap manual saat belum nyaman. \| D5=4: AI004/U005/AI005 menghubungkan kesalahan percobaan pertama, keberhasilan kedua, perubahan panduan/tombol dan keputusan latihan tambahan. Kesiapan uji berikutnya diperiksa; belum mengklaim percobaan ketiga selesai. \| D6=3: Refleksi menjelaskan koreksi dan validasi pelaksana serta menyebut onboarding panitia/administrasi, tetapi belum membandingkan penyesuaian dan batas spesifik di konteks transfer tersebut. [Bukti versi yang dinilai](<https://github.com/dimasrizkk/kipp-students/blob/fabb6e75130e258780f01ce060a02fcfd4894090/portfolio/UTS/hasil_3b.qmd>).
+
+P1: U003–U005 menjaga kenyamanan staf sekaligus kelangsungan usaha dengan sandbox, latihan terbatas dan keputusan kembali manual bila belum siap.
+
+P2: AI004/U005 memvalidasi langsung dua percobaan Rina; dugaan takut teknologi diperinci menjadi masalah tombol kecil/rapat serta langkah pratinjau yang terlewat.
+
+P3: U004–U005 bergeser dari contoh/demo ke latihan sandbox, pengingat berhenti 2 detik dan perubahan jarak tombol berdasarkan kesalahan pengguna.
+
+P4: U003–U005 mengganti klaim kebal salah/ketakutan hilang dengan pengurangan risiko, dukungan yang proporsional dan pilihan tetap manual saat belum nyaman.
+
+P5: AI004/U005/AI005 menghubungkan kesalahan percobaan pertama, keberhasilan kedua, perubahan panduan/tombol dan keputusan latihan tambahan. Kesiapan uji berikutnya diperiksa; belum mengklaim percobaan ketiga selesai.
+
+P6: Refleksi menjelaskan koreksi dan validasi pelaksana serta menyebut onboarding panitia/administrasi, tetapi belum membandingkan penyesuaian dan batas spesifik di konteks transfer tersebut.
+
+**18225057 — UAS paper**: 4, 4, 4, 3, 4. Target=4: Pengguna data/LLM dan kebutuhan tiga klaim sebelum AI serta batas waktu adopsi dinyatakan jelas. \| Attention=4: Perubahan korelasi 0,727 ke 0,801 akibat imputasi memberi masalah yang spesifik tanpa menyamakannya dengan kausalitas. \| Interest=4: Enam blok prompt, perbandingan v0.1/v0.2 dan skenario verifikasi menunjukkan cara kerja solusi. \| Desire=3: Empat uji teknis mendukung fungsi prompt; belum membuktikan kemampuan menjelaskan hasil atau mengurangi gagap pembelajar. Desire3. \| Action=4: Quickstart 20 menit membagi kerja tiga tahap, menghasilkan log empat pemeriksaan dan menyalurkan umpan balik PR33. [Bukti versi yang dinilai](<https://github.com/YooFromLV/kipp-students/blob/0663236b00efd4b1101cec7f4e8cfb8ee52b0cc0/portfolio/UAS/bukti/paper.qmd>).
+
+P1: Pengguna data/LLM dan kebutuhan tiga klaim sebelum AI serta batas waktu adopsi dinyatakan jelas.
+
+P2: Perubahan korelasi 0,727 ke 0,801 akibat imputasi memberi masalah yang spesifik tanpa menyamakannya dengan kausalitas.
+
+P3: Enam blok prompt, perbandingan v0.1/v0.2 dan skenario verifikasi menunjukkan cara kerja solusi.
+
+P4: Empat uji teknis mendukung fungsi prompt; belum membuktikan kemampuan menjelaskan hasil atau mengurangi gagap pembelajar. Desire3.
+
+P5: Quickstart 20 menit membagi kerja tiga tahap, menghasilkan log empat pemeriksaan dan menyalurkan umpan balik PR33.
+
+**18225057 — UAS slide**: 4, 4, 4, 3, 4. Target=4: Pengguna data/LLM dan kebutuhan tiga klaim sebelum AI serta batas waktu adopsi dinyatakan jelas. \| Attention=4: Perubahan korelasi 0,727 ke 0,801 akibat imputasi memberi masalah yang spesifik tanpa menyamakannya dengan kausalitas. \| Interest=4: Enam blok prompt, perbandingan v0.1/v0.2 dan skenario verifikasi menunjukkan cara kerja solusi. \| Desire=3: Empat uji teknis mendukung fungsi prompt; belum membuktikan kemampuan menjelaskan hasil atau mengurangi gagap pembelajar. Desire3. \| Action=4: Quickstart 20 menit membagi kerja tiga tahap, menghasilkan log empat pemeriksaan dan menyalurkan umpan balik PR33. [Bukti versi yang dinilai](<https://github.com/YooFromLV/kipp-students/blob/0663236b00efd4b1101cec7f4e8cfb8ee52b0cc0/portfolio/UAS/bukti/PPT.qmd>).
+
+P1: Pengguna data/LLM dan kebutuhan tiga klaim sebelum AI serta batas waktu adopsi dinyatakan jelas.
+
+P2: Perubahan korelasi 0,727 ke 0,801 akibat imputasi memberi masalah yang spesifik tanpa menyamakannya dengan kausalitas.
+
+P3: Enam blok prompt, perbandingan v0.1/v0.2 dan skenario verifikasi menunjukkan cara kerja solusi.
+
+P4: Empat uji teknis mendukung fungsi prompt; belum membuktikan kemampuan menjelaskan hasil atau mengurangi gagap pembelajar. Desire3.
+
+P5: Quickstart 20 menit membagi kerja tiga tahap, menghasilkan log empat pemeriksaan dan menyalurkan umpan balik PR33.
+
+**18225065 — UAS paper**: 4, 4, 4, 3, 4. Target=4: Kelompok mahasiswa pengguna AI mingguan dengan risiko ketergantungan dan perubahan perilaku yang dituju disebut jelas. \| Attention=4: Kaitan antara kemudahan AI dan berkurangnya upaya berpikir membentuk pembuka relevan dengan dasar yang dibatasi. \| Interest=4: THINK Loop memberi mekanisme percobaan sendiri, bantuan bertahap dan pemeriksaan, terhubung ke masalah pembaca. \| Desire=3: Kerangka masih konseptual dan belum diuji; studi pekerja tidak dianggap membuktikan efektivitas pada mahasiswa. Desire3. \| Action=4: Pada tugas berikutnya, pembaca mencoba sendiri sebelum AI, meminta hint, memeriksa sumber dan mengerjakan satu variasi tanpa bantuan. [Bukti versi yang dinilai](<https://github.com/sarah-chreta/kipp-students/blob/60950c8d841417a622bb709e68de8212a4edb8cb/portfolio/UAS/paper.qmd>).
+
+P1: Kelompok mahasiswa pengguna AI mingguan dengan risiko ketergantungan dan perubahan perilaku yang dituju disebut jelas.
+
+P2: Kaitan antara kemudahan AI dan berkurangnya upaya berpikir membentuk pembuka relevan dengan dasar yang dibatasi.
+
+P3: THINK Loop memberi mekanisme percobaan sendiri, bantuan bertahap dan pemeriksaan, terhubung ke masalah pembaca.
+
+P4: Kerangka masih konseptual dan belum diuji; studi pekerja tidak dianggap membuktikan efektivitas pada mahasiswa. Desire3.
+
+P5: Pada tugas berikutnya, pembaca mencoba sendiri sebelum AI, meminta hint, memeriksa sumber dan mengerjakan satu variasi tanpa bantuan.
+
+**18225069 — UTS 3a**: 3, 3, 3, 2, 3, 3. D1=3: Tujuan dan konteks 3: U002/U004–U005 menetapkan pilot tujuh hari, empatFAQ, peran dan pendampingan; kriteria kelulusan belum dinegosiasikan. \| D2=3: Persepsi dan validasi 3: U003 menggali hambatan dan AI006 mengungkap staf senior/HP lama; perangkat dan keterampilan BuRina belum diperiksa. \| D3=3: Pemilihan dan urutan repertoar 3: Urutan penggalian, solusi dan pendampingan sesuai kebutuhan; panduan cetak dipilih setelah hambatan staf muncul. \| D4=2: Eksekusi jelas, peduli dan konsisten 2: U004 menjanjikan beban ketik berkurang70% dan U006 memberi jaminan aman/ringan tanpa uji. Koreksi refleksi belum mengubah pesan penawaran. \| D5=3: Evaluasi dan adaptasi 3: U006 menyesuaikan pendampingan dan panduan cetak; verifikasi perangkat serta praktik mandiri baru direncanakan. \| D6=3: Refleksi dan lesson learned 3: Refleksi baru mengoreksi jaminan HP, membedakan persetujuan Ali dari kemampuan BuRina, serta merancang syarat batal dan teach-back. Spesifik3; transfer berbeda belum ditunjukkan. [Bukti versi yang dinilai](<https://github.com/ambreluee/kipp-students/blob/f6ed98af48f175223ce958d5f884846d0b6345d3/portfolio/UTS/hasil_3a.qmd>).
+
+P1: Tujuan dan konteks 3: U002/U004–U005 menetapkan pilot tujuh hari, empatFAQ, peran dan pendampingan; kriteria kelulusan belum dinegosiasikan.
+
+P2: Persepsi dan validasi 3: U003 menggali hambatan dan AI006 mengungkap staf senior/HP lama; perangkat dan keterampilan BuRina belum diperiksa.
+
+P3: Pemilihan dan urutan repertoar 3: Urutan penggalian, solusi dan pendampingan sesuai kebutuhan; panduan cetak dipilih setelah hambatan staf muncul.
+
+P4: Eksekusi jelas, peduli dan konsisten 2: U004 menjanjikan beban ketik berkurang70% dan U006 memberi jaminan aman/ringan tanpa uji. Koreksi refleksi belum mengubah pesan penawaran.
+
+P5: Evaluasi dan adaptasi 3: U006 menyesuaikan pendampingan dan panduan cetak; verifikasi perangkat serta praktik mandiri baru direncanakan.
+
+P6: Refleksi dan lesson learned 3: Refleksi baru mengoreksi jaminan HP, membedakan persetujuan Ali dari kemampuan BuRina, serta merancang syarat batal dan teach-back. Spesifik3; transfer berbeda belum ditunjukkan.
+
+**18225069 — UTS 3b**: 3, 2, 3, 2, 3, 3. D1=3: Tujuan dan konteks 3: U002/U005 menetapkan pilot tujuh hari, indikator efisiensi dan cadangan; kelayakan sasaran belum diperiksa bersama pengguna. \| D2=2: Persepsi dan validasi 2: U004 memasukkan angka waktu dan penghematan80% tanpa baseline Budi. Persetujuan customer tidak memvalidasi angka itu. \| D3=3: Pemilihan dan urutan repertoar 3: Komparasi alur, pilot, cadangan dan SOP gangguan runtut; pilihan belum dibangun dari baseline yang diperiksa. \| D4=2: Eksekusi jelas, peduli dan konsisten 2: U005 menjanjikan disrupsi nol, rollback&lt;5detik dan keamanan data100%; keakuratan dan batas klaim belum konsisten. \| D5=3: Evaluasi dan adaptasi 3: U006 memberi pemicu dan langkah darurat sesuai kendala jaringan baru; keandalan protokol belum diuji. \| D6=3: Refleksi dan lesson learned 3: Refleksi baru mengoreksi80% dan jaminan rollback dengan merujuk U004–U006, lalu merencanakan baseline/dry-run. Belum transfer lintas situasi untuk4. [Bukti versi yang dinilai](<https://github.com/ambreluee/kipp-students/blob/f6ed98af48f175223ce958d5f884846d0b6345d3/portfolio/UTS/hasil_3b.qmd>).
+
+P1: Tujuan dan konteks 3: U002/U005 menetapkan pilot tujuh hari, indikator efisiensi dan cadangan; kelayakan sasaran belum diperiksa bersama pengguna.
+
+P2: Persepsi dan validasi 2: U004 memasukkan angka waktu dan penghematan80% tanpa baseline Budi. Persetujuan customer tidak memvalidasi angka itu.
+
+P3: Pemilihan dan urutan repertoar 3: Komparasi alur, pilot, cadangan dan SOP gangguan runtut; pilihan belum dibangun dari baseline yang diperiksa.
+
+P4: Eksekusi jelas, peduli dan konsisten 2: U005 menjanjikan disrupsi nol, rollback&lt;5detik dan keamanan data100%; keakuratan dan batas klaim belum konsisten.
+
+P5: Evaluasi dan adaptasi 3: U006 memberi pemicu dan langkah darurat sesuai kendala jaringan baru; keandalan protokol belum diuji.
+
+P6: Refleksi dan lesson learned 3: Refleksi baru mengoreksi80% dan jaminan rollback dengan merujuk U004–U006, lalu merencanakan baseline/dry-run. Belum transfer lintas situasi untuk4.
+
+**18225087 — UAS paper**: 4, 4, 4, 4, 4. Target=4: Mahasiswa/asisten pengguna pandas dengan dataset survei, domain data dan keluaran validasi ditetapkan khusus. \| Attention=4: Kehilangan 44 dari 142 baris sah dan delapan nilai mustahil memberi masalah konkret yang sesuai audiens. \| Interest=4: Enam komponen dan urutan normalisasi–deduplikasi–karantina–imputasi–assert diterangkan dengan log. \| Desire=4: Perbandingan keluaran pipeline menunjukkan manfaat teknis langsung: 142 entitas dipertahankan, anomali dikarantina dan enam assert lolos. Klaim dibatasi dataset sintetis. \| Action=4: Protokol 15 menit mencantumkan sumber PR20, isian konteks bebas PII, eksekusi enam assert dan pelaporan log/edge case. [Bukti versi yang dinilai](<https://github.com/mnabilaizar/kipp-students/blob/eb649da3fcec516c223f36106b3253fb10da523a/portfolio/UAS/paper-p-c01.qmd>).
+
+P1: Mahasiswa/asisten pengguna pandas dengan dataset survei, domain data dan keluaran validasi ditetapkan khusus.
+
+P2: Kehilangan 44 dari 142 baris sah dan delapan nilai mustahil memberi masalah konkret yang sesuai audiens.
+
+P3: Enam komponen dan urutan normalisasi–deduplikasi–karantina–imputasi–assert diterangkan dengan log.
+
+P4: Perbandingan keluaran pipeline menunjukkan manfaat teknis langsung: 142 entitas dipertahankan, anomali dikarantina dan enam assert lolos. Klaim dibatasi dataset sintetis.
+
+P5: Protokol 15 menit mencantumkan sumber PR20, isian konteks bebas PII, eksekusi enam assert dan pelaporan log/edge case.
+
+**18225087 — UAS slide**: 4, 4, 4, 4, 4. Target=4: Mahasiswa/asisten pengguna pandas dengan dataset survei, domain data dan keluaran validasi ditetapkan khusus. \| Attention=4: Kehilangan 44 dari 142 baris sah dan delapan nilai mustahil memberi masalah konkret yang sesuai audiens. \| Interest=4: Enam komponen dan urutan normalisasi–deduplikasi–karantina–imputasi–assert diterangkan dengan log. \| Desire=4: Perbandingan keluaran pipeline menunjukkan manfaat teknis langsung: 142 entitas dipertahankan, anomali dikarantina dan enam assert lolos. Klaim dibatasi dataset sintetis. \| Action=4: Protokol 15 menit mencantumkan sumber PR20, isian konteks bebas PII, eksekusi enam assert dan pelaporan log/edge case. [Bukti versi yang dinilai](<https://github.com/mnabilaizar/kipp-students/blob/eb649da3fcec516c223f36106b3253fb10da523a/portfolio/UAS/slides-p-c01.qmd>).
+
+P1: Mahasiswa/asisten pengguna pandas dengan dataset survei, domain data dan keluaran validasi ditetapkan khusus.
+
+P2: Kehilangan 44 dari 142 baris sah dan delapan nilai mustahil memberi masalah konkret yang sesuai audiens.
+
+P3: Enam komponen dan urutan normalisasi–deduplikasi–karantina–imputasi–assert diterangkan dengan log.
+
+P4: Perbandingan keluaran pipeline menunjukkan manfaat teknis langsung: 142 entitas dipertahankan, anomali dikarantina dan enam assert lolos. Klaim dibatasi dataset sintetis.
+
+P5: Protokol 15 menit mencantumkan sumber PR20, isian konteks bebas PII, eksekusi enam assert dan pelaporan log/edge case.
+
+**18225087 — UAS project**: 3, 4, 3, 3, 4. K1=3: P-C01 sesuai kebutuhan mahasiswa/asisten data; belum pengujian adaptasi khalayak berbeda untuk 4. \| K2=4: Nabil diatribusi sebagai penulis; enam komponen, contoh dua skenario dan log sebelum/sesudah membuat argumen terstruktur serta teruji. \| K4=3: Review Eka ditindaklanjuti dengan cuplikan kode/log; siklus feedback cukup jelas tanpa negosiasi kompleks untuk 4. \| K5=3: Partisipasi dan tindak lanjut sendiri dicatat; keanggotaan tim saja tidak dianggap kontribusi artefak lain atau pengelolaan konflik. \| K6=4: Kegagalan dropna dan delapan nilai mustahil ditemukan, diperbaiki dengan batas domain/assert, dan dibandingkan secara transparan pada data sintetis. [Bukti versi yang dinilai](<https://github.com/mnabilaizar/kipp-students/blob/eb649da3fcec516c223f36106b3253fb10da523a/portfolio/UAS/02-review-dan-uji.qmd>).
+
+P1: P-C01 sesuai kebutuhan mahasiswa/asisten data; belum pengujian adaptasi khalayak berbeda untuk 4.
+
+P2: Nabil diatribusi sebagai penulis; enam komponen, contoh dua skenario dan log sebelum/sesudah membuat argumen terstruktur serta teruji.
+
+P3: Review Eka ditindaklanjuti dengan cuplikan kode/log; siklus feedback cukup jelas tanpa negosiasi kompleks untuk 4.
+
+P4: Partisipasi dan tindak lanjut sendiri dicatat; keanggotaan tim saja tidak dianggap kontribusi artefak lain atau pengelolaan konflik.
+
+P5: Kegagalan dropna dan delapan nilai mustahil ditemukan, diperbaiki dengan batas domain/assert, dan dibandingkan secara transparan pada data sintetis.
+
+**18225113 — UAS paper**: 4, 3, 3, 3, 4. Target=4: Mahasiswa pengguna AI untuk tugas akademik dengan satu artikel sebagai keluaran awal memiliki sasaran dan batas yang jelas. \| Attention=3: Masalah sumber tidak valid dan ketergantungan AI relevan, tetapi pembuka masih dominan penjelasan deskriptif. \| Interest=3: Lima langkah kerja dan hubungan K-R02/S-R02/P-R02/C-R01 runtut; contoh masukan dan tautan sumber aktual belum lengkap. \| Desire=3: Uji internal P-R02 mendukung fungsi alat, belum membuktikan peningkatan literasi akademik pembaca. Manfaat dibatasi dan tetap Desire3. \| Action=4: Paper hlm5 dan slide8 memberi satu artikel/15 menit, identitas sumber, pembacaan, pertanyaan AI dan pemeriksaan satu klaim dengan lokasi bukti; berhenti bila bukti belum cukup. [Bukti versi yang dinilai](<https://github.com/NaufalRasya/kipp-students/blob/c0e17c03b043edf064d4a1b7d54a98969caa919c/portfolio/UAS/Paper_UAS_KIPP_Revisi_Naufal_Rasya.pdf>).
+
+P1: Mahasiswa pengguna AI untuk tugas akademik dengan satu artikel sebagai keluaran awal memiliki sasaran dan batas yang jelas.
+
+P2: Masalah sumber tidak valid dan ketergantungan AI relevan, tetapi pembuka masih dominan penjelasan deskriptif.
+
+P3: Lima langkah kerja dan hubungan K-R02/S-R02/P-R02/C-R01 runtut; contoh masukan dan tautan sumber aktual belum lengkap.
+
+P4: Uji internal P-R02 mendukung fungsi alat, belum membuktikan peningkatan literasi akademik pembaca. Manfaat dibatasi dan tetap Desire3.
+
+P5: Paper hlm5 dan slide8 memberi satu artikel/15 menit, identitas sumber, pembacaan, pertanyaan AI dan pemeriksaan satu klaim dengan lokasi bukti; berhenti bila bukti belum cukup.
+
+**18225113 — UAS slide**: 4, 3, 3, 3, 4. Target=4: Mahasiswa pengguna AI untuk tugas akademik dengan satu artikel sebagai keluaran awal memiliki sasaran dan batas yang jelas. \| Attention=3: Masalah sumber tidak valid dan ketergantungan AI relevan, tetapi pembuka masih dominan penjelasan deskriptif. \| Interest=3: Lima langkah kerja dan hubungan K-R02/S-R02/P-R02/C-R01 runtut; contoh masukan dan tautan sumber aktual belum lengkap. \| Desire=3: Uji internal P-R02 mendukung fungsi alat, belum membuktikan peningkatan literasi akademik pembaca. Manfaat dibatasi dan tetap Desire3. \| Action=4: Paper hlm5 dan slide8 memberi satu artikel/15 menit, identitas sumber, pembacaan, pertanyaan AI dan pemeriksaan satu klaim dengan lokasi bukti; berhenti bila bukti belum cukup. [Bukti versi yang dinilai](<https://github.com/NaufalRasya/kipp-students/blob/c0e17c03b043edf064d4a1b7d54a98969caa919c/portfolio/UAS/Slide_Deck_UAS_KIPP_Revisi_Naufal_Rasya.pdf>).
+
+P1: Mahasiswa pengguna AI untuk tugas akademik dengan satu artikel sebagai keluaran awal memiliki sasaran dan batas yang jelas.
+
+P2: Masalah sumber tidak valid dan ketergantungan AI relevan, tetapi pembuka masih dominan penjelasan deskriptif.
+
+P3: Lima langkah kerja dan hubungan K-R02/S-R02/P-R02/C-R01 runtut; contoh masukan dan tautan sumber aktual belum lengkap.
+
+P4: Uji internal P-R02 mendukung fungsi alat, belum membuktikan peningkatan literasi akademik pembaca. Manfaat dibatasi dan tetap Desire3.
+
+P5: Paper hlm5 dan slide8 memberi satu artikel/15 menit, identitas sumber, pembacaan, pertanyaan AI dan pemeriksaan satu klaim dengan lokasi bukti; berhenti bila bukti belum cukup.
 
 Nilai semester pada tabel telah dihitung ulang setelah pembaruan mingguan. Review learning path dibedakan dari penulisan learning path; revisi dokumen dan pujian AI tidak otomatis membuktikan keberhasilan penerapan. Konteks yang tidak tercakup dan performa lisan/nonverbal tidak diklaim telah terukur.

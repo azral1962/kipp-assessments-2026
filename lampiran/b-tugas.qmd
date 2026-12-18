@@ -24,7 +24,7 @@ Semua skor berskala /4. BT bukan nol. A08 merupakan UTS dan tidak terdapat dalam
 | 18225043 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 | 18225047 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 | 18225049 | 4 | 4 | 4 | 4 | 4 | 3 | 4 |
-| 18225051 | 4 | 4 | 3 | 3 | 3 | 2 | 3 |
+| 18225051 | 4 | 4 | 3 | 3 | 3 | 3 | 3 |
 | 18225053 | 3 | 3 | 3 | 3 | BT | BT | BT |
 | 18225055 | 4 | 4 | 4 | 3 | 3 | 4 | 4 |
 | 18225057 | 4 | 4 | 4 | 4 | 4 | 3 | 3 |
@@ -35,7 +35,7 @@ Semua skor berskala /4. BT bukan nol. A08 merupakan UTS dan tidak terdapat dalam
 | 18225067 | 4 | 3 | 3 | 3 | 3 | 4 | 4 |
 | 18225069 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 | 18225071 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
-| 18225075 | 3 | 3 | 3 | 4 | 3 | 3 | 3 |
+| 18225075 | 4 | 3 | 4 | 3 | 3 | 3 | 3 |
 | 18225077 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 | 18225081 | 4 | 4 | 4 | 4 | 4 | BT | BT |
 | 18225085 | 3 | 3 | 4 | 4 | 3 | 3 | 3 |
@@ -103,7 +103,7 @@ Semua skor berskala /4. BT bukan nol. A08 merupakan UTS dan tidak terdapat dalam
 | 18225067 | 3 | 3 | 3 | 3 | 3 | 3 | 3 |
 | 18225069 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 | 18225071 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
-| 18225075 | 3 | 3 | 3 | 4 | 3 | 3 | 3 |
+| 18225075 | 3 | 3 | 4 | 4 | 3 | 3 | 3 |
 | 18225077 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 | 18225081 | BT | BT | BT | 4 | 4 | 4 | 4 |
 | 18225085 | 3 | 4 | 3 | 4 | 3 | 4 | BT |
@@ -135,7 +135,7 @@ Semua skor berskala /4. BT bukan nol. A08 merupakan UTS dan tidak terdapat dalam
 | 18225115 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 | 18225119 | 3 | 4 | 4 | 4 | 4 | 4 | 4 |
 | 18225123 | BT | BT | BT | BT | BT | BT | BT |
-| 18225121 | BT | BT | BT | BT | BT | BT | BT |
+| 18225121 | 3 | 3 | 2 | 2 | 2 | 2 | 3 |
 | 18225111 | 4 | 4 | 4 | 4 | 3 | 4 | 4 |
 
 ## Kontribusi pada CPMK
@@ -160,7 +160,7 @@ Semua skor berskala /4. BT bukan nol. A08 merupakan UTS dan tidak terdapat dalam
 | 18225043 | Muhammad Daffa Aprilianto | 4 | 3/3 | 4 | 9/9 |
 | 18225047 | Rijal Kholis Al-Ausath | 4 | 3/3 | 4 | 9/9 |
 | 18225049 | Cecilia Maura Ciptami P | 4 | 3/3 | 3,56 | 9/9 |
-| 18225051 | Jevon Cleverivello Aritonang | 3,33 | 3/3 | 2,89 | 9/9 |
+| 18225051 | Jevon Cleverivello Aritonang | 3,33 | 3/3 | 3 | 9/9 |
 | 18225053 | Muhammad Razka Adhitya | 3 | 3/3 | 3 | 1/9 |
 | 18225055 | Dimas Nurizki Falah | 3,67 | 3/3 | 3,67 | 9/9 |
 | 18225057 | Tio Christian Doly Silitonga | 4 | 3/3 | 3,67 | 9/9 |
@@ -203,5 +203,5 @@ Semua skor berskala /4. BT bukan nol. A08 merupakan UTS dan tidak terdapat dalam
 | 18225115 | Muhammad Rafi Fadillah | 4 | 3/3 | 4 | 9/9 |
 | 18225119 | Mouristio R. A. K. L. Praing | 3 | 3/3 | 3,56 | 9/9 |
 | 18225123 | Leroy Keane Muhammad Del Oro A | BT | 0/3 | BT | 0/9 |
-| 18225121 | Farrel Garuda Haryono | 2,67 | 3/3 | 3,25 | 4/9 |
+| 18225121 | Farrel Garuda Haryono | 2,67 | 3/3 | 2,78 | 9/9 |
 | 18225111 | Putu Nasya Adfarizka Winarta | 3,33 | 3/3 | 3,56 | 9/9 |

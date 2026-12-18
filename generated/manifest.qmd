@@ -1,11 +1,11 @@
 | Sumber | Awal SHA256 (16 karakter) |
 |---|---|
-| outputs/ rekap-nilai-kipp-20261211/ rekap-nilai-akhir-kipp.xlsx | `212147d826f827b3` |
+| outputs/ rekap-nilai-kipp-20261211/ rekap-nilai-akhir-kipp.xlsx | `0f1a7b69d15541c0` |
 | outputs/ penilaian-portal-cpmk4-20261211/ penilaian-kontribusi-cpmk4.xlsx | `6ed4da5f4411843d` |
 | rubrik.md | `79348aabee6aae40` |
 | peserta.csv | `17cf7e81826b9ec9` |
 | assessments/ bahan/ Mata Kuliah _ SIX.pdf | `b8d7dcd96963be73` |
-| assessments/ bahan/ nilai-sementara.md | `c2678584a4f1544c` |
+| assessments/ bahan/ nilai-sementara.md | `2eae56078226e0fb` |
 | assessment-uts/ recheck-cpmk2/ decisions.json | `b5330df22b58c205` |
 | assessment-uts/ recheck-cpmk2/ verification.json | `8e42f1c5bd75cf50` |
 | assessment-portal/ final-data.json | `fdfad6ec168b811d` |
@@ -51,6 +51,11 @@
 | assessment-uts/ adopt-18225065-20261217/ decision.json | `8b1bb404f776dc2b` |
 | assessment-uts/ adopt-18225061-18225007-20261217/ decision.json | `a35e1bcfd41183cc` |
 | assessment-uts/ adopt-five-20261218/ decision.json | `621eff46dc5122ef` |
+| assessment-uts/ adopt-virdhi-20261218/ decision.json | `5052d449dec5fc23` |
+| assessment-uts/ adopt-all-evidence-20261218/ decision.json | `4ffb58309e8d8987` |
+| assessment-uts/ all-evidence-sweep-20261218/ proposal.json | `8b4b805751447f13` |
+| assessment-uts/ all-evidence-sweep-20261218/ hasil-verifikasi.md | `b7e68abfa1b2fd0c` |
+| assessment-uts/ all-evidence-sweep-20261218/ verification.json | `246d1673613bfd81` |
 | assessment-uts/ override-winda-uts1-20261217/ decision.json | `96bfcdf61154eb3d` |
 | assessment-taida/ update-uas-jfa-20261213/ source-check.json | `51e8acb2dea2cb91` |
 | assessment-taida/ update-uas-jfa-20261213/ verification.json | `a691d924b853ca10` |
@@ -61,8 +66,8 @@
 | assessment-uts/ adopt-seven-20261213/ 18225063.json | `928ac2735a2fd18c` |
 | assessment-uts/ adopt-seven-20261213/ 18225077.json | `8705c608a75e9fcf` |
 | assessment-uts/ adopt-seven-20261213/ 18225091.json | `c7c9014f4aafa92b` |
-| assessment-portal/ refresh-weekly-20261218-0746/ input.json | `bf2b0360f0e19526` |
-| assessment-portal/ refresh-weekly-20261218-0746/ verification.json | `5b68912ab629216c` |
+| assessment-portal/ refresh-weekly-20261218-1500/ input.json | `d3100e1d49526a97` |
+| assessment-portal/ refresh-weekly-20261218-1500/ verification.json | `b2d25f83e0df5cc2` |
 | assessment-uts/ recheck-18225003-20261214/ 18225003.json | `b824f7e304ab0f3e` |
 | assessment-uts/ recheck-18225003-20261214/ source-check.json | `1b46e68b61410063` |
 | assessment-uts/ recheck-18225003-20261214/ verification.json | `c1ade79f56b96f4d` |

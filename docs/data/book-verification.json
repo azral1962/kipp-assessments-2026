@@ -21,10 +21,9 @@
     "BT_nilai_akhir": 6,
     "huruf": {
       "AB": 11,
-      "A": 41,
+      "A": 42,
       "B": 4,
-      "BT": 6,
-      "BC": 1
+      "BT": 6
     },
     "CPMK_numerik": [
       59,
@@ -52,9 +51,9 @@
     "UAS_aspek_terukur": 57
   },
   "pdf": {
-    "pages": 271,
+    "pages": 302,
     "all_63_NIM_present": true,
-    "bytes": 1127693,
+    "bytes": 1244811,
     "horizontal_page_overflows": 0
   }
 }

@@ -4,6 +4,6 @@ Dosen menilai tujuan/konteks dan persepsi/validasi layak mendapat skor 4. Empat 
 
 | NIM | Nama | Jumlah /24 | UTS1 /100 | CPMK2 /100 | Nilai akhir /100 | Huruf |
 |---|---|---|---|---|---|---|
-| 18225069 | Winda Naila Nur Aisyah | 21 | 87,50 | 87,50 | 92,01 | A |
+| 18225069 | Winda Naila Nur Aisyah | 21 | 87,50 | 87,50 | 92,27 | A |
 
-Nilai akhir sebelum pembulatan **92,0052083333**, sehingga menjadi A. Nilai mingguan terbaru, UAS, empat sesi UTS lainnya, makalah UTS 100, dan penetapan UTS3b Tirta 90 dipertahankan. [Versi UTS1 yang dinilai](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UTS/hasil_1.qmd>).
+Nilai akhir pada saat penetapan historis ini adalah **92,0052083333** (A). Tabel di atas memakai nilai semester terkini, termasuk adopsi refleksi UTS3a/3b pada 18 Desember; dua skor UTS1 yang ditetapkan dosen tetap 4. Makalah UTS 100 dan penetapan UTS3b Tirta 90 dipertahankan. [Versi UTS1 yang dinilai](<https://github.com/ambreluee/kipp-students/blob/c39a35b087a4698ed73f4eee74ec4a33d0ce6114/portfolio/UTS/hasil_1.qmd>).

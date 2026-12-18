@@ -88,7 +88,9 @@ RECENT_PATHS=[R/p for p in [
  'assessment-uts/adopt-three-20261217/decision.json',
  'assessment-uts/adopt-18225065-20261217/decision.json',
  'assessment-uts/adopt-18225061-18225007-20261217/decision.json',
- 'assessment-uts/adopt-five-20261218/decision.json'] if (R/p).exists()]
+ 'assessment-uts/adopt-five-20261218/decision.json',
+ 'assessment-uts/adopt-virdhi-20261218/decision.json',
+ 'assessment-uts/adopt-all-evidence-20261218/decision.json'] if (R/p).exists()]
 RECENT={};RECENT_DECISIONS=list(map(read,RECENT_PATHS))
 for decision in RECENT_DECISIONS:
  assert decision['status']=='DIADOPSI DOSEN'
@@ -253,6 +255,8 @@ inputs.extend(p for p in sorted((R/'assessment-uts').glob('adopt-ai-*/adoption.j
 inputs.extend(UASPATHS)
 inputs.extend(BT_PATHS)
 inputs.extend(RECENT_PATHS)
+if (R/'assessment-uts/adopt-all-evidence-20261218/decision.json').exists():
+ inputs.extend(R/'assessment-uts/all-evidence-sweep-20261218'/name for name in ['proposal.json','hasil-verifikasi.md','verification.json'])
 if WINDA_DECISION:inputs.append(WINDAPATH)
 inputs.extend(p for p in [R/'assessment-taida/update-uas-jfa-20261213/source-check.json',R/'assessment-taida/update-uas-jfa-20261213/verification.json']if p.exists())
 inputs.extend(SEVENPATHS)
@@ -298,7 +302,7 @@ if WINDA_DECISION:
 if LOCAL_DECISIONS:manifest['status']+=' Pembaruan local LLM dimoderasi dosen; rincian pada register persetujuan.'
 if RECENT_DECISIONS:
  manifest['recent_adoptions']=[dict(path=str(p.relative_to(R)),sha256=sha(p)) for p in RECENT_PATHS]
- manifest['status']='Snapshot '+snapshot_date+': seluruh keputusan dosen yang tercatat pada recent_adoptions diterapkan sesuai lingkup unitnya, termasuk Sarah, Olsen, Ammar dan pemeriksaan lima mahasiswa 18 Desember. Rekap mingguan terbaru digunakan; BT bukan nol. Usulan yang belum diadopsi, termasuk Dimas dan UTS/UAS Virdhi, tidak diterapkan.'
+ manifest['status']='Snapshot '+snapshot_date+': seluruh keputusan dosen yang tercatat pada recent_adoptions diterapkan sesuai lingkup unitnya. Adopsi terbaru mencakup 40 unit UTS/UAS pada 13 mahasiswa dari verifikasi seluruh 63 repo, termasuk usulan UTS Dimas yang sebelumnya belum diadopsi. Rekap mingguan 18 Desember pukul 15.00 WIB digunakan; BT bukan nol. UTS1 Virdhi, makalah UTS 100, UTS3b Tirta 90 dan override Winda/Sabrina dipertahankan; usulan UAS Virdhi yang belum diadopsi tidak diterapkan.'
 include('local-llm','## Penilaian LLM lokal\n\nPrompt UTS, TAIDA, dan proyek tertulis memakai paket kalibrasi Commons 20261216-v4. Model hanya mengusulkan skor; setiap perubahan resmi menyimpan persetujuan dosen, hash sumber, prompt, workbook sebelum/sesudah dan kutipan bukti. Formula workbook yang sama menghitung CPMK dan nilai akhir. BT tidak diubah menjadi nol; nilai dosen yang ditetapkan eksplisit dipertahankan kecuali diganti secara eksplisit.\n\n'+table(['NIM','Jenis','Penilai','Waktu UTC','Unit diterapkan'],[[d['nim'],d['assessment_type'],esc(d['assessor']),d['approved_at'][:16].replace('T',' '),', '.join(d['plan']['applied_units'])] for d in LOCAL_DECISIONS]))
 write(DATA/'snapshot.json',json.dumps({'manifest':manifest,'records':records,'project_sources':list(source_by.values()),'artifacts':PROJECT['artifacts']},ensure_ascii=False,indent=2))
 write(DATA/'formulas.json',json.dumps(formulas,ensure_ascii=False,indent=2));write(DATA/'manifest.json',json.dumps(manifest,ensure_ascii=False,indent=2))
@@ -531,12 +535,12 @@ if WINDA_DECISION:
  r=next(r for r in records if r['nim']==WINDA_DECISION['nim'])
  wt='## Penetapan dua kriteria UTS1 Winda — 17 Desember 2026\n\nDosen menilai tujuan/konteks dan persepsi/validasi layak mendapat skor 4. Empat kriteria lain tetap. Vektor skor berubah dari **3, 3, 4, 3, 3, 3** menjadi **4, 4, 4, 3, 3, 3**. Ini keputusan penilai terhadap kriteria, bukan klaim penemuan bukti baru atau perubahan rumus.\n\n'
  wt+=table(['NIM','Nama','Jumlah /24','UTS1 /100','CPMK2 /100','Nilai akhir /100','Huruf'],[[r['nim'],esc(r['nama']),r['uts']['sessions'][0]['sum24'],fmt(r['uts']['sessions'][0]['nilai100']),fmt(r['cpmk'][1]*25),fmt(r['final100']),r['letter']]])
- wt+='\nNilai akhir sebelum pembulatan **92,0052083333**, sehingga menjadi A. Nilai mingguan terbaru, UAS, empat sesi UTS lainnya, makalah UTS 100, dan penetapan UTS3b Tirta 90 dipertahankan. '+link(WINDA_DECISION['url'],'Versi UTS1 yang dinilai')+'.\n'
+ wt+='\nNilai akhir pada saat penetapan historis ini adalah **92,0052083333** (A). Tabel di atas memakai nilai semester terkini, termasuk adopsi refleksi UTS3a/3b pada 18 Desember; dua skor UTS1 yang ditetapkan dosen tetap 4. Makalah UTS 100 dan penetapan UTS3b Tirta 90 dipertahankan. '+link(WINDA_DECISION['url'],'Versi UTS1 yang dinilai')+'.\n'
  include('penetapan-winda-uts1',wt);t+='\n'+wt
 if RECENT_DECISIONS:
  current={r['nim']:r for r in students}
  updated_nims=sorted({k[0] for k in RECENT})
- rt='## Keputusan lanjutan 17–18 Desember 2026\n\nKeputusan berikut telah diadopsi dosen. Tabel memakai rekap mingguan 18 Desember pukul 07.46 WIB. Pada 18 Desember UTS Maximillian, Sarah, Naufal dan Cecilia diperbarui; Obert dipertahankan. UAS Cecilia tetap 89,6875. Penilaian memakai ujaran mahasiswa dalam simulasi tertulis; solusi dari AI dibedakan dari demonstrasi mahasiswa. BT tetap bukan nol.\n\n'
+ rt='## Keputusan lanjutan 17–18 Desember 2026\n\nKeputusan berikut telah diadopsi dosen. Tabel memakai rekap mingguan 18 Desember pukul 15.00 WIB. Adopsi terbaru menerapkan 40 unit UTS/UAS pada 13 mahasiswa dari verifikasi seluruh 63 repo: Ahmad, Fakhri, Faiq, Akmal, Azka Fathiyya, Tristan, Jevon, Dimas, Tio, Sarah, Winda, Nabil dan Naufal. Ini termasuk usulan UTS Dimas dan refleksi UTS3a/3b Winda yang sebelumnya belum diterapkan. Dimas menjadi 91,04 (A) dan Naufal 71,91 (B). Lima puluh mahasiswa lainnya tetap. Sebelumnya UTS1 Virdhi diadopsi menjadi 4,4,4,3,4,4; empat sesi profesional serta UAS Virdhi tetap. Penilaian memakai ujaran mahasiswa dalam simulasi tertulis; solusi dari AI dibedakan dari demonstrasi mahasiswa. BT tetap bukan nol.\n\n'
  rt+=table(['NIM','Nama','UTS /100','UAS /100','CPMK2 /100','CPMK4 /100','Akhir /100','Huruf'],[[n,esc(current[n]['nama']),fmt(current[n]['uts']['admin100']),fmt(current[n]['uas']['nilai100']),fmt(current[n]['cpmk'][1]*25),fmt(current[n]['cpmk'][3]*25),fmt(current[n]['final100']),current[n]['letter']] for n in updated_nims])
  for (nim,exam,unit),u in RECENT.items():
   rt+='\n**'+nim+' — '+exam+' '+unit+'**: '+', '.join(map(str,u['scores']))+'. '+esc(u['reason'])+' '+link(u['source_url'],'Bukti versi yang dinilai')+'.\n'

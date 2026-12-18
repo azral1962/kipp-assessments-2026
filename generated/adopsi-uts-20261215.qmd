@@ -9,7 +9,7 @@
 
 | NIM | CPMK2 /100 | CPMK4 UTS /100 | CPMK4 semester /100 | Akhir /100 | Huruf |
 |---|---|---|---|---|---|
-| 18225055 | 83,33 | 80,21 | 81,35 | 87,01 | AB |
+| 18225055 | 91,67 | 95,83 | 89,17 | 91,04 | A |
 | 18225077 | 95,83 | 86,46 | 90,26 | 96,52 | A |
 
 **Dimas:** sesudah adopsi UTS, nilai akhir sempat **91,17 (A)**. Pembaruan mingguan memasukkan A04=3 dan nilai lain yang sebelumnya BT, sehingga CPMK1 dan CPMK3 turun dari 100 menjadi **91,67/100**. Nilai akhir terkini menjadi **87,01 (AB)**; skor UTS dan UAS tetap. Penurunan ini berasal dari penambahan bukti bernilai di bawah rata-rata lama, bukan pengisian BT dengan nol.

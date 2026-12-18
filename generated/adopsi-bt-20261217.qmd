@@ -5,7 +5,7 @@ Dosen mengadopsi hasil pemeriksaan sumber: **28 sesi UTS pada 8 mahasiswa menjad
 | NIM | Nama | UTS1 | UTS2a | UTS2b | UTS3a | UTS3b |
 |---|---|---|---|---|---|---|
 | 18225001 | Kezia Josephine Manik | 83,33 | 87,50 | 91,67 | 95,83 | 91,67 |
-| 18225005 | Virdhi Yastana Buma | 62,50 | 83,33 | 75 | 62,50 | 62,50 |
+| 18225005 | Virdhi Yastana Buma | 95,83 | 83,33 | 75 | 62,50 | 62,50 |
 | 18225025 | Rulyansyah Fajar Ramadhan | 83,33 | 75 | BT | 66,67 | BT |
 | 18225027 | Pelangi Putri Sanyoto | 79,17 | 87,50 | 87,50 | 79,17 | 83,33 |
 | 18225041 | Azka Fathiyya Haryadi | 75 | 87,50 | 95,83 | 95,83 | 95,83 |
@@ -16,10 +16,10 @@ Dosen mengadopsi hasil pemeriksaan sumber: **28 sesi UTS pada 8 mahasiswa menjad
 | NIM | CPMK2 /100 | CPMK4 semester /100 | Nilai akhir /100 | Huruf |
 |---|---|---|---|---|
 | 18225001 | 83,33 | 86,61 | 92,49 | A |
-| 18225005 | 62,50 | 76,20 | 75,65 | B |
+| 18225005 | 95,83 | 76,20 | 83,98 | AB |
 | 18225025 | 83,33 | 81,51 | 91,21 | A |
 | 18225027 | 79,17 | 86,09 | 91,32 | A |
-| 18225041 | 75 | 77,89 | 75,72 | B |
+| 18225041 | 75 | 86,64 | 77,91 | B |
 | 18225085 | 83,33 | 82,29 | 85,16 | AB |
 | 18225119 | 83,33 | 89,38 | 84,15 | AB |
 | 18225121 | BT | 78,33 | BT | BT |
