@@ -85,7 +85,10 @@ RECENT_PATHS=[R/p for p in [
  'assessment-uts/recheck-18225049-20261217/decision.json',
  'assessment-uts/override-sabrina-uts1-20261217/decision.json',
  'assessment-uts/adopt-18225093-20261217/decision.json',
- 'assessment-uts/adopt-three-20261217/decision.json'] if (R/p).exists()]
+ 'assessment-uts/adopt-three-20261217/decision.json',
+ 'assessment-uts/adopt-18225065-20261217/decision.json',
+ 'assessment-uts/adopt-18225061-18225007-20261217/decision.json',
+ 'assessment-uts/adopt-five-20261218/decision.json'] if (R/p).exists()]
 RECENT={};RECENT_DECISIONS=list(map(read,RECENT_PATHS))
 for decision in RECENT_DECISIONS:
  assert decision['status']=='DIADOPSI DOSEN'
@@ -94,6 +97,8 @@ for decision in RECENT_DECISIONS:
   u.setdefault('source_url',u.get('url'));u.setdefault('reason',decision.get('basis','Penetapan dosen 17 Desember 2026'))
   u['decision_path']=next(str(p.relative_to(R)) for p in RECENT_PATHS if read(p)==decision)
   RECENT[(u['nim'],u['exam'],u['unit'])]=u
+if RECENT_DECISIONS:snapshot_date=max([snapshot_date]+[d['date'] for d in RECENT_DECISIONS])
+
 def recent_unit(nim,exam,unit):return RECENT.get((nim,exam,unit))
 
 rows=list(csv.DictReader((R/'peserta.csv').open(encoding='utf-8-sig',newline='')))
@@ -141,7 +146,7 @@ for i,c in enumerate(rows):
   local=local_unit(c['NIM'],'uts',sess['sesi'])
   if (recent:=recent_unit(c['NIM'],'UTS',sess['sesi'].replace('uts-',''))):
    assert scores==recent['scores'] and sess['url']==recent['source_url'],(c['NIM'],sess['sesi'],'recent adoption')
-   sess.update(sha256=None,locators=[],blob_sha=recent.get('blob_sha'),decision_basis=recent['reason'],decision_path=recent['decision_path'])
+   sess.update(sha256=recent.get('sha256'),locators=[],blob_sha=recent.get('blob_sha'),decision_basis=recent['reason'],decision_path=recent['decision_path'])
   elif local:
    adopted=next(s for s in local['report']['sessions'] if s['sesi']==sess['sesi']);assert scores==adopted['scores']
    sess.update(sha256=hashlib.sha256(adopted.get('source_text','').encode()).hexdigest(),locators=[],decision_basis='Local LLM; reviewed by '+local['assessor']+' '+local['approved_at'])
@@ -171,7 +176,7 @@ for i,c in enumerate(rows):
   local=local_unit(c['NIM'],'uas',kind)
   if (recent:=recent_unit(c['NIM'],'UAS',kind)):
    assert aa['scores']==recent['scores'] and aa['url']==recent['source_url']
-   aa.update(sha256=None,decision_basis=recent['reason'],decision_path=recent['decision_path'])
+   aa.update(sha256=recent.get('sha256'),blob_sha=recent.get('blob_sha'),decision_basis=recent['reason'],decision_path=recent['decision_path'])
   elif local:
    ar=next(a for a in local['report']['artifacts'] if a['jenis']==kind);assert aa['scores']==ar['scores']
    sources=ar.get('review',{}).get('sources',[])
@@ -191,7 +196,7 @@ for i,c in enumerate(rows):
   rec['project_rationales']=[{'kriteria':'P'+str(j+1),'score':s,'alasan':recent.get('reasons',[recent['reason']]*5)[j],'source_ids':'ADOPT-'+c['NIM'],'document_ids':''} for j,s in enumerate(recent['scores'])]
   for j,u in enumerate([recent['source_url']]+recent.get('evidence_urls',[]),1):
    sid='ADOPT-'+c['NIM']+'-'+str(j)
-   source_by[sid]={'id':sid,'nim':c['NIM'],'jenis':'project','lokasi':'Pemeriksaan ulang 17 Desember 2026','url':u,'sha':None,'catatan':recent['reason']}
+   source_by[sid]={'id':sid,'nim':c['NIM'],'jenis':'project','lokasi':'Pemeriksaan ulang Desember 2026','url':u,'sha':None,'catatan':recent['reason']}
    rec['project']['source_ids'].append(sid)
  elif local:
   update=local['report'];assert rec['uas']['project_scores']==update['project_scores']
@@ -293,7 +298,7 @@ if WINDA_DECISION:
 if LOCAL_DECISIONS:manifest['status']+=' Pembaruan local LLM dimoderasi dosen; rincian pada register persetujuan.'
 if RECENT_DECISIONS:
  manifest['recent_adoptions']=[dict(path=str(p.relative_to(R)),sha256=sha(p)) for p in RECENT_PATHS]
- manifest['status']+=' Keputusan 17 Desember untuk Cecilia, Sabrina, Agastya, proyek UAS Orkhan dan UTS3b Mouristio sudah diterapkan. Rekap mingguan terbaru digunakan; usulan UTS/UAS Virdhi yang belum diadopsi tidak diterapkan.'
+ manifest['status']='Snapshot '+snapshot_date+': seluruh keputusan dosen yang tercatat pada recent_adoptions diterapkan sesuai lingkup unitnya, termasuk Sarah, Olsen, Ammar dan pemeriksaan lima mahasiswa 18 Desember. Rekap mingguan terbaru digunakan; BT bukan nol. Usulan yang belum diadopsi, termasuk Dimas dan UTS/UAS Virdhi, tidak diterapkan.'
 include('local-llm','## Penilaian LLM lokal\n\nPrompt UTS, TAIDA, dan proyek tertulis memakai paket kalibrasi Commons 20261216-v4. Model hanya mengusulkan skor; setiap perubahan resmi menyimpan persetujuan dosen, hash sumber, prompt, workbook sebelum/sesudah dan kutipan bukti. Formula workbook yang sama menghitung CPMK dan nilai akhir. BT tidak diubah menjadi nol; nilai dosen yang ditetapkan eksplisit dipertahankan kecuali diganti secara eksplisit.\n\n'+table(['NIM','Jenis','Penilai','Waktu UTC','Unit diterapkan'],[[d['nim'],d['assessment_type'],esc(d['assessor']),d['approved_at'][:16].replace('T',' '),', '.join(d['plan']['applied_units'])] for d in LOCAL_DECISIONS]))
 write(DATA/'snapshot.json',json.dumps({'manifest':manifest,'records':records,'project_sources':list(source_by.values()),'artifacts':PROJECT['artifacts']},ensure_ascii=False,indent=2))
 write(DATA/'formulas.json',json.dumps(formulas,ensure_ascii=False,indent=2));write(DATA/'manifest.json',json.dumps(manifest,ensure_ascii=False,indent=2))
@@ -531,13 +536,13 @@ if WINDA_DECISION:
 if RECENT_DECISIONS:
  current={r['nim']:r for r in students}
  updated_nims=sorted({k[0] for k in RECENT})
- rt='## Keputusan lanjutan 17 Desember 2026\n\nKeputusan berikut telah diadopsi dosen. Angka semester pada tabel memakai rekap mingguan terbaru; uraian bertanggal pada bagian sebelumnya merupakan riwayat. Cecilia diperiksa kembali dan nilainya dipertahankan. BT tetap bukan nol.\n\n'
+ rt='## Keputusan lanjutan 17–18 Desember 2026\n\nKeputusan berikut telah diadopsi dosen. Tabel memakai rekap mingguan 18 Desember pukul 07.46 WIB. Pada 18 Desember UTS Maximillian, Sarah, Naufal dan Cecilia diperbarui; Obert dipertahankan. UAS Cecilia tetap 89,6875. Penilaian memakai ujaran mahasiswa dalam simulasi tertulis; solusi dari AI dibedakan dari demonstrasi mahasiswa. BT tetap bukan nol.\n\n'
  rt+=table(['NIM','Nama','UTS /100','UAS /100','CPMK2 /100','CPMK4 /100','Akhir /100','Huruf'],[[n,esc(current[n]['nama']),fmt(current[n]['uts']['admin100']),fmt(current[n]['uas']['nilai100']),fmt(current[n]['cpmk'][1]*25),fmt(current[n]['cpmk'][3]*25),fmt(current[n]['final100']),current[n]['letter']] for n in updated_nims])
  for (nim,exam,unit),u in RECENT.items():
   rt+='\n**'+nim+' — '+exam+' '+unit+'**: '+', '.join(map(str,u['scores']))+'. '+esc(u['reason'])+' '+link(u['source_url'],'Bukti versi yang dinilai')+'.\n'
   if u.get('reasons'):
    for j,reason in enumerate(u['reasons'],1):rt+='\nP'+str(j)+': '+esc(reason)+'\n'
- rt+='\nOrkhan: proyek tertulis menjadi 90,625; UAS 95,3125; CPMK4 semester 94,53125; nilai akhir 90,2994791667 (A). Bukti dialog review PR23 dibedakan dari draf learning path yang belum diuji. Mouristio: UTS3b menjadi 22/24; UTS administratif 92,50; CPMK4 semester 89,375; nilai akhir 84,1493055556 (AB).\n'
+ rt+='\nNilai semester pada tabel telah dihitung ulang setelah pembaruan mingguan. Review learning path dibedakan dari penulisan learning path; revisi dokumen dan pujian AI tidak otomatis membuktikan keberhasilan penerapan. Konteks yang tidak tercakup dan performa lisan/nonverbal tidak diklaim telah terukur.\n'
  include('keputusan-lanjutan-20261217',rt);t+='\n'+rt
 write(APP/'f-audit.qmd',t)
 
@@ -550,7 +555,7 @@ include('rubrik-lengkap',rubric_text)
 # Small static SVG chart; widths are derived solely from the reconciled snapshot.
 colors={'BT':'#a66d19'};bars=[]
 for i,l in enumerate(['A','AB','B','BC','C','D','E','BT']):
- y=50+i*34;n=counts[l];bars.append(f'<text x="25" y="{y+17}" font-size="15">{l}</text><rect x="75" y="{y}" width="{n*13}" height="23" fill="{colors.get(l,"#336b87")}"/><text x="{85+n*13}" y="{y+17}" font-size="15">{n}</text>')
+ y=50+i*34;n=counts[l];bars.append(f'<text x="25" y="{y+17}" font-size="15">{l}</text><rect x="75" y="{y}" width="{n*12}" height="23" fill="{colors.get(l,"#336b87")}"/><text x="{85+n*12}" y="{y+17}" font-size="15">{n}</text>')
 write(ASSETS/'distribusi-nilai.svg','<svg xmlns="http://www.w3.org/2000/svg" width="620" height="350" viewBox="0 0 620 350"><rect width="620" height="350" fill="white"/><g font-family="Arial,sans-serif" fill="#233b50"><text x="25" y="25" font-size="18">Distribusi nilai akhir — 63 mahasiswa</text>'+''.join(bars)+'</g></svg>')
 # Supply a raster equivalent for both Quarto formats without an SVG converter.
 from reportlab.pdfgen import canvas
@@ -559,8 +564,8 @@ chart.setFillColorRGB(1,1,1);chart.rect(0,0,620,350,fill=1,stroke=0)
 chart.setFillColorRGB(.14,.23,.31);chart.setFont('Helvetica',18);chart.drawString(25,325,'Distribusi nilai akhir - 63 mahasiswa')
 for i,l in enumerate(['A','AB','B','BC','C','D','E','BT']):
  y=280-i*34;n=counts[l];chart.setFillColorRGB(.14,.23,.31);chart.setFont('Helvetica',15);chart.drawString(25,y+4,l)
- chart.setFillColorRGB(*((.65,.43,.10)if l=='BT'else(.20,.42,.53)));chart.rect(75,y,n*13,23,fill=1,stroke=0)
- chart.setFillColorRGB(.14,.23,.31);chart.drawString(85+n*13,y+4,str(n))
+ chart.setFillColorRGB(*((.65,.43,.10)if l=='BT'else(.20,.42,.53)));chart.rect(75,y,n*12,23,fill=1,stroke=0)
+ chart.setFillColorRGB(.14,.23,.31);chart.drawString(85+n*12,y+4,str(n))
 chart.save()
 subprocess.run(['pdftoppm','-singlefile','-scale-to','1600','-png',str(ASSETS/'distribusi-nilai.pdf'),str(ASSETS/'distribusi-nilai')],check=True,capture_output=True)
 print(json.dumps({'passed':True,'statistics':stats,'appendices':6,'source_workbooks_unchanged':True},ensure_ascii=False))

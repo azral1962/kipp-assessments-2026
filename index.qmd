@@ -14,4 +14,4 @@ Status umum laporan adalah **penilaian berbantuan AI untuk moderasi dan penetapa
 
 Rincian skor diterbitkan sebagai hasil render lokal proyek ini. Pembuatan buku tidak dengan sendirinya mengunggah hasil ke GitHub atau layanan publik.
 
-Snapshot 17 Desember 2026 memuat rekap mingguan pukul 17.20 WIB, adopsi pemeriksaan BT pada UTS/UAS, penetapan makalah UTS 100, serta keputusan lanjutan untuk Winda, Cecilia, Sabrina, Agastya, Orkhan dan Mouristio. Proyek UAS Orkhan serta UTS-3b Mouristio diperbarui; hasil pemeriksaan ulang Cecilia dipertahankan. Rincian keputusan, skor dan dampaknya disajikan pada bab UTS/UAS serta lampiran audit.
+Snapshot 18 Desember 2026 memuat rekap mingguan pukul 07.46 WIB, seluruh adopsi sebelumnya, serta pemeriksaan dan adopsi UTS Maximillian (18225023), Sarah (18225065), Obert (18225039), Naufal (18225113), dan Cecilia (18225049). UTS Obert serta UAS Cecilia dipertahankan setelah pemeriksaan. Makalah UTS 100, UTS3b Tirta 90 dan keputusan individual sebelumnya tetap berlaku. Rincian skor, dasar bukti, keterbatasan dan dampaknya tersedia pada bab UTS/UAS serta lampiran audit.

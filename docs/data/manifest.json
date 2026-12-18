@@ -1,13 +1,13 @@
 {
-  "snapshot_date": "2026-12-17",
+  "snapshot_date": "2026-12-18",
   "timezone": "Asia/Jakarta",
-  "status": "Snapshot 17 Desember 2026: nilai mingguan terkini serta hasil pemeriksaan BT UTS/UAS telah diadopsi dosen. Sebanyak 28 sesi UTS dan 6 komponen UAS kini numerik; dua sesi memperoleh skor parsial dan tetap BT. Penetapan makalah UTS 100 dan UTS3b Tirta 90 dipertahankan. Winda (18225069): D1 dan D2 UTS1 ditetapkan 4 oleh dosen; UTS1/CPMK2 87,50 dan nilai akhir 92,01 (A). Keputusan 17 Desember untuk Cecilia, Sabrina, Agastya, proyek UAS Orkhan dan UTS3b Mouristio sudah diterapkan. Rekap mingguan terbaru digunakan; usulan UTS/UAS Virdhi yang belum diadopsi tidak diterapkan.",
+  "status": "Snapshot 2026-12-18: seluruh keputusan dosen yang tercatat pada recent_adoptions diterapkan sesuai lingkup unitnya, termasuk Sarah, Olsen, Ammar dan pemeriksaan lima mahasiswa 18 Desember. Rekap mingguan terbaru digunakan; BT bukan nol. Usulan yang belum diadopsi, termasuk Dimas dan UTS/UAS Virdhi, tidak diterapkan.",
   "workbook": "rekap-nilai-akhir-kipp.xlsx",
   "source_files": [
     {
       "path": "outputs/rekap-nilai-kipp-20261211/rekap-nilai-akhir-kipp.xlsx",
-      "sha256": "db69d93c52ed7d1e27d6f95f8c080cf60ca3bd5abc75701449276565366a808b",
-      "bytes": 215499
+      "sha256": "212147d826f827b3b0ec1bcc4e85e4c95b351ad31c77693c80991500cf36e516",
+      "bytes": 223554
     },
     {
       "path": "outputs/penilaian-portal-cpmk4-20261211/penilaian-kontribusi-cpmk4.xlsx",
@@ -31,8 +31,8 @@
     },
     {
       "path": "assessments/bahan/nilai-sementara.md",
-      "sha256": "1174dd9a0c49016d6d4064c861007a08126c56824970c2dd06d5d525f07d888a",
-      "bytes": 7790
+      "sha256": "c2678584a4f1544ce052548468ed36da10c1134e9f07a4433176f3a324a094f1",
+      "bytes": 7768
     },
     {
       "path": "assessment-uts/recheck-cpmk2/decisions.json",
@@ -245,6 +245,21 @@
       "bytes": 4971
     },
     {
+      "path": "assessment-uts/adopt-18225065-20261217/decision.json",
+      "sha256": "8b1bb404f776dc2bcc013584d9dea524d30ae5814aa1e6758262ee47f5da96db",
+      "bytes": 11258
+    },
+    {
+      "path": "assessment-uts/adopt-18225061-18225007-20261217/decision.json",
+      "sha256": "a35e1bcfd41183ccb376454ecc145897e48ccca951940ff300585382164f3c28",
+      "bytes": 15125
+    },
+    {
+      "path": "assessment-uts/adopt-five-20261218/decision.json",
+      "sha256": "621eff46dc5122ef70460fb3ce75cf62f3dc1b0be4b25b4cbad2d2c0dfc93f24",
+      "bytes": 101719
+    },
+    {
       "path": "assessment-uts/override-winda-uts1-20261217/decision.json",
       "sha256": "96bfcdf61154eb3d74f2f82ce1c8c162030e148303e26cf0aad2af951c6d56d7",
       "bytes": 1003
@@ -295,14 +310,14 @@
       "bytes": 188077
     },
     {
-      "path": "assessment-portal/refresh-weekly-20261217-1728/input.json",
-      "sha256": "d252401afaa09dbe8ab34077209f72c60a696e703ff6b064abe55ddec3107767",
-      "bytes": 23349
+      "path": "assessment-portal/refresh-weekly-20261218-0746/input.json",
+      "sha256": "bf2b0360f0e1952653449d8cbc17bc4dfd293470c2fdcb30557a4aaceaba3422",
+      "bytes": 24175
     },
     {
-      "path": "assessment-portal/refresh-weekly-20261217-1728/verification.json",
-      "sha256": "4e822de64e38c11aa85950860075626d493eba3962dccc21322b9d453318bc31",
-      "bytes": 639
+      "path": "assessment-portal/refresh-weekly-20261218-0746/verification.json",
+      "sha256": "5b68912ab629216c1666610b5aa7e9fa1389791011b5dc6cc90809c8c3eec224",
+      "bytes": 1139
     },
     {
       "path": "assessment-uts/recheck-18225003-20261214/18225003.json",
@@ -457,34 +472,35 @@
     "peserta_csv": 65,
     "mahasiswa": 63,
     "nonmahasiswa": 2,
-    "nilai_akhir_lengkap": 56,
-    "BT_nilai_akhir": 7,
+    "nilai_akhir_lengkap": 57,
+    "BT_nilai_akhir": 6,
     "huruf": {
-      "AB": 17,
-      "A": 35,
+      "AB": 11,
+      "A": 41,
       "B": 4,
-      "BT": 7
+      "BT": 6,
+      "BC": 1
     },
     "CPMK_numerik": [
       59,
-      58,
+      59,
       58,
       60
     ],
     "CPMK_BT": [
       4,
-      5,
+      4,
       5,
       3
     ],
     "pages_tercantum": 60,
-    "UTS_admin_terukur": 50,
+    "UTS_admin_terukur": 51,
     "UTS_sesi_terukur": [
-      58,
-      58,
-      55,
+      59,
+      59,
       56,
-      53
+      57,
+      54
     ],
     "UAS_TAIDA_terukur": 54,
     "UAS_proyek_terukur": 56,
@@ -548,6 +564,18 @@
     {
       "path": "assessment-uts\\adopt-three-20261217\\decision.json",
       "sha256": "9e0ed8be56c257e9f9a713c0624b76be69a86b5ac1581e05f1d9340a92e4e25d"
+    },
+    {
+      "path": "assessment-uts\\adopt-18225065-20261217\\decision.json",
+      "sha256": "8b1bb404f776dc2bcc013584d9dea524d30ae5814aa1e6758262ee47f5da96db"
+    },
+    {
+      "path": "assessment-uts\\adopt-18225061-18225007-20261217\\decision.json",
+      "sha256": "a35e1bcfd41183ccb376454ecc145897e48ccca951940ff300585382164f3c28"
+    },
+    {
+      "path": "assessment-uts\\adopt-five-20261218\\decision.json",
+      "sha256": "621eff46dc5122ef70460fb3ce75cf62f3dc1b0be4b25b4cbad2d2c0dfc93f24"
     }
   ]
 }

@@ -1,7 +1,6 @@
 | NIM | Nama | Belum lengkap | Penyebab |
 |---|---|---|---|
 | 18225099 | Lana Dzakira Cahyadi | CPMK2, CPMK3, CPMK4 | Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. Laporan ringkasan tanpa kutipan/transkrip dialog diri untuk memeriksa eksekusi Seluruh sesi profesional UTS dan kedua aspek UAS masih BT. |
-| 18225113 | Naufal Rasya | CPMK2 | Berkas parsial tidak berubah; ringkasan tanpa transkrip yang memadai. Tautan bernomor NIM belum memiliki berkas pada cabang yang diperiksa. |
 | 18222041 | Kezia Caren Cahyadi | CPMK1, CPMK2, CPMK3, CPMK4 | A02–A04 belum memiliki skor numerik. Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. Template hasil_1.qmd tidak berubah; alternatif UAS intrapersonal juga placeholder. Seluruh sesi profesional UTS dan kedua aspek UAS masih BT. |
 | 18223103 | Muhammad Dhafin Faidhulhaq | CPMK1, CPMK3 | A02–A04 belum memiliki skor numerik. Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. |
 | 18225105 | Athaillah Akmalu Ramadhan | CPMK1, CPMK3 | A02–A04 belum memiliki skor numerik. Seluruh tugas yang dipetakan ke CPMK3 belum bernilai. |

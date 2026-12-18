@@ -12,4 +12,4 @@ Kelemahan pelaksanaan masih dicatat: penggantian uji API dengan mock belum membu
 | uts-3a | 3 | 3 | 3 | 2 | 3 | 4 | 75 |
 | uts-3b | 3 | 3 | 3 | 2 | 3 | 4 | 75 |
 
-CPMK2 **75/100**; CPMK4 dari UTS **76,04/100**. CPMK4 semester = 50% UTS + 50% UAS = **82,24/100**. Dengan CPMK1 dan CPMK3 masing-masing 100, nilai akhir **89,31/100 (AB)**. Makalah serta nilai administratif UTS tetap BT. Bukti berupa simulasi tertulis. [Keputusan dan alasan per dimensi](data/adopsi-ai-18225061.json).
+CPMK2 **79,17/100**; CPMK4 dari UTS **76,04/100**. CPMK4 semester = 50% UTS + 50% UAS = **82,24/100**. Dengan CPMK1 dan CPMK3 masing-masing 100, nilai akhir **90,35/100 (A)**. Makalah serta nilai administratif UTS tetap BT. Bukti berupa simulasi tertulis. [Keputusan dan alasan per dimensi](data/adopsi-ai-18225061.json).

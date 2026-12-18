@@ -17,43 +17,44 @@
     "peserta_csv": 65,
     "mahasiswa": 63,
     "nonmahasiswa": 2,
-    "nilai_akhir_lengkap": 56,
-    "BT_nilai_akhir": 7,
+    "nilai_akhir_lengkap": 57,
+    "BT_nilai_akhir": 6,
     "huruf": {
-      "AB": 17,
-      "A": 35,
+      "AB": 11,
+      "A": 41,
       "B": 4,
-      "BT": 7
+      "BT": 6,
+      "BC": 1
     },
     "CPMK_numerik": [
       59,
-      58,
+      59,
       58,
       60
     ],
     "CPMK_BT": [
       4,
-      5,
+      4,
       5,
       3
     ],
     "pages_tercantum": 60,
-    "UTS_admin_terukur": 50,
+    "UTS_admin_terukur": 51,
     "UTS_sesi_terukur": [
-      58,
-      58,
-      55,
+      59,
+      59,
       56,
-      53
+      57,
+      54
     ],
     "UAS_TAIDA_terukur": 54,
     "UAS_proyek_terukur": 56,
     "UAS_aspek_terukur": 57
   },
   "pdf": {
-    "pages": 231,
+    "pages": 271,
     "all_63_NIM_present": true,
-    "bytes": 951179,
+    "bytes": 1127693,
     "horizontal_page_overflows": 0
   }
 }
